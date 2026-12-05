@@ -503,7 +503,10 @@ class TriageEngine:
                             extra_cites=[ctx.chunks[c] for c in cites[1:]])
             elif not cites:
                 st.reject(f"remediation[{i}]", "no valid runbook citation")
-        if not _unsafe_text(llm.incident_title) and not _unsafe_text(llm.incident_summary) and st.primary_is_set():
+        # model prose replaces the deterministic title/summary only when the model's primary hypothesis is the
+        # verified primary finding; otherwise it could describe a cause the evidence does not support
+        if (llm_primary_fid is not None and llm_primary_fid == rc["primary_finding_id"]
+                and not _unsafe_text(llm.incident_title) and not _unsafe_text(llm.incident_summary)):
             st.incident["title"] = llm.incident_title.strip()[:160]
             st.incident["summary"] = llm.incident_summary.strip()[:1200]
 

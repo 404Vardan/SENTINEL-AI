@@ -125,3 +125,14 @@ def test_llm_schema_is_structured_output_compatible():
     for unsupported in ('"minLength"', '"maxLength"', '"minimum"', '"maximum"', '"title"', '"default"'):
         assert unsupported not in s
     assert '"additionalProperties": false' in s
+
+
+def test_llm_summary_cannot_contradict_verified_root_cause(runbooks):
+    """Audit defect: model prose must not replace the summary unless it backs the verified primary finding."""
+    _, logs, uploaded = load_scenario(SCENARIO_DIR / "db_pool_exhaustion")
+    out = {"incident_title": "CDN edge outage degrades checkout",
+           "incident_summary": "The incident was caused by a CDN provider outage; the database is healthy.",
+           "hypotheses": [], "primary_hypothesis_index": None, "remediation": [], "suspected_injection_ids": []}
+    r = TriageEngine(runbooks, reasoner=FakeReasoner(out)).run(logs, uploaded, mode="auto", now=FIXED_NOW)
+    assert "cdn" not in (r.incident.title + r.incident.summary).lower()
+    assert r.root_cause.status == "confirmed"
