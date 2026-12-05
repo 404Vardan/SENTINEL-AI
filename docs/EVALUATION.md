@@ -8,7 +8,7 @@ This document covers what is measured, how it is measured, the actual results, a
 |---|---|---|
 | [Scenario suite](#2-scenario-suite-regression) | Regression test: does the pipeline still do what it was built to do? | 12/12 scenarios, 100% on every check |
 | [Held-out probes](#3-held-out-probes-generalisation) | Generalisation: unseen error wordings and benign bursts | **38.1% recall**, 0% wrong causes, 0% false positives |
-| [Unit and security tests](#5-automated-tests) | Behaviour contracts | 157 engine tests, 5 Playwright end-to-end tests |
+| [Unit and security tests](#5-automated-tests) | Behaviour contracts | 178 engine tests, 8 Playwright end-to-end tests |
 
 > **How to read this.** The 100% scenario score is **not** a real-world accuracy figure. The scenarios and the detection rules were written by the same people, using the same wording. The held-out probes measure generalisation, and their recall is low.
 
@@ -352,8 +352,8 @@ Other measured weaknesses:
 
 | Suite | Command | Count | Covers |
 |---|---|---|---|
-| Engine (pytest) | `make test` | 157 | schema contract; dataset integrity; parser, redaction and scanner; offline eval must pass; adversarial fake LLM; LLM-failure fallback; API and security regressions; 91-case command-risk corpus; landing-film numbers match a fresh run |
-| End-to-end (Playwright) | `make e2e` | 5 | landing film, injection sample, evidence drawer, healthy → SEV4 with no commands, shareable report page |
+| Engine (pytest) | `make test` | 178 | schema contract; behavioural detector and ranking; incident memory and feedback (auth, scoping, validation); dataset integrity; parser, redaction and scanner; offline eval must pass; adversarial fake LLM; LLM-failure fallback; API and security regressions; 91-case command-risk corpus; landing-film numbers match a fresh run |
+| End-to-end (Playwright) | `make e2e` | 8 | landing film (fails on CSP violations), injection sample, evidence drawer, healthy → SEV4 with no commands, shareable report page, investigation workspace, feedback round trip into a similar incident, feedback validation |
 | Lint | `ruff check .` | — | engine |
 | Web | `npm run typecheck && npm run build` | — | UI |
 

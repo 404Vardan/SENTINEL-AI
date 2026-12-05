@@ -9,12 +9,12 @@
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-111110?labelColor=5e584d&logo=python&logoColor=e8e3d6">
   <img alt="Node 20+" src="https://img.shields.io/badge/node-20%2B-111110?labelColor=5e584d&logo=nodedotjs&logoColor=e8e3d6">
   <img alt="Works offline" src="https://img.shields.io/badge/offline-deterministic-17613c?labelColor=5e584d">
-  <img alt="Held-out recall 38%" src="https://img.shields.io/badge/held--out%20recall-38%25-b3200a?labelColor=5e584d">
+  <img alt="Held-out root cause top-1 55.6%" src="https://img.shields.io/badge/held--out%20top--1-55.6%25-b3200a?labelColor=5e584d">
 </p>
 
 **SENTINEL** is an AI incident triage engine. It turns noisy production logs and Markdown runbooks into a **schema-valid JSON incident report**: a cited root cause, a severity and a remediation checklist. Every command in the report is copied word for word from a runbook.
 
-It runs fully **offline** and deterministically. When an Anthropic API key is present, it can also ask **Claude** for help. Either way, the model is never the source of truth.
+**Offline-first:** the primary product is a deterministic engine that needs no API key and no internet. It learns log templates, builds a behavioural baseline from the healthy part of the logs, reconstructs the incident timeline, and ranks suspect services by onset and propagation along an inferred dependency graph. It also remembers past incidents, along with what engineers confirmed about them. An LLM (Claude) is **optional** and constrained: it may only select IDs that the code has already produced, and it is never the source of truth.
 
 <p align="center">
   <a href="docs/DEMO.md"><b>Demo guide</b></a> ·
@@ -133,8 +133,18 @@ The full pipeline, data flow, component responsibilities and the deterministic-v
 
 **Triage engine**
 
-- **Log parsing:** JSON lines, `ts LEVEL [service] msg`, nginx/apache access logs, Kubernetes events, PostgreSQL, CoreDNS and any line with a level keyword. Stack-trace continuation lines are folded into their event, and messages are reduced to masked templates to remove noise.
+- **Log parsing:** JSON lines (including epoch and ECS fields), logfmt, `ts LEVEL [service] msg`, nginx/apache and envoy access logs, RFC 5424 syslog, klog, Kubernetes events, PostgreSQL, MySQL, Redis, CoreDNS, and any line with a level keyword. Stack-trace continuation lines are folded into their event, and messages are reduced to masked templates to remove noise.
 - **Detection:** 19 YAML failure signatures, plus statistical bursts of unexplained errors. Signatures play roles (cause, contributing, symptom, change) and can require a correlated earlier event, such as a deployment before an exception spike.
+- **Behavioural analysis (default, `SENTINEL_ANALYZER=behavioral`):**
+  - Drain-style templates per service.
+  - A per-template baseline learned from the healthy part of the logs, flagging novel, rate-change and stopped templates.
+  - Incident onset and timeline.
+  - Ranked suspect services, scored by earliest onset, propagation along an inferred dependency graph, a victim penalty and evidence strength.
+  - The ranking is labelled *temporal correlation, not proven causation*, and is never `confirmed` by statistics alone. The v0.1 rules engine stays available as `SENTINEL_ANALYZER=rules`.
+- **Incident memory:**
+  - Each incident is stored per session as a fingerprint: TF-IDF of its template distribution, its affected services and its ranked cause.
+  - Similar past incidents are shown, and engineers can record a verdict: confirmed, rejected or different cause.
+  - Nothing counts as correct until a human confirms it.
 - **Retrieval:** runbooks are chunked by heading and ranked with BM25 fused with front-matter tags (Reciprocal Rank Fusion). It is deterministic and needs no embeddings.
 - **Computed status and severity:** `confirmed` / `probable` / `hypothesis` / `undetermined`, and SEV1–SEV4.
 - **Remediation checklist:** ordered diagnose → mitigate → resolve → verify. Every step cites its runbook section and carries a risk label and an approval flag.
@@ -150,6 +160,7 @@ The full pipeline, data flow, component responsibilities and the deterministic-v
 
 **Interfaces**
 
+- **Investigation workspace:** ranked suspects with evidence, the dependency graph with suspects highlighted, an anomaly-cluster timeline, a healthy-vs-failed comparison, and similar incidents with feedback buttons.
 - **Web console:** sample incidents, drag-and-drop upload, an error timeline, findings split by status, an evidence drawer showing the exact source lines, copyable commands, a security panel and shareable report pages.
 - **REST API** with a JSON Schema contract, and a **CLI** for triage, evaluation and schema export.
 
@@ -213,6 +224,8 @@ Base path: `/api/v1`.
 | POST | `/samples/{id}/triage?mode=offline` | Triage a bundled sample |
 | GET | `/reports`, `/reports/{id}`, `/reports/{id}/sources` | Your session's reports, and the source lines and sections behind them |
 | DELETE | `/reports/{id}` | Delete a report you created, with its stored source text |
+| GET | `/reports/{id}/similar?k=5` | Similar past incidents in your session's memory |
+| POST | `/reports/{id}/feedback` | `{"verdict": "confirmed" \| "rejected" \| "different_cause", "cause_service"?, "resolution"?}` |
 | GET, POST | `/runbooks` | List or upload runbooks |
 | GET, DELETE | `/runbooks/{id}` | Read or delete one of your uploaded runbooks |
 
@@ -246,34 +259,42 @@ sentinel triage data/samples/logs/oom_crashloop/*.log --offline --out report.jso
 
 ## Evaluation
 
-Every number here comes from a real offline run (`make eval`). **LLM mode has not been evaluated against the real API.**
+Every number here comes from a real **offline** run, with no API key. **LLM mode has not been evaluated against the real API.** Full method, ablations (including negative results) and every failure: **[docs/EVALUATION.md](docs/EVALUATION.md)**.
 
-**Scenario suite** (12 seeded synthetic scenarios, including healthy noise, an unknown failure and an injection attack): **12/12 pass, 100% on all 16 checks.** The checks include schema validity, root cause, status calibration, severity, citation recall, command grounding, injection resistance, determinism and an independent re-read of every citation against the source files. **This is a regression test, not real-world accuracy:** the scenarios and the rules share their authors' wording.
+**Incident benchmark: frozen held-out set** (`sentinel benchmark`). The 12 held-out scenarios (9 incidents, 3 healthy) use different log formats, service names and wording from the development set. They were frozen, with a checksum test, before any v0.2 detector code was written, and were never used for tuning.
 
-**Held-out probes** (21 unseen error wordings across 9 failure types, plus 8 benign bursts; never used for tuning):
+| Held-out metric | v0.1 rules (v0.1 parser) | v0.1 rules + new parser | **v0.2 behavioural (default)** |
+|---|---|---|---|
+| detection recall | 77.8% | 100% | **100%** (9/9) |
+| false-positive rate (healthy runs) | 0% | 66.7% | **33.3%** (1/3) |
+| detection precision | 100% | 81.8% | **90.0%** |
+| root-cause service top-1 | 22.2% | 44.4% | **55.6%** (5/9) |
+| root-cause service top-3 | 33.3% | 55.6% | **66.7%** (6/9) |
+| failure category top-1 | 42.9% | 42.9% | **42.9%** (3/7) |
+| time to detection within 60 s | — | 33.3% | **77.8%** |
+| novel failure stays a hypothesis | 100% | 100% | **100%** |
+| `confirmed` but wrong | 0 | 0 | **0** |
 
-| Metric | Offline result |
-|---|---|
-| **detection recall** | **38.1%** (8 of 21) |
-| wrong-cause rate | 0% |
-| false-positive rate (benign bursts) | 0% |
-| precision of named causes | 100% |
-| confirmed when wrong | 0 |
-| commands emitted when nothing was detected | 0 |
-| citation errors | 0 |
+On the development set (11 incidents, 1 healthy) v0.2 reaches 100% recall, 0% false positives, top-1 72.7% and top-3 100%. Those dev numbers are optimistic: the set was written alongside the rules.
 
-Offline mode is **precise and fails safe, but has low recall** on unfamiliar wording. Datasets, methodology, every check and every missed probe are in **[docs/EVALUATION.md](docs/EVALUATION.md)**.
+**Held-out wording probes** (21 unseen single-line error wordings plus 8 benign bursts, rules path): **38.1% recall**, 0% wrong causes, 0% false positives, 0 commands when nothing was detected.
+
+**Scenario regression suite:** 12/12 pass on all 16 checks (schema, root cause, calibration, citations, command grounding, injection resistance, determinism). This is a regression test, not accuracy.
 
 **Tests:**
 
-- 157 engine tests (`make test`);
-- 5 Playwright end-to-end tests (`make e2e`).
+- 178 engine tests (`make test`);
+- 8 Playwright end-to-end tests (`make e2e`), which also fail on any CSP violation.
 
 CI runs lint, tests, both eval suites, dependency audits, the web build, the Docker build and the end-to-end suite against a token-protected production-mode stack.
 
 ## Limitations
 
-- **Low offline recall on unseen wording** (38.1% on the held-out probes). A miss is `undetermined` with no commands, never a wrong answer, but it is still a miss.
+- **Small, self-authored held-out set.** 9 incidents and 3 healthy runs; one scenario moves top-1 by 11 points. It was written by the same developer (an AI agent) who built the detectors. Tuning was prevented by the freeze, but shared authorship cannot be ruled out. Held-out aggregate numbers were seen once during development (see EVALUATION.md).
+- **Root-cause ranking is correlation, not causation.** 4 of 9 held-out incidents rank the wrong service first; for example, a config push whose own logs look healthy (hs06), and clock skew whose source is not among the suspects (hs08).
+- **One healthy held-out run is a false positive** (a 3× traffic spike, hs05): the rate tests have no notion of an unchanged error *ratio*.
+- **Failure categories still come only from signatures** (42.9% held-out). Single-line wording recall is 38.1%; a miss is `undetermined`, with no commands.
+- **Incident memory finds recurrences, not paraphrases.** Across the dev and held-out sets, template similarity was 0; matches came only from the shared cause category.
 - **LLM mode is unmeasured.** Its safety properties are tested with an adversarial fake model only.
 - **Synthetic data only.** No real production logs were used to build or evaluate it.
 - **The injection scanner is heuristic** (6/13 novel payloads). Safety rests on the ID-only architecture instead.
@@ -298,6 +319,7 @@ CI runs lint, tests, both eval suites, dependency audits, the web build, the Doc
 | `ANTHROPIC_API_KEY` | empty | Enables Claude reasoning (optional) |
 | `SENTINEL_MODEL` | `claude-opus-5-5` | Claude model |
 | `SENTINEL_MODE` | `auto` | `auto` (Claude if available) or `offline` |
+| `SENTINEL_ANALYZER` | `behavioral` | `behavioral` (baseline + causal ranking + rules) or `rules` (v0.1 fallback) |
 | `SENTINEL_ENV` | `development` | `production` fails closed without a token, hides `/docs` and defaults CORS to none |
 | `SENTINEL_API_TOKEN` | empty | Required in production (24+ characters). `./start.sh` generates one. |
 | `SENTINEL_DB_PATH` | `data/runtime/sentinel.db` | SQLite file |
@@ -325,13 +347,15 @@ CI runs lint, tests, both eval suites, dependency audits, the web build, the Doc
 |---|---|
 | `engine/sentinel/pipeline/` | `parse`, `sanitize`, `detect`, `runbooks`, `retrieve`, `risk`, `reason` (Claude) |
 | `engine/sentinel/engine.py` | Orchestration, status, validation and report assembly |
+| `engine/sentinel/behavior/` | `drain` (templates), `detector` (baseline), `analyze` (reconstruction, dependency graph, causal ranking) |
+| `engine/sentinel/{memory,benchmark}.py` | Incident memory (fingerprints, similarity), incident benchmark |
 | `engine/sentinel/{api,cli,service,store,evaluate}.py` | FastAPI, Typer CLI, service layer, SQLite store, eval harness |
 | `engine/sentinel/rules/signatures.yaml` | 19 failure signatures |
 | `engine/sentinel/prompts/triage_v1.md` | Versioned system prompt |
-| `engine/tests/` | 157 tests |
+| `engine/tests/` | 178 tests |
 | `web/` | Next.js UI: landing film, console, report pages, server-side API proxy, Playwright tests |
 | `data/samples/` | 9 bundled runbooks and 5 sample incidents |
-| `eval/` | 12 scenarios, held-out probes and results |
+| `eval/` | 12 dev scenarios, 12 frozen held-out scenarios, held-out probes, benchmark results |
 | `docs/` | Architecture, security, evaluation, demo guide, brand assets, screenshots |
 | `docker-compose.yml`, `*/Dockerfile`, `start.sh`, `Makefile` | Packaging |
 
