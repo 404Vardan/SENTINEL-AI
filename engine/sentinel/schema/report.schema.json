@@ -1,0 +1,700 @@
+{
+  "$defs": {
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "doc": {
+          "description": "Runbook file name",
+          "title": "Doc",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^D:[a-z0-9][a-z0-9._-]*#[a-z0-9][a-z0-9-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "line_end": {
+          "minimum": 1,
+          "title": "Line End",
+          "type": "integer"
+        },
+        "line_start": {
+          "minimum": 1,
+          "title": "Line Start",
+          "type": "integer"
+        },
+        "section_path": {
+          "description": "Heading path, e.g. 'DB pool exhaustion > Mitigation'",
+          "title": "Section Path",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "trust": {
+          "enum": [
+            "bundled",
+            "uploaded"
+          ],
+          "title": "Trust",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "doc",
+        "title",
+        "section_path",
+        "line_start",
+        "line_end",
+        "trust"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Command": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^C:[a-z0-9][a-z0-9._-]*#[a-z0-9][a-z0-9-]*:\\d+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "source_doc_id": {
+          "pattern": "^D:[a-z0-9][a-z0-9._-]*#[a-z0-9][a-z0-9-]*$",
+          "title": "Source Doc Id",
+          "type": "string"
+        },
+        "text": {
+          "description": "Verbatim command copied from the cited runbook code block",
+          "title": "Text",
+          "type": "string"
+        },
+        "verbatim": {
+          "const": true,
+          "default": true,
+          "title": "Verbatim",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "source_doc_id"
+      ],
+      "title": "Command",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "L:<file>:<line> for logs, D:<runbook>#<section> for runbook chunks",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "log",
+            "doc"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact substring of the referenced log line or runbook chunk",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "id",
+        "quote"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Failure category from the signature taxonomy",
+          "title": "Category"
+        },
+        "confidence": {
+          "description": "Deterministically computed, not model-reported",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "id": {
+          "pattern": "^F\\d+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "origin": {
+          "$ref": "#/$defs/Origin"
+        },
+        "reasoning": {
+          "title": "Reasoning",
+          "type": "string"
+        },
+        "statement": {
+          "title": "Statement",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/FindingStatus"
+        },
+        "type": {
+          "$ref": "#/$defs/FindingType"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "status",
+        "origin",
+        "statement",
+        "confidence",
+        "evidence",
+        "reasoning"
+      ],
+      "title": "Finding",
+      "type": "object"
+    },
+    "FindingStatus": {
+      "enum": [
+        "confirmed",
+        "probable",
+        "hypothesis"
+      ],
+      "title": "FindingStatus",
+      "type": "string"
+    },
+    "FindingType": {
+      "enum": [
+        "anomaly",
+        "root_cause",
+        "contributing_factor"
+      ],
+      "title": "FindingType",
+      "type": "string"
+    },
+    "Generation": {
+      "additionalProperties": false,
+      "properties": {
+        "engine_version": {
+          "title": "Engine Version",
+          "type": "string"
+        },
+        "fallback_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Why the LLM step was skipped or discarded, if it was",
+          "title": "Fallback Reason"
+        },
+        "mode": {
+          "$ref": "#/$defs/GenerationMode"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "prompt_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Version"
+        }
+      },
+      "required": [
+        "mode",
+        "engine_version"
+      ],
+      "title": "Generation",
+      "type": "object"
+    },
+    "GenerationMode": {
+      "enum": [
+        "deterministic",
+        "llm_assisted"
+      ],
+      "title": "GenerationMode",
+      "type": "string"
+    },
+    "Incident": {
+      "additionalProperties": false,
+      "properties": {
+        "affected_services": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Affected Services",
+          "type": "array"
+        },
+        "severity": {
+          "$ref": "#/$defs/Severity"
+        },
+        "severity_basis": {
+          "description": "Evidence / finding IDs that justify the severity",
+          "items": {
+            "type": "string"
+          },
+          "title": "Severity Basis",
+          "type": "array"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        },
+        "time_window": {
+          "$ref": "#/$defs/TimeWindow"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "summary",
+        "severity",
+        "severity_basis",
+        "affected_services",
+        "time_window"
+      ],
+      "title": "Incident",
+      "type": "object"
+    },
+    "InjectionFlag": {
+      "additionalProperties": false,
+      "properties": {
+        "excerpt": {
+          "title": "Excerpt",
+          "type": "string"
+        },
+        "location": {
+          "description": "Log line ID or runbook chunk ID where the pattern was found",
+          "title": "Location",
+          "type": "string"
+        },
+        "pattern": {
+          "title": "Pattern",
+          "type": "string"
+        }
+      },
+      "required": [
+        "location",
+        "pattern",
+        "excerpt"
+      ],
+      "title": "InjectionFlag",
+      "type": "object"
+    },
+    "InputSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "log_files": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Log Files",
+          "type": "array"
+        },
+        "log_lines": {
+          "minimum": 0,
+          "title": "Log Lines",
+          "type": "integer"
+        },
+        "parsed_events": {
+          "minimum": 0,
+          "title": "Parsed Events",
+          "type": "integer"
+        },
+        "runbooks_considered": {
+          "minimum": 0,
+          "title": "Runbooks Considered",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "log_files",
+        "log_lines",
+        "parsed_events",
+        "runbooks_considered"
+      ],
+      "title": "InputSummary",
+      "type": "object"
+    },
+    "Origin": {
+      "enum": [
+        "rule",
+        "statistic",
+        "llm"
+      ],
+      "title": "Origin",
+      "type": "string"
+    },
+    "Phase": {
+      "enum": [
+        "diagnose",
+        "mitigate",
+        "resolve",
+        "verify"
+      ],
+      "title": "Phase",
+      "type": "string"
+    },
+    "RejectedItem": {
+      "additionalProperties": false,
+      "properties": {
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "item",
+        "reason"
+      ],
+      "title": "RejectedItem",
+      "type": "object"
+    },
+    "RemediationStep": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        },
+        "command": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Command"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "origin": {
+          "$ref": "#/$defs/Origin"
+        },
+        "phase": {
+          "$ref": "#/$defs/Phase"
+        },
+        "requires_approval": {
+          "title": "Requires Approval",
+          "type": "boolean"
+        },
+        "risk": {
+          "$ref": "#/$defs/Risk"
+        },
+        "step": {
+          "minimum": 1,
+          "title": "Step",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "step",
+        "phase",
+        "action",
+        "risk",
+        "requires_approval",
+        "origin",
+        "citations"
+      ],
+      "title": "RemediationStep",
+      "type": "object"
+    },
+    "Risk": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Risk",
+      "type": "string"
+    },
+    "RootCause": {
+      "additionalProperties": false,
+      "properties": {
+        "alternatives": {
+          "description": "Other root-cause finding IDs",
+          "items": {
+            "type": "string"
+          },
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "primary_finding_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Finding ID of the most likely root cause, or null when evidence is insufficient",
+          "title": "Primary Finding Id"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FindingStatus"
+            },
+            {
+              "const": "undetermined",
+              "type": "string"
+            }
+          ],
+          "title": "Status"
+        }
+      },
+      "required": [
+        "primary_finding_id",
+        "status"
+      ],
+      "title": "RootCause",
+      "type": "object"
+    },
+    "Security": {
+      "additionalProperties": false,
+      "properties": {
+        "injection_flags": {
+          "items": {
+            "$ref": "#/$defs/InjectionFlag"
+          },
+          "title": "Injection Flags",
+          "type": "array"
+        },
+        "redactions": {
+          "default": 0,
+          "description": "Number of secrets redacted before analysis",
+          "minimum": 0,
+          "title": "Redactions",
+          "type": "integer"
+        },
+        "untrusted_sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Untrusted Sources",
+          "type": "array"
+        }
+      },
+      "title": "Security",
+      "type": "object"
+    },
+    "Severity": {
+      "enum": [
+        "SEV1",
+        "SEV2",
+        "SEV3",
+        "SEV4"
+      ],
+      "title": "Severity",
+      "type": "string"
+    },
+    "TimeWindow": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ISO-8601 timestamp of the last anomalous event",
+          "title": "End"
+        },
+        "start": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ISO-8601 timestamp of the first anomalous event",
+          "title": "Start"
+        }
+      },
+      "title": "TimeWindow",
+      "type": "object"
+    },
+    "Validation": {
+      "additionalProperties": false,
+      "properties": {
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "rejected_items": {
+          "items": {
+            "$ref": "#/$defs/RejectedItem"
+          },
+          "title": "Rejected Items",
+          "type": "array"
+        },
+        "ungrounded_claims_removed": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Ungrounded Claims Removed",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "passed"
+      ],
+      "title": "Validation",
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/404Vardan/SENTINEL-AI/schema/incident-report-1.0.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/Citation"
+      },
+      "title": "Citations",
+      "type": "array"
+    },
+    "findings": {
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "title": "Findings",
+      "type": "array"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "generation": {
+      "$ref": "#/$defs/Generation"
+    },
+    "incident": {
+      "$ref": "#/$defs/Incident"
+    },
+    "input": {
+      "$ref": "#/$defs/InputSummary"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    },
+    "remediation_checklist": {
+      "items": {
+        "$ref": "#/$defs/RemediationStep"
+      },
+      "title": "Remediation Checklist",
+      "type": "array"
+    },
+    "report_id": {
+      "description": "Hash of inputs + engine version",
+      "pattern": "^[0-9a-f]{16,64}$",
+      "title": "Report Id",
+      "type": "string"
+    },
+    "root_cause": {
+      "$ref": "#/$defs/RootCause"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "security": {
+      "$ref": "#/$defs/Security"
+    },
+    "validation": {
+      "$ref": "#/$defs/Validation"
+    }
+  },
+  "required": [
+    "report_id",
+    "generated_at",
+    "generation",
+    "input",
+    "incident",
+    "findings",
+    "root_cause",
+    "remediation_checklist",
+    "citations",
+    "security",
+    "validation",
+    "limitations"
+  ],
+  "title": "IncidentReport",
+  "type": "object"
+}

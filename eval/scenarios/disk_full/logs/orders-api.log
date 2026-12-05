@@ -1,0 +1,635 @@
+{"ts":"2026-11-20T14:00:07.151Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"56b09beadf8edab1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:12.579Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"21ac0e9ae94f5dbf"}
+{"ts":"2026-11-20T14:00:19.015Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"80a3793e2e139e39","route":"/api/orders","status":200,"latency_ms":118}
+{"ts":"2026-11-20T14:00:22.844Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3c1ff1c9282e093e"}
+{"ts":"2026-11-20T14:00:29.513Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"7decbf6601b0c4b1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:30.129Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2fde24e0cafbf72d","rows":3}
+{"ts":"2026-11-20T14:00:32.968Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fb6e6f6bfb3f5b0d","route":"/api/orders","status":200,"latency_ms":31}
+{"ts":"2026-11-20T14:00:35.028Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c9e5a0bf25efed33","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:37.022Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"15f5cf3f4f94b676"}
+{"ts":"2026-11-20T14:00:39.539Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"0ffef26362780012"}
+{"ts":"2026-11-20T14:00:41.270Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e34106750ff4fbf0","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:41.815Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3964e38456c3bf5b"}
+{"ts":"2026-11-20T14:00:45.222Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e33ef0db12c76884","route":"/api/orders","status":200,"latency_ms":143}
+{"ts":"2026-11-20T14:00:47.352Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2af90cc5632b2d2f","route":"/api/orders","status":200,"latency_ms":42}
+{"ts":"2026-11-20T14:00:50.415Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d8517fcc9f00a66f","route":"/api/orders/{id}","status":200,"latency_ms":119}
+{"ts":"2026-11-20T14:00:50.979Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9deebc24671547a3","route":"/api/orders","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:00:53.719Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e9f1183b5aed4051"}
+{"ts":"2026-11-20T14:00:55.973Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d9a827a1e7916103","rows":3}
+{"ts":"2026-11-20T14:00:57.941Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2f8bfe7df00af0fe"}
+{"ts":"2026-11-20T14:01:00.494Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"49d8719ec7f5e28b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:04.135Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"89041ab1a47661e6","route":"/api/orders","status":200,"latency_ms":154}
+{"ts":"2026-11-20T14:01:06.480Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"761c71096b464da0"}
+{"ts":"2026-11-20T14:01:08.645Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"c97b3fb0b6e1123b"}
+{"ts":"2026-11-20T14:01:13.487Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ea36115a5e6fa75b"}
+{"ts":"2026-11-20T14:01:14.320Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"128cc1279f277069"}
+{"ts":"2026-11-20T14:01:16.124Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8b8caaa4b00a62c1"}
+{"ts":"2026-11-20T14:01:27.209Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9e53a140dcefba60"}
+{"ts":"2026-11-20T14:01:31.035Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"95db7f2d11d0f24f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:32.709Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"570561f677ab5596","rows":3}
+{"ts":"2026-11-20T14:01:34.641Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6da8d6d8f2bf35f2","route":"/api/orders","status":200,"latency_ms":135}
+{"ts":"2026-11-20T14:01:39.578Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/3521 took 1210ms (threshold 1000ms)","trace_id":"522f6ad064fa768e"}
+{"ts":"2026-11-20T14:01:51.420Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"58a5bd06793bd478","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:59.125Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c0b0c1b3a14cc19b","rows":3}
+{"ts":"2026-11-20T14:02:00.320Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"0a6582e709a27c93"}
+{"ts":"2026-11-20T14:02:03.660Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"07568f40e0ebe85e"}
+{"ts":"2026-11-20T14:02:07.416Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c722bff4a3110097","route":"/api/orders","status":200,"latency_ms":92}
+{"ts":"2026-11-20T14:02:15.646Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"8416e763e1a615dc","rows":3}
+{"ts":"2026-11-20T14:02:20.709Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"55cca138e287c5ef","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:02:22.254Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"20ac11cb299acb68"}
+{"ts":"2026-11-20T14:02:26.488Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"aff1e991d4f2cda1"}
+{"ts":"2026-11-20T14:02:31.663Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d3a3dfc01956a3d8"}
+{"ts":"2026-11-20T14:02:39.482Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9a2d97fb63b39993","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:02:44.159Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1393b720a717a13c"}
+{"ts":"2026-11-20T14:02:44.893Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"03d9bbd93253f377"}
+{"ts":"2026-11-20T14:02:48.511Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"83dd28defaf99a62","rows":3}
+{"ts":"2026-11-20T14:02:50.986Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8296760e3c3297da","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:02:53.401Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8b92a394ad92961f"}
+{"ts":"2026-11-20T14:02:56.474Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"16a5c6f3dd0fb930","route":"/api/orders","status":200,"latency_ms":45}
+{"ts":"2026-11-20T14:03:00.907Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"11a84c58bbf99bd6"}
+{"ts":"2026-11-20T14:03:11.767Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9dbe9d429e7cf357","route":"/api/orders","status":200,"latency_ms":165}
+{"ts":"2026-11-20T14:03:14.804Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"90fbaed358d59fb6","route":"/api/orders","status":200,"latency_ms":37}
+{"ts":"2026-11-20T14:03:18.833Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4f793b1968c88622","route":"/api/orders/{id}","status":200,"latency_ms":159}
+{"ts":"2026-11-20T14:03:19.434Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fab5805fac6102b7","route":"/api/orders","status":200,"latency_ms":107}
+{"ts":"2026-11-20T14:03:23.698Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"bff280e4022754c5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:03:34.856Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"be7cd578dcc8aa23"}
+{"ts":"2026-11-20T14:03:39.571Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"1c16f8b1c5d50b51","rows":3}
+{"ts":"2026-11-20T14:03:41.765Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"052ce35f8f535d3c","route":"/api/orders/{id}","status":200,"latency_ms":150}
+{"ts":"2026-11-20T14:03:45.511Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/7695 took 1210ms (threshold 1000ms)","trace_id":"b73dc176dbcc9f5e"}
+{"ts":"2026-11-20T14:03:47.284Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b8c194d86c646520"}
+{"ts":"2026-11-20T14:03:59.303Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"ff06077df2eeb071","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:01.023Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0f0cb54104550aac"}
+{"ts":"2026-11-20T14:04:03.971Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"89e99c9a383de992","rows":3}
+{"ts":"2026-11-20T14:04:09.271Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ffd383013788cc6e"}
+{"ts":"2026-11-20T14:04:10.918Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"7e9966519b344161","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:13.451Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"bbc32c4714f0a851","rows":3}
+{"ts":"2026-11-20T14:04:14.759Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bad674963929d92e","route":"/api/orders/{id}","status":200,"latency_ms":94}
+{"ts":"2026-11-20T14:04:16.630Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0f57649c0194bfe0","route":"/api/orders/{id}","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:04:19.789Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0537cd4f7aed37a4"}
+{"ts":"2026-11-20T14:04:20.533Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ec61d7bce4ec92b2","route":"/api/orders/{id}","status":200,"latency_ms":134}
+{"ts":"2026-11-20T14:04:31.000Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fc95843584a9c5eb","route":"/api/orders/{id}","status":200,"latency_ms":116}
+{"ts":"2026-11-20T14:04:31.930Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"755df2ba6a0d34d5","route":"/api/orders","status":200,"latency_ms":76}
+{"ts":"2026-11-20T14:04:44.272Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"32efe124c93bb9c6"}
+{"ts":"2026-11-20T14:04:47.198Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"93ee57000b7edb54"}
+{"ts":"2026-11-20T14:04:49.337Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6b152315540659d4","rows":3}
+{"ts":"2026-11-20T14:04:54.302Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0f81ea7a16b967f5"}
+{"ts":"2026-11-20T14:04:57.379Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8906033c1d2bce37","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:04.009Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6d389a74f0238d43","rows":3}
+{"ts":"2026-11-20T14:05:04.645Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c0ca6bd801c2440d","rows":3}
+{"ts":"2026-11-20T14:05:07.046Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"fc4c7ca2baa3318d"}
+{"ts":"2026-11-20T14:05:08.285Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5ec4b59094ef6646","rows":3}
+{"ts":"2026-11-20T14:05:09.468Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0e85dd3aaeb24257","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:11.030Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"58d093c6005378cd"}
+{"ts":"2026-11-20T14:05:11.777Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4ae217979d37c01f","route":"/api/orders/{id}","status":200,"latency_ms":168}
+{"ts":"2026-11-20T14:05:14.543Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0a45c445c9c61bc0","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:15.568Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b97a3391884e481f","route":"/api/orders/{id}","status":200,"latency_ms":10}
+{"ts":"2026-11-20T14:05:21.304Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"0ec88a8e61b9a42b"}
+{"ts":"2026-11-20T14:05:28.165Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"db2dbe959b77aaac","rows":3}
+{"ts":"2026-11-20T14:05:30.873Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3430b18eb253cf5d","route":"/api/orders","status":200,"latency_ms":97}
+{"ts":"2026-11-20T14:05:39.193Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"20c93b5474f4086e"}
+{"ts":"2026-11-20T14:05:41.953Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a7e8432398b5fda1","route":"/api/orders","status":200,"latency_ms":41}
+{"ts":"2026-11-20T14:05:44.138Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b53d0881f6ba10bf","route":"/api/orders/{id}","status":200,"latency_ms":11}
+{"ts":"2026-11-20T14:05:45.241Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4c23285dfce289b7","rows":3}
+{"ts":"2026-11-20T14:05:47.068Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ba110ada8c103ce6","route":"/api/orders/{id}","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:05:52.359Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c96c05fb4d04754c","route":"/api/orders","status":200,"latency_ms":79}
+{"ts":"2026-11-20T14:05:54.406Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"4a5d1e260fa396fb","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:56.931Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"146ff6ada9721bf8","rows":3}
+{"ts":"2026-11-20T14:06:03.425Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9b3d8f5738940e47","route":"/api/orders","status":200,"latency_ms":126}
+{"ts":"2026-11-20T14:06:04.361Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"847038ea9b948657"}
+{"ts":"2026-11-20T14:06:17.050Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"991b847ab1f1a7fb"}
+{"ts":"2026-11-20T14:06:18.554Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/9554 took 1210ms (threshold 1000ms)","trace_id":"3f20359306929bc0"}
+{"ts":"2026-11-20T14:06:22.725Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"151f365eaceb6143"}
+{"ts":"2026-11-20T14:06:28.818Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"95f27eb8fb55be5e"}
+{"ts":"2026-11-20T14:06:33.877Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5331380598b7b89f","rows":3}
+{"ts":"2026-11-20T14:06:43.196Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"8a451d80ac4a341a"}
+{"ts":"2026-11-20T14:06:46.031Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9c9016a46ac5c8f6"}
+{"ts":"2026-11-20T14:06:55.621Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c841489957d780b5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:06:59.552Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"dd8ce0ce656b4630","rows":3}
+{"ts":"2026-11-20T14:07:03.517Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d357c85c16415010"}
+{"ts":"2026-11-20T14:07:10.924Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"503e05a4a7cfb44d","route":"/api/orders","status":200,"latency_ms":63}
+{"ts":"2026-11-20T14:07:12.609Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/6157 took 1210ms (threshold 1000ms)","trace_id":"392404ea983304b1"}
+{"ts":"2026-11-20T14:07:21.713Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"efd07c9186e080b1","rows":3}
+{"ts":"2026-11-20T14:07:36.517Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f5fdd435e860549d"}
+{"ts":"2026-11-20T14:07:40.515Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"50134ab28e960495","route":"/api/orders/{id}","status":200,"latency_ms":148}
+{"ts":"2026-11-20T14:07:42.662Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"984ec9a1acc8e1f8","route":"/api/orders/{id}","status":200,"latency_ms":15}
+{"ts":"2026-11-20T14:07:44.657Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ecd599d09507ece7","route":"/api/orders","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:07:46.854Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"45fa9c19a2ee3726"}
+{"ts":"2026-11-20T14:07:56.256Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dd929b5629bf3dc1","route":"/api/orders/{id}","status":200,"latency_ms":87}
+{"ts":"2026-11-20T14:07:58.459Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"dbf638522f1d1bcc","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:59.286Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"4cd55857ddde9713","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:00.639Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dcff1e4a5ac64eee"}
+{"ts":"2026-11-20T14:08:03.775Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8c47b1d1c4b62967","route":"/api/orders","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:08:05.869Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2318fe2606234e74"}
+{"ts":"2026-11-20T14:08:19.653Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"06223d80f536f032"}
+{"ts":"2026-11-20T14:08:20.444Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"003c7102a267a980","route":"/api/orders","status":200,"latency_ms":48}
+{"ts":"2026-11-20T14:08:22.120Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fd0355510f855685","route":"/api/orders","status":200,"latency_ms":154}
+{"ts":"2026-11-20T14:08:26.282Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a1b8c666af27cbdd"}
+{"ts":"2026-11-20T14:08:28.158Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"69533fd45643ae57"}
+{"ts":"2026-11-20T14:08:30.765Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4d6e577dfe272c07","rows":3}
+{"ts":"2026-11-20T14:08:32.934Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"65d458c785061c9e"}
+{"ts":"2026-11-20T14:08:34.627Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d57e3c378a46823d"}
+{"ts":"2026-11-20T14:08:36.935Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f8325aea2dd0c96f"}
+{"ts":"2026-11-20T14:08:42.992Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"0c6293fcffcde588"}
+{"ts":"2026-11-20T14:08:44.316Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a741687a6441a6f3","route":"/api/orders/{id}","status":200,"latency_ms":140}
+{"ts":"2026-11-20T14:08:46.402Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"360358134902db5d","route":"/api/orders","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:08:49.061Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bc2cd396c1105545","route":"/api/orders","status":200,"latency_ms":134}
+{"ts":"2026-11-20T14:08:50.709Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ac00e769d6697149","rows":3}
+{"ts":"2026-11-20T14:08:57.008Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"afd9068fdbb195f8"}
+{"ts":"2026-11-20T14:09:05.085Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"073ef232d0a416d5","rows":3}
+{"ts":"2026-11-20T14:09:10.356Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b54e69f19bf2e152"}
+{"ts":"2026-11-20T14:09:12.158Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b6e9baf81afbf367","route":"/api/orders/{id}","status":200,"latency_ms":118}
+{"ts":"2026-11-20T14:09:12.915Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"44ae1deae246285f"}
+{"ts":"2026-11-20T14:09:19.144Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"314ed7ab6ef7a2f1","route":"/api/orders/{id}","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:09:21.318Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b22ad2d7f6b78c7d"}
+{"ts":"2026-11-20T14:09:22.609Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"72853193fd8d4bc4","rows":3}
+{"ts":"2026-11-20T14:09:26.385Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6d1c931f5c08aa28","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:09:31.286Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"b7dc9fe315c760a3"}
+{"ts":"2026-11-20T14:09:36.285Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"94c0108c2acb8c13","route":"/api/orders","status":200,"latency_ms":126}
+{"ts":"2026-11-20T14:09:37.349Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e77edf7c7b905579"}
+{"ts":"2026-11-20T14:09:39.524Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e98746adfd6fad92","route":"/api/orders/{id}","status":200,"latency_ms":158}
+{"ts":"2026-11-20T14:09:41.554Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2512b62003dd10b5"}
+{"ts":"2026-11-20T14:09:43.655Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4388abf8c4242e56","rows":3}
+{"ts":"2026-11-20T14:09:45.940Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0ce4f66485cc727b","rows":3}
+{"ts":"2026-11-20T14:09:53.583Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"a7077714c1217355"}
+{"ts":"2026-11-20T14:09:59.078Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7ba082a2f94d5c88"}
+{"ts":"2026-11-20T14:10:01.675Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8f23b177f1ab0dc2","route":"/api/orders/{id}","status":200,"latency_ms":38}
+{"ts":"2026-11-20T14:10:05.243Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e64ba21123527941","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:07.108Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"acc0dac0d68872bd"}
+{"ts":"2026-11-20T14:10:08.907Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d877e97f91555efd"}
+{"ts":"2026-11-20T14:10:11.914Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"98a31e81992a4bca"}
+{"ts":"2026-11-20T14:10:21.475Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d0eb158fe6ac384d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:27.809Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"57cc7ce7ec39a14a"}
+{"ts":"2026-11-20T14:10:29.584Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5337e317002a2d40"}
+{"ts":"2026-11-20T14:10:35.357Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"35ea987d8232111d"}
+{"ts":"2026-11-20T14:10:48.427Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"03d694ee653a0762"}
+{"ts":"2026-11-20T14:10:52.548Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d982557dbbbb6293"}
+{"ts":"2026-11-20T14:11:00.000Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a844b8240fce95d9"}
+{"ts":"2026-11-20T14:11:00.596Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6bdab8efa735a814","route":"/api/orders/{id}","status":200,"latency_ms":125}
+{"ts":"2026-11-20T14:11:02.693Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3672f0201f4aca0a","rows":3}
+{"ts":"2026-11-20T14:11:03.483Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c64c271651653aa8","rows":3}
+{"ts":"2026-11-20T14:11:03.900Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"54afb17185eb0a7c"}
+{"ts":"2026-11-20T14:11:04.526Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ef6f6cadc9e0142f"}
+{"ts":"2026-11-20T14:11:07.289Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b42a2f16eb919082"}
+{"ts":"2026-11-20T14:11:09.785Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c3682060c769b63f","rows":3}
+{"ts":"2026-11-20T14:11:10.605Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"96551f6c6eac7ea2"}
+{"ts":"2026-11-20T14:11:13.916Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"04f13347ed356541"}
+{"ts":"2026-11-20T14:11:16.488Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/2237 took 1210ms (threshold 1000ms)","trace_id":"2844f510fdd3ce85"}
+{"ts":"2026-11-20T14:11:19.369Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"53a585685f355d1a"}
+{"ts":"2026-11-20T14:11:21.645Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"633f931070faab72","route":"/api/orders/{id}","status":200,"latency_ms":22}
+{"ts":"2026-11-20T14:11:22.678Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"831ee28e2074d414","route":"/api/orders","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:11:23.818Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"cd0ed9cc1367477d"}
+{"ts":"2026-11-20T14:11:24.461Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e278a7d202cc6bf8","route":"/api/orders","status":200,"latency_ms":51}
+{"ts":"2026-11-20T14:11:25.696Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"26395f4cb6b71120"}
+{"ts":"2026-11-20T14:11:28.826Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e312199445b67d5f"}
+{"ts":"2026-11-20T14:11:29.945Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"0c135281d6ad1cd7"}
+{"ts":"2026-11-20T14:11:33.686Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a1971c8a93bd6853"}
+{"ts":"2026-11-20T14:11:37.209Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8d69e2d78603e5cd"}
+{"ts":"2026-11-20T14:11:40.749Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8178314eb2dee491"}
+{"ts":"2026-11-20T14:11:41.942Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3122358a4a50296e","rows":3}
+{"ts":"2026-11-20T14:11:42.310Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2d45814d2d67dcb5"}
+{"ts":"2026-11-20T14:11:43.300Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b1b06640e3e13e4f","route":"/api/orders/{id}","status":200,"latency_ms":139}
+{"ts":"2026-11-20T14:11:48.995Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1c494643dc7e15e3"}
+{"ts":"2026-11-20T14:11:52.585Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"b1f1fac0f7cf80cc"}
+{"ts":"2026-11-20T14:11:53.626Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f9dbf004b2d8c809"}
+{"ts":"2026-11-20T14:11:56.770Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3009c53d8199829f","route":"/api/orders","status":200,"latency_ms":29}
+{"ts":"2026-11-20T14:11:59.028Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6e1859e25d69cd68"}
+{"ts":"2026-11-20T14:12:00.874Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"718075b6dfee1b60"}
+{"ts":"2026-11-20T14:12:03.405Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2f0ee618b7807f09"}
+{"ts":"2026-11-20T14:12:03.974Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ccf9c0eaef08b581"}
+{"ts":"2026-11-20T14:12:05.502Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"10ab157c0fe1a409","route":"/api/orders","status":200,"latency_ms":114}
+{"ts":"2026-11-20T14:12:07.793Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1ddecffcfbf8754f"}
+{"ts":"2026-11-20T14:12:12.069Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"ca74dc838d4ee536"}
+{"ts":"2026-11-20T14:12:14.058Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b92ec387de56404e"}
+{"ts":"2026-11-20T14:12:16.460Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6f1caed18caacbb8"}
+{"ts":"2026-11-20T14:12:16.596Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c744b22b3a21c125","rows":3}
+{"ts":"2026-11-20T14:12:19.499Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"db3afa20ee44f183"}
+{"ts":"2026-11-20T14:12:20.119Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"38dcb7ffdbba63ec"}
+{"ts":"2026-11-20T14:12:23.174Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f7c5405197fcd1cc"}
+{"ts":"2026-11-20T14:12:23.374Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f1526378ff9c80db","rows":3}
+{"ts":"2026-11-20T14:12:30.937Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0367c2ced33f4a8b","route":"/api/orders","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:12:31.150Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"dc740bed829a6bfe"}
+{"ts":"2026-11-20T14:12:33.465Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"c36fe729df7e66c9"}
+{"ts":"2026-11-20T14:12:35.512Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"165a05eb3ab229ae"}
+{"ts":"2026-11-20T14:12:36.844Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"cb0708dc21f2cc10","rows":3}
+{"ts":"2026-11-20T14:12:37.530Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"45c4419f6b8234aa","rows":3}
+{"ts":"2026-11-20T14:12:43.483Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"15ad47943afc6d3f"}
+{"ts":"2026-11-20T14:12:44.909Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3199a81645a738c9","rows":3}
+{"ts":"2026-11-20T14:12:49.274Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9608c5858f5add11"}
+{"ts":"2026-11-20T14:12:51.636Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8b275e2e88abcb0a","route":"/api/orders","status":200,"latency_ms":112}
+{"ts":"2026-11-20T14:12:55.191Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"201c40444e791fb9"}
+{"ts":"2026-11-20T14:12:58.992Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6a66ac86c8127b1a","route":"/api/orders","status":200,"latency_ms":11}
+{"ts":"2026-11-20T14:13:01.673Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c0463b388f8cab73"}
+{"ts":"2026-11-20T14:13:03.586Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"88beb9dcd68a4fd4"}
+{"ts":"2026-11-20T14:13:05.075Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3e7f0db7a3880f2a","route":"/api/orders","status":200,"latency_ms":166}
+{"ts":"2026-11-20T14:13:06.509Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0cf3f18a3a8567cf","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:07.042Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"09323a3cc21d1329"}
+{"ts":"2026-11-20T14:13:10.357Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5273bdd2d7a02338"}
+{"ts":"2026-11-20T14:13:11.784Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e30e9383c6e8fc46","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:13.073Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1c459a838e1953f2"}
+{"ts":"2026-11-20T14:13:15.533Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9fcac5fae2e0caa6"}
+{"ts":"2026-11-20T14:13:16.371Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3a32b1693af35d1e","route":"/api/orders","status":200,"latency_ms":52}
+{"ts":"2026-11-20T14:13:18.678Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"83e738cbe94d6326"}
+{"ts":"2026-11-20T14:13:22.482Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2154a489244fc85f"}
+{"ts":"2026-11-20T14:13:24.222Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"de1df95dce8945ee"}
+{"ts":"2026-11-20T14:13:24.795Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e6d219f3665397a8","route":"/api/orders","status":200,"latency_ms":73}
+{"ts":"2026-11-20T14:13:26.168Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"01db7a2943fecd71","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:29.925Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d4e37f1904cfee5b"}
+{"ts":"2026-11-20T14:13:34.831Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"bc0821a034dc35a0","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:37.653Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5afee2206af6964c"}
+{"ts":"2026-11-20T14:13:39.349Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"204781c49ee3c522","route":"/api/orders/{id}","status":200,"latency_ms":86}
+{"ts":"2026-11-20T14:13:41.147Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a20953cdf17319b5"}
+{"ts":"2026-11-20T14:13:41.507Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f19aa862037eb3ea","route":"/api/orders","status":200,"latency_ms":20}
+{"ts":"2026-11-20T14:13:45.409Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"afa84d8b84f90eb8","route":"/api/orders/{id}","status":200,"latency_ms":18}
+{"ts":"2026-11-20T14:13:46.093Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"bee703c9a7b17187"}
+{"ts":"2026-11-20T14:13:47.223Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ab5cfacdbe5d4d20"}
+{"ts":"2026-11-20T14:13:49.523Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"728e2697b3e48c8e"}
+{"ts":"2026-11-20T14:13:50.245Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c35281bc3d2f885f","route":"/api/orders/{id}","status":200,"latency_ms":76}
+{"ts":"2026-11-20T14:13:53.390Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"ac17ebc002cf2cba"}
+{"ts":"2026-11-20T14:13:54.867Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b700a92279f7ea2a","rows":3}
+{"ts":"2026-11-20T14:13:56.640Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2906fa86629718d5"}
+{"ts":"2026-11-20T14:13:58.260Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1024752ae7f5b335"}
+{"ts":"2026-11-20T14:14:03.502Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"edf376c62abfb434"}
+{"ts":"2026-11-20T14:14:05.310Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f300c67a2b02f316","rows":3}
+{"ts":"2026-11-20T14:14:08.119Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2d7fd5d38fb5d812"}
+{"ts":"2026-11-20T14:14:09.366Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9037a608ff90205b","rows":3}
+{"ts":"2026-11-20T14:14:09.763Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5476507a7e48f092"}
+{"ts":"2026-11-20T14:14:11.373Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"3e8e1e1324c716e3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:14:17.094Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"52a77aad9cd6d15d"}
+{"ts":"2026-11-20T14:14:22.071Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"02742c0504953f99"}
+{"ts":"2026-11-20T14:14:24.780Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8a108187eb1316a7","route":"/api/orders/{id}","status":200,"latency_ms":18}
+{"ts":"2026-11-20T14:14:26.157Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e99bfcc95aecb0b8"}
+{"ts":"2026-11-20T14:14:26.604Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"a3ab399a2c8b175f"}
+{"ts":"2026-11-20T14:14:28.827Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c68329b80fa3b3c5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:14:30.040Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"dc6cd5e1f8212edf"}
+{"ts":"2026-11-20T14:14:30.683Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"990b0f7ce6f090a1","route":"/api/orders/{id}","status":200,"latency_ms":120}
+{"ts":"2026-11-20T14:14:36.186Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"09e64f53ea722a47"}
+{"ts":"2026-11-20T14:14:36.561Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7b11985a8ee9bc8e","route":"/api/orders","status":200,"latency_ms":106}
+{"ts":"2026-11-20T14:14:38.751Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"66f5cad08b76b651"}
+{"ts":"2026-11-20T14:14:39.928Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"25c3ab43fc203267","route":"/api/orders","status":200,"latency_ms":89}
+{"ts":"2026-11-20T14:14:43.347Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f6fb2e800f20f18c"}
+{"ts":"2026-11-20T14:14:48.564Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b7cb7a67aa7a90d9","rows":3}
+{"ts":"2026-11-20T14:14:50.054Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a3e13fefbde664ff"}
+{"ts":"2026-11-20T14:14:51.757Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"796a724735e2225b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:14:53.407Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"2ab8dee151556638"}
+{"ts":"2026-11-20T14:14:55.816Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"54e713410322548a"}
+{"ts":"2026-11-20T14:14:59.342Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"70d305f8e6bb4245"}
+{"ts":"2026-11-20T14:15:01.204Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9289fdb6610de8bf"}
+{"ts":"2026-11-20T14:15:03.139Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a37f479563513a78","route":"/api/orders/{id}","status":200,"latency_ms":82}
+{"ts":"2026-11-20T14:15:03.531Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1be994d2eba0e023"}
+{"ts":"2026-11-20T14:15:04.390Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"22e8a7e36052a7a8"}
+{"ts":"2026-11-20T14:15:06.761Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"24fd30555411009d"}
+{"ts":"2026-11-20T14:15:06.916Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c05136c15e586faf","route":"/api/orders/{id}","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:15:14.486Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a3074cee588e036e"}
+{"ts":"2026-11-20T14:15:14.609Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"35a2755faa200e24"}
+{"ts":"2026-11-20T14:15:15.342Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3d7208d4ec642aad","rows":3}
+{"ts":"2026-11-20T14:15:22.479Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4b51ffc5cfab9134"}
+{"ts":"2026-11-20T14:15:24.846Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"66c2b04fbc63cbe7"}
+{"ts":"2026-11-20T14:15:26.736Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9dc1a6b4df6b402f","rows":3}
+{"ts":"2026-11-20T14:15:28.178Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9018766187a4e0be"}
+{"ts":"2026-11-20T14:15:29.250Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f7ccb6ae3c2083b8","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:32.900Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e4f606cc679eaf83","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:34.694Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9059fdf2fa271951"}
+{"ts":"2026-11-20T14:15:38.331Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5304bb13cc6ea09a"}
+{"ts":"2026-11-20T14:15:44.339Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"42b44abd766088c6"}
+{"ts":"2026-11-20T14:15:46.051Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3d5a2294d0ce2d3b","rows":3}
+{"ts":"2026-11-20T14:15:48.017Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bf86f579d6710529","route":"/api/orders/{id}","status":200,"latency_ms":149}
+{"ts":"2026-11-20T14:15:49.009Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"efac85000bc3bd78"}
+{"ts":"2026-11-20T14:15:52.523Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c5e2a1f5d314fa4c"}
+{"ts":"2026-11-20T14:15:52.768Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a6ffca9d7438826f"}
+{"ts":"2026-11-20T14:15:54.632Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fde3e7289cb75dca","route":"/api/orders/{id}","status":200,"latency_ms":150}
+{"ts":"2026-11-20T14:15:57.576Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"57d16fe29b8533d1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:58.934Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"59cd08b410421aa1","route":"/api/orders","status":200,"latency_ms":11}
+{"ts":"2026-11-20T14:15:59.128Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b31d75d2e2f7ba2a"}
+{"ts":"2026-11-20T14:16:02.218Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ab868e39b97e8892"}
+{"ts":"2026-11-20T14:16:02.857Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6dc8aac840969902"}
+{"ts":"2026-11-20T14:16:06.724Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a7337c5022961176"}
+{"ts":"2026-11-20T14:16:09.623Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c8da9cccac14ec0b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:10.555Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2c17f0e510e8538e","route":"/api/orders","status":200,"latency_ms":172}
+{"ts":"2026-11-20T14:16:11.012Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"580cc00d2baaf73b"}
+{"ts":"2026-11-20T14:16:11.585Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"669ce13d98a68b46"}
+{"ts":"2026-11-20T14:16:16.774Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4214c1b023e79ff4"}
+{"ts":"2026-11-20T14:16:20.342Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9e84b2249536823a","route":"/api/orders","status":200,"latency_ms":109}
+{"ts":"2026-11-20T14:16:20.877Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"25973689991cf105"}
+{"ts":"2026-11-20T14:16:25.480Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d722380a36373799"}
+{"ts":"2026-11-20T14:16:30.264Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2c7c00f911c9b3bf"}
+{"ts":"2026-11-20T14:16:32.633Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c3e1c69df1abb246"}
+{"ts":"2026-11-20T14:16:34.489Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"adcd3114203f5409"}
+{"ts":"2026-11-20T14:16:36.624Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"063cd721584f40be"}
+{"ts":"2026-11-20T14:16:41.005Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"413b854f44e636fc"}
+{"ts":"2026-11-20T14:16:48.656Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2a9f86a4c050defd"}
+{"ts":"2026-11-20T14:16:54.936Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b58e3fe43d5ee9ad"}
+{"ts":"2026-11-20T14:16:56.929Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d67f514e112e0bdb"}
+{"ts":"2026-11-20T14:16:59.388Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"01c2713367c2dbae"}
+{"ts":"2026-11-20T14:17:00.104Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"be4fa64acd28c075"}
+{"ts":"2026-11-20T14:17:04.386Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c727b9414fbd5f10"}
+{"ts":"2026-11-20T14:17:05.442Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"8da10eb1f6d06276"}
+{"ts":"2026-11-20T14:17:06.817Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"37756d3fa87cef69","route":"/api/orders/{id}","status":200,"latency_ms":66}
+{"ts":"2026-11-20T14:17:12.301Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4ca5666e3faa1ddd"}
+{"ts":"2026-11-20T14:17:12.656Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"59f0172f1a522bcb","rows":3}
+{"ts":"2026-11-20T14:17:14.921Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1841fc40d03f8331"}
+{"ts":"2026-11-20T14:17:17.953Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4dfff66e146b09ef"}
+{"ts":"2026-11-20T14:17:21.270Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"86722a52e702cf0b"}
+{"ts":"2026-11-20T14:17:21.941Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"7b8f93996fa2c20b","rows":3}
+{"ts":"2026-11-20T14:17:24.926Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8e67354db8f85d32"}
+{"ts":"2026-11-20T14:17:28.274Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3422f630cf6e9bde"}
+{"ts":"2026-11-20T14:17:28.497Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c08d2d8eea2b71f4","rows":3}
+{"ts":"2026-11-20T14:17:32.407Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"25d1449c55602178","rows":3}
+{"ts":"2026-11-20T14:17:35.859Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b0fe9f277b9ed22f"}
+{"ts":"2026-11-20T14:17:36.691Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8e51479ad0123bf4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:39.914Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9e35d869ca3a6e39","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:42.072Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"56d93bca54bdd99f"}
+{"ts":"2026-11-20T14:17:45.505Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"995d94e811524df8"}
+{"ts":"2026-11-20T14:17:45.880Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8450812f3ceb92a4"}
+{"ts":"2026-11-20T14:17:46.008Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"52afab61e6ddb02e"}
+{"ts":"2026-11-20T14:17:49.702Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1112598b89342113"}
+{"ts":"2026-11-20T14:17:50.202Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fefd09fd0449f939","route":"/api/orders","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:17:53.700Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"939c7de663ca1c73","route":"/api/orders/{id}","status":200,"latency_ms":94}
+{"ts":"2026-11-20T14:17:54.245Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c215f13460628400"}
+{"ts":"2026-11-20T14:17:58.885Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"937b15a47c3adb68"}
+{"ts":"2026-11-20T14:17:59.414Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"a4d7346369cf9d2b"}
+{"ts":"2026-11-20T14:18:04.163Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"59365ea2f7ca704c"}
+{"ts":"2026-11-20T14:18:04.170Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"722cc68b2041a7c0"}
+{"ts":"2026-11-20T14:18:05.364Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"fc3caf11fb867b09"}
+{"ts":"2026-11-20T14:18:07.860Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"7db4c7539e614b0d"}
+{"ts":"2026-11-20T14:18:07.940Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"abf4b8963bad8945"}
+{"ts":"2026-11-20T14:18:08.757Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f608ec5691251854","route":"/api/orders/{id}","status":200,"latency_ms":139}
+{"ts":"2026-11-20T14:18:11.391Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"96be14bfcf341d89"}
+{"ts":"2026-11-20T14:18:16.651Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"c544505bbff62e70"}
+{"ts":"2026-11-20T14:18:17.823Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a33194c0e3274769","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:18.418Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"ee216237d673d739"}
+{"ts":"2026-11-20T14:18:21.763Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5f5b918771483760"}
+{"ts":"2026-11-20T14:18:22.128Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3d1d3933d51e5e10"}
+{"ts":"2026-11-20T14:18:23.685Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"14369d28a8a5f051"}
+{"ts":"2026-11-20T14:18:26.469Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b154aacccee98dce"}
+{"ts":"2026-11-20T14:18:31.697Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"53af57e33e0d4428"}
+{"ts":"2026-11-20T14:18:31.947Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"03e11a9a19d97760"}
+{"ts":"2026-11-20T14:18:35.999Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2adb72087f456617"}
+{"ts":"2026-11-20T14:18:38.421Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"906a965fffd214b1","route":"/api/orders/{id}","status":200,"latency_ms":145}
+{"ts":"2026-11-20T14:18:41.098Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2b1ca57771740992"}
+{"ts":"2026-11-20T14:18:45.839Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f42e1fecffac7c60"}
+{"ts":"2026-11-20T14:18:46.081Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"69cf5dca8798c428","rows":3}
+{"ts":"2026-11-20T14:18:48.546Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"82bbcf450486d73d"}
+{"ts":"2026-11-20T14:18:52.093Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8d5f988a40a0dc2f"}
+{"ts":"2026-11-20T14:18:55.236Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"50d40912616c4773"}
+{"ts":"2026-11-20T14:18:55.812Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"dd0544d39099ec4c","rows":3}
+{"ts":"2026-11-20T14:19:02.126Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9134c870cadfc2b4"}
+{"ts":"2026-11-20T14:19:02.153Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6a62baee830e3f33","route":"/api/orders/{id}","status":200,"latency_ms":110}
+{"ts":"2026-11-20T14:19:06.681Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b6f53f78f7e919e1"}
+{"ts":"2026-11-20T14:19:07.152Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1c4ac6525a5cd69d","route":"/api/orders","status":200,"latency_ms":87}
+{"ts":"2026-11-20T14:19:12.443Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b7d3291e92467cf2"}
+{"ts":"2026-11-20T14:19:13.934Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"53fdcef6e49dab25","route":"/api/orders","status":200,"latency_ms":140}
+{"ts":"2026-11-20T14:19:14.360Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e683cf683c541332","route":"/api/orders","status":200,"latency_ms":54}
+{"ts":"2026-11-20T14:19:17.450Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9764e25a4d5d58f1"}
+{"ts":"2026-11-20T14:19:18.036Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"51f8fc156a0f3497","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:20.984Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3dd5a4719ffd5833"}
+{"ts":"2026-11-20T14:19:22.682Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"01de2ada9a952fc3"}
+{"ts":"2026-11-20T14:19:28.718Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"525e47f61a2412e1"}
+{"ts":"2026-11-20T14:19:29.312Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ff23ad7591813e97","route":"/api/orders","status":200,"latency_ms":38}
+{"ts":"2026-11-20T14:19:30.901Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"01a69334af0ddb0a"}
+{"ts":"2026-11-20T14:19:33.250Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c4dc51668b5ab753"}
+{"ts":"2026-11-20T14:19:40.179Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f6bd385dd10091f3"}
+{"ts":"2026-11-20T14:19:43.943Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4a45168603ec7b95"}
+{"ts":"2026-11-20T14:19:44.554Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d88ae23fb30812c0"}
+{"ts":"2026-11-20T14:19:45.346Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"306082ef137b4694"}
+{"ts":"2026-11-20T14:19:48.024Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"cc8bd4e4aca04bc3"}
+{"ts":"2026-11-20T14:19:55.502Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b44ed6cdb65f1414"}
+{"ts":"2026-11-20T14:20:01.565Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"ab9cb32d0c16ee53"}
+{"ts":"2026-11-20T14:20:05.698Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"0d8c4993e1acb14d"}
+{"ts":"2026-11-20T14:20:05.908Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"17a31f9e0d86b7fa","route":"/api/orders","status":200,"latency_ms":140}
+{"ts":"2026-11-20T14:20:09.024Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"dd4c7791220e748e"}
+{"ts":"2026-11-20T14:20:11.095Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4ac8fb113ccb8e2e"}
+{"ts":"2026-11-20T14:20:13.518Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"80d73a49315c3a4c","route":"/api/orders/{id}","status":200,"latency_ms":154}
+{"ts":"2026-11-20T14:20:16.489Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d7d6d41131b5c0e0"}
+{"ts":"2026-11-20T14:20:16.630Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"fd85060f227e0b10"}
+{"ts":"2026-11-20T14:20:17.982Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"52fa6f67198021e2","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:20:23.192Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"af38afe6475a18db"}
+{"ts":"2026-11-20T14:20:24.228Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f9a40c18b85000f1"}
+{"ts":"2026-11-20T14:20:24.960Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9cede58220ed314d","rows":3}
+{"ts":"2026-11-20T14:20:27.144Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f599f4bbbd6cb4c5","route":"/api/orders","status":200,"latency_ms":151}
+{"ts":"2026-11-20T14:20:27.551Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"149cdcb5daa796b1"}
+{"ts":"2026-11-20T14:20:29.249Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0b7f39076e3b2258","rows":3}
+{"ts":"2026-11-20T14:20:32.822Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/2583 took 1210ms (threshold 1000ms)","trace_id":"35459030c16ee5cd"}
+{"ts":"2026-11-20T14:20:33.423Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"384ecd89537c6c40","route":"/api/orders/{id}","status":200,"latency_ms":78}
+{"ts":"2026-11-20T14:20:34.872Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e87f303676e243fd"}
+{"ts":"2026-11-20T14:20:39.116Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9f0be6d09708ee80","rows":3}
+{"ts":"2026-11-20T14:20:41.822Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f6e373fcd48a0a35"}
+{"ts":"2026-11-20T14:20:42.130Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"238969155aaf9940","route":"/api/orders","status":200,"latency_ms":56}
+{"ts":"2026-11-20T14:20:44.672Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"70135bda21591d11"}
+{"ts":"2026-11-20T14:20:45.219Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"61ea657056f86c4d"}
+{"ts":"2026-11-20T14:20:45.676Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"11b926b966e50bcd","route":"/api/orders","status":200,"latency_ms":159}
+{"ts":"2026-11-20T14:20:48.407Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a9e8a91a726bed61","route":"/api/orders/{id}","status":200,"latency_ms":149}
+{"ts":"2026-11-20T14:20:51.584Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d72ff314f9dcdc28"}
+{"ts":"2026-11-20T14:20:52.136Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4330bc9a4453a724","route":"/api/orders/{id}","status":200,"latency_ms":67}
+{"ts":"2026-11-20T14:20:52.657Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"81b407cc6e585835"}
+{"ts":"2026-11-20T14:20:54.559Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0ec636690ea1e600","route":"/api/orders/{id}","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:20:55.389Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5716b88ee04fe330","rows":3}
+{"ts":"2026-11-20T14:20:58.589Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"68bf312e24086fe3"}
+{"ts":"2026-11-20T14:21:02.580Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0b338fb046ed56e6","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:03.841Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2d4c55dfa720df34"}
+{"ts":"2026-11-20T14:21:07.780Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3c995c09f3a222e7"}
+{"ts":"2026-11-20T14:21:10.601Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7f29abb857e4c807","route":"/api/orders/{id}","status":200,"latency_ms":43}
+{"ts":"2026-11-20T14:21:11.610Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e22607d4cbadbde8"}
+{"ts":"2026-11-20T14:21:14.236Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"dbbf890d4b04652a"}
+{"ts":"2026-11-20T14:21:19.330Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1f6ffca527708808"}
+{"ts":"2026-11-20T14:21:20.673Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"c9a54f50e4ee4520"}
+{"ts":"2026-11-20T14:21:22.403Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c64432be0a0336fd"}
+{"ts":"2026-11-20T14:21:23.252Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1b8054ee2e492417","route":"/api/orders/{id}","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:21:28.178Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b92cda63e0aaf004"}
+{"ts":"2026-11-20T14:21:29.965Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ca91f2d48a24ee3e"}
+{"ts":"2026-11-20T14:21:35.944Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b73f3bd8e1f7049f"}
+{"ts":"2026-11-20T14:21:39.380Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"74fd6bf43cec96a3"}
+{"ts":"2026-11-20T14:21:40.681Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"cbd144bc78e85b4f","route":"/api/orders","status":200,"latency_ms":90}
+{"ts":"2026-11-20T14:21:44.608Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"fe1a0eb232962284"}
+{"ts":"2026-11-20T14:21:45.437Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b742d3adf38be7a5"}
+{"ts":"2026-11-20T14:21:47.704Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c341f8c0f47a9b96","route":"/api/orders/{id}","status":200,"latency_ms":151}
+{"ts":"2026-11-20T14:21:49.569Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4f4612012989a2eb","route":"/api/orders/{id}","status":200,"latency_ms":176}
+{"ts":"2026-11-20T14:21:52.500Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d33a83cfec894808"}
+{"ts":"2026-11-20T14:21:54.115Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6f4832fdea6e84c3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:55.495Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"acd04e2cc07bd5d4"}
+{"ts":"2026-11-20T14:21:57.116Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f513face0cf5d3ce"}
+{"ts":"2026-11-20T14:22:02.605Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a8983bfae7d203a4"}
+{"ts":"2026-11-20T14:22:03.006Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4dc75db7b0e332ed"}
+{"ts":"2026-11-20T14:22:03.081Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"793d4b7daf757f62"}
+{"ts":"2026-11-20T14:22:05.597Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8dd6bb1583c85cd7","route":"/api/orders","status":200,"latency_ms":135}
+{"ts":"2026-11-20T14:22:07.655Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c42a6923064dc625","route":"/api/orders","status":200,"latency_ms":47}
+{"ts":"2026-11-20T14:22:08.909Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1fcd32c05ed0bd8c"}
+{"ts":"2026-11-20T14:22:10.824Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e453f1dd32d61b87","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:22:12.285Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e13b026508fe1f80"}
+{"ts":"2026-11-20T14:22:18.476Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"dbd5228740220e2f"}
+{"ts":"2026-11-20T14:22:20.275Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2a660b023283b0e2","route":"/api/orders/{id}","status":200,"latency_ms":166}
+{"ts":"2026-11-20T14:22:23.485Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"656e5bb240c7b27c","rows":3}
+{"ts":"2026-11-20T14:22:24.447Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"287d910821cdf45b"}
+{"ts":"2026-11-20T14:22:24.740Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"aca9a9bacb2065bb"}
+{"ts":"2026-11-20T14:22:30.431Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"810e658f8c833b75"}
+{"ts":"2026-11-20T14:22:31.150Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d9baa0067b700f7b"}
+{"ts":"2026-11-20T14:22:34.748Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c4d0f1e91750ec24","route":"/api/orders/{id}","status":200,"latency_ms":89}
+{"ts":"2026-11-20T14:22:36.549Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f206a4f62872402b"}
+{"ts":"2026-11-20T14:22:37.692Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"44ccd6647b122cff"}
+{"ts":"2026-11-20T14:22:40.253Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3de0bc3044bc5622","route":"/api/orders","status":200,"latency_ms":48}
+{"ts":"2026-11-20T14:22:41.603Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ad5bd51b4896bbfd","rows":3}
+{"ts":"2026-11-20T14:22:42.538Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"dab13a6766843695"}
+{"ts":"2026-11-20T14:22:42.623Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"277c92abd7ce2fe1","route":"/api/orders/{id}","status":200,"latency_ms":42}
+{"ts":"2026-11-20T14:22:45.977Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"786e8f4a26a0f68d"}
+{"ts":"2026-11-20T14:22:49.251Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0b82065e392c0a0e","route":"/api/orders/{id}","status":200,"latency_ms":178}
+{"ts":"2026-11-20T14:22:50.093Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6eefc6b118824af8","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:22:52.273Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"192495e5eee0f73f"}
+{"ts":"2026-11-20T14:22:52.541Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7208811b7f4e0c94","route":"/api/orders","status":200,"latency_ms":144}
+{"ts":"2026-11-20T14:22:55.588Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"17fefc000be1d1ba","route":"/api/orders","status":200,"latency_ms":116}
+{"ts":"2026-11-20T14:22:56.690Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a456b9ef2fe175b9","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:22:57.342Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"168444a8c7fd5917"}
+{"ts":"2026-11-20T14:23:03.282Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"9cff095e6f25e400"}
+{"ts":"2026-11-20T14:23:07.185Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"40285240c1f8c23c"}
+{"ts":"2026-11-20T14:23:08.095Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6b670053b40829b1"}
+{"ts":"2026-11-20T14:23:11.495Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6470145a9c05e390","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:13.733Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"bee77c5408bdbcbf"}
+{"ts":"2026-11-20T14:23:14.697Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e4c014c081986930"}
+{"ts":"2026-11-20T14:23:16.849Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e67f8ae2bef80640"}
+{"ts":"2026-11-20T14:23:19.619Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5573fbbb634fd75a"}
+{"ts":"2026-11-20T14:23:20.766Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5312aaace45a1e7d"}
+{"ts":"2026-11-20T14:23:20.774Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1d24bc4157c401bc"}
+{"ts":"2026-11-20T14:23:25.539Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"674e7cf95965aa17"}
+{"ts":"2026-11-20T14:23:30.012Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"31c0c4664e447932"}
+{"ts":"2026-11-20T14:23:33.001Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"2f3b271a630e32e1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:36.423Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"911d3182400a8d1b"}
+{"ts":"2026-11-20T14:23:38.531Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"101dbec3726a8823","route":"/api/orders/{id}","status":200,"latency_ms":115}
+{"ts":"2026-11-20T14:23:40.022Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"84b110d177ef5a8e"}
+{"ts":"2026-11-20T14:23:44.341Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e28d61dafec85849"}
+{"ts":"2026-11-20T14:23:45.505Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"3990406e2767dacd"}
+{"ts":"2026-11-20T14:23:46.724Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2a632a91b20af2a2","route":"/api/orders/{id}","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:23:48.072Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2901fcf4519249db"}
+{"ts":"2026-11-20T14:23:51.241Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5fd9e54f6da2a38e"}
+{"ts":"2026-11-20T14:23:52.633Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6bb2ca662cd6d756","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:53.723Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a0b7623358287ccd","route":"/api/orders","status":200,"latency_ms":60}
+{"ts":"2026-11-20T14:23:54.480Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"197ab54c1ff9bb56"}
+{"ts":"2026-11-20T14:23:55.436Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8e79f8d9bca46904"}
+{"ts":"2026-11-20T14:23:56.916Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0d66ea6ec4794ce7"}
+{"ts":"2026-11-20T14:23:58.184Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"00be0fd5b9a867cf","route":"/api/orders","status":200,"latency_ms":84}
+{"ts":"2026-11-20T14:24:01.014Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f1688e395406d544"}
+{"ts":"2026-11-20T14:24:07.770Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"7f28df28424f60b3"}
+{"ts":"2026-11-20T14:24:08.157Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"04f53c689f3e4230","route":"/api/orders/{id}","status":200,"latency_ms":22}
+{"ts":"2026-11-20T14:24:10.196Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"821ad4d0328a4024","rows":3}
+{"ts":"2026-11-20T14:24:12.513Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"17c6531315fb7dca"}
+{"ts":"2026-11-20T14:24:14.124Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"2433cc58a752f352"}
+{"ts":"2026-11-20T14:24:16.283Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"57c006d0d0148c3e"}
+{"ts":"2026-11-20T14:24:16.825Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"e8cd9911fb8338d5"}
+{"ts":"2026-11-20T14:24:17.199Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"042eaad920b78760"}
+{"ts":"2026-11-20T14:24:21.904Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3b3262ad9b73448a"}
+{"ts":"2026-11-20T14:24:23.590Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"3cb03063e552d83c"}
+{"ts":"2026-11-20T14:24:25.735Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2c7076dd6e030e6b"}
+{"ts":"2026-11-20T14:24:28.398Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5bbebc64ec8dc32a","route":"/api/orders/{id}","status":200,"latency_ms":52}
+{"ts":"2026-11-20T14:24:28.834Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"dd69a4600ace541e","rows":3}
+{"ts":"2026-11-20T14:24:32.161Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3f2ea9d3c8ec8308"}
+{"ts":"2026-11-20T14:24:33.679Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a9729501469629a6"}
+{"ts":"2026-11-20T14:24:35.661Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4fb007b6932cdc96"}
+{"ts":"2026-11-20T14:24:36.322Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"aa6b888c952c307a","route":"/api/orders","status":200,"latency_ms":52}
+{"ts":"2026-11-20T14:24:37.071Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dc8a825836963640","route":"/api/orders","status":200,"latency_ms":62}
+{"ts":"2026-11-20T14:24:39.267Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8e40f25e3632e2d6"}
+{"ts":"2026-11-20T14:24:40.105Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"959372937684b16b","route":"/api/orders/{id}","status":200,"latency_ms":82}
+{"ts":"2026-11-20T14:24:42.306Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1d1ae24d95645315"}
+{"ts":"2026-11-20T14:24:42.459Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d375b73dd5e56cfc","route":"/api/orders","status":200,"latency_ms":100}
+{"ts":"2026-11-20T14:24:44.165Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a7979a4d2c9f95f6","route":"/api/orders","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:24:45.342Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"5e774a8dd4291157","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:46.183Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c52c8d24eaad842a","route":"/api/orders/{id}","status":200,"latency_ms":134}
+{"ts":"2026-11-20T14:24:48.905Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f86b08ded6176b75"}
+{"ts":"2026-11-20T14:24:49.534Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f778fd65037b0dde"}
+{"ts":"2026-11-20T14:24:51.963Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"767838c8e7dae7ad","rows":3}
+{"ts":"2026-11-20T14:24:54.563Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b5549a88438c2180","route":"/api/orders","status":200,"latency_ms":110}
+{"ts":"2026-11-20T14:24:55.805Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b2267d7d22fc88e7"}
+{"ts":"2026-11-20T14:25:00.566Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d6a227d485f64fbf"}
+{"ts":"2026-11-20T14:25:02.989Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"fa36de1799ee3e17"}
+{"ts":"2026-11-20T14:25:04.929Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"29a58d43770e301b","route":"/api/orders/{id}","status":200,"latency_ms":63}
+{"ts":"2026-11-20T14:25:07.657Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"4e267fd912e04c79"}
+{"ts":"2026-11-20T14:25:07.962Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"db41b07e8a1b8ca5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:25:14.573Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f5532fc25be28797"}
+{"ts":"2026-11-20T14:25:14.873Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d3d3243d817d2036","rows":3}
+{"ts":"2026-11-20T14:25:20.104Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"89b79a544ec1e9f8"}
+{"ts":"2026-11-20T14:25:21.377Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"e50f30466992f023","rows":3}
+{"ts":"2026-11-20T14:25:23.836Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"67aa09ef3a712f32","route":"/api/orders/{id}","status":200,"latency_ms":45}
+{"ts":"2026-11-20T14:25:24.828Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"3c0af0fd47cc6182"}
+{"ts":"2026-11-20T14:25:25.643Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4abb3d2549852571","route":"/api/orders/{id}","status":200,"latency_ms":69}
+{"ts":"2026-11-20T14:25:29.424Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ffa8e79202ae471f","rows":3}
+{"ts":"2026-11-20T14:25:31.283Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"08c399c8c0678bbf","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:25:32.802Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f226ddbf6af85e51"}
+{"ts":"2026-11-20T14:25:35.456Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"77033ec7deefdd9a"}
+{"ts":"2026-11-20T14:25:35.934Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"7a73adf4ec73741d"}
+{"ts":"2026-11-20T14:25:40.791Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"15e0922e5938df09"}
+{"ts":"2026-11-20T14:25:48.362Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"0f049e89e96d30df"}
+{"ts":"2026-11-20T14:25:54.870Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"770c2675edb50278"}
+{"ts":"2026-11-20T14:25:56.082Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"32fdc6de00bd3e15"}
+{"ts":"2026-11-20T14:26:00.950Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"94a0fbc824ee89a7"}
+{"ts":"2026-11-20T14:26:01.641Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"f0e1d67ee4d86616"}
+{"ts":"2026-11-20T14:26:04.115Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"5547be95c465836f"}
+{"ts":"2026-11-20T14:26:07.150Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"561142cf75b81a54"}
+{"ts":"2026-11-20T14:26:09.151Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"554c5c0c9c519fdd","rows":3}
+{"ts":"2026-11-20T14:26:09.989Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f059315c7d79cdc3"}
+{"ts":"2026-11-20T14:26:10.410Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"78005c9c3febc402"}
+{"ts":"2026-11-20T14:26:12.307Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9b67416047b7a1a1","rows":3}
+{"ts":"2026-11-20T14:26:13.806Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a30040512e1d1ada"}
+{"ts":"2026-11-20T14:26:17.117Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"2169792b2b0dc46c"}
+{"ts":"2026-11-20T14:26:20.838Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"581988999296ebeb","rows":3}
+{"ts":"2026-11-20T14:26:23.555Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"193238622c59a060"}
+{"ts":"2026-11-20T14:26:24.245Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"51d4de09023f69b7"}
+{"ts":"2026-11-20T14:26:27.552Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"94cbc05b4d1feef4","route":"/api/orders/{id}","status":200,"latency_ms":49}
+{"ts":"2026-11-20T14:26:29.998Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"7738ec11ba53d308"}
+{"ts":"2026-11-20T14:26:34.392Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c1f5ccc8f09bbb40"}
+{"ts":"2026-11-20T14:26:35.803Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"434652e19bfff245","route":"/api/orders/{id}","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:26:38.274Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c9f31b91ab47961f"}
+{"ts":"2026-11-20T14:26:39.915Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e5bc213ec3aa9001","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:44.382Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e1f95c5bbf6c60dc"}
+{"ts":"2026-11-20T14:26:45.111Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6c768ac4fb68aaff"}
+{"ts":"2026-11-20T14:26:47.622Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f50432145b5fe668","rows":3}
+{"ts":"2026-11-20T14:26:52.605Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"d6f4895ecc4f6bdc"}
+{"ts":"2026-11-20T14:27:00.384Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"8e42bf10753f5c54"}
+{"ts":"2026-11-20T14:27:02.425Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4ad5ef136afa5019","rows":3}
+{"ts":"2026-11-20T14:27:04.254Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"6e1e5dff9d65983d"}
+{"ts":"2026-11-20T14:27:08.062Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"0a0fd107624b0220"}
+{"ts":"2026-11-20T14:27:13.595Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0beb03e599febd31","rows":3}
+{"ts":"2026-11-20T14:27:13.753Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"1b56b3d083fbaa7f"}
+{"ts":"2026-11-20T14:27:15.538Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"988753791a377a72","route":"/api/orders/{id}","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:27:17.797Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"7ca9ac9c75522791","rows":3}
+{"ts":"2026-11-20T14:27:18.855Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"17f45aa8c6b3b357"}
+{"ts":"2026-11-20T14:27:19.781Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dfc7a1e8b50839ed"}
+{"ts":"2026-11-20T14:27:20.889Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"17ad329beb3ef58f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:27:23.220Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"19967a6805053b59"}
+{"ts":"2026-11-20T14:27:26.761Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e5c2ecd938945383"}
+{"ts":"2026-11-20T14:27:26.819Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"0a42df91e7efd177"}
+{"ts":"2026-11-20T14:27:27.444Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6ef4f4ef38f64a49","rows":3}
+{"ts":"2026-11-20T14:27:28.945Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ef0a358f2d74886e"}
+{"ts":"2026-11-20T14:27:30.941Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"187813dd3df7deba","rows":3}
+{"ts":"2026-11-20T14:27:32.152Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"6eb41a2a5ba27c23"}
+{"ts":"2026-11-20T14:27:32.399Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c8da316a459326da"}
+{"ts":"2026-11-20T14:27:35.788Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"21fe6f9dc085b4db","rows":3}
+{"ts":"2026-11-20T14:27:36.188Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"99e28eaf0221f2f0"}
+{"ts":"2026-11-20T14:27:38.473Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"c86530696e445ce2"}
+{"ts":"2026-11-20T14:27:38.893Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ad9d574003e85726","route":"/api/orders/{id}","status":200,"latency_ms":106}
+{"ts":"2026-11-20T14:27:44.420Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"21f62d758a23e85f"}
+{"ts":"2026-11-20T14:27:48.795Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"f60bc821266663f8"}
+{"ts":"2026-11-20T14:27:48.827Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d794c1a2986e13fe","rows":3}
+{"ts":"2026-11-20T14:27:52.785Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1c1ddd68b98e8465","route":"/api/orders/{id}","status":200,"latency_ms":158}
+{"ts":"2026-11-20T14:27:54.105Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"ab0f116fa43e8e1b"}
+{"ts":"2026-11-20T14:27:57.936Z","level":"ERROR","service":"orders-api","msg":"could not connect to server: Connection refused. Is the server running on host \"postgres\" and accepting TCP/IP connections on port 5432?","trace_id":"b79f99b1f1547329"}
+{"ts":"2026-11-20T14:28:01.835Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d36b61bc09bf54e1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:06.478Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1c2884e3ff5fc4df"}
+{"ts":"2026-11-20T14:28:15.865Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"59b96151f04405f8"}
+{"ts":"2026-11-20T14:28:19.320Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"bc6e0b3aea0eb4a8","rows":3}
+{"ts":"2026-11-20T14:28:21.670Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"81d9e21a944fa2c0","route":"/api/orders/{id}","status":200,"latency_ms":11}
+{"ts":"2026-11-20T14:28:24.177Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a866b6f731426ee0","rows":3}
+{"ts":"2026-11-20T14:28:25.783Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ebbc6148cf531ee3","rows":3}
+{"ts":"2026-11-20T14:28:28.899Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0d4c5aef7811aef5","rows":3}
+{"ts":"2026-11-20T14:28:29.814Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"38c046f4d4d89693","route":"/api/orders/{id}","status":200,"latency_ms":71}
+{"ts":"2026-11-20T14:28:30.799Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2bdefcc4fed1db02"}
+{"ts":"2026-11-20T14:28:33.047Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dfd56d37e6ba50ca","route":"/api/orders","status":200,"latency_ms":22}
+{"ts":"2026-11-20T14:28:36.624Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"dbdfaa1032de8def","rows":3}
+{"ts":"2026-11-20T14:28:39.690Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"66790fa3be9c43e5","route":"/api/orders/{id}","status":200,"latency_ms":152}
+{"ts":"2026-11-20T14:28:48.642Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"aa4e44f285a5c73c","rows":3}
+{"ts":"2026-11-20T14:28:51.739Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b0ab6037aa777a29","route":"/api/orders/{id}","status":200,"latency_ms":165}
+{"ts":"2026-11-20T14:28:55.927Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ad745a2cacff98c5"}
+{"ts":"2026-11-20T14:29:10.827Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c96a14b68e16eecd","rows":3}
+{"ts":"2026-11-20T14:29:22.139Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6d295f8015722009","route":"/api/orders","status":200,"latency_ms":168}
+{"ts":"2026-11-20T14:29:25.634Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8f2331ff7e51baf3"}
+{"ts":"2026-11-20T14:29:27.794Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3f9c3c9df87f8ac5","rows":3}
+{"ts":"2026-11-20T14:29:28.323Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"be4b7680c4bf598e","rows":3}
+{"ts":"2026-11-20T14:29:32.397Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ec5e9b1c6041de04","rows":3}
+{"ts":"2026-11-20T14:29:37.980Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"37d94a261f72ac40","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:29:43.071Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ce2b773a35f7bdc4"}
+{"ts":"2026-11-20T14:29:56.216Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6d6252e9413858b3","rows":3}

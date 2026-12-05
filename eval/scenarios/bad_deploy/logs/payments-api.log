@@ -1,0 +1,306 @@
+2026-11-20T14:00:04.104Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:13.282Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:00:17.333Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:20.247Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:00:28.015Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:45.507Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:50.350Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:58.917Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:02.248Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:07.217Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:09.813Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:20.308Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:01:27.342Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:32.119Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:34.133Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:55.792Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:59.708Z INFO  [payments-api] processed payment intent pi_e6cc3c72bb amount=EUR 478.31
+2026-11-20T14:02:02.275Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:02:07.930Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:02:11.539Z INFO  [payments-api] processed payment intent pi_799e27ec24 amount=EUR 213.71
+2026-11-20T14:02:12.498Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:02:31.547Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:02:33.406Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:36.406Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:02:45.292Z INFO  [payments-api] processed payment intent pi_7422589fb1 amount=EUR 67.24
+2026-11-20T14:02:46.832Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:50.060Z INFO  [payments-api] processed payment intent pi_4273b53905 amount=EUR 189.86
+2026-11-20T14:02:56.599Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:02:59.111Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:21.084Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:03:24.620Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:03:35.160Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:41.208Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:49.099Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:03:50.598Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:03:52.848Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:04:00.069Z INFO  [payments-api] processed payment intent pi_a39a5d4bbb amount=EUR 458.73
+2026-11-20T14:04:01.123Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:03.327Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:04.603Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:04:07.826Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:13.899Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:20.617Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:23.381Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:35.291Z INFO  [payments-api] processed payment intent pi_a284562d08 amount=EUR 200.84
+2026-11-20T14:04:43.372Z INFO  [payments-api] processed payment intent pi_70448969cc amount=EUR 617.25
+2026-11-20T14:04:44.572Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:53.008Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:56.187Z INFO  [payments-api] processed payment intent pi_acf44b6a55 amount=EUR 35.44
+2026-11-20T14:05:06.344Z INFO  [payments-api] processed payment intent pi_7a8dea15f2 amount=EUR 740.43
+2026-11-20T14:05:12.738Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:05:17.412Z INFO  [payments-api] processed payment intent pi_c47ddabd42 amount=EUR 167.45
+2026-11-20T14:05:23.951Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:25.307Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:05:30.635Z INFO  [payments-api] processed payment intent pi_86b9013ce0 amount=EUR 549.65
+2026-11-20T14:05:32.835Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:41.935Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:05:43.587Z INFO  [payments-api] processed payment intent pi_4e3a078945 amount=EUR 490.54
+2026-11-20T14:05:57.642Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:03.110Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:05.316Z INFO  [payments-api] processed payment intent pi_079857248c amount=EUR 451.34
+2026-11-20T14:06:07.218Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:13.110Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:06:28.182Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:28.819Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:30.259Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:06:32.440Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:34.345Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:35.202Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:38.108Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:42.946Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:49.225Z INFO  [payments-api] processed payment intent pi_d6a1b615fb amount=EUR 767.32
+2026-11-20T14:06:51.752Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:54.675Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:56.022Z INFO  [payments-api] processed payment intent pi_9b2fdc64a9 amount=EUR 396.74
+2026-11-20T14:07:02.439Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:03.496Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:05.390Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:07.566Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:23.091Z INFO  [payments-api] processed payment intent pi_b03fd53eed amount=EUR 610.52
+2026-11-20T14:07:24.634Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:31.242Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:36.700Z INFO  [payments-api] processed payment intent pi_0d95bc97b8 amount=EUR 536.85
+2026-11-20T14:07:41.681Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:47.935Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:51.104Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:55.030Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:55.819Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:08:00.195Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:08:04.327Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:05.546Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:11.612Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:18.844Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:08:22.714Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:23.509Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:29.137Z INFO  [payments-api] processed payment intent pi_81711eabb0 amount=EUR 839.81
+2026-11-20T14:08:33.943Z INFO  [payments-api] processed payment intent pi_817876377f amount=EUR 14.77
+2026-11-20T14:08:37.004Z INFO  [payments-api] processed payment intent pi_835f184e99 amount=EUR 732.81
+2026-11-20T14:08:39.576Z INFO  [payments-api] processed payment intent pi_17cd3c546d amount=EUR 619.61
+2026-11-20T14:08:43.819Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:47.549Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:48.969Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:03.738Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:04.717Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:06.561Z INFO  [payments-api] processed payment intent pi_509f27239e amount=EUR 771.96
+2026-11-20T14:09:11.155Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:28.072Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:32.911Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:47.499Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:56.900Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:10:00.318Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:10.465Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:17.858Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:21.894Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:29.491Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:36.261Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:10:40.292Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:10:53.072Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:10:55.501Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:06.828Z INFO  [payments-api] processed payment intent pi_841e14224c amount=EUR 868.51
+2026-11-20T14:11:10.581Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:15.880Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:17.725Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:19.539Z INFO  [payments-api] processed payment intent pi_813a9b1d82 amount=EUR 540.17
+2026-11-20T14:11:27.065Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:29.037Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:11:34.387Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:40.333Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:41.581Z INFO  [payments-api] processed payment intent pi_0e369d6128 amount=EUR 610.15
+2026-11-20T14:11:42.333Z INFO  [payments-api] processed payment intent pi_0753f41086 amount=EUR 381.60
+2026-11-20T14:12:02.417Z INFO  [payments-api] processed payment intent pi_e05577e0da amount=EUR 43.22
+2026-11-20T14:12:06.367Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:10.886Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:16.397Z INFO  [payments-api] processed payment intent pi_f051aca4a6 amount=EUR 306.87
+2026-11-20T14:12:20.082Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:22.224Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:12:23.470Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:25.749Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:38.860Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:42.455Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:47.251Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:03.976Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:13:06.237Z INFO  [payments-api] processed payment intent pi_f3a3904749 amount=EUR 42.95
+2026-11-20T14:13:09.649Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:10.122Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:14.871Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:19.262Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:25.585Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:34.762Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:13:39.803Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:45.587Z INFO  [payments-api] processed payment intent pi_6e1fb969af amount=EUR 715.46
+2026-11-20T14:13:48.117Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:57.206Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:14:01.108Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:05.681Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:14:15.760Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:14:37.613Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:40.294Z INFO  [payments-api] processed payment intent pi_8629de869f amount=EUR 716.20
+2026-11-20T14:14:45.281Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:53.463Z INFO  [payments-api] processed payment intent pi_d4562c7aeb amount=EUR 740.63
+2026-11-20T14:15:04.219Z INFO  [payments-api] processed payment intent pi_a39d895319 amount=EUR 712.46
+2026-11-20T14:15:07.201Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:15:21.406Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:15:25.161Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:25.681Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:15:27.871Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:34.659Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:15:44.071Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:15:53.134Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:56.385Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:16:11.592Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:36.032Z INFO  [payments-api] processed payment intent pi_01f54ef133 amount=EUR 538.17
+2026-11-20T14:16:43.603Z INFO  [payments-api] processed payment intent pi_d275b12e19 amount=EUR 149.52
+2026-11-20T14:16:57.077Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:59.120Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:17:09.158Z INFO  [payments-api] processed payment intent pi_bd1caa5b67 amount=EUR 607.34
+2026-11-20T14:17:19.265Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:28.903Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:30.619Z INFO  [payments-api] processed payment intent pi_94093b8f2f amount=EUR 339.10
+2026-11-20T14:17:31.815Z INFO  [payments-api] processed payment intent pi_6ec21ed734 amount=EUR 661.00
+2026-11-20T14:17:38.080Z INFO  [payments-api] processed payment intent pi_2c1e8b173a amount=EUR 530.95
+2026-11-20T14:17:41.788Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:45.982Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:17:49.193Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:17:52.279Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:59.470Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:06.375Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:07.086Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:14.693Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:20.199Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:31.544Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:32.039Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:40.178Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:18:45.831Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:18:49.806Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:58.058Z INFO  [payments-api] processed payment intent pi_032b5119ab amount=EUR 418.34
+2026-11-20T14:19:03.283Z INFO  [payments-api] processed payment intent pi_5c0423e6b3 amount=EUR 622.06
+2026-11-20T14:19:06.358Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:19:07.927Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:19:22.347Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:19:25.855Z INFO  [payments-api] processed payment intent pi_d028e4cda2 amount=EUR 489.28
+2026-11-20T14:19:29.807Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:19:31.095Z INFO  [payments-api] processed payment intent pi_518d2b86e4 amount=EUR 67.01
+2026-11-20T14:19:36.086Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:19:47.133Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:56.063Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:04.731Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:07.882Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:12.485Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:14.771Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:17.007Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:21.711Z INFO  [payments-api] processed payment intent pi_582a8756a4 amount=EUR 447.76
+2026-11-20T14:20:23.310Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:25.470Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:30.536Z INFO  [payments-api] processed payment intent pi_74bb035d0b amount=EUR 728.09
+2026-11-20T14:20:32.461Z INFO  [payments-api] processed payment intent pi_03ce2366d7 amount=EUR 641.62
+2026-11-20T14:20:45.204Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:53.746Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:56.711Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:58.452Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:19.395Z INFO  [payments-api] processed payment intent pi_2ba6b53461 amount=EUR 500.46
+2026-11-20T14:21:25.753Z INFO  [payments-api] processed payment intent pi_6f19fcc5e5 amount=EUR 552.09
+2026-11-20T14:21:31.405Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:32.894Z INFO  [payments-api] processed payment intent pi_a859bb40c2 amount=EUR 30.18
+2026-11-20T14:21:35.866Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:21:41.054Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:22:00.595Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:10.053Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:22:14.786Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:22:20.783Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:24.720Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:22:34.809Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:37.814Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:41.314Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:11.956Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:14.551Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:23:16.692Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:21.650Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:24.977Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:29.282Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:41.674Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:45.138Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:48.008Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:23:53.690Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:24:18.608Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:22.815Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:26.550Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:38.329Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:24:41.983Z INFO  [payments-api] processed payment intent pi_19c3fda02b amount=EUR 603.53
+2026-11-20T14:24:44.139Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:24:45.875Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:58.709Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:25:03.712Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:05.737Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:17.778Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:20.137Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:25.137Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:27.120Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:25:28.472Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:29.696Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:35.028Z INFO  [payments-api] processed payment intent pi_5297109314 amount=EUR 481.45
+2026-11-20T14:25:39.932Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:25:44.632Z INFO  [payments-api] processed payment intent pi_29f0dac2af amount=EUR 804.64
+2026-11-20T14:25:50.111Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:52.729Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:25:54.505Z INFO  [payments-api] processed payment intent pi_3e6eedd3db amount=EUR 551.32
+2026-11-20T14:25:57.641Z INFO  [payments-api] processed payment intent pi_9889983b81 amount=EUR 222.96
+2026-11-20T14:26:00.802Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:09.909Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:10.586Z INFO  [payments-api] processed payment intent pi_f2a6b1a394 amount=EUR 887.43
+2026-11-20T14:26:25.976Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:26:30.284Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:34.231Z INFO  [payments-api] processed payment intent pi_e3755d7585 amount=EUR 454.71
+2026-11-20T14:26:36.464Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:39.390Z INFO  [payments-api] processed payment intent pi_592300bd6e amount=EUR 559.14
+2026-11-20T14:26:46.041Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:26:52.191Z INFO  [payments-api] processed payment intent pi_438c4f3266 amount=EUR 16.93
+2026-11-20T14:27:03.818Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:27:17.035Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:27:20.174Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:27:30.561Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:27:39.169Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:27:52.160Z INFO  [payments-api] processed payment intent pi_e3d0d7dce5 amount=EUR 456.53
+2026-11-20T14:27:55.886Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:28:01.009Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:06.495Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:28:07.799Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:29.909Z INFO  [payments-api] processed payment intent pi_93e46257bf amount=EUR 353.74
+2026-11-20T14:28:31.827Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:39.207Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:40.596Z INFO  [payments-api] processed payment intent pi_ce1bb6e598 amount=EUR 745.13
+2026-11-20T14:28:45.024Z INFO  [payments-api] processed payment intent pi_18d2b84b7a amount=EUR 718.88
+2026-11-20T14:28:46.962Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:56.967Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:02.392Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:07.629Z INFO  [payments-api] processed payment intent pi_49a6f9e3c7 amount=EUR 870.32
+2026-11-20T14:29:08.788Z INFO  [payments-api] processed payment intent pi_358446d11f amount=EUR 868.62
+2026-11-20T14:29:10.589Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:13.624Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:29:27.894Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:29.371Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:31.102Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:38.208Z INFO  [payments-api] processed payment intent pi_9d32debfab amount=EUR 769.12
+2026-11-20T14:29:44.779Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:46.359Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:54.493Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3

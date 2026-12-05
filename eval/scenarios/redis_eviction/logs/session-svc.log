@@ -1,0 +1,159 @@
+2026-11-20T14:12:00.000Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:00.000Z WARN  [session-svc] cache hit ratio dropped to 24% (baseline 94%)
+2026-11-20T14:12:07.658Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:13.279Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:20.574Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:27.525Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:32.979Z WARN  [session-svc] cache hit ratio dropped to 28% (baseline 94%)
+2026-11-20T14:12:33.006Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:41.720Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:50.294Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:12:57.102Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:06.156Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:06.745Z WARN  [session-svc] cache hit ratio dropped to 26% (baseline 94%)
+2026-11-20T14:13:10.859Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:15.354Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:22.724Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:28.438Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:33.086Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:38.338Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:44.383Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:53.114Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:13:54.043Z WARN  [session-svc] cache hit ratio dropped to 16% (baseline 94%)
+2026-11-20T14:14:01.985Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:10.088Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:15.256Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:25.078Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:31.221Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:39.159Z WARN  [session-svc] cache hit ratio dropped to 26% (baseline 94%)
+2026-11-20T14:14:41.145Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:49.020Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:14:56.075Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:00.245Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:04.941Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:12.400Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:17.037Z WARN  [session-svc] cache hit ratio dropped to 29% (baseline 94%)
+2026-11-20T14:15:19.059Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:24.455Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:30.198Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:36.972Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:43.893Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:50.941Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:15:58.878Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:04.416Z WARN  [session-svc] cache hit ratio dropped to 28% (baseline 94%)
+2026-11-20T14:16:06.717Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:16.089Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:22.830Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:28.188Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:33.015Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:40.226Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:48.124Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:16:54.227Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:00.739Z WARN  [session-svc] cache hit ratio dropped to 29% (baseline 94%)
+2026-11-20T14:17:03.363Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:08.456Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:13.841Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:21.165Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:30.754Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:40.335Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:46.997Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:17:50.531Z WARN  [session-svc] cache hit ratio dropped to 28% (baseline 94%)
+2026-11-20T14:17:54.794Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:02.876Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:08.391Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:15.410Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:25.287Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:26.246Z WARN  [session-svc] cache hit ratio dropped to 13% (baseline 94%)
+2026-11-20T14:18:32.442Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:37.330Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:45.406Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:50.084Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:18:56.028Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:04.191Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:13.610Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:15.871Z WARN  [session-svc] cache hit ratio dropped to 22% (baseline 94%)
+2026-11-20T14:19:23.377Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:31.052Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:38.451Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:43.878Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:19:53.735Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:01.024Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:04.290Z WARN  [session-svc] cache hit ratio dropped to 16% (baseline 94%)
+2026-11-20T14:20:08.390Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:17.733Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:26.698Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:35.282Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:41.757Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:51.249Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:20:53.982Z WARN  [session-svc] cache hit ratio dropped to 13% (baseline 94%)
+2026-11-20T14:20:55.977Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:05.481Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:14.394Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:23.708Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:29.953Z WARN  [session-svc] cache hit ratio dropped to 20% (baseline 94%)
+2026-11-20T14:21:31.374Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:38.215Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:42.480Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:47.752Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:21:57.209Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:01.418Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:09.736Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:17.819Z WARN  [session-svc] cache hit ratio dropped to 12% (baseline 94%)
+2026-11-20T14:22:18.559Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:24.304Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:28.845Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:33.692Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:37.710Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:45.434Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:54.821Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:22:59.683Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:04.269Z WARN  [session-svc] cache hit ratio dropped to 8% (baseline 94%)
+2026-11-20T14:23:09.377Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:16.330Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:24.838Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:34.197Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:40.625Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:46.270Z WARN  [session-svc] cache hit ratio dropped to 27% (baseline 94%)
+2026-11-20T14:23:46.583Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:23:53.302Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:00.998Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:06.725Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:14.893Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:22.808Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:26.505Z WARN  [session-svc] cache hit ratio dropped to 23% (baseline 94%)
+2026-11-20T14:24:28.587Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:38.347Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:46.387Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:52.532Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:56.774Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:24:59.896Z WARN  [session-svc] cache hit ratio dropped to 14% (baseline 94%)
+2026-11-20T14:25:05.571Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:14.742Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:21.542Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:28.364Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:30.055Z WARN  [session-svc] cache hit ratio dropped to 24% (baseline 94%)
+2026-11-20T14:25:38.228Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:43.410Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:48.504Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:53.724Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:25:58.714Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:06.114Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:12.784Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:20.497Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:25.160Z WARN  [session-svc] cache hit ratio dropped to 20% (baseline 94%)
+2026-11-20T14:26:25.327Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:29.678Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:36.538Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:43.778Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:50.177Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:26:55.173Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:01.639Z WARN  [session-svc] cache hit ratio dropped to 23% (baseline 94%)
+2026-11-20T14:27:02.143Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:10.761Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:17.469Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:25.562Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:34.891Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:43.611Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:49.970Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.
+2026-11-20T14:27:55.373Z WARN  [session-svc] cache hit ratio dropped to 17% (baseline 94%)
+2026-11-20T14:27:55.454Z ERROR [session-svc] redis SET failed: OOM command not allowed when used memory > 'maxmemory'.

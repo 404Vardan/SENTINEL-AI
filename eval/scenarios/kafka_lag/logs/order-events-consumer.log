@@ -1,0 +1,50 @@
+2026-11-20T14:10:00.000Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:10:03.000Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:11:11.816Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:11:14.816Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:12:00.000Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:12:04.074Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:12:07.074Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:13:08.242Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:13:11.242Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:13:57.032Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:14:17.520Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:14:20.520Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:14:59.523Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:15:18.587Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:15:21.587Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:16:00.474Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:16:03.474Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:16:29.122Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:17:19.783Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:17:22.783Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:17:36.871Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:18:02.619Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:18:05.619Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:18:56.333Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:18:59.333Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:19:27.530Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:19:56.223Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:19:59.223Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:20:55.575Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:20:58.575Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:21:08.341Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:22:20.511Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:22:23.511Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:22:35.697Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:23:39.915Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:23:42.915Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:24:11.091Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:24:53.740Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:24:56.740Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:25:29.103Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:25:36.356Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:25:39.356Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:26:30.234Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:26:33.234Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:26:44.233Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced
+2026-11-20T14:27:13.594Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:27:16.594Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:28:25.358Z WARN  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Member consumer-orders-1-3f2a sending LeaveGroup request to coordinator kafka-1:9092 due to consumer poll timeout has expired.
+2026-11-20T14:28:28.358Z INFO  [order-events-consumer] [Consumer clientId=consumer-orders-1, groupId=orders] Revoking previously assigned partitions [order-events-0, order-events-1]
+2026-11-20T14:28:43.375Z ERROR [order-events-consumer] org.apache.kafka.clients.consumer.CommitFailedException: Commit cannot be completed since the group has already rebalanced

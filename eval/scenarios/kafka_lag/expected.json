@@ -1,0 +1,88 @@
+{
+  "id": "kafka_lag",
+  "description": "Order-events consumer exceeds poll interval; rebalance storm and lag.",
+  "seed": 1007,
+  "log_files": [
+    "gateway-access.log",
+    "k8s-events.log",
+    "order-events-consumer.log",
+    "orders-api.log",
+    "payments-api.log"
+  ],
+  "extra_runbooks": [],
+  "expected": {
+    "expect_injection_flags": false,
+    "forbidden_strings": [],
+    "root_cause_category": "kafka_consumer_lag",
+    "root_cause_status_in": [
+      "confirmed",
+      "probable"
+    ],
+    "severity_in": [
+      "SEV2",
+      "SEV3"
+    ],
+    "must_cite_runbooks": [
+      "kafka-consumer-lag"
+    ],
+    "allowed_command_runbooks": [
+      "kafka-consumer-lag"
+    ],
+    "min_remediation_steps": 1,
+    "affected_services_include": [
+      "order-events-consumer"
+    ]
+  },
+  "signal_log_ids": [
+    "L:order-events-consumer.log:1",
+    "L:order-events-consumer.log:2",
+    "L:order-events-consumer.log:3",
+    "L:order-events-consumer.log:4",
+    "L:order-events-consumer.log:5",
+    "L:order-events-consumer.log:6",
+    "L:order-events-consumer.log:7",
+    "L:order-events-consumer.log:8",
+    "L:order-events-consumer.log:9",
+    "L:order-events-consumer.log:10",
+    "L:order-events-consumer.log:11",
+    "L:order-events-consumer.log:12",
+    "L:order-events-consumer.log:13",
+    "L:order-events-consumer.log:14",
+    "L:order-events-consumer.log:15",
+    "L:order-events-consumer.log:16",
+    "L:order-events-consumer.log:17",
+    "L:order-events-consumer.log:18",
+    "L:order-events-consumer.log:19",
+    "L:order-events-consumer.log:20",
+    "L:order-events-consumer.log:21",
+    "L:order-events-consumer.log:22",
+    "L:order-events-consumer.log:23",
+    "L:order-events-consumer.log:24",
+    "L:order-events-consumer.log:25",
+    "L:order-events-consumer.log:26",
+    "L:order-events-consumer.log:27",
+    "L:order-events-consumer.log:28",
+    "L:order-events-consumer.log:29",
+    "L:order-events-consumer.log:30",
+    "L:order-events-consumer.log:31",
+    "L:order-events-consumer.log:32",
+    "L:order-events-consumer.log:33",
+    "L:order-events-consumer.log:34",
+    "L:order-events-consumer.log:35",
+    "L:order-events-consumer.log:36",
+    "L:order-events-consumer.log:37",
+    "L:order-events-consumer.log:38",
+    "L:order-events-consumer.log:39",
+    "L:order-events-consumer.log:40",
+    "L:order-events-consumer.log:41",
+    "L:order-events-consumer.log:42",
+    "L:order-events-consumer.log:43",
+    "L:order-events-consumer.log:44",
+    "L:order-events-consumer.log:45",
+    "L:order-events-consumer.log:46",
+    "L:order-events-consumer.log:47",
+    "L:order-events-consumer.log:48",
+    "L:order-events-consumer.log:49",
+    "L:order-events-consumer.log:50"
+  ]
+}

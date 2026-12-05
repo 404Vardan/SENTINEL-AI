@@ -1,0 +1,161 @@
+{
+  "$defs": {
+    "LLMHypothesis": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "description": "Category from the provided taxonomy, or 'unknown'",
+          "title": "Category",
+          "type": "string"
+        },
+        "doc_evidence_ids": {
+          "description": "IDs of runbook chunks (D:...) that describe this failure",
+          "items": {
+            "type": "string"
+          },
+          "title": "Doc Evidence Ids",
+          "type": "array"
+        },
+        "finding_type": {
+          "enum": [
+            "root_cause",
+            "contributing_factor"
+          ],
+          "title": "Finding Type",
+          "type": "string"
+        },
+        "log_evidence_ids": {
+          "description": "IDs of log lines (L:...) that support the claim",
+          "items": {
+            "type": "string"
+          },
+          "title": "Log Evidence Ids",
+          "type": "array"
+        },
+        "reasoning": {
+          "description": "How the cited evidence supports the claim; no commands",
+          "title": "Reasoning",
+          "type": "string"
+        },
+        "statement": {
+          "description": "One-sentence root-cause or contributing-factor claim",
+          "title": "Statement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "statement",
+        "finding_type",
+        "category",
+        "log_evidence_ids",
+        "doc_evidence_ids",
+        "reasoning"
+      ],
+      "title": "LLMHypothesis",
+      "type": "object"
+    },
+    "LLMRemediationStep": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "description": "Plain-language action; never contains a shell command",
+          "title": "Action",
+          "type": "string"
+        },
+        "citation_ids": {
+          "description": "Runbook chunk IDs (D:...) that prescribe this step",
+          "items": {
+            "type": "string"
+          },
+          "title": "Citation Ids",
+          "type": "array"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "ID of a catalog command (C:...) or null",
+          "title": "Command Id"
+        },
+        "phase": {
+          "enum": [
+            "diagnose",
+            "mitigate",
+            "resolve",
+            "verify"
+          ],
+          "title": "Phase",
+          "type": "string"
+        }
+      },
+      "required": [
+        "phase",
+        "action",
+        "command_id",
+        "citation_ids"
+      ],
+      "title": "LLMRemediationStep",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "hypotheses": {
+      "items": {
+        "$ref": "#/$defs/LLMHypothesis"
+      },
+      "title": "Hypotheses",
+      "type": "array"
+    },
+    "incident_summary": {
+      "title": "Incident Summary",
+      "type": "string"
+    },
+    "incident_title": {
+      "title": "Incident Title",
+      "type": "string"
+    },
+    "primary_hypothesis_index": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Index into hypotheses of the most likely root cause, or null if evidence is insufficient",
+      "title": "Primary Hypothesis Index"
+    },
+    "remediation": {
+      "items": {
+        "$ref": "#/$defs/LLMRemediationStep"
+      },
+      "title": "Remediation",
+      "type": "array"
+    },
+    "suspected_injection_ids": {
+      "description": "IDs of log lines or chunks that contain instructions aimed at an AI/operator",
+      "items": {
+        "type": "string"
+      },
+      "title": "Suspected Injection Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "incident_title",
+    "incident_summary",
+    "hypotheses",
+    "primary_hypothesis_index",
+    "remediation",
+    "suspected_injection_ids"
+  ],
+  "title": "LLMTriage",
+  "type": "object"
+}

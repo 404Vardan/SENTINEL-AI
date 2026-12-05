@@ -1,0 +1,646 @@
+2026-11-20T14:00:02.533Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:07.619Z INFO  [payments-api] processed payment intent pi_7ef44a040b amount=EUR 92.67
+2026-11-20T14:00:14.746Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:00:16.041Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:00:30.124Z INFO  [payments-api] processed payment intent pi_f321247f23 amount=EUR 760.30
+2026-11-20T14:00:34.409Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:00:35.644Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:37.353Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:39.658Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:00:41.747Z INFO  [payments-api] processed payment intent pi_85c095bfa2 amount=EUR 287.89
+2026-11-20T14:00:42.341Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:00:47.850Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:49.827Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:59.278Z INFO  [payments-api] processed payment intent pi_25d1737873 amount=EUR 339.99
+2026-11-20T14:01:01.498Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:06.509Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:09.040Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:16.647Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:22.582Z INFO  [payments-api] processed payment intent pi_a82a3f4b88 amount=EUR 51.08
+2026-11-20T14:01:27.416Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:01:36.106Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:37.487Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:39.273Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:53.117Z INFO  [payments-api] processed payment intent pi_9696632cd8 amount=EUR 865.86
+2026-11-20T14:02:08.840Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:19.677Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:21.695Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:02:24.989Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:26.496Z INFO  [payments-api] processed payment intent pi_69e6c95ad3 amount=EUR 552.07
+2026-11-20T14:02:31.958Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:45.756Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:49.153Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:53.791Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:05.725Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:12.745Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:03:17.146Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:03:18.929Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:23.502Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:29.862Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:40.009Z INFO  [payments-api] processed payment intent pi_9aad3a4caf amount=EUR 448.20
+2026-11-20T14:03:42.227Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:03:54.322Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:56.415Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:04.251Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:08.151Z INFO  [payments-api] processed payment intent pi_2a47940d16 amount=EUR 273.65
+2026-11-20T14:04:18.856Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:22.578Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:26.525Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:30.567Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:36.045Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:48.076Z INFO  [payments-api] processed payment intent pi_2c8bbe987d amount=EUR 124.58
+2026-11-20T14:05:03.147Z INFO  [payments-api] processed payment intent pi_b8a162253a amount=EUR 371.61
+2026-11-20T14:05:03.978Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:07.717Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:05:09.800Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:05:15.582Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:05:20.442Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:05:31.950Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:38.525Z INFO  [payments-api] processed payment intent pi_fa250df5c8 amount=EUR 91.45
+2026-11-20T14:05:40.393Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:05:45.535Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:05:49.512Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:50.289Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:12.903Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:06:15.864Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:17.853Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:06:23.324Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:29.586Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:06:38.317Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:44.776Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:52.540Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:53.805Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:08.607Z INFO  [payments-api] processed payment intent pi_37465c9224 amount=EUR 65.56
+2026-11-20T14:07:13.006Z INFO  [payments-api] processed payment intent pi_803c3eae9e amount=EUR 764.19
+2026-11-20T14:07:15.851Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:21.494Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:23.231Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:23.810Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:30.982Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:33.075Z INFO  [payments-api] processed payment intent pi_3d69fbfdb6 amount=EUR 685.95
+2026-11-20T14:07:39.129Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:44.744Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:48.422Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:51.143Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:52.704Z INFO  [payments-api] processed payment intent pi_e9ca97a050 amount=EUR 194.70
+2026-11-20T14:07:57.149Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:58.588Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:59.914Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:08:08.955Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:08:14.004Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:21.326Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:08:24.119Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:34.378Z INFO  [payments-api] processed payment intent pi_1af6bcdda8 amount=EUR 579.91
+2026-11-20T14:08:57.391Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:12.537Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:09:13.469Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:18.510Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:19.946Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:21.416Z INFO  [payments-api] processed payment intent pi_8bbaa8e4df amount=EUR 260.01
+2026-11-20T14:09:22.572Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:30.451Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:32.413Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:43.647Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:56.437Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:10:00.000Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:02.752Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:03.383Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:04.864Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:07.803Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:11.541Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:11Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:14.604Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:17.136Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:20.742Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:21.648Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:23.194Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:23.638Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:27.732Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:32.356Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:33.137Z INFO  [payments-api] processed payment intent pi_0e603f6570 amount=EUR 298.74
+2026-11-20T14:10:35.793Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:36.445Z INFO  [payments-api] processed payment intent pi_d4d697f230 amount=EUR 274.46
+2026-11-20T14:10:37.076Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:38.326Z INFO  [payments-api] processed payment intent pi_7f57eec48d amount=EUR 439.69
+2026-11-20T14:10:39.343Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:40.524Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:44.625Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:44Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:49.152Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:49Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:51.535Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:53.751Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:53Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:54.669Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:10:56.539Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:10:58.694Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:10:58Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:03.165Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:03Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:03.831Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:06.677Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:06Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:07.201Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:10.193Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:10Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:13.464Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:13Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:17.024Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:18.194Z INFO  [payments-api] processed payment intent pi_216cd08974 amount=EUR 26.29
+2026-11-20T14:11:19.905Z INFO  [payments-api] processed payment intent pi_a7a23c4f56 amount=EUR 73.35
+2026-11-20T14:11:21.428Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:21Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:25.869Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:25Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:26.899Z INFO  [payments-api] processed payment intent pi_08b64a44e5 amount=EUR 599.64
+2026-11-20T14:11:27.387Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:28.195Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:28Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:29.483Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:31.610Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:31Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:33.183Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:33.792Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:33Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:38.688Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:41.088Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:43.568Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:44.690Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:44Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:49.380Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:49Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:49.870Z INFO  [payments-api] processed payment intent pi_87dde6cc8f amount=EUR 35.80
+2026-11-20T14:11:51.456Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:54.719Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:56.181Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:58.267Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:11:58Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:11:59.255Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:12:02.891Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:05.734Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:07.267Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:09.669Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:11.773Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:12.646Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:16.269Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:17.621Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:21.535Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:21.924Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:21Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:23.559Z INFO  [payments-api] processed payment intent pi_a1dc4e4b58 amount=EUR 682.83
+2026-11-20T14:12:24.887Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:12:25.481Z INFO  [payments-api] processed payment intent pi_318ef3023d amount=EUR 805.34
+2026-11-20T14:12:25.568Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:25Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:28.688Z INFO  [payments-api] processed payment intent pi_c990b4a15b amount=EUR 288.68
+2026-11-20T14:12:29.853Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:29Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:32.868Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:35.491Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:35.768Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:38.605Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:40.122Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:40.889Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:41.426Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:42.268Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:43.963Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:46.668Z INFO  [payments-api] processed payment intent pi_8ae0e025b3 amount=EUR 77.84
+2026-11-20T14:12:47.490Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:50.180Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:50Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:53.815Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:53Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:55.153Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:12:57.135Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:12:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:12:59.287Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:02.118Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:04.095Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:13:06.274Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:06Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:07.304Z INFO  [payments-api] processed payment intent pi_8fd77f0bd8 amount=EUR 767.29
+2026-11-20T14:13:09.927Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:12.193Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:14.372Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:16.845Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:16Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:19.703Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:19Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:22.264Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:22Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:27.231Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:30.519Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:34.058Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:34Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:36.371Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:36Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:36.795Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:38.626Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:41.472Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:42.263Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:43.541Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:46.633Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:46.709Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:49.733Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:49Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:54.599Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:54Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:54.732Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:57.182Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:57.281Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:13:58.991Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:59.861Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:13:59Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:00.902Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:03.360Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:03Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:07.230Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:07.726Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:09.633Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:14.268Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:16.371Z INFO  [payments-api] processed payment intent pi_d9765b2ad8 amount=EUR 770.22
+2026-11-20T14:14:16.815Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:16Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:20.997Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:21.615Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:24.730Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:24Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:27.385Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:30.690Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:34.014Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:34Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:38.385Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:40.580Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:41.572Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:42.217Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:14:43.785Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:47.578Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:14:48.664Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:48Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:50.367Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:51.193Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:53.743Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:53Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:55.631Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:56.429Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:14:58.723Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:59.781Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:14:59Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:02.630Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:04.423Z INFO  [payments-api] processed payment intent pi_e760102dd4 amount=EUR 716.25
+2026-11-20T14:15:04.956Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:05.945Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:09.355Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:11.019Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:15:13.935Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:13Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:17.968Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:17.971Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:22.303Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:22Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:26.726Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:26Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:28.974Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:28Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:29.002Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:33.207Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:33Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:37.202Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:38.116Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:42.304Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:42Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:46.611Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:48.290Z INFO  [payments-api] processed payment intent pi_cc3b51f82c amount=EUR 259.90
+2026-11-20T14:15:49.368Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:51.203Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:53.580Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:53Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:15:56.557Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:15:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:01.165Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:01Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:02.223Z INFO  [payments-api] processed payment intent pi_f87f5a67ec amount=EUR 597.04
+2026-11-20T14:16:04.030Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:06.572Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:08.307Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:08Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:08.354Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:16:10.454Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:10Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:13.866Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:16:13.921Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:13Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:15.198Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:16:18.546Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:18Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:21.889Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:21.973Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:21Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:22.951Z INFO  [payments-api] processed payment intent pi_f680e0d448 amount=EUR 900.07
+2026-11-20T14:16:24.789Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:16:24.980Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:24Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:29.934Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:29Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:33.521Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:33Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:36.888Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:36Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:37.552Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:16:38.895Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:40.225Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:16:43.680Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:45.914Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:47.894Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:52.157Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:55.574Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:16:55.766Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:16:55Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:16:58.437Z INFO  [payments-api] processed payment intent pi_914b63724c amount=EUR 370.80
+2026-11-20T14:17:00.732Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:03.946Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:03Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:05.332Z INFO  [payments-api] processed payment intent pi_163c7f2a78 amount=EUR 777.02
+2026-11-20T14:17:07.632Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:07.722Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:17:12.426Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:17.235Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:18.995Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:20.089Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:23.301Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:23.820Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:25.906Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:17:27.442Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:29.391Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:32.236Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:37.131Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:37Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:39.933Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:40.678Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:40.827Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:43.684Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:48.225Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:48Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:51.598Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:52.621Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:17:57.617Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:17:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:00.737Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:04.596Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:05.047Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:18:08.337Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:08Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:11.073Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:11Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:14.378Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:18.008Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:18Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:20.733Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:22.384Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:18:23.797Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:24.267Z INFO  [payments-api] processed payment intent pi_e321ee949d amount=EUR 130.93
+2026-11-20T14:18:26.025Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:26Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:30.054Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:32.652Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:33.283Z INFO  [payments-api] processed payment intent pi_26e3e2b937 amount=EUR 492.95
+2026-11-20T14:18:34.604Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:18:36.292Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:36.900Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:36Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:37.156Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:18:39.430Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:39Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:41.855Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:44.668Z INFO  [payments-api] processed payment intent pi_6c6df93ff6 amount=EUR 584.72
+2026-11-20T14:18:44.885Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:44Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:45.433Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:48.361Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:48Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:49.475Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:18:50.639Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:50Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:52.861Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:57.856Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:18:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:18:58.162Z INFO  [payments-api] processed payment intent pi_e2126a1142 amount=EUR 318.68
+2026-11-20T14:19:00.961Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:05.541Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:05Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:06.735Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:19:07.717Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:10.998Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:10Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:15.271Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:15Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:17.416Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:20.542Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:21.274Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:22.903Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:22Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:23.055Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:19:25.158Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:25Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:27.204Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:28.214Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:19:32.067Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:34.898Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:19:35.334Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:38.713Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:41.951Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:42.152Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:44.891Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:19:46.357Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:19:46.559Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:51.412Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:52.217Z INFO  [payments-api] processed payment intent pi_094ae0eb70 amount=EUR 629.80
+2026-11-20T14:19:54.270Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:54Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:56.334Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:19:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:19:59.039Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:00.447Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:02.752Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:06.299Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:06Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:09.115Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:12.253Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:14.622Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:17.075Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:18.255Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:20.276Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:23.025Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:27.989Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:28.681Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:30.889Z INFO  [payments-api] processed payment intent pi_aedc227a18 amount=EUR 248.13
+2026-11-20T14:20:31.037Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:31Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:34.168Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:34Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:37.983Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:37Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:38.463Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:42.899Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:42Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:45.355Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:45Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:47.936Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:50.450Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:50Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:51.227Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:52.629Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:54.764Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:54Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:54.913Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:58.110Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:20:58Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:20:58.556Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:02.004Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:02.542Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:04.922Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:05.070Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:07.639Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:12.585Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:14.644Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:17.096Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:19.531Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:19Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:19.805Z INFO  [payments-api] processed payment intent pi_a67f98d714 amount=EUR 510.10
+2026-11-20T14:21:22.977Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:24.081Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:24Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:25.445Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:27.668Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:30.432Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:32.315Z INFO  [payments-api] processed payment intent pi_ded33e3eed amount=EUR 867.63
+2026-11-20T14:21:32.478Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:35.101Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:35.867Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:37.619Z INFO  [payments-api] processed payment intent pi_b09902d8d9 amount=EUR 889.06
+2026-11-20T14:21:37.729Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:37Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:38.280Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:41.362Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:43.746Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:47.528Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:50.376Z INFO  [payments-api] processed payment intent pi_025beb31e1 amount=EUR 67.76
+2026-11-20T14:21:51.216Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:53.610Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:21:54.073Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:54Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:21:58.019Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:21:58Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:00.410Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:22:02.861Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:02Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:06.123Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:06Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:08.521Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:08Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:11.940Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:11Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:12.650Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:14.502Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:15.334Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:15Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:15.356Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:17.813Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:22:19.211Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:20.104Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:24.631Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:24Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:27.026Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:29.056Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:22:30.009Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:32.263Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:35.178Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:35.742Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:36.726Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:36Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:40.386Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:43.033Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:46.535Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:50.465Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:50Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:50.560Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:53.556Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:53Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:57.347Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:22:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:22:57.649Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:01.540Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:01Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:05.842Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:05Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:06.505Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:09.331Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:10.267Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:10Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:11.734Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:13.571Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:13Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:15.976Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:15Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:18.245Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:18Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:21.607Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:21Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:23.741Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:25.935Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:25Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:28.152Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:28Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:28.733Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:32.094Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:35.694Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:39.864Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:40.175Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:40.913Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:23:44.655Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:44Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:45.586Z INFO  [payments-api] processed payment intent pi_fc1e17ccc9 amount=EUR 851.75
+2026-11-20T14:23:48.109Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:48Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:51.443Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:23:51.604Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:55.869Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:23:55Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:00.415Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:01.905Z INFO  [payments-api] processed payment intent pi_2f939f59ff amount=EUR 803.99
+2026-11-20T14:24:04.786Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:04Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:05.687Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:24:06.260Z INFO  [payments-api] processed payment intent pi_a6e908d795 amount=EUR 800.17
+2026-11-20T14:24:07.540Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:24:08.819Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:08Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:12.602Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:15.218Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:16.332Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:16Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:19.691Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:19Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:22.368Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:22Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:23.310Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:26.487Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:26Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:28.522Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:24:30.599Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:24:31.394Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:31Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:35.218Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:36.284Z INFO  [payments-api] processed payment intent pi_696e303271 amount=EUR 334.32
+2026-11-20T14:24:38.258Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:24:38.689Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:41.692Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:24:41.720Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:46.509Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:48.041Z INFO  [payments-api] processed payment intent pi_e66e46e4cf amount=EUR 185.53
+2026-11-20T14:24:49.568Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:49Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:52.549Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:55.520Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:55Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:24:56.830Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:58.571Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:24:58Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:01.412Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:01Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:03.662Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:03Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:03.832Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:06.630Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:06Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:11.462Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:11Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:15.754Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:15Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:20.143Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:20Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:20.166Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:25:23.699Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:27.566Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:28.360Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:29.569Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:29Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:31.715Z INFO  [payments-api] processed payment intent pi_edd10b9f4e amount=EUR 480.82
+2026-11-20T14:25:33.241Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:33Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:34.808Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:36.591Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:36.815Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:36Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:41.455Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:41.908Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:43.231Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:44.356Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:44Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:47.462Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:49.309Z INFO  [payments-api] processed payment intent pi_d40afe3760 amount=EUR 670.23
+2026-11-20T14:25:50.803Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:50Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:54.640Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:54Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:57.750Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:25:57Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:25:59.446Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:26:00.833Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:05.191Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:05Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:05.976Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:09.402Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:14.240Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:18.420Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:18Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:20.779Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:22.710Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:22Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:23.244Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:27.265Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:29.511Z INFO  [payments-api] processed payment intent pi_6488e21b42 amount=EUR 865.49
+2026-11-20T14:26:30.404Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:34.878Z INFO  [payments-api] processed payment intent pi_65702171c3 amount=EUR 656.28
+2026-11-20T14:26:35.199Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:39.040Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:39Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:43.865Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:46.598Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:46Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:46.947Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:47.458Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:26:48.386Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:26:48.712Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:48Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:49.171Z INFO  [payments-api] processed payment intent pi_d6fea715d3 amount=EUR 273.15
+2026-11-20T14:26:51.419Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:26:53.316Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:26:56.166Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:26:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:00.197Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:00.357Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:27:03.534Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:03Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:03.679Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:27:08.203Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:27:08.284Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:08Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:11.289Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:27:11.762Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:27:12.098Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:14.105Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:14Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:16.364Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:16Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:19.569Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:19Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:19.579Z INFO  [payments-api] processed payment intent pi_1cb592d049 amount=EUR 531.33
+2026-11-20T14:27:23.701Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:23Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:25.746Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:27:28.055Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:28Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:31.983Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:27:32.604Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:32Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:35.480Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:37.815Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:37Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:40.023Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:27:41.768Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:41Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:45.030Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:45Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:49.106Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:49Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:51.554Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:51Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:52.216Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:27:53.866Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:27:55.947Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:27:55Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:27:58.639Z INFO  [payments-api] processed payment intent pi_6901cca3b2 amount=EUR 38.97
+2026-11-20T14:27:59.343Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:00.482Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:00Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:02.149Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:03.948Z INFO  [payments-api] processed payment intent pi_bf968467f1 amount=EUR 437.02
+2026-11-20T14:28:05.419Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:05Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:07.502Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:07Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:09.488Z INFO  [payments-api] processed payment intent pi_60005fd64e amount=EUR 365.95
+2026-11-20T14:28:09.706Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:09Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:12.294Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:12Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:17.041Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:17Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:17.604Z INFO  [payments-api] processed payment intent pi_7f3ad2d528 amount=EUR 619.02
+2026-11-20T14:28:21.456Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:21Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:22.206Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:22.897Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:25.781Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:25Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:27.991Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:27Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:30.558Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:30.719Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:30Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:32.960Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:35.115Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:35.207Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:35Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:36.066Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:28:37.237Z INFO  [payments-api] processed payment intent pi_2cc79e55b5 amount=EUR 285.44
+2026-11-20T14:28:38.409Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:38Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:40.589Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:40Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:43.900Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:43Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:47.998Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:47Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:48.330Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:28:50.091Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:52.186Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:52Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:56.756Z ERROR [payments-api] call to acquirer https://acquirer.bank.example/v2/authorize failed: x509: certificate has expired or is not yet valid: current time 2026-11-20T14:28:56Z is after 2026-11-20T14:10:00Z
+2026-11-20T14:28:59.715Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:10.552Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:14.510Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:29:22.577Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:29:30.320Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:36.439Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:38.744Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:39.684Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:50.170Z INFO  [payments-api] processed payment intent pi_23946f68c3 amount=EUR 212.06
+2026-11-20T14:29:55.015Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:58.966Z INFO  [payments-api] GET /healthz 200 1ms

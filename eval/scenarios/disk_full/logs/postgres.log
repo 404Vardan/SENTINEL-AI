@@ -1,0 +1,4 @@
+2026-11-20T14:10:00.000Z [2231] PANIC:  could not write to file "pg_wal/xlogtemp.2231": No space left on device
+2026-11-20T14:10:18.373Z [2231] PANIC:  could not write to file "pg_wal/xlogtemp.2231": No space left on device
+2026-11-20T14:10:38.238Z [2231] PANIC:  could not write to file "pg_wal/xlogtemp.2231": No space left on device
+2026-11-20T14:10:56.672Z [2231] PANIC:  could not write to file "pg_wal/xlogtemp.2231": No space left on device

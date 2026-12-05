@@ -1,0 +1,55 @@
+2026-11-20T14:00:22.014Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:00:44.654Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:01:58.965Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:03:01.368Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:03:25.271Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:03:28.362Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:05:06.129Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:05:32.821Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:05:55.255Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:06:37.300Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:06:49.368Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:06:58.828Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:08:02.000Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:08:10.000Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=1)
+2026-11-20T14:08:25.368Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:09:58.146Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:10:41.286Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:10:54.951Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:11:02.951Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=2)
+2026-11-20T14:11:41.739Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:12:12.359Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:12:15.609Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:13:27.451Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:13:35.137Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:13:35.451Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=3)
+2026-11-20T14:13:46.633Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:14:08.683Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:14:33.644Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:15:19.473Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:15:20.973Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:17:23.660Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:17:31.660Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=4)
+2026-11-20T14:18:23.346Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:19:03.417Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:19:42.973Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:19:43.633Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:20:18.229Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:20:22.460Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:20:30.460Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=5)
+2026-11-20T14:21:36.832Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:21:54.792Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:22:56.624Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:23:04.624Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=6)
+2026-11-20T14:23:59.392Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:24:00.899Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:24:49.122Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:24:58.324Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:25:57.113Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:26:40.104Z Warning OOMKilled          pod/recommendation-7d9f8c-q8x2m            Container recommendation was OOMKilled (exit code 137), memory limit 1Gi
+2026-11-20T14:26:48.104Z Warning BackOff            pod/recommendation-7d9f8c-q8x2m            Back-off restarting failed container recommendation (restarts=7)
+2026-11-20T14:27:42.755Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:28:23.860Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:28:40.329Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:28:48.373Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine
+2026-11-20T14:29:31.761Z Normal  Pulled             pod/orders-api-5c9d7f-xk2lp                Container image already present on machine

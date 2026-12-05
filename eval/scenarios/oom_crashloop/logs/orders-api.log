@@ -1,0 +1,462 @@
+{"ts":"2026-11-20T14:00:03.690Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"68193578e726fffc","route":"/api/orders","status":200,"latency_ms":170}
+{"ts":"2026-11-20T14:00:04.620Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"97c59b7a6f3f382d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:07.365Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0173162536173087","route":"/api/orders","status":200,"latency_ms":163}
+{"ts":"2026-11-20T14:00:19.669Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b8603b8b1f0fe920","route":"/api/orders/{id}","status":200,"latency_ms":45}
+{"ts":"2026-11-20T14:00:23.498Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c7830b743965805b","route":"/api/orders","status":200,"latency_ms":15}
+{"ts":"2026-11-20T14:00:28.351Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"36f84455c4be8c88","route":"/api/orders/{id}","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:00:34.010Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"55134dfa1013da93","rows":3}
+{"ts":"2026-11-20T14:00:39.951Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2021be5cf63dada1","route":"/api/orders/{id}","status":200,"latency_ms":119}
+{"ts":"2026-11-20T14:00:55.009Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"58e7a630bd7e59ba","route":"/api/orders","status":200,"latency_ms":132}
+{"ts":"2026-11-20T14:00:58.077Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2e4e4b25079f2fc9","route":"/api/orders/{id}","status":200,"latency_ms":168}
+{"ts":"2026-11-20T14:01:00.417Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d721d7241e7d75b5","rows":3}
+{"ts":"2026-11-20T14:01:01.942Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f93af4fdd3f535ec","route":"/api/orders","status":200,"latency_ms":60}
+{"ts":"2026-11-20T14:01:09.665Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"132d2e486697baa8"}
+{"ts":"2026-11-20T14:01:23.277Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/3153 took 1210ms (threshold 1000ms)","trace_id":"f93b6fa21a98e3c7"}
+{"ts":"2026-11-20T14:01:26.342Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7ff7943799d3e1d1"}
+{"ts":"2026-11-20T14:01:28.143Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"4b41c691edef7706","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:30.237Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"51868305d34ac542","route":"/api/orders/{id}","status":200,"latency_ms":47}
+{"ts":"2026-11-20T14:01:31.780Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c9115a959bd52ccd","route":"/api/orders","status":200,"latency_ms":147}
+{"ts":"2026-11-20T14:01:38.890Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"376bfbbd5fde5088","route":"/api/orders/{id}","status":200,"latency_ms":149}
+{"ts":"2026-11-20T14:01:40.819Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b88f2131c88778c2"}
+{"ts":"2026-11-20T14:01:46.330Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"c60a53b066c7ae08"}
+{"ts":"2026-11-20T14:01:51.991Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"3c291564e6ee9cd4"}
+{"ts":"2026-11-20T14:01:56.760Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"3b0573b4dc79584c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:02:02.955Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"828186044385f7a4"}
+{"ts":"2026-11-20T14:02:09.000Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3d470ac73d3cf0bb","route":"/api/orders/{id}","status":200,"latency_ms":148}
+{"ts":"2026-11-20T14:02:11.573Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"1fa8d5d5b9959f2f"}
+{"ts":"2026-11-20T14:02:18.525Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d41666ddb19a798c"}
+{"ts":"2026-11-20T14:02:21.526Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"20beb6158e6a6fd4"}
+{"ts":"2026-11-20T14:02:23.500Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d4c99bfd937b1838"}
+{"ts":"2026-11-20T14:02:24.906Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f34f0a13f52966c2","rows":3}
+{"ts":"2026-11-20T14:02:29.749Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"cfb6d1b6a0a6b8e0","rows":3}
+{"ts":"2026-11-20T14:02:50.834Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/2180 took 1210ms (threshold 1000ms)","trace_id":"c8455a278732fe2d"}
+{"ts":"2026-11-20T14:02:53.113Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"8e085844cb9fd49f","rows":3}
+{"ts":"2026-11-20T14:02:57.558Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9cf53040faf01657"}
+{"ts":"2026-11-20T14:03:04.251Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"e7f8c10022fe3449"}
+{"ts":"2026-11-20T14:03:06.291Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d670e8f7be0b6ef2","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:03:11.052Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1f765afa8036d7fd","route":"/api/orders","status":200,"latency_ms":176}
+{"ts":"2026-11-20T14:03:12.525Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"36ed813cd9384ffa","rows":3}
+{"ts":"2026-11-20T14:03:13.791Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"96f1ce733b366cb4"}
+{"ts":"2026-11-20T14:03:15.233Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"355b7e914068d6e6"}
+{"ts":"2026-11-20T14:03:16.912Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dd98ee0e726f8122"}
+{"ts":"2026-11-20T14:03:19.569Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f7c4452d153f03eb","route":"/api/orders","status":200,"latency_ms":81}
+{"ts":"2026-11-20T14:03:23.109Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"cb0c2cb8607731da","route":"/api/orders/{id}","status":200,"latency_ms":76}
+{"ts":"2026-11-20T14:03:26.595Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"c471d745e5f6547e"}
+{"ts":"2026-11-20T14:03:31.507Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/1758 took 1210ms (threshold 1000ms)","trace_id":"ba4cd8c529d78b00"}
+{"ts":"2026-11-20T14:03:33.802Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ebcd2ca8cb7f1f98"}
+{"ts":"2026-11-20T14:03:37.152Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c27909fa92b0c2d5","route":"/api/orders/{id}","status":200,"latency_ms":49}
+{"ts":"2026-11-20T14:03:43.486Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d0daae6f95e0b632","route":"/api/orders","status":200,"latency_ms":80}
+{"ts":"2026-11-20T14:03:46.067Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0334b577fcc97d2c","route":"/api/orders/{id}","status":200,"latency_ms":22}
+{"ts":"2026-11-20T14:03:51.292Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"06f251c1d73220a5","route":"/api/orders","status":200,"latency_ms":32}
+{"ts":"2026-11-20T14:03:57.179Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5733a70e1c5e6fe0","rows":3}
+{"ts":"2026-11-20T14:04:01.989Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"142fd30b47c9d772","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:05.909Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"25e86a7f6d011c8a","route":"/api/orders","status":200,"latency_ms":51}
+{"ts":"2026-11-20T14:04:07.356Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"79372b62b4dab1c1","route":"/api/orders","status":200,"latency_ms":90}
+{"ts":"2026-11-20T14:04:08.048Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c77b60e4d128cfc9","route":"/api/orders/{id}","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:04:17.991Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3c2c7f7e3253aaf4","route":"/api/orders/{id}","status":200,"latency_ms":9}
+{"ts":"2026-11-20T14:04:19.897Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"49776f27624f8650","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:22.077Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2ac11ccaa314f86a"}
+{"ts":"2026-11-20T14:04:24.217Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"3f93167b05085681","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:25.999Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"18a46d7ed47c759e"}
+{"ts":"2026-11-20T14:04:26.678Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"65836690d98dc8d1","route":"/api/orders","status":200,"latency_ms":38}
+{"ts":"2026-11-20T14:04:27.634Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"236dd43e02bcf255"}
+{"ts":"2026-11-20T14:04:32.837Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"786ee86561654576","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:36.330Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a05c968a3d2bdfaf","route":"/api/orders","status":200,"latency_ms":128}
+{"ts":"2026-11-20T14:04:37.750Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"efb19ef89ae5748f"}
+{"ts":"2026-11-20T14:04:39.903Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2ea07b6575f24ca6","rows":3}
+{"ts":"2026-11-20T14:04:45.390Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"98a64a3421992ccc","route":"/api/orders","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:04:55.880Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9b62c9c9b6c57de9","rows":3}
+{"ts":"2026-11-20T14:04:56.879Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"cc95a5609de7ffd4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:58.868Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"af4ca97271dec558","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:04.023Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f4f19e4983a7392b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:08.897Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"267912719a365411","rows":3}
+{"ts":"2026-11-20T14:05:10.886Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"b5fd2a066fcb3a2b"}
+{"ts":"2026-11-20T14:05:12.099Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"70d12f97b96c311c"}
+{"ts":"2026-11-20T14:05:16.813Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"480ecab83543445d","rows":3}
+{"ts":"2026-11-20T14:05:37.845Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f50b8cb7d8c01fd6"}
+{"ts":"2026-11-20T14:05:39.091Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"320dba839c26bd4b","route":"/api/orders/{id}","status":200,"latency_ms":51}
+{"ts":"2026-11-20T14:05:39.549Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c7bc8abddefa6692","route":"/api/orders/{id}","status":200,"latency_ms":18}
+{"ts":"2026-11-20T14:05:41.586Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ba1d716b5b22372b"}
+{"ts":"2026-11-20T14:05:43.197Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7bbf2aef620a906b"}
+{"ts":"2026-11-20T14:05:43.746Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"29a175f00a3dfcb1","route":"/api/orders","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:05:45.684Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"715b4211cbc88336","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:46.769Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"9c7e4758d5d9e329"}
+{"ts":"2026-11-20T14:05:50.636Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c345b5a48fdaf342","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:53.908Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"5dacda346570a6eb","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:54.739Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"08c81d0e015e240b"}
+{"ts":"2026-11-20T14:06:13.371Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"5762733cfeebca82","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:06:15.435Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"18adb48247dc5d0e"}
+{"ts":"2026-11-20T14:06:22.668Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4e08cd3316efeeb5","rows":3}
+{"ts":"2026-11-20T14:06:24.206Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"06bb6d65c48a50a8","route":"/api/orders","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:06:38.210Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7738c58ffb075753","route":"/api/orders","status":200,"latency_ms":176}
+{"ts":"2026-11-20T14:06:38.717Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5c01082ea1d63d79","rows":3}
+{"ts":"2026-11-20T14:06:45.317Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3712bd81dec12aa6","route":"/api/orders/{id}","status":200,"latency_ms":170}
+{"ts":"2026-11-20T14:06:46.912Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"47d78b586344c05f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:06:54.843Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"67a988c708eec196","rows":3}
+{"ts":"2026-11-20T14:07:00.604Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8fdbab4bf436591c","route":"/api/orders","status":200,"latency_ms":27}
+{"ts":"2026-11-20T14:07:02.859Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2ee0d5dba7fca34c","route":"/api/orders/{id}","status":200,"latency_ms":56}
+{"ts":"2026-11-20T14:07:04.860Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8d0c8790ff7d7148"}
+{"ts":"2026-11-20T14:07:06.108Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"c96752de43e39dfc"}
+{"ts":"2026-11-20T14:07:06.750Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3f826acb27da37d0","route":"/api/orders","status":200,"latency_ms":179}
+{"ts":"2026-11-20T14:07:07.224Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"8dfa53aeb90698b4"}
+{"ts":"2026-11-20T14:07:08.567Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"89773998df5d4f78"}
+{"ts":"2026-11-20T14:07:10.148Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7337a1fedefc7c5d"}
+{"ts":"2026-11-20T14:07:12.440Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0a61b90cc073f094","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:16.540Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d7af179c342fbabc","rows":3}
+{"ts":"2026-11-20T14:07:24.530Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6674ead1aad2b296","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:26.155Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e2a2e957fe8446f3"}
+{"ts":"2026-11-20T14:07:29.052Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"1ddd330fd256d6ce","rows":3}
+{"ts":"2026-11-20T14:07:32.289Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e28a62259dc16aca","route":"/api/orders/{id}","status":200,"latency_ms":154}
+{"ts":"2026-11-20T14:07:34.142Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"09da35cc700f0483","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:41.287Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"60a7c0c5524dae6c","route":"/api/orders/{id}","status":200,"latency_ms":171}
+{"ts":"2026-11-20T14:07:43.686Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d476913f7d6ee930"}
+{"ts":"2026-11-20T14:07:53.286Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8f457391ef67a421","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:55.348Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"426de2948a670b8d","route":"/api/orders/{id}","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:07:59.274Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f940622991563cbf","route":"/api/orders","status":200,"latency_ms":12}
+{"ts":"2026-11-20T14:08:01.648Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f6c607031a6f0466","route":"/api/orders/{id}","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:08:10.043Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b42666540a689369","route":"/api/orders/{id}","status":200,"latency_ms":101}
+{"ts":"2026-11-20T14:08:12.506Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5b1329806d38df0d","route":"/api/orders/{id}","status":200,"latency_ms":159}
+{"ts":"2026-11-20T14:08:13.597Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3403966d2246c535","route":"/api/orders/{id}","status":200,"latency_ms":144}
+{"ts":"2026-11-20T14:08:14.811Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"04195c9f5ee18d10","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:08:15.366Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"535870674dca9a65","route":"/api/orders/{id}","status":200,"latency_ms":37}
+{"ts":"2026-11-20T14:08:24.854Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"94473e54ce0bbb3d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:28.099Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"067f6146853f5246"}
+{"ts":"2026-11-20T14:08:29.806Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"8d663bfd9dd3a306"}
+{"ts":"2026-11-20T14:08:35.547Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2bdc34d7c2d07206","route":"/api/orders/{id}","status":200,"latency_ms":66}
+{"ts":"2026-11-20T14:08:42.871Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"255b36e7f25ed2ac"}
+{"ts":"2026-11-20T14:08:43.800Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"76ff33c77cec3b42","route":"/api/orders/{id}","status":200,"latency_ms":152}
+{"ts":"2026-11-20T14:08:44.845Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2bf212f2ff20e9d3","route":"/api/orders/{id}","status":200,"latency_ms":99}
+{"ts":"2026-11-20T14:08:45.368Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"a0d9bd3f7eae14a7"}
+{"ts":"2026-11-20T14:08:51.308Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5f2078d1944632ed"}
+{"ts":"2026-11-20T14:08:55.797Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"210279384eb0f27b","rows":3}
+{"ts":"2026-11-20T14:08:59.979Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ce30b5b570312001","route":"/api/orders/{id}","status":200,"latency_ms":43}
+{"ts":"2026-11-20T14:09:02.364Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d7efb1ab1704feac","route":"/api/orders","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:09:08.030Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"17b336b736b07ba7","route":"/api/orders","status":200,"latency_ms":135}
+{"ts":"2026-11-20T14:09:10.443Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5abaf3a09c3cbafb","route":"/api/orders","status":200,"latency_ms":180}
+{"ts":"2026-11-20T14:09:17.983Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5d071d1b17a62a9c"}
+{"ts":"2026-11-20T14:09:18.804Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"8b703879cb4c0bf3"}
+{"ts":"2026-11-20T14:09:20.184Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ef323c990f8832cb"}
+{"ts":"2026-11-20T14:09:22.085Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f55676c3c68813f2"}
+{"ts":"2026-11-20T14:09:28.885Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a8a602f58bd59827"}
+{"ts":"2026-11-20T14:09:31.342Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a8892a6aca43eef9","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:09:39.903Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"38987438dd7469d2"}
+{"ts":"2026-11-20T14:09:41.418Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e7956401d728163b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:04.193Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7b522ff7acea57ec"}
+{"ts":"2026-11-20T14:10:06.878Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"48f3037772768e91","route":"/api/orders/{id}","status":200,"latency_ms":31}
+{"ts":"2026-11-20T14:10:16.565Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0f725fc8518c6044","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:10:24.879Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"022ac65b51bd885d","route":"/api/orders","status":200,"latency_ms":23}
+{"ts":"2026-11-20T14:10:26.220Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7cf4094fefc074ed","route":"/api/orders/{id}","status":200,"latency_ms":150}
+{"ts":"2026-11-20T14:10:29.669Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f949e18c54e877f0"}
+{"ts":"2026-11-20T14:10:30.094Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"fc22a1f68cd27e81"}
+{"ts":"2026-11-20T14:10:34.130Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3aec0f6dc99889dd","route":"/api/orders/{id}","status":200,"latency_ms":70}
+{"ts":"2026-11-20T14:10:40.305Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"294d8119d6a8d661","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:42.721Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"37723e6d30ac08ad","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:44.871Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d1a48594dc8991a3","route":"/api/orders","status":200,"latency_ms":135}
+{"ts":"2026-11-20T14:10:48.717Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a1bcafec34acdbb3"}
+{"ts":"2026-11-20T14:10:52.249Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"86a7d9268756b928"}
+{"ts":"2026-11-20T14:10:57.355Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"25913a2b33e6d48b","route":"/api/orders","status":200,"latency_ms":171}
+{"ts":"2026-11-20T14:11:06.659Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"74c010fda37e2b22","route":"/api/orders","status":200,"latency_ms":135}
+{"ts":"2026-11-20T14:11:07.517Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"018c7fcf77e07084","route":"/api/orders/{id}","status":200,"latency_ms":31}
+{"ts":"2026-11-20T14:11:14.035Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7ecd221f1608e4cb"}
+{"ts":"2026-11-20T14:11:15.418Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f5d68ec563120b2e","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:11:20.301Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5d596722c831640e"}
+{"ts":"2026-11-20T14:11:22.837Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0841ca917300766d","route":"/api/orders/{id}","status":200,"latency_ms":85}
+{"ts":"2026-11-20T14:11:25.018Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"d3ea493be7ee84f6"}
+{"ts":"2026-11-20T14:11:27.370Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"aff0130b02052b41","rows":3}
+{"ts":"2026-11-20T14:11:29.603Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fccce491d54200c0","route":"/api/orders/{id}","status":200,"latency_ms":151}
+{"ts":"2026-11-20T14:11:38.539Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"89fabf5fdd09d7fe","route":"/api/orders/{id}","status":200,"latency_ms":144}
+{"ts":"2026-11-20T14:11:44.130Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2f6699bef03199bf","route":"/api/orders/{id}","status":200,"latency_ms":25}
+{"ts":"2026-11-20T14:11:47.707Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"de1a2bd5021bf7fe","route":"/api/orders","status":200,"latency_ms":82}
+{"ts":"2026-11-20T14:11:48.215Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dc3c116ad82f471d","route":"/api/orders","status":200,"latency_ms":148}
+{"ts":"2026-11-20T14:11:49.360Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a29866b3ee7264e1","rows":3}
+{"ts":"2026-11-20T14:11:51.885Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b1694871e134a6cc","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:11:55.037Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"656716610bab0eb6"}
+{"ts":"2026-11-20T14:11:57.222Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"b40dc0fe734a1b56"}
+{"ts":"2026-11-20T14:12:02.493Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"123e112da6994702","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:12:10.798Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d98dc7af8c341eab","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:12:12.888Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2f0508d444b68190","rows":3}
+{"ts":"2026-11-20T14:12:23.681Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"d7b6ff7b2586ba59"}
+{"ts":"2026-11-20T14:12:24.991Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5ab399cc5e50067b","route":"/api/orders","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:12:29.848Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"99dc9787cf35c402"}
+{"ts":"2026-11-20T14:12:30.265Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c11a90231cb84fa2","rows":3}
+{"ts":"2026-11-20T14:12:37.787Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f0b70306e733be07","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:12:42.774Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ef0bdb5b4b72710b"}
+{"ts":"2026-11-20T14:12:44.302Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f551437e90e8b069","route":"/api/orders/{id}","status":200,"latency_ms":176}
+{"ts":"2026-11-20T14:12:47.279Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"7121551e8d74a881"}
+{"ts":"2026-11-20T14:12:48.347Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"bf1a4c1607fa6f48"}
+{"ts":"2026-11-20T14:12:53.303Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4b5c10aa6fe884db"}
+{"ts":"2026-11-20T14:12:54.302Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"03eb51499e1ed4b7","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:12:55.602Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/4188 took 1210ms (threshold 1000ms)","trace_id":"6ff4b65389772585"}
+{"ts":"2026-11-20T14:12:57.421Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4943ac446c89e395","rows":3}
+{"ts":"2026-11-20T14:12:58.658Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"914ea00f5096ca00","route":"/api/orders/{id}","status":200,"latency_ms":119}
+{"ts":"2026-11-20T14:13:03.149Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"bdaf8a870f0c2d91","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:09.313Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6bd7a2841853912e","route":"/api/orders","status":200,"latency_ms":110}
+{"ts":"2026-11-20T14:13:13.163Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"38e3911244f487cb","route":"/api/orders/{id}","status":200,"latency_ms":154}
+{"ts":"2026-11-20T14:13:18.362Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"105ee841f9495e09","route":"/api/orders/{id}","status":200,"latency_ms":139}
+{"ts":"2026-11-20T14:13:22.636Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"78558ecb8d5c777d","rows":3}
+{"ts":"2026-11-20T14:13:25.236Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9f2b9111dc68d539","route":"/api/orders/{id}","status":200,"latency_ms":28}
+{"ts":"2026-11-20T14:13:31.495Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"aafb1fbe7f0374fb"}
+{"ts":"2026-11-20T14:13:32.513Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"899d54caec0c66ff","rows":3}
+{"ts":"2026-11-20T14:13:33.408Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"be4ff8e58494eb6c","rows":3}
+{"ts":"2026-11-20T14:13:38.603Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d2dd9cf2acd5ed55"}
+{"ts":"2026-11-20T14:13:43.984Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6bb9dc3cb799fc3c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:46.008Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"092a38ec4a307203","route":"/api/orders/{id}","status":200,"latency_ms":160}
+{"ts":"2026-11-20T14:13:49.237Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ff8d57971a8d2803","route":"/api/orders","status":200,"latency_ms":86}
+{"ts":"2026-11-20T14:13:51.229Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"55a45e6021b94931","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:53.593Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5cf2617713d28ff2","route":"/api/orders/{id}","status":200,"latency_ms":166}
+{"ts":"2026-11-20T14:13:57.347Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"05ab6691627eb329"}
+{"ts":"2026-11-20T14:14:05.298Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"05047bbb41bb1e5d","route":"/api/orders","status":200,"latency_ms":41}
+{"ts":"2026-11-20T14:14:07.650Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2a249fdd3f1a167a"}
+{"ts":"2026-11-20T14:14:17.114Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"35de9932d3615f9a","rows":3}
+{"ts":"2026-11-20T14:14:20.590Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"09a6370c01042f2b","route":"/api/orders","status":200,"latency_ms":44}
+{"ts":"2026-11-20T14:14:37.690Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1506b75ec9a1d072","route":"/api/orders/{id}","status":200,"latency_ms":152}
+{"ts":"2026-11-20T14:14:42.680Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1076c43a1d5c16a8"}
+{"ts":"2026-11-20T14:14:46.530Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"98f0e87a0d83dc60","route":"/api/orders/{id}","status":200,"latency_ms":150}
+{"ts":"2026-11-20T14:14:49.633Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d93f166a809c7b34","route":"/api/orders/{id}","status":200,"latency_ms":73}
+{"ts":"2026-11-20T14:14:57.262Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"53689e67b9296775"}
+{"ts":"2026-11-20T14:14:59.403Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"53f16186bbb7e53a"}
+{"ts":"2026-11-20T14:15:04.332Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b096a72d902473f4"}
+{"ts":"2026-11-20T14:15:05.833Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"04823be45880bf93","rows":3}
+{"ts":"2026-11-20T14:15:10.272Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"278af2991f679316"}
+{"ts":"2026-11-20T14:15:13.183Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d74f6dde00e2152c"}
+{"ts":"2026-11-20T14:15:14.401Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"641f4fe2b0b5b6ed"}
+{"ts":"2026-11-20T14:15:16.651Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"0a1932fd526cb32b"}
+{"ts":"2026-11-20T14:15:18.083Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"bd900c828cf7ea40","rows":3}
+{"ts":"2026-11-20T14:15:21.462Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2002a024532cd6f2","rows":3}
+{"ts":"2026-11-20T14:15:23.116Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"858cf9c8d8761f19","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:25.517Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"2bf6b0fff25cbce5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:26.297Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3b8b0af0f46fc58a","route":"/api/orders/{id}","status":200,"latency_ms":146}
+{"ts":"2026-11-20T14:15:27.502Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"716fc4d71dd6eb96","rows":3}
+{"ts":"2026-11-20T14:15:29.384Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"161d0b708e8a944b","route":"/api/orders/{id}","status":200,"latency_ms":97}
+{"ts":"2026-11-20T14:15:31.803Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"7b709fa756cf3d0a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:35.590Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b37741cbd16137cc"}
+{"ts":"2026-11-20T14:15:41.924Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"abc81a3bbad2aaba","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:44.450Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"497de471e73f124a"}
+{"ts":"2026-11-20T14:15:48.196Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c2a309fffe3a8418","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:50.723Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"1f26c2bdfc8acd5e"}
+{"ts":"2026-11-20T14:16:01.194Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"093ff38d0cc4d95d","route":"/api/orders/{id}","status":200,"latency_ms":67}
+{"ts":"2026-11-20T14:16:03.466Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8fb16de9cd50d9df"}
+{"ts":"2026-11-20T14:16:04.749Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b2d5a5f29f09e917","route":"/api/orders","status":200,"latency_ms":28}
+{"ts":"2026-11-20T14:16:05.452Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b544db61ca579a54"}
+{"ts":"2026-11-20T14:16:06.444Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"32088bae0d1cd960"}
+{"ts":"2026-11-20T14:16:07.822Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"95dca7146388ea75","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:13.148Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3dc3aac4c7e816f0","route":"/api/orders","status":200,"latency_ms":63}
+{"ts":"2026-11-20T14:16:14.814Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dae44bc880744d23"}
+{"ts":"2026-11-20T14:16:19.058Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"cbde5c853ed7c037"}
+{"ts":"2026-11-20T14:16:19.625Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ca6353f61139a52b","rows":3}
+{"ts":"2026-11-20T14:16:23.901Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"fe1a658e042e9f87"}
+{"ts":"2026-11-20T14:16:25.074Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"94ea6b375c5b79ad","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:28.504Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e9d8d6e01a19f662"}
+{"ts":"2026-11-20T14:16:29.155Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"8f30f08d36ee88d9","rows":3}
+{"ts":"2026-11-20T14:16:29.779Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"757adce6754651e0"}
+{"ts":"2026-11-20T14:16:37.314Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8bd71bc7cab161b4"}
+{"ts":"2026-11-20T14:16:39.477Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"60f3cdd8987c405e"}
+{"ts":"2026-11-20T14:16:40.268Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"68ffd15e47d7e14c","route":"/api/orders/{id}","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:16:49.080Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8d9e79911e59bcec","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:50.352Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c6a1eca0d71054dc","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:55.345Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"58728292c73dfdb7","rows":3}
+{"ts":"2026-11-20T14:16:58.692Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"460b3c8614268748","rows":3}
+{"ts":"2026-11-20T14:17:06.104Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ad1fb91265569224","route":"/api/orders/{id}","status":200,"latency_ms":177}
+{"ts":"2026-11-20T14:17:08.243Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6ae7818f673eea1f","rows":3}
+{"ts":"2026-11-20T14:17:09.839Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"edceed70e38d3000"}
+{"ts":"2026-11-20T14:17:11.311Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1373c9de6c744eed","route":"/api/orders/{id}","status":200,"latency_ms":60}
+{"ts":"2026-11-20T14:17:21.605Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"72a0415e0308f60b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:22.559Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0854b7b6fad31a98"}
+{"ts":"2026-11-20T14:17:24.033Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2c7e1c3f01f56a03","rows":3}
+{"ts":"2026-11-20T14:17:30.658Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/3207 took 1210ms (threshold 1000ms)","trace_id":"e5a6bb6a3ad4379d"}
+{"ts":"2026-11-20T14:17:31.070Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a5e7b360d228cf89","rows":3}
+{"ts":"2026-11-20T14:17:36.677Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"48e3241645c962dc","route":"/api/orders/{id}","status":200,"latency_ms":157}
+{"ts":"2026-11-20T14:17:39.520Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"18c3a34aa4d6596a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:41.456Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"28c116c11ae5fce5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:42.416Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"16f3ef5b8f35a93a"}
+{"ts":"2026-11-20T14:17:44.161Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"81692c8ebe37c9c8"}
+{"ts":"2026-11-20T14:17:46.857Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"26772eceb6040dd9","route":"/api/orders","status":200,"latency_ms":66}
+{"ts":"2026-11-20T14:18:05.176Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6311af95b493bc1d","route":"/api/orders","status":200,"latency_ms":104}
+{"ts":"2026-11-20T14:18:05.626Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e0eba447c6bcd971","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:07.748Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/9280 took 1210ms (threshold 1000ms)","trace_id":"fd795b863b18ff2b"}
+{"ts":"2026-11-20T14:18:13.227Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b7c1968d3de04ef2","route":"/api/orders/{id}","status":200,"latency_ms":92}
+{"ts":"2026-11-20T14:18:18.753Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"62a782650b27a258","rows":3}
+{"ts":"2026-11-20T14:18:24.274Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"536e37faecc2415e"}
+{"ts":"2026-11-20T14:18:25.179Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"59ec7f17e1619000","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:27.306Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"6bc47933b1d635c3"}
+{"ts":"2026-11-20T14:18:29.769Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7384a2167b6a4107","route":"/api/orders/{id}","status":200,"latency_ms":60}
+{"ts":"2026-11-20T14:18:33.188Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d999a800fb0f7523","route":"/api/orders/{id}","status":200,"latency_ms":93}
+{"ts":"2026-11-20T14:18:35.739Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1c71747b041b88f2"}
+{"ts":"2026-11-20T14:18:40.814Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"cddd2237196226fb","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:43.251Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"60dae489cc7b7738"}
+{"ts":"2026-11-20T14:18:44.156Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e5731da3cb67f615","route":"/api/orders/{id}","status":200,"latency_ms":12}
+{"ts":"2026-11-20T14:18:45.601Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2df3150d8824da24","rows":3}
+{"ts":"2026-11-20T14:18:46.100Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"7d8e9ea04fd6e743","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:46.722Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"648a2e4b3881e9db"}
+{"ts":"2026-11-20T14:18:47.214Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fc07d9d34ab10076","route":"/api/orders","status":200,"latency_ms":103}
+{"ts":"2026-11-20T14:18:50.914Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"81ee830b6931ba6d","route":"/api/orders/{id}","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:18:54.261Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4d360d20ceecfa25","rows":3}
+{"ts":"2026-11-20T14:18:56.156Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"19fbd394b6d897cc"}
+{"ts":"2026-11-20T14:19:11.830Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a666ade786e1f8f1","route":"/api/orders","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:19:13.815Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"84ce9f0673d4f07e"}
+{"ts":"2026-11-20T14:19:16.394Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"1fda3144a5807a2d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:20.249Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0aac30eb6f57d283","route":"/api/orders","status":200,"latency_ms":167}
+{"ts":"2026-11-20T14:19:20.975Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4bcbf074b0e16812","rows":3}
+{"ts":"2026-11-20T14:19:25.062Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"939170d388a7cbe5","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:26.376Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"29b4ce477139f197","rows":3}
+{"ts":"2026-11-20T14:19:32.823Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f3d16c91f5c87247"}
+{"ts":"2026-11-20T14:19:46.405Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/2129 took 1210ms (threshold 1000ms)","trace_id":"9cf9cdf5ccccb4ff"}
+{"ts":"2026-11-20T14:19:48.658Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"3d2fc195594b20e3"}
+{"ts":"2026-11-20T14:19:49.292Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1dc5764cca597d20"}
+{"ts":"2026-11-20T14:19:51.374Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"77fcb4c22d60195d"}
+{"ts":"2026-11-20T14:19:57.368Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f9782e92859b8704","route":"/api/orders","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:19:59.289Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"7c2e25288fa64adf"}
+{"ts":"2026-11-20T14:20:01.337Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b193355456a30f1d"}
+{"ts":"2026-11-20T14:20:19.842Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"654ba6e67df3bc69","route":"/api/orders/{id}","status":200,"latency_ms":66}
+{"ts":"2026-11-20T14:20:27.544Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"85ce59f2c921edfd"}
+{"ts":"2026-11-20T14:20:33.148Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c58c8a94656ee4e1","route":"/api/orders","status":200,"latency_ms":137}
+{"ts":"2026-11-20T14:20:35.744Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6276461383c760cf","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:20:36.499Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"5cec809361cbf7f2","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:20:39.625Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/9426 took 1210ms (threshold 1000ms)","trace_id":"d28e82cf17d0d27b"}
+{"ts":"2026-11-20T14:20:40.146Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c7aa137b24c0f76e","route":"/api/orders","status":200,"latency_ms":176}
+{"ts":"2026-11-20T14:20:51.288Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bf8942f121d84d9b","route":"/api/orders","status":200,"latency_ms":23}
+{"ts":"2026-11-20T14:20:59.727Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0a7d1ecbc329e239","rows":3}
+{"ts":"2026-11-20T14:21:01.443Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"e4a311eda5e82e81","rows":3}
+{"ts":"2026-11-20T14:21:03.682Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a5f56e2b7a44cb27","route":"/api/orders/{id}","status":200,"latency_ms":138}
+{"ts":"2026-11-20T14:21:07.485Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9a189febd5cae799","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:13.351Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"037f00cf56422087","route":"/api/orders","status":200,"latency_ms":103}
+{"ts":"2026-11-20T14:21:14.806Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b4255a5e0cb24f1d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:15.831Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"56f940473c202919","route":"/api/orders","status":200,"latency_ms":160}
+{"ts":"2026-11-20T14:21:17.770Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"937d4d503aae892e"}
+{"ts":"2026-11-20T14:21:20.241Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"32e4cfaccb4d7d32","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:22.275Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f1ed26a29dcdc63d"}
+{"ts":"2026-11-20T14:21:23.245Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"cb716a6c565e8260","route":"/api/orders/{id}","status":200,"latency_ms":44}
+{"ts":"2026-11-20T14:21:25.068Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"debd9910ef19106b"}
+{"ts":"2026-11-20T14:21:29.259Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"ccc4c218638066ff","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:29.721Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"e422ffca1e54ede9","rows":3}
+{"ts":"2026-11-20T14:21:34.618Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"ca463aba1fc7d92f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:37.360Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5e80b03b90619083"}
+{"ts":"2026-11-20T14:21:42.945Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"e0f0bf051c432571"}
+{"ts":"2026-11-20T14:21:44.540Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"cf2ac2a2f53986c5","route":"/api/orders/{id}","status":200,"latency_ms":69}
+{"ts":"2026-11-20T14:21:50.022Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e91d8b431cecac82","route":"/api/orders","status":200,"latency_ms":54}
+{"ts":"2026-11-20T14:21:50.528Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"27a74b65e3ee6100","route":"/api/orders","status":200,"latency_ms":8}
+{"ts":"2026-11-20T14:21:59.310Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bd9d7e9ee949ecbf","route":"/api/orders/{id}","status":200,"latency_ms":172}
+{"ts":"2026-11-20T14:22:03.271Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"52f4aee5105ac9b9","rows":3}
+{"ts":"2026-11-20T14:22:04.862Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e383c283124fa464","route":"/api/orders/{id}","status":200,"latency_ms":8}
+{"ts":"2026-11-20T14:22:09.116Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"abd5375fb3190605","rows":3}
+{"ts":"2026-11-20T14:22:17.569Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3757a2343ee5a8c7","route":"/api/orders/{id}","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:22:22.251Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b963cf6033e7b16e","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:22:23.400Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ff72b36039d27c93","rows":3}
+{"ts":"2026-11-20T14:22:30.441Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7ebb68d206a52048"}
+{"ts":"2026-11-20T14:22:35.084Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"602381d3f82e3024","rows":3}
+{"ts":"2026-11-20T14:22:36.960Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"44c997938604c3a7"}
+{"ts":"2026-11-20T14:22:39.092Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e7324bcf11c40181","route":"/api/orders/{id}","status":200,"latency_ms":44}
+{"ts":"2026-11-20T14:22:42.382Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fa557d048d32a27c","route":"/api/orders/{id}","status":200,"latency_ms":46}
+{"ts":"2026-11-20T14:22:48.587Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2e86df5eb3b99610"}
+{"ts":"2026-11-20T14:22:58.423Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a53dac70a1a36b3a"}
+{"ts":"2026-11-20T14:22:59.396Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9ed61c70e4777d74","route":"/api/orders","status":200,"latency_ms":129}
+{"ts":"2026-11-20T14:23:03.718Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ddd152ab9ef99b41"}
+{"ts":"2026-11-20T14:23:07.179Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9f9a1511340a96d7"}
+{"ts":"2026-11-20T14:23:08.179Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d80e70e7dd59821b","route":"/api/orders/{id}","status":200,"latency_ms":64}
+{"ts":"2026-11-20T14:23:09.492Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"b18ac83c85c25043"}
+{"ts":"2026-11-20T14:23:11.229Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"963c2df1c4bb4410","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:15.652Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2c08bffae70c23bb","route":"/api/orders/{id}","status":200,"latency_ms":136}
+{"ts":"2026-11-20T14:23:16.768Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d2398987a608b5b8","route":"/api/orders/{id}","status":200,"latency_ms":142}
+{"ts":"2026-11-20T14:23:23.723Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7379b253aa1ac61e"}
+{"ts":"2026-11-20T14:23:26.727Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dd0151f82efc0b49"}
+{"ts":"2026-11-20T14:23:27.809Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"d0f50f3f11b431bc"}
+{"ts":"2026-11-20T14:23:28.561Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"febc41b2c932e3ae"}
+{"ts":"2026-11-20T14:23:29.675Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"4f4c053ecd772880","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:34.219Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"f233944e6fe57229"}
+{"ts":"2026-11-20T14:23:38.958Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"6c64a0556b367f5b"}
+{"ts":"2026-11-20T14:23:40.388Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3eaf54c0e0ae2155","route":"/api/orders/{id}","status":200,"latency_ms":170}
+{"ts":"2026-11-20T14:23:46.939Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"dc8079b04bd502e3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:48.657Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"03fd798fae36beed"}
+{"ts":"2026-11-20T14:23:49.912Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dae7da5ff2b7d00c"}
+{"ts":"2026-11-20T14:23:57.185Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"6685ef62e1f452ff"}
+{"ts":"2026-11-20T14:24:02.427Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"61c4bcdc856743bc"}
+{"ts":"2026-11-20T14:24:08.972Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"88728ecc1952f486"}
+{"ts":"2026-11-20T14:24:18.994Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"914cd1dc3deb2f25"}
+{"ts":"2026-11-20T14:24:25.995Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a6c43818bcb785dc","rows":3}
+{"ts":"2026-11-20T14:24:27.655Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"90f4825b5b49d2fe"}
+{"ts":"2026-11-20T14:24:30.710Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6125f1552c4a91ca","rows":3}
+{"ts":"2026-11-20T14:24:35.213Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"4aad16e2f0f7fa1b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:35.669Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ae78bd19c7992a5e"}
+{"ts":"2026-11-20T14:24:44.288Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"74d21553ceff98ca"}
+{"ts":"2026-11-20T14:24:45.246Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6877a2102cf750a3","route":"/api/orders/{id}","status":200,"latency_ms":70}
+{"ts":"2026-11-20T14:24:51.709Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"67653c135108ecc7"}
+{"ts":"2026-11-20T14:24:56.342Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"41b51b4f2a67d2bd","route":"/api/orders","status":200,"latency_ms":30}
+{"ts":"2026-11-20T14:24:57.249Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"446163b1d0e823c1","route":"/api/orders/{id}","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:25:08.443Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3083aaa4abbd09c1","route":"/api/orders/{id}","status":200,"latency_ms":84}
+{"ts":"2026-11-20T14:25:13.666Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dd9dbf34f6c67981","route":"/api/orders","status":200,"latency_ms":157}
+{"ts":"2026-11-20T14:25:15.945Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"fa437cb366d53f34"}
+{"ts":"2026-11-20T14:25:18.046Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a19854b817d32a5c","rows":3}
+{"ts":"2026-11-20T14:25:19.411Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c419715efcea8eaf","route":"/api/orders/{id}","status":200,"latency_ms":73}
+{"ts":"2026-11-20T14:25:21.762Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4d927bf3e781180a"}
+{"ts":"2026-11-20T14:25:27.026Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"27c184b395775372"}
+{"ts":"2026-11-20T14:25:29.355Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c84e76083d7285d3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:25:33.145Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c3cd86bc49ea1ce5","route":"/api/orders","status":200,"latency_ms":130}
+{"ts":"2026-11-20T14:25:34.264Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"296789cbf88aec19","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:25:36.423Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/4265 took 1210ms (threshold 1000ms)","trace_id":"6c5569fa60332dbd"}
+{"ts":"2026-11-20T14:25:39.974Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"695c751a77bae7f4","route":"/api/orders","status":200,"latency_ms":156}
+{"ts":"2026-11-20T14:25:40.412Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ec65711fe38cf0bb","route":"/api/orders","status":200,"latency_ms":84}
+{"ts":"2026-11-20T14:25:43.918Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"10c34fcb774a85b2","route":"/api/orders","status":200,"latency_ms":157}
+{"ts":"2026-11-20T14:25:44.529Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"e78095bd06cc7b5d","rows":3}
+{"ts":"2026-11-20T14:25:46.798Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b2a529cab9bfa21e","route":"/api/orders","status":200,"latency_ms":21}
+{"ts":"2026-11-20T14:25:52.820Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a79ff72a11344b16","rows":3}
+{"ts":"2026-11-20T14:25:59.451Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"409d59bfc8ab4b1f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:01.615Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"21bed36888d5b8f9","route":"/api/orders","status":200,"latency_ms":20}
+{"ts":"2026-11-20T14:26:02.117Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"aab2cb85192adff4","route":"/api/orders/{id}","status":200,"latency_ms":122}
+{"ts":"2026-11-20T14:26:02.697Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a998130b17d9c355","route":"/api/orders","status":200,"latency_ms":130}
+{"ts":"2026-11-20T14:26:03.174Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"eb28520bea0903f2","route":"/api/orders/{id}","status":200,"latency_ms":87}
+{"ts":"2026-11-20T14:26:04.452Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/4691 took 1210ms (threshold 1000ms)","trace_id":"16c13fbf037906ec"}
+{"ts":"2026-11-20T14:26:08.915Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"34cda94aa97833bd","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:10.582Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6fffbf720784c21e","route":"/api/orders","status":200,"latency_ms":69}
+{"ts":"2026-11-20T14:26:11.107Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"729f98f5dbcf511b","rows":3}
+{"ts":"2026-11-20T14:26:12.161Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8efec3bf64b0ed42","route":"/api/orders/{id}","status":200,"latency_ms":165}
+{"ts":"2026-11-20T14:26:14.336Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"24ea7f6c2ef43dd1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:26.050Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"13b8380f926a61d3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:28.759Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"20c8cd1c338612ed","rows":3}
+{"ts":"2026-11-20T14:26:38.325Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"6f48f9fd0565caa3"}
+{"ts":"2026-11-20T14:26:44.249Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1783f3800d403f21"}
+{"ts":"2026-11-20T14:26:44.851Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"08c7ed770a54bd7d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:47.025Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5a80fde628a98924","route":"/api/orders","status":200,"latency_ms":10}
+{"ts":"2026-11-20T14:26:52.318Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"38aea1ee4f0824dc","route":"/api/orders","status":200,"latency_ms":168}
+{"ts":"2026-11-20T14:26:55.519Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"223d43ed228dd983","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:27:02.194Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"710c1a53f5ea732b","rows":3}
+{"ts":"2026-11-20T14:27:04.344Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"63a694f67aab2684","rows":3}
+{"ts":"2026-11-20T14:27:11.819Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"291837624a9b9759","route":"/api/orders/{id}","status":200,"latency_ms":16}
+{"ts":"2026-11-20T14:27:15.464Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"77df95d7f29680f3","route":"/api/orders/{id}","status":200,"latency_ms":43}
+{"ts":"2026-11-20T14:27:18.294Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9acf24de6755e2a0","route":"/api/orders","status":200,"latency_ms":79}
+{"ts":"2026-11-20T14:27:22.162Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"727b5df543722467","rows":3}
+{"ts":"2026-11-20T14:27:28.264Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0fe44cd92f625445","route":"/api/orders/{id}","status":200,"latency_ms":164}
+{"ts":"2026-11-20T14:27:30.777Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0b83dce97a94a901"}
+{"ts":"2026-11-20T14:27:35.081Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"464c22b5a44224cc"}
+{"ts":"2026-11-20T14:27:40.652Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e6defd61297f662a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:27:44.476Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"77c6fcb00c3888f3"}
+{"ts":"2026-11-20T14:27:48.757Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"af75dc59997c5198"}
+{"ts":"2026-11-20T14:27:55.059Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"030737a829d8419b"}
+{"ts":"2026-11-20T14:27:56.050Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b3f61d426b33cfa0","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:00.332Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"351fb7ab350949f0","route":"/api/orders","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:28:01.510Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0688b077d0a87929","route":"/api/orders/{id}","status":200,"latency_ms":122}
+{"ts":"2026-11-20T14:28:03.601Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"70b4563ebc518af9","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:05.566Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a5793f68700081f0","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:19.954Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"946caaa6ae0075fe"}
+{"ts":"2026-11-20T14:28:25.188Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"bda76ec5e3c7c16b"}
+{"ts":"2026-11-20T14:28:28.115Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8b67adaa19030041","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:30.515Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a175fd5ea6ef6ed1"}
+{"ts":"2026-11-20T14:28:34.612Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"c39aba595c0fac88"}
+{"ts":"2026-11-20T14:28:36.884Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d8d6b440cd7a59c1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:38.039Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7b3faca2fdf55821"}
+{"ts":"2026-11-20T14:28:53.601Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f14436a1739b73e6","rows":3}
+{"ts":"2026-11-20T14:28:57.486Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"17e3d85c0a5bace8","route":"/api/orders","status":200,"latency_ms":50}
+{"ts":"2026-11-20T14:29:00.059Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"233f5b099f3dd45d","route":"/api/orders","status":200,"latency_ms":32}
+{"ts":"2026-11-20T14:29:08.712Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"59b1ca436240d68c"}
+{"ts":"2026-11-20T14:29:12.250Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5cf15573ca5f9536"}
+{"ts":"2026-11-20T14:29:13.409Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9468e90ab42e1039","route":"/api/orders","status":200,"latency_ms":172}
+{"ts":"2026-11-20T14:29:18.045Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ddc575b33c9859e6","route":"/api/orders","status":200,"latency_ms":18}
+{"ts":"2026-11-20T14:29:20.065Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d3541856db42bf15","rows":3}
+{"ts":"2026-11-20T14:29:26.524Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"15a5a80a0d34d572","route":"/api/orders/{id}","status":200,"latency_ms":155}
+{"ts":"2026-11-20T14:29:28.835Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"752a39cdf2a9e1e2","route":"/api/orders/{id}","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:29:37.866Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"36ddc2a0fba58abc"}
+{"ts":"2026-11-20T14:29:42.044Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e5d30bee32d0af12","route":"/api/orders/{id}","status":200,"latency_ms":63}
+{"ts":"2026-11-20T14:29:47.843Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"1a66913c7a882cd6","rows":3}
+{"ts":"2026-11-20T14:29:52.070Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"62290449eabcb877","route":"/api/orders/{id}","status":200,"latency_ms":31}
+{"ts":"2026-11-20T14:29:53.091Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6e4f11eaffa6d435","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:29:54.577Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4534795c74e85bfe"}
+{"ts":"2026-11-20T14:29:55.964Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8a0325c4076647bf","route":"/api/orders/{id}","status":200,"latency_ms":154}

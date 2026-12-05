@@ -1,0 +1,634 @@
+{"ts":"2026-11-20T14:00:05.443Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"0a6cc8782edc6fd5"}
+{"ts":"2026-11-20T14:00:07.839Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"6a6d28ecb5d23309"}
+{"ts":"2026-11-20T14:00:09.062Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b775537d77ef456c","rows":3}
+{"ts":"2026-11-20T14:00:12.927Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"31bfa7aa1e7ca35e","rows":3}
+{"ts":"2026-11-20T14:00:15.413Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7c27a2dc5dc9861c"}
+{"ts":"2026-11-20T14:00:17.668Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"348d5feb205aca13","route":"/api/orders","status":200,"latency_ms":102}
+{"ts":"2026-11-20T14:00:21.738Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"9dfff3bbf2f315e3"}
+{"ts":"2026-11-20T14:00:26.941Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5db4cb95ec83c904"}
+{"ts":"2026-11-20T14:00:28.031Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"398cb2b6b7e4c3fe","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:29.316Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3cce0e26051514b2","route":"/api/orders","status":200,"latency_ms":166}
+{"ts":"2026-11-20T14:00:36.044Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5471016f36d0cb69","route":"/api/orders","status":200,"latency_ms":82}
+{"ts":"2026-11-20T14:00:37.387Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c3ba2a89ef282575","route":"/api/orders","status":200,"latency_ms":65}
+{"ts":"2026-11-20T14:00:38.358Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7932b9d1ec6f6655"}
+{"ts":"2026-11-20T14:00:45.943Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"211ae9c6d31acfc7","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:51.101Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b46ef744f76402ab","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:51.814Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"84129807ccc2addc"}
+{"ts":"2026-11-20T14:00:57.405Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"942fe989b66375c6","route":"/api/orders/{id}","status":200,"latency_ms":24}
+{"ts":"2026-11-20T14:00:57.940Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c2a9441ee07250b4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:00:58.869Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a6ad522afa189f7b","route":"/api/orders/{id}","status":200,"latency_ms":125}
+{"ts":"2026-11-20T14:01:01.319Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"ef52b40f4b6bde03"}
+{"ts":"2026-11-20T14:01:02.997Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"a2ca647d7e7c28a7"}
+{"ts":"2026-11-20T14:01:05.763Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"306a21b93896ffc1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:07.594Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"81fb7d77e37855d2","route":"/api/orders/{id}","status":200,"latency_ms":119}
+{"ts":"2026-11-20T14:01:14.765Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5e5c1a8ca4898803"}
+{"ts":"2026-11-20T14:01:21.145Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bb66093a4a90daaf","route":"/api/orders/{id}","status":200,"latency_ms":64}
+{"ts":"2026-11-20T14:01:22.281Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"c8efea5cc431cf4a"}
+{"ts":"2026-11-20T14:01:31.960Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"ccbe93158e7c965c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:01:35.648Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b1d24e561a087489","rows":3}
+{"ts":"2026-11-20T14:01:39.830Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"fceb344ebb6869f6"}
+{"ts":"2026-11-20T14:01:42.024Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0a7736995684a4e6"}
+{"ts":"2026-11-20T14:01:52.606Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/2337 took 1210ms (threshold 1000ms)","trace_id":"1c357cb2189da8fe"}
+{"ts":"2026-11-20T14:01:59.472Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"870b4fe723bd48f1","route":"/api/orders/{id}","status":200,"latency_ms":108}
+{"ts":"2026-11-20T14:02:00.303Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"51985e82e2d36b0a"}
+{"ts":"2026-11-20T14:02:01.913Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"664793c61e9df33f","route":"/api/orders","status":200,"latency_ms":125}
+{"ts":"2026-11-20T14:02:10.236Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8f135621d423cd72","route":"/api/orders/{id}","status":200,"latency_ms":167}
+{"ts":"2026-11-20T14:02:10.794Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"819e3119b7da3b0e","rows":3}
+{"ts":"2026-11-20T14:02:26.636Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7ee43b1eab3ca2e4","route":"/api/orders","status":200,"latency_ms":100}
+{"ts":"2026-11-20T14:02:28.072Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f8a86092394819ac","route":"/api/orders/{id}","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:02:29.854Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c1eeeb4e578a9163","rows":3}
+{"ts":"2026-11-20T14:02:52.932Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8058b9e6ecfdadd8","route":"/api/orders","status":200,"latency_ms":98}
+{"ts":"2026-11-20T14:02:55.275Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"92ef439ec4775b93"}
+{"ts":"2026-11-20T14:02:58.373Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"395d3cb17f0c4dd7"}
+{"ts":"2026-11-20T14:03:02.139Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"75449832dcfbd47c"}
+{"ts":"2026-11-20T14:03:05.482Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"65371e700f9c4160"}
+{"ts":"2026-11-20T14:03:07.561Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"99e4b13bba904a5d"}
+{"ts":"2026-11-20T14:03:16.575Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e777b09ceeebaff2"}
+{"ts":"2026-11-20T14:03:22.911Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1539b59ce2a66b7c"}
+{"ts":"2026-11-20T14:03:24.009Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0f3f9acf0b00a6cb"}
+{"ts":"2026-11-20T14:03:26.318Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"66eb6fc050d11fe9","route":"/api/orders/{id}","status":200,"latency_ms":124}
+{"ts":"2026-11-20T14:03:27.031Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"874ab9d7e6dac887"}
+{"ts":"2026-11-20T14:03:27.826Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dab29118426bf9c8"}
+{"ts":"2026-11-20T14:03:29.985Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"7762acc2ff51d53c"}
+{"ts":"2026-11-20T14:03:36.035Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"60899cef65e274b0","route":"/api/orders/{id}","status":200,"latency_ms":156}
+{"ts":"2026-11-20T14:03:38.874Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fcaad15fb5122327","route":"/api/orders/{id}","status":200,"latency_ms":173}
+{"ts":"2026-11-20T14:03:40.308Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"202b2e72bdc9f7d8"}
+{"ts":"2026-11-20T14:03:56.292Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f76d8e898d6fd914"}
+{"ts":"2026-11-20T14:04:00.654Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f8bdb541d55a63ea","route":"/api/orders","status":200,"latency_ms":103}
+{"ts":"2026-11-20T14:04:02.869Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0df83695903235c9","route":"/api/orders/{id}","status":200,"latency_ms":23}
+{"ts":"2026-11-20T14:04:06.997Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"65610fc58b1824cf","rows":3}
+{"ts":"2026-11-20T14:04:13.897Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"f7b9126f445735e2"}
+{"ts":"2026-11-20T14:04:15.698Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e0c4dc404f6083c4","route":"/api/orders/{id}","status":200,"latency_ms":8}
+{"ts":"2026-11-20T14:04:24.425Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"6c03774f5af99097"}
+{"ts":"2026-11-20T14:04:28.027Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"890ae1e244ba83c5"}
+{"ts":"2026-11-20T14:04:37.405Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"eae01ff9b02d56e6","route":"/api/orders","status":200,"latency_ms":41}
+{"ts":"2026-11-20T14:04:38.570Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"cf46e73684883879"}
+{"ts":"2026-11-20T14:04:45.450Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d98855550af21acc","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:46.507Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"451d0db1e8662b25","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:04:47.856Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1e46720af335a2b7","route":"/api/orders","status":200,"latency_ms":117}
+{"ts":"2026-11-20T14:04:53.817Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"618d5357d2f723cb","route":"/api/orders/{id}","status":200,"latency_ms":166}
+{"ts":"2026-11-20T14:04:54.492Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4d3728814394c7cb"}
+{"ts":"2026-11-20T14:04:57.786Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"81aaa2e8318d98a2","route":"/api/orders/{id}","status":200,"latency_ms":130}
+{"ts":"2026-11-20T14:05:03.603Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d24ce188a4d30e9c"}
+{"ts":"2026-11-20T14:05:04.419Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"246c9e0ccb4abfd4","rows":3}
+{"ts":"2026-11-20T14:05:09.405Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e5ae9ad80f8f4101","route":"/api/orders","status":200,"latency_ms":112}
+{"ts":"2026-11-20T14:05:10.510Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"130b5377b0c46762"}
+{"ts":"2026-11-20T14:05:15.540Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"893e462f5f706089","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:19.017Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f71046cbb08a9930","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:23.188Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f9d8dc1ef85120a6","rows":3}
+{"ts":"2026-11-20T14:05:24.649Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"2b3556b4481d0d0d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:05:33.103Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2789bd3d19294e3a"}
+{"ts":"2026-11-20T14:05:35.571Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c823ad925ae8c8c6","route":"/api/orders","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:05:38.935Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"868d1dc24840068e","route":"/api/orders","status":200,"latency_ms":45}
+{"ts":"2026-11-20T14:05:41.187Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"70e66f4aa481df5a"}
+{"ts":"2026-11-20T14:05:49.272Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2a41afb035227b5c","route":"/api/orders/{id}","status":200,"latency_ms":64}
+{"ts":"2026-11-20T14:05:51.872Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"f3dfd9bdf61e374e"}
+{"ts":"2026-11-20T14:05:54.334Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7291eae902ddef23"}
+{"ts":"2026-11-20T14:05:59.314Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e97d48d0d31cf869"}
+{"ts":"2026-11-20T14:06:02.014Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"c57ee57aed004eeb"}
+{"ts":"2026-11-20T14:06:04.256Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"be06d366b51305dd"}
+{"ts":"2026-11-20T14:06:04.950Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"60ce36660dd99391","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:06:08.138Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"7efca4f2c74cb055","rows":3}
+{"ts":"2026-11-20T14:06:10.916Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"c5bab7eb8a9da575","rows":3}
+{"ts":"2026-11-20T14:06:23.478Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"80f1d048b0c31cc0","rows":3}
+{"ts":"2026-11-20T14:06:27.914Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"1590fbfc09735c9b","rows":3}
+{"ts":"2026-11-20T14:06:30.860Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"493b62056a91ad2e"}
+{"ts":"2026-11-20T14:06:37.107Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3692db92c9d7e8f5"}
+{"ts":"2026-11-20T14:06:38.509Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"1020cb35facc2ff5"}
+{"ts":"2026-11-20T14:06:43.358Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"df1316ecc85c1868"}
+{"ts":"2026-11-20T14:06:54.768Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"754b40ce7d4b40aa"}
+{"ts":"2026-11-20T14:06:56.690Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f8cf269867ce225b","route":"/api/orders/{id}","status":200,"latency_ms":129}
+{"ts":"2026-11-20T14:06:59.130Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"09cad1eca44f2a8e","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:07:05.659Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"413c4fdf66168730"}
+{"ts":"2026-11-20T14:07:09.359Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"73133efb1b878abc"}
+{"ts":"2026-11-20T14:07:09.931Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"fb12d4a822d75b95"}
+{"ts":"2026-11-20T14:07:13.996Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"be9b79e2126eee89"}
+{"ts":"2026-11-20T14:07:14.822Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"14f3f8442972938e","rows":3}
+{"ts":"2026-11-20T14:07:18.220Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"082b0dde3c9daaea"}
+{"ts":"2026-11-20T14:07:20.761Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0edb1d4a0570feb6","rows":3}
+{"ts":"2026-11-20T14:07:24.111Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0d22771a545cd141"}
+{"ts":"2026-11-20T14:07:25.372Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ef477999caaedc70"}
+{"ts":"2026-11-20T14:07:31.101Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"73728a072448db06","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:32.996Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"425135b18a54039a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:33.628Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6e9732ac4586692a","route":"/api/orders","status":200,"latency_ms":58}
+{"ts":"2026-11-20T14:07:36.063Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2ab3360709e8966b","route":"/api/orders","status":200,"latency_ms":118}
+{"ts":"2026-11-20T14:07:38.098Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"057f6592cecd54a2","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:53.851Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"c0af11e02b33bb56"}
+{"ts":"2026-11-20T14:07:57.381Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"c3feb7470c3bb01a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:58.932Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"15c51b6b1ff2dee7","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:07:59.689Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"fa2344303f25e0de","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:03.269Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"455419756a2c4c2f","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:05.888Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5287304edbec0b22","route":"/api/orders","status":200,"latency_ms":89}
+{"ts":"2026-11-20T14:08:06.304Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d471b110b91360b0","rows":3}
+{"ts":"2026-11-20T14:08:07.856Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"1c57bd9dff8aa60a"}
+{"ts":"2026-11-20T14:08:22.565Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"8adb6e340f75b2b2"}
+{"ts":"2026-11-20T14:08:24.653Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8ede6c5c335c39fe","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:26.746Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b3bb1612bb265a4c"}
+{"ts":"2026-11-20T14:08:30.290Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"746f098fe7fb3fb7","route":"/api/orders/{id}","status":200,"latency_ms":74}
+{"ts":"2026-11-20T14:08:32.642Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"afdd97bb47c3eaba"}
+{"ts":"2026-11-20T14:08:37.541Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"c09fab7f351f7b79"}
+{"ts":"2026-11-20T14:08:39.626Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0ea2a773bbdfd58a","rows":3}
+{"ts":"2026-11-20T14:08:40.608Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"24cb77ab94b7a69f"}
+{"ts":"2026-11-20T14:08:42.067Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"39829dac0c753405","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:08:46.918Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2ce715a5f3c31abb"}
+{"ts":"2026-11-20T14:08:49.048Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"689b5b292a05e39f"}
+{"ts":"2026-11-20T14:08:49.840Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1d570d03b073adf2","route":"/api/orders/{id}","status":200,"latency_ms":119}
+{"ts":"2026-11-20T14:08:53.497Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"58a26d418ebc535c","route":"/api/orders/{id}","status":200,"latency_ms":61}
+{"ts":"2026-11-20T14:09:00.796Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3ae9b88c7eb472e3","route":"/api/orders","status":200,"latency_ms":115}
+{"ts":"2026-11-20T14:09:03.918Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"762b4f8f08015949","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:09:06.438Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"45e86f8c22c31460","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:09:11.690Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"9d9e865943ca3095","route":"/api/orders","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:09:13.328Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/5669 took 1210ms (threshold 1000ms)","trace_id":"2aa218343158c77c"}
+{"ts":"2026-11-20T14:09:18.672Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"80a04ae7ac231e28","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:09:25.408Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5c92d189f3a531f2","rows":3}
+{"ts":"2026-11-20T14:09:34.229Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f74cb35c50697354"}
+{"ts":"2026-11-20T14:09:36.580Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e0dae7a065bfe7ac"}
+{"ts":"2026-11-20T14:09:43.544Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"49ae98cefe439b17"}
+{"ts":"2026-11-20T14:09:49.362Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"712b0ba38285bb45","route":"/api/orders/{id}","status":200,"latency_ms":12}
+{"ts":"2026-11-20T14:09:50.009Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"38d8a72e4d88f745","rows":3}
+{"ts":"2026-11-20T14:09:52.244Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"30ea6c2f74e5dfcf","route":"/api/orders/{id}","status":200,"latency_ms":113}
+{"ts":"2026-11-20T14:09:54.734Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"10e2bd11ac46da37","route":"/api/orders","status":200,"latency_ms":121}
+{"ts":"2026-11-20T14:09:59.333Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"34b6ec15a9ccd6ae","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:02.065Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"00ebe2566cae0f09"}
+{"ts":"2026-11-20T14:10:04.345Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/4263 took 1210ms (threshold 1000ms)","trace_id":"de1cfa34b5983066"}
+{"ts":"2026-11-20T14:10:06.529Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"e353c68b6d15767f","route":"/api/orders/{id}","status":200,"latency_ms":142}
+{"ts":"2026-11-20T14:10:09.533Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3ea4651d062dd8ae","route":"/api/orders/{id}","status":200,"latency_ms":146}
+{"ts":"2026-11-20T14:10:10.147Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"54d2587e9aad1291","route":"/api/orders","status":200,"latency_ms":157}
+{"ts":"2026-11-20T14:10:16.290Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d58591c2e5305483","route":"/api/orders/{id}","status":200,"latency_ms":101}
+{"ts":"2026-11-20T14:10:17.863Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"99830472e91a02d2","rows":3}
+{"ts":"2026-11-20T14:10:18.459Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b88302d35285211d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:18.919Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"fcc03e49e89d1dab","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:10:20.840Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3b405aa936cf5021","rows":3}
+{"ts":"2026-11-20T14:10:25.565Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"f4fa122663c0aada"}
+{"ts":"2026-11-20T14:10:28.542Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"87d0b46df2a556ce","route":"/api/orders/{id}","status":200,"latency_ms":115}
+{"ts":"2026-11-20T14:10:36.824Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"da27a2b5787872c6"}
+{"ts":"2026-11-20T14:10:37.349Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"28017147ef54f184"}
+{"ts":"2026-11-20T14:10:38.937Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"fe60d74613181ec7","rows":3}
+{"ts":"2026-11-20T14:10:42.152Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"50ff653dc96ccad4"}
+{"ts":"2026-11-20T14:10:52.201Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"031b80c92d54aff1"}
+{"ts":"2026-11-20T14:10:54.785Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3d6597956185c6f9"}
+{"ts":"2026-11-20T14:11:00.881Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"eef4bccf0ae0f44b","route":"/api/orders","status":200,"latency_ms":84}
+{"ts":"2026-11-20T14:11:01.621Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"86e4fd7ba250aafa","route":"/api/orders","status":200,"latency_ms":140}
+{"ts":"2026-11-20T14:11:03.278Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"2ab945f2419a5027"}
+{"ts":"2026-11-20T14:11:07.259Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"9c1deb5dbdadb9c0"}
+{"ts":"2026-11-20T14:11:10.267Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"dad8d1525d1bfc3c"}
+{"ts":"2026-11-20T14:11:16.246Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d8da6fd6e085bbfa"}
+{"ts":"2026-11-20T14:11:21.757Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a880cfe3ad3796c8"}
+{"ts":"2026-11-20T14:11:24.860Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d88f52333999c55f"}
+{"ts":"2026-11-20T14:11:31.493Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"842b59a2ea383d99","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:11:40.684Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d8c6aae3ba0d164c","rows":3}
+{"ts":"2026-11-20T14:11:44.920Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"182f1196a9586d1a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:11:45.955Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"dca597383cc04982","rows":3}
+{"ts":"2026-11-20T14:11:48.622Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e10e6ed8f91a3390"}
+{"ts":"2026-11-20T14:11:56.447Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3dde16b55a04c69b"}
+{"ts":"2026-11-20T14:12:00.000Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4ddbce2f9ec27bcb","pool_active":20,"pool_max":20,"pool_pending":90}
+{"ts":"2026-11-20T14:12:05.634Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"14fcdb846f3729ff","pool_active":20,"pool_max":20,"pool_pending":114}
+{"ts":"2026-11-20T14:12:08.165Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d7febde4b53da421","pool_active":20,"pool_max":20,"pool_pending":126}
+{"ts":"2026-11-20T14:12:09.952Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"edeeb43f5f8fcc69","route":"/api/orders/{id}","status":200,"latency_ms":21}
+{"ts":"2026-11-20T14:12:12.676Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"adb1afc51d879184","pool_active":20,"pool_max":20,"pool_pending":86}
+{"ts":"2026-11-20T14:12:13.534Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5ff2d3e59dec2633","route":"/api/orders","status":200,"latency_ms":112}
+{"ts":"2026-11-20T14:12:15.664Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"721b49955aa11e6c","route":"/api/orders/{id}","status":200,"latency_ms":95}
+{"ts":"2026-11-20T14:12:18.403Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5e59894ad43b6fa1","pool_active":20,"pool_max":20,"pool_pending":71}
+{"ts":"2026-11-20T14:12:19.102Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3604ba5e3854ebe7","route":"/api/orders/{id}","status":200,"latency_ms":96}
+{"ts":"2026-11-20T14:12:21.293Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e3752c87b50a3b30"}
+{"ts":"2026-11-20T14:12:22.183Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"55d9b373e4833380","pool_active":20,"pool_max":20,"pool_pending":112}
+{"ts":"2026-11-20T14:12:28.096Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d5f7c5a7cae90b52","pool_active":20,"pool_max":20,"pool_pending":86}
+{"ts":"2026-11-20T14:12:29.023Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bb2b2a3e14b70751","route":"/api/orders","status":200,"latency_ms":129}
+{"ts":"2026-11-20T14:12:30.849Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"bc747e9d793ae2d1"}
+{"ts":"2026-11-20T14:12:31.666Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c286977a36bcd5fc","route":"/api/orders","status":200,"latency_ms":63}
+{"ts":"2026-11-20T14:12:33.669Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"30ac04323334d6ee"}
+{"ts":"2026-11-20T14:12:33.914Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8ff48683a48166a3","pool_active":20,"pool_max":20,"pool_pending":104}
+{"ts":"2026-11-20T14:12:38.954Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"42f76b5d16f9a39b","pool_active":20,"pool_max":20,"pool_pending":99}
+{"ts":"2026-11-20T14:12:40.067Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"29fd616c5c6c0f65","route":"/api/orders","status":200,"latency_ms":26}
+{"ts":"2026-11-20T14:12:42.278Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"87e0f1a03b08616a","pool_active":20,"pool_max":20,"pool_pending":100}
+{"ts":"2026-11-20T14:12:46.144Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"e1da7c9142311543","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:12:46.256Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"aae6673c7c7615b2","pool_active":20,"pool_max":20,"pool_pending":46}
+{"ts":"2026-11-20T14:12:47.197Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ae02b918ea08767b","route":"/api/orders","status":200,"latency_ms":125}
+{"ts":"2026-11-20T14:12:51.102Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"e82a721d9286223f","pool_active":20,"pool_max":20,"pool_pending":33}
+{"ts":"2026-11-20T14:12:51.135Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c9ababc33c7e24f1","route":"/api/orders","status":200,"latency_ms":104}
+{"ts":"2026-11-20T14:12:54.856Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3ad3f9cd093bc2ae"}
+{"ts":"2026-11-20T14:12:55.873Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"082bedd8d8e087be","pool_active":20,"pool_max":20,"pool_pending":96}
+{"ts":"2026-11-20T14:12:57.440Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9d6fc6ff78a613ac","rows":3}
+{"ts":"2026-11-20T14:12:59.793Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b3a573267707f834","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:01.454Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0ac61b507a4d0b83","pool_active":20,"pool_max":20,"pool_pending":81}
+{"ts":"2026-11-20T14:13:02.229Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"0b2a5cbb2c878ee2","rows":3}
+{"ts":"2026-11-20T14:13:03.419Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9f1ebc6602b18514","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:06.860Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"669259fc255d3b51","pool_active":20,"pool_max":20,"pool_pending":108}
+{"ts":"2026-11-20T14:13:11.818Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"a96d84902b43c945","pool_active":20,"pool_max":20,"pool_pending":75}
+{"ts":"2026-11-20T14:13:12.457Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b1739f0c70b82c66"}
+{"ts":"2026-11-20T14:13:14.709Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d25141c88d2a0187"}
+{"ts":"2026-11-20T14:13:16.257Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c4eee06bacec737f","pool_active":20,"pool_max":20,"pool_pending":122}
+{"ts":"2026-11-20T14:13:16.829Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c89156825ef17ace","route":"/api/orders","status":200,"latency_ms":137}
+{"ts":"2026-11-20T14:13:20.719Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0329c9e7d7785b49","pool_active":20,"pool_max":20,"pool_pending":113}
+{"ts":"2026-11-20T14:13:23.377Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7f234932a7c441df","route":"/api/orders","status":200,"latency_ms":105}
+{"ts":"2026-11-20T14:13:25.317Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a42cde8806381ce3"}
+{"ts":"2026-11-20T14:13:26.018Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"85d30f78d183dc59","pool_active":20,"pool_max":20,"pool_pending":34}
+{"ts":"2026-11-20T14:13:31.738Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"6c14c2f1dd40f4ac","pool_active":20,"pool_max":20,"pool_pending":75}
+{"ts":"2026-11-20T14:13:32.810Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ec4fdcc03260b413","route":"/api/orders/{id}","status":200,"latency_ms":91}
+{"ts":"2026-11-20T14:13:36.340Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"3165d7cbdeac375f","pool_active":20,"pool_max":20,"pool_pending":130}
+{"ts":"2026-11-20T14:13:36.394Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"cf71c75cf46dab5a","route":"/api/orders","status":200,"latency_ms":56}
+{"ts":"2026-11-20T14:13:37.993Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9270399c2eb5594a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:13:38.995Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"cc3276ff70ceff5c","pool_active":20,"pool_max":20,"pool_pending":80}
+{"ts":"2026-11-20T14:13:42.583Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d210ebdef9b98227","rows":3}
+{"ts":"2026-11-20T14:13:42.859Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0aff019de43d3f09","pool_active":20,"pool_max":20,"pool_pending":103}
+{"ts":"2026-11-20T14:13:45.106Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"42d8e5e8e79eb3af"}
+{"ts":"2026-11-20T14:13:45.955Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7798ba827d68c406","pool_active":20,"pool_max":20,"pool_pending":98}
+{"ts":"2026-11-20T14:13:51.632Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5e82b08d7ce5d5ea","pool_active":20,"pool_max":20,"pool_pending":99}
+{"ts":"2026-11-20T14:13:57.346Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9feca192183e62dc","pool_active":20,"pool_max":20,"pool_pending":121}
+{"ts":"2026-11-20T14:14:01.309Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5b7a58976b840517","pool_active":20,"pool_max":20,"pool_pending":93}
+{"ts":"2026-11-20T14:14:04.049Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"31f1ae17ed8d414d","route":"/api/orders","status":200,"latency_ms":142}
+{"ts":"2026-11-20T14:14:04.919Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"081d7780c8b699a5","rows":3}
+{"ts":"2026-11-20T14:14:06.905Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"924f389e831f51a1","pool_active":20,"pool_max":20,"pool_pending":110}
+{"ts":"2026-11-20T14:14:06.948Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"41c8f48626ba3767","route":"/api/orders","status":200,"latency_ms":36}
+{"ts":"2026-11-20T14:14:10.018Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5946c9047177b0df","pool_active":20,"pool_max":20,"pool_pending":122}
+{"ts":"2026-11-20T14:14:13.025Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b32ac05e948815b9","pool_active":20,"pool_max":20,"pool_pending":133}
+{"ts":"2026-11-20T14:14:18.932Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"65b150bcf37a5b17","pool_active":20,"pool_max":20,"pool_pending":118}
+{"ts":"2026-11-20T14:14:21.095Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"df5a5b1ce0b7a6ba","pool_active":20,"pool_max":20,"pool_pending":67}
+{"ts":"2026-11-20T14:14:21.393Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"db8d34466751935a","rows":3}
+{"ts":"2026-11-20T14:14:22.714Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"24060c5b081421a3"}
+{"ts":"2026-11-20T14:14:23.871Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f142d603463742f5"}
+{"ts":"2026-11-20T14:14:25.877Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d005a4c46b6c0023","route":"/api/orders","status":200,"latency_ms":132}
+{"ts":"2026-11-20T14:14:26.958Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8301a22ab8a61ea1","pool_active":20,"pool_max":20,"pool_pending":78}
+{"ts":"2026-11-20T14:14:32.095Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0a7ecdaac734a64c","pool_active":20,"pool_max":20,"pool_pending":59}
+{"ts":"2026-11-20T14:14:35.004Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"e8bdd883a2d732a9"}
+{"ts":"2026-11-20T14:14:35.302Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"eb26a66ac5796ef1","pool_active":20,"pool_max":20,"pool_pending":51}
+{"ts":"2026-11-20T14:14:36.898Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"606a3e44bb33fc92","route":"/api/orders/{id}","status":200,"latency_ms":180}
+{"ts":"2026-11-20T14:14:41.065Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"893dfb8b015f4361","pool_active":20,"pool_max":20,"pool_pending":40}
+{"ts":"2026-11-20T14:14:45.871Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"fd429584ae7650e5","pool_active":20,"pool_max":20,"pool_pending":85}
+{"ts":"2026-11-20T14:14:47.488Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"99d869b740b4478b","route":"/api/orders","status":200,"latency_ms":162}
+{"ts":"2026-11-20T14:14:48.311Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"bdf689ad191a0e56","pool_active":20,"pool_max":20,"pool_pending":38}
+{"ts":"2026-11-20T14:14:48.730Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2bc56e78c96aa1c8","rows":3}
+{"ts":"2026-11-20T14:14:50.882Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"3e232ff2087f369a","pool_active":20,"pool_max":20,"pool_pending":64}
+{"ts":"2026-11-20T14:14:56.430Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0e769fa423068ffa","pool_active":20,"pool_max":20,"pool_pending":118}
+{"ts":"2026-11-20T14:14:57.103Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"038cdb4253d5cd5f"}
+{"ts":"2026-11-20T14:14:58.027Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"665257324a31bd7a","route":"/api/orders/{id}","status":200,"latency_ms":36}
+{"ts":"2026-11-20T14:15:00.398Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"89a17e97b26be482","pool_active":20,"pool_max":20,"pool_pending":36}
+{"ts":"2026-11-20T14:15:00.426Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"405691a8608f78a5","route":"/api/orders","status":200,"latency_ms":117}
+{"ts":"2026-11-20T14:15:02.968Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b27d39472685f471","route":"/api/orders","status":200,"latency_ms":180}
+{"ts":"2026-11-20T14:15:03.112Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b58a5ce40f1b7ff0","pool_active":20,"pool_max":20,"pool_pending":72}
+{"ts":"2026-11-20T14:15:06.625Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b2ef68ec5b50d3be","pool_active":20,"pool_max":20,"pool_pending":84}
+{"ts":"2026-11-20T14:15:09.661Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2a34e988971e7778","route":"/api/orders","status":200,"latency_ms":171}
+{"ts":"2026-11-20T14:15:12.612Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"dc4c352a09fe4cc8","pool_active":20,"pool_max":20,"pool_pending":136}
+{"ts":"2026-11-20T14:15:16.060Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"2103892b1215d3a7","pool_active":20,"pool_max":20,"pool_pending":91}
+{"ts":"2026-11-20T14:15:17.625Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"6592ee9df3359394"}
+{"ts":"2026-11-20T14:15:18.372Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8eddd6ba0fb1e5de","pool_active":20,"pool_max":20,"pool_pending":139}
+{"ts":"2026-11-20T14:15:20.729Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"2ad1b5bf8810d6eb","pool_active":20,"pool_max":20,"pool_pending":107}
+{"ts":"2026-11-20T14:15:21.381Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ad5324ac0bc1ed83"}
+{"ts":"2026-11-20T14:15:22.733Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"dead32bae416b8f6","pool_active":20,"pool_max":20,"pool_pending":75}
+{"ts":"2026-11-20T14:15:24.659Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"f47f4480908b8175","rows":3}
+{"ts":"2026-11-20T14:15:25.917Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c78cbb52ca3ec327","pool_active":20,"pool_max":20,"pool_pending":98}
+{"ts":"2026-11-20T14:15:28.266Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"836dca043ae56e39","pool_active":20,"pool_max":20,"pool_pending":44}
+{"ts":"2026-11-20T14:15:29.356Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a62ee5f4c2ab9ebf","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:32.333Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ff327ed5306353bf","route":"/api/orders","status":200,"latency_ms":114}
+{"ts":"2026-11-20T14:15:32.599Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"aab141d9e74f76c7","pool_active":20,"pool_max":20,"pool_pending":130}
+{"ts":"2026-11-20T14:15:32.957Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"8ce3e8028d88a0ec","rows":3}
+{"ts":"2026-11-20T14:15:35.490Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"49141080c3c39b9c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:36.220Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"9661e1267e133432"}
+{"ts":"2026-11-20T14:15:36.957Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"90bd3b7481c67c34","pool_active":20,"pool_max":20,"pool_pending":44}
+{"ts":"2026-11-20T14:15:37.939Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"79d5030c8563a402","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:39.056Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"199ec9e28874b245","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:15:41.406Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"79b02f2e6accf432","pool_active":20,"pool_max":20,"pool_pending":58}
+{"ts":"2026-11-20T14:15:41.603Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ae0fa6605f1a4473","route":"/api/orders","status":200,"latency_ms":89}
+{"ts":"2026-11-20T14:15:46.686Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"87e408f2ff4f90de","pool_active":20,"pool_max":20,"pool_pending":68}
+{"ts":"2026-11-20T14:15:46.968Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"9273fd534aee745d","rows":3}
+{"ts":"2026-11-20T14:15:49.714Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"edb0b26be6256dfa","pool_active":20,"pool_max":20,"pool_pending":39}
+{"ts":"2026-11-20T14:15:50.324Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"35db9795ffa72696"}
+{"ts":"2026-11-20T14:15:52.373Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ac59ec617db229e1","pool_active":20,"pool_max":20,"pool_pending":41}
+{"ts":"2026-11-20T14:15:54.671Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"f306ad13ec46eb26","pool_active":20,"pool_max":20,"pool_pending":130}
+{"ts":"2026-11-20T14:15:57.297Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"a915eeea981419e1","pool_active":20,"pool_max":20,"pool_pending":49}
+{"ts":"2026-11-20T14:16:01.057Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"86562238e7ff0a37","pool_active":20,"pool_max":20,"pool_pending":72}
+{"ts":"2026-11-20T14:16:04.966Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"941663b6b9ca471a","pool_active":20,"pool_max":20,"pool_pending":117}
+{"ts":"2026-11-20T14:16:05.933Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8f2eef3ab1fabe27","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:10.240Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a4adf3e6b0c9d40a","route":"/api/orders","status":200,"latency_ms":76}
+{"ts":"2026-11-20T14:16:10.718Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"cd03f7552e6d2de1","pool_active":20,"pool_max":20,"pool_pending":40}
+{"ts":"2026-11-20T14:16:13.842Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"6755f3613a4ee16f","pool_active":20,"pool_max":20,"pool_pending":90}
+{"ts":"2026-11-20T14:16:16.674Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"da581c51dec942e6","rows":3}
+{"ts":"2026-11-20T14:16:17.667Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"9281724489fd1d0d","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:19.576Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c77c41635ba216e9","pool_active":20,"pool_max":20,"pool_pending":77}
+{"ts":"2026-11-20T14:16:23.585Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"ce31f65c37f8bafc","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:25.305Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"969a42e0973110a4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:25.321Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8a14e65a532586d4","pool_active":20,"pool_max":20,"pool_pending":59}
+{"ts":"2026-11-20T14:16:28.691Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"a68662947a250e28","pool_active":20,"pool_max":20,"pool_pending":54}
+{"ts":"2026-11-20T14:16:29.263Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"3d81c79ca47850f4","rows":3}
+{"ts":"2026-11-20T14:16:31.374Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"d533f29a3c74fcac","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:16:31.914Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"80833fbcefd3e133","route":"/api/orders/{id}","status":200,"latency_ms":42}
+{"ts":"2026-11-20T14:16:31.934Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7dc4de38075b7432","pool_active":20,"pool_max":20,"pool_pending":81}
+{"ts":"2026-11-20T14:16:34.867Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6a5e8317bd6db955","rows":3}
+{"ts":"2026-11-20T14:16:36.921Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8b6464ae2bb8adb9","pool_active":20,"pool_max":20,"pool_pending":48}
+{"ts":"2026-11-20T14:16:40.138Z","level":"ERROR","service":"orders-api","msg":"retrying request to inventory-svc (attempt 1/3): connection reset by peer","trace_id":"4079ace7caa753ea"}
+{"ts":"2026-11-20T14:16:41.663Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7da36ebf058fe1bb","pool_active":20,"pool_max":20,"pool_pending":72}
+{"ts":"2026-11-20T14:16:41.677Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"028c523713490a21","route":"/api/orders/{id}","status":200,"latency_ms":66}
+{"ts":"2026-11-20T14:16:44.192Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"df433efe85abf56c","pool_active":20,"pool_max":20,"pool_pending":98}
+{"ts":"2026-11-20T14:16:45.046Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"89d7260d23b32c9c","route":"/api/orders","status":200,"latency_ms":57}
+{"ts":"2026-11-20T14:16:45.969Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b9c430c496b0f4b4","route":"/api/orders","status":200,"latency_ms":173}
+{"ts":"2026-11-20T14:16:46.718Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"a9430acea8028da5","pool_active":20,"pool_max":20,"pool_pending":80}
+{"ts":"2026-11-20T14:16:49.338Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3fdfd4b7b991f448","route":"/api/orders","status":200,"latency_ms":120}
+{"ts":"2026-11-20T14:16:50.253Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5bb49b45fd55c577","pool_active":20,"pool_max":20,"pool_pending":107}
+{"ts":"2026-11-20T14:16:52.663Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"68159cc318ede428"}
+{"ts":"2026-11-20T14:16:54.228Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"53e27ae627a06bea","pool_active":20,"pool_max":20,"pool_pending":73}
+{"ts":"2026-11-20T14:16:55.009Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"2f7ed3d173308e8e"}
+{"ts":"2026-11-20T14:16:56.348Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"748b1b8c3babfde0","pool_active":20,"pool_max":20,"pool_pending":32}
+{"ts":"2026-11-20T14:16:59.067Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"32c51d16f38ce260"}
+{"ts":"2026-11-20T14:16:59.473Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"cf58827f7ddd4106","rows":3}
+{"ts":"2026-11-20T14:17:00.268Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1b7cd12fecb95ecf","pool_active":20,"pool_max":20,"pool_pending":40}
+{"ts":"2026-11-20T14:17:01.219Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"74b03a5375006890","route":"/api/orders","status":200,"latency_ms":32}
+{"ts":"2026-11-20T14:17:05.275Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"445f4c71f7bad809","pool_active":20,"pool_max":20,"pool_pending":74}
+{"ts":"2026-11-20T14:17:06.387Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"dad2cc0382e22901"}
+{"ts":"2026-11-20T14:17:08.285Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"5f6a0b460d185044"}
+{"ts":"2026-11-20T14:17:09.868Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9ad0ecfc4e709c61","pool_active":20,"pool_max":20,"pool_pending":140}
+{"ts":"2026-11-20T14:17:13.426Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"429ecc8ca8bed3a4","pool_active":20,"pool_max":20,"pool_pending":110}
+{"ts":"2026-11-20T14:17:13.891Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b8c2df671d5070df","rows":3}
+{"ts":"2026-11-20T14:17:18.706Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"89714e8ecca712c1","pool_active":20,"pool_max":20,"pool_pending":88}
+{"ts":"2026-11-20T14:17:19.032Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f9e780cc16e0f6da","route":"/api/orders","status":200,"latency_ms":81}
+{"ts":"2026-11-20T14:17:24.502Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"24c0eb867e8186d0","pool_active":20,"pool_max":20,"pool_pending":63}
+{"ts":"2026-11-20T14:17:24.872Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3a125f957fdfdcff"}
+{"ts":"2026-11-20T14:17:29.151Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"3791c19ea91b872b","pool_active":20,"pool_max":20,"pool_pending":85}
+{"ts":"2026-11-20T14:17:31.004Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"3825dc3cd5eb6d4c"}
+{"ts":"2026-11-20T14:17:32.566Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"70b6bdf20b791a3c","pool_active":20,"pool_max":20,"pool_pending":100}
+{"ts":"2026-11-20T14:17:35.604Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c35b229fb67d62fe","pool_active":20,"pool_max":20,"pool_pending":80}
+{"ts":"2026-11-20T14:17:41.268Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ca4f1461bd04daa1","pool_active":20,"pool_max":20,"pool_pending":110}
+{"ts":"2026-11-20T14:17:44.848Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"289b979c5905983a","pool_active":20,"pool_max":20,"pool_pending":96}
+{"ts":"2026-11-20T14:17:46.828Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"3fe6b881b9a7a1ac"}
+{"ts":"2026-11-20T14:17:47.868Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"09c9cb2f1506da3f","pool_active":20,"pool_max":20,"pool_pending":121}
+{"ts":"2026-11-20T14:17:50.093Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"51c40721fa5fd714","pool_active":20,"pool_max":20,"pool_pending":50}
+{"ts":"2026-11-20T14:17:51.399Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d6866fe74657af86","route":"/api/orders","status":200,"latency_ms":92}
+{"ts":"2026-11-20T14:17:52.821Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d097a771c5e689c6","pool_active":20,"pool_max":20,"pool_pending":61}
+{"ts":"2026-11-20T14:17:52.927Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5f417d347eddec26"}
+{"ts":"2026-11-20T14:17:53.679Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7d48457c2697ebe0","route":"/api/orders/{id}","status":200,"latency_ms":81}
+{"ts":"2026-11-20T14:17:54.506Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b09fd9bd122f2fad","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:17:56.070Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"cf58556c6ea6a163"}
+{"ts":"2026-11-20T14:17:58.113Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"442892fd250dde9a","pool_active":20,"pool_max":20,"pool_pending":42}
+{"ts":"2026-11-20T14:17:58.543Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"fefb7ed8c4b06ca2","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:18:01.976Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5173b45fdcd753f1","rows":3}
+{"ts":"2026-11-20T14:18:03.072Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"70410c64f6db45b8","pool_active":20,"pool_max":20,"pool_pending":113}
+{"ts":"2026-11-20T14:18:03.480Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"381f217c016f901a"}
+{"ts":"2026-11-20T14:18:05.961Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b707a1b28b9f66d3","pool_active":20,"pool_max":20,"pool_pending":125}
+{"ts":"2026-11-20T14:18:07.491Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"fc6da440dec1b630","route":"/api/orders","status":200,"latency_ms":70}
+{"ts":"2026-11-20T14:18:09.229Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"96fbcb735e087fad","pool_active":20,"pool_max":20,"pool_pending":60}
+{"ts":"2026-11-20T14:18:13.796Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"433aa0c4d531ba1a","pool_active":20,"pool_max":20,"pool_pending":130}
+{"ts":"2026-11-20T14:18:16.306Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b6533784deb86331","pool_active":20,"pool_max":20,"pool_pending":127}
+{"ts":"2026-11-20T14:18:18.861Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7baaa56a0c8fc011","route":"/api/orders","status":200,"latency_ms":21}
+{"ts":"2026-11-20T14:18:21.878Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"616509281df9aa39","pool_active":20,"pool_max":20,"pool_pending":114}
+{"ts":"2026-11-20T14:18:26.557Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"02e33200ede4a1c1","pool_active":20,"pool_max":20,"pool_pending":114}
+{"ts":"2026-11-20T14:18:31.049Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"139c127707f9f6bf","pool_active":20,"pool_max":20,"pool_pending":135}
+{"ts":"2026-11-20T14:18:32.477Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0c880674d94be7f6","route":"/api/orders","status":200,"latency_ms":81}
+{"ts":"2026-11-20T14:18:35.042Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"dbb7abcef5a255d2","route":"/api/orders/{id}","status":200,"latency_ms":88}
+{"ts":"2026-11-20T14:18:35.826Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"831ab5a2c0d8cb1c","pool_active":20,"pool_max":20,"pool_pending":32}
+{"ts":"2026-11-20T14:18:36.922Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"cea89bb861a2c426"}
+{"ts":"2026-11-20T14:18:38.159Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4da52861e0804b13","pool_active":20,"pool_max":20,"pool_pending":47}
+{"ts":"2026-11-20T14:18:40.452Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b9364117ca11afb6"}
+{"ts":"2026-11-20T14:18:44.019Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"a0d8c64c7ef0f3fb","pool_active":20,"pool_max":20,"pool_pending":34}
+{"ts":"2026-11-20T14:18:48.571Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"81103ca7061ff32b","pool_active":20,"pool_max":20,"pool_pending":108}
+{"ts":"2026-11-20T14:18:52.977Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"cae0062a1f8e98cf","pool_active":20,"pool_max":20,"pool_pending":38}
+{"ts":"2026-11-20T14:18:55.497Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"7cc28debeba68918","rows":3}
+{"ts":"2026-11-20T14:18:56.524Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"63a1b7d2b3194f25","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:18:57.642Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1669e7d33623fb66","pool_active":20,"pool_max":20,"pool_pending":129}
+{"ts":"2026-11-20T14:19:03.237Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"2cd9b7be7d50e3f2","pool_active":20,"pool_max":20,"pool_pending":45}
+{"ts":"2026-11-20T14:19:06.707Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0a58792ad70b6a81","pool_active":20,"pool_max":20,"pool_pending":139}
+{"ts":"2026-11-20T14:19:08.566Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"b9c9badefe2d5512","rows":3}
+{"ts":"2026-11-20T14:19:08.882Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1456e76f910de56f","pool_active":20,"pool_max":20,"pool_pending":32}
+{"ts":"2026-11-20T14:19:10.690Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"abfdbdceac967eda","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:13.468Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9631d74bf4cbe7ff","pool_active":20,"pool_max":20,"pool_pending":47}
+{"ts":"2026-11-20T14:19:15.808Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1e092874e44dc9d3","route":"/api/orders/{id}","status":200,"latency_ms":85}
+{"ts":"2026-11-20T14:19:16.254Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"cd5958385e7ef1de","pool_active":20,"pool_max":20,"pool_pending":101}
+{"ts":"2026-11-20T14:19:19.481Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"73a3b75b4e0d3516","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:21.138Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"2baae3a3001ad962","pool_active":20,"pool_max":20,"pool_pending":68}
+{"ts":"2026-11-20T14:19:21.365Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f13819b6cda21c1c","route":"/api/orders","status":200,"latency_ms":68}
+{"ts":"2026-11-20T14:19:21.934Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"f53481ac9ab65f03"}
+{"ts":"2026-11-20T14:19:24.413Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"10704b6cfe974181","route":"/api/orders/{id}","status":200,"latency_ms":40}
+{"ts":"2026-11-20T14:19:26.480Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"888475b19a5d06f0","pool_active":20,"pool_max":20,"pool_pending":131}
+{"ts":"2026-11-20T14:19:30.551Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"80b791dd9b86623b"}
+{"ts":"2026-11-20T14:19:31.780Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"65d194ccdfb15bc6","pool_active":20,"pool_max":20,"pool_pending":61}
+{"ts":"2026-11-20T14:19:33.544Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"50b4da3d93f5270a","route":"/api/orders","status":200,"latency_ms":54}
+{"ts":"2026-11-20T14:19:35.568Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9aded9644eaf6495","pool_active":20,"pool_max":20,"pool_pending":37}
+{"ts":"2026-11-20T14:19:38.229Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"390c31c08ad45a58","route":"/api/orders/{id}","status":200,"latency_ms":136}
+{"ts":"2026-11-20T14:19:40.064Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"75bf238f09d06b25","pool_active":20,"pool_max":20,"pool_pending":100}
+{"ts":"2026-11-20T14:19:40.748Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"1af4f5feb067379b","route":"/api/orders","status":200,"latency_ms":75}
+{"ts":"2026-11-20T14:19:42.645Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"7f73ef1fcab7344b"}
+{"ts":"2026-11-20T14:19:43.854Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"c7ceadebade6dfbe"}
+{"ts":"2026-11-20T14:19:44.476Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b13c81eac27e1ed6","pool_active":20,"pool_max":20,"pool_pending":43}
+{"ts":"2026-11-20T14:19:46.861Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"b212c2c08c4cc480","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:19:49.955Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"3fcf76247f5916a9","pool_active":20,"pool_max":20,"pool_pending":136}
+{"ts":"2026-11-20T14:19:52.185Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"f2e4c32098742c85","pool_active":20,"pool_max":20,"pool_pending":101}
+{"ts":"2026-11-20T14:19:53.016Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"f592e1f838fc7b07"}
+{"ts":"2026-11-20T14:19:54.945Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"369ff4a986a29387","pool_active":20,"pool_max":20,"pool_pending":101}
+{"ts":"2026-11-20T14:19:56.684Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"2969458ba30bd915","route":"/api/orders","status":200,"latency_ms":161}
+{"ts":"2026-11-20T14:19:59.444Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"fa08680355ac1dbe","pool_active":20,"pool_max":20,"pool_pending":34}
+{"ts":"2026-11-20T14:20:02.392Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9f936dac71d28371","pool_active":20,"pool_max":20,"pool_pending":73}
+{"ts":"2026-11-20T14:20:05.796Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ae7702fb9dbf5ce7","pool_active":20,"pool_max":20,"pool_pending":58}
+{"ts":"2026-11-20T14:20:07.159Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"a9b275660fa909d7"}
+{"ts":"2026-11-20T14:20:10.564Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4feb3a7710c97fc0","pool_active":20,"pool_max":20,"pool_pending":90}
+{"ts":"2026-11-20T14:20:12.695Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"bd61b189bd14f1f3","route":"/api/orders/{id}","status":200,"latency_ms":44}
+{"ts":"2026-11-20T14:20:13.575Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"3022e9a7ff3bb618","pool_active":20,"pool_max":20,"pool_pending":39}
+{"ts":"2026-11-20T14:20:16.169Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4e21a804aa34f145","pool_active":20,"pool_max":20,"pool_pending":129}
+{"ts":"2026-11-20T14:20:20.346Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"544b2f7ad4d21494","pool_active":20,"pool_max":20,"pool_pending":69}
+{"ts":"2026-11-20T14:20:26.303Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1886e58e8ff7efe1","pool_active":20,"pool_max":20,"pool_pending":44}
+{"ts":"2026-11-20T14:20:30.476Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8d52e655fff47854","route":"/api/orders/{id}","status":200,"latency_ms":132}
+{"ts":"2026-11-20T14:20:30.775Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"11b687db781847bf","pool_active":20,"pool_max":20,"pool_pending":114}
+{"ts":"2026-11-20T14:20:33.224Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d2325f1373091d41","pool_active":20,"pool_max":20,"pool_pending":68}
+{"ts":"2026-11-20T14:20:35.052Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"d193f134d9e15d59","rows":3}
+{"ts":"2026-11-20T14:20:36.562Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7459d007f01603b3","pool_active":20,"pool_max":20,"pool_pending":57}
+{"ts":"2026-11-20T14:20:38.813Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"181be78a8c171200","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:20:39.935Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"8b827c375edd704d"}
+{"ts":"2026-11-20T14:20:41.870Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"31331f5e7d7f8717","pool_active":20,"pool_max":20,"pool_pending":81}
+{"ts":"2026-11-20T14:20:44.214Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"e52a7a047c934780","pool_active":20,"pool_max":20,"pool_pending":127}
+{"ts":"2026-11-20T14:20:46.680Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5ec202940fc44338","route":"/api/orders","status":200,"latency_ms":164}
+{"ts":"2026-11-20T14:20:48.889Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"6433d8cdfd01de36","pool_active":20,"pool_max":20,"pool_pending":78}
+{"ts":"2026-11-20T14:20:54.110Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"89e70dc4764c0ad7","pool_active":20,"pool_max":20,"pool_pending":35}
+{"ts":"2026-11-20T14:20:55.868Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"d7969c356c364fad"}
+{"ts":"2026-11-20T14:20:57.608Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"498d9d29de3815f8","pool_active":20,"pool_max":20,"pool_pending":120}
+{"ts":"2026-11-20T14:21:00.108Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c1748dd44ededadd","pool_active":20,"pool_max":20,"pool_pending":137}
+{"ts":"2026-11-20T14:21:04.633Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"f0002b1430120bcd","pool_active":20,"pool_max":20,"pool_pending":116}
+{"ts":"2026-11-20T14:21:07.184Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8739090a09a9ec7c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:10.295Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"cafb4e52c2893772"}
+{"ts":"2026-11-20T14:21:10.515Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"49ff22400868ec1a","pool_active":20,"pool_max":20,"pool_pending":123}
+{"ts":"2026-11-20T14:21:11.908Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"7c3f6b9cf7f39e4a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:14.049Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d2f9f20e78887005","pool_active":20,"pool_max":20,"pool_pending":105}
+{"ts":"2026-11-20T14:21:15.525Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e8525421b2112130"}
+{"ts":"2026-11-20T14:21:16.649Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9387675ba7f0ab14","pool_active":20,"pool_max":20,"pool_pending":125}
+{"ts":"2026-11-20T14:21:19.524Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ab764040ac974e5f","pool_active":20,"pool_max":20,"pool_pending":51}
+{"ts":"2026-11-20T14:21:22.480Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8bbd00fd0f3dfc83","pool_active":20,"pool_max":20,"pool_pending":116}
+{"ts":"2026-11-20T14:21:25.584Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/3323 took 1210ms (threshold 1000ms)","trace_id":"a011ebd342b416ec"}
+{"ts":"2026-11-20T14:21:27.831Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"086bb59ed49d495c","pool_active":20,"pool_max":20,"pool_pending":107}
+{"ts":"2026-11-20T14:21:27.878Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"6f9d41b213e5380f"}
+{"ts":"2026-11-20T14:21:29.671Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"7f70c54d1bd7cad7"}
+{"ts":"2026-11-20T14:21:30.018Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5c3f060511cf8dbd","pool_active":20,"pool_max":20,"pool_pending":54}
+{"ts":"2026-11-20T14:21:32.984Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"cfc7675afcd9942f","pool_active":20,"pool_max":20,"pool_pending":31}
+{"ts":"2026-11-20T14:21:33.743Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"56916a89a126db87"}
+{"ts":"2026-11-20T14:21:35.198Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"aea1748395f37905","route":"/api/orders/{id}","status":200,"latency_ms":55}
+{"ts":"2026-11-20T14:21:37.045Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"91058890dbd4f98d","pool_active":20,"pool_max":20,"pool_pending":38}
+{"ts":"2026-11-20T14:21:38.761Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0c053cd7d89c895a","route":"/api/orders/{id}","status":200,"latency_ms":89}
+{"ts":"2026-11-20T14:21:39.997Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"37a077e838df504d","route":"/api/orders","status":200,"latency_ms":164}
+{"ts":"2026-11-20T14:21:40.164Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"49a9ac02e1e11b33","pool_active":20,"pool_max":20,"pool_pending":52}
+{"ts":"2026-11-20T14:21:42.851Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4b225cf8c7d7d374","pool_active":20,"pool_max":20,"pool_pending":139}
+{"ts":"2026-11-20T14:21:45.704Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"2fa716bf173ead2a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:21:46.596Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"020ec975a6192ff3","pool_active":20,"pool_max":20,"pool_pending":109}
+{"ts":"2026-11-20T14:21:52.526Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"e580aa4b7ad604d8","pool_active":20,"pool_max":20,"pool_pending":92}
+{"ts":"2026-11-20T14:21:52.629Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"b9b06d81160d5821"}
+{"ts":"2026-11-20T14:21:54.534Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"21a630b781ea386d","pool_active":20,"pool_max":20,"pool_pending":112}
+{"ts":"2026-11-20T14:21:55.523Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8880e0bc33f73775","route":"/api/orders/{id}","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:21:58.270Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c275b7a1e48eebe5","pool_active":20,"pool_max":20,"pool_pending":108}
+{"ts":"2026-11-20T14:22:02.524Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"a576204720144b67"}
+{"ts":"2026-11-20T14:22:02.859Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9244f815d0b3115f","pool_active":20,"pool_max":20,"pool_pending":37}
+{"ts":"2026-11-20T14:22:04.209Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"d0088064ac7698c1"}
+{"ts":"2026-11-20T14:22:05.846Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d8b68c6e56a99f5e","pool_active":20,"pool_max":20,"pool_pending":41}
+{"ts":"2026-11-20T14:22:08.817Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4bceb4493d70c616","pool_active":20,"pool_max":20,"pool_pending":32}
+{"ts":"2026-11-20T14:22:12.269Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7f8eeb585aef342c","pool_active":20,"pool_max":20,"pool_pending":33}
+{"ts":"2026-11-20T14:22:13.625Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"4bcdbe879beec2a8"}
+{"ts":"2026-11-20T14:22:17.315Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1908b3dd0b1f2a1d","pool_active":20,"pool_max":20,"pool_pending":134}
+{"ts":"2026-11-20T14:22:19.752Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4d793840bf4e5480"}
+{"ts":"2026-11-20T14:22:22.143Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3de93776522e2f89","route":"/api/orders/{id}","status":200,"latency_ms":42}
+{"ts":"2026-11-20T14:22:22.913Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"43728079f4c8b2a7","pool_active":20,"pool_max":20,"pool_pending":97}
+{"ts":"2026-11-20T14:22:24.972Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"fe59584042704f17","pool_active":20,"pool_max":20,"pool_pending":119}
+{"ts":"2026-11-20T14:22:27.409Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"f025ce8118909d00","pool_active":20,"pool_max":20,"pool_pending":47}
+{"ts":"2026-11-20T14:22:32.515Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b0bdefc8f6d1633c","pool_active":20,"pool_max":20,"pool_pending":61}
+{"ts":"2026-11-20T14:22:35.383Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"7701e4915229bfa8","route":"/api/orders","status":200,"latency_ms":115}
+{"ts":"2026-11-20T14:22:35.498Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"75857c721724fda6","pool_active":20,"pool_max":20,"pool_pending":106}
+{"ts":"2026-11-20T14:22:36.598Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"495ffb449a945148","route":"/api/orders/{id}","status":200,"latency_ms":144}
+{"ts":"2026-11-20T14:22:38.925Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"fff0998b047ec013","pool_active":20,"pool_max":20,"pool_pending":74}
+{"ts":"2026-11-20T14:22:43.135Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b14e8098af59f10c","route":"/api/orders","status":200,"latency_ms":23}
+{"ts":"2026-11-20T14:22:43.350Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0d3998c5a3bef393","pool_active":20,"pool_max":20,"pool_pending":128}
+{"ts":"2026-11-20T14:22:45.474Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"91981d733ff767d3","route":"/api/orders","status":200,"latency_ms":150}
+{"ts":"2026-11-20T14:22:46.703Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c2f5dadbb91be4be","route":"/api/orders","status":200,"latency_ms":21}
+{"ts":"2026-11-20T14:22:47.369Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"59b9bec937ff04d0","pool_active":20,"pool_max":20,"pool_pending":79}
+{"ts":"2026-11-20T14:22:49.218Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"338bd7bc5a3fe380","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:22:49.705Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"64fd1d55494001cc","route":"/api/orders/{id}","status":200,"latency_ms":174}
+{"ts":"2026-11-20T14:22:52.318Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"04381c4b4e7be09d","pool_active":20,"pool_max":20,"pool_pending":118}
+{"ts":"2026-11-20T14:22:55.653Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d9ba5f88545aa449","route":"/api/orders/{id}","status":200,"latency_ms":132}
+{"ts":"2026-11-20T14:22:56.611Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"9627bd67ae0eca7f","pool_active":20,"pool_max":20,"pool_pending":130}
+{"ts":"2026-11-20T14:22:57.749Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0502da08e11ee80c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:23:00.994Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"40bc79fafec890d0","pool_active":20,"pool_max":20,"pool_pending":62}
+{"ts":"2026-11-20T14:23:03.447Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"23c083c0fea93645"}
+{"ts":"2026-11-20T14:23:05.378Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"e61a1b9824b80723","pool_active":20,"pool_max":20,"pool_pending":114}
+{"ts":"2026-11-20T14:23:07.550Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4b1b3c5a7fc85a64","pool_active":20,"pool_max":20,"pool_pending":107}
+{"ts":"2026-11-20T14:23:13.238Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"52edb3a0417cfe4f","pool_active":20,"pool_max":20,"pool_pending":64}
+{"ts":"2026-11-20T14:23:16.249Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"429cd9b61e338ab9"}
+{"ts":"2026-11-20T14:23:18.312Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"1ad68af37b1e246e","pool_active":20,"pool_max":20,"pool_pending":78}
+{"ts":"2026-11-20T14:23:20.381Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"0cbbb24fb5d77e9e","pool_active":20,"pool_max":20,"pool_pending":52}
+{"ts":"2026-11-20T14:23:24.314Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"f712fa0f30975be1"}
+{"ts":"2026-11-20T14:23:25.813Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"8bb5527732c8c406","pool_active":20,"pool_max":20,"pool_pending":57}
+{"ts":"2026-11-20T14:23:27.847Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d05c693634886d8e","pool_active":20,"pool_max":20,"pool_pending":121}
+{"ts":"2026-11-20T14:23:29.116Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"c2e2e52b2e2fd7eb"}
+{"ts":"2026-11-20T14:23:31.932Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5643fe309f742e54","pool_active":20,"pool_max":20,"pool_pending":124}
+{"ts":"2026-11-20T14:23:37.109Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2189949ce426996c"}
+{"ts":"2026-11-20T14:23:37.770Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d209ab22496d7abe","pool_active":20,"pool_max":20,"pool_pending":78}
+{"ts":"2026-11-20T14:23:38.118Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"7e98b31c6b832fe6"}
+{"ts":"2026-11-20T14:23:41.344Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c4dfa93363f5c373","pool_active":20,"pool_max":20,"pool_pending":122}
+{"ts":"2026-11-20T14:23:42.523Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"926323d2e0f3bc9c","rows":3}
+{"ts":"2026-11-20T14:23:46.264Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"416b36bf90fca2ca","pool_active":20,"pool_max":20,"pool_pending":108}
+{"ts":"2026-11-20T14:23:50.876Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c375b049281c5f45","pool_active":20,"pool_max":20,"pool_pending":48}
+{"ts":"2026-11-20T14:23:56.709Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"421f63ceba6d92dc","pool_active":20,"pool_max":20,"pool_pending":60}
+{"ts":"2026-11-20T14:23:57.997Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8cd8b55f7ce76d69","route":"/api/orders","status":200,"latency_ms":78}
+{"ts":"2026-11-20T14:23:59.800Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"08af14f15c16ca00"}
+{"ts":"2026-11-20T14:23:59.983Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c004a6b0d608a564","pool_active":20,"pool_max":20,"pool_pending":41}
+{"ts":"2026-11-20T14:24:01.069Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"bb8440baa214067b","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:04.883Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"31db3da2541ef4aa","pool_active":20,"pool_max":20,"pool_pending":132}
+{"ts":"2026-11-20T14:24:05.381Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/7144 took 1210ms (threshold 1000ms)","trace_id":"866022aa7493386d"}
+{"ts":"2026-11-20T14:24:06.232Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"a476d2f5682891f4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:08.228Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"6a97a6bd221022ce"}
+{"ts":"2026-11-20T14:24:10.206Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"2ab80f1058db7ef5"}
+{"ts":"2026-11-20T14:24:10.283Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ade46f7dac3ce78e","pool_active":20,"pool_max":20,"pool_pending":82}
+{"ts":"2026-11-20T14:24:15.449Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"f0b2b4366962d42f"}
+{"ts":"2026-11-20T14:24:16.194Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"638ad03dfaecee2d","pool_active":20,"pool_max":20,"pool_pending":52}
+{"ts":"2026-11-20T14:24:19.712Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"10bcfc6bb72df65c","pool_active":20,"pool_max":20,"pool_pending":124}
+{"ts":"2026-11-20T14:24:24.323Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"690ae881e637e566","pool_active":20,"pool_max":20,"pool_pending":94}
+{"ts":"2026-11-20T14:24:26.689Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"b0822d955295a3f7"}
+{"ts":"2026-11-20T14:24:27.214Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"6cd5633afca2ccb8","pool_active":20,"pool_max":20,"pool_pending":33}
+{"ts":"2026-11-20T14:24:28.254Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"fa210d023326b4e4"}
+{"ts":"2026-11-20T14:24:30.448Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"cba2f88127218c85","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:31.108Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"22e464a67d606a9d"}
+{"ts":"2026-11-20T14:24:32.995Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"b275df5f34601893","pool_active":20,"pool_max":20,"pool_pending":115}
+{"ts":"2026-11-20T14:24:33.434Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a6a86ae3d4512327","rows":3}
+{"ts":"2026-11-20T14:24:35.902Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"980fdab4cf2f71f3","route":"/api/orders","status":200,"latency_ms":100}
+{"ts":"2026-11-20T14:24:37.091Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"bfe8c2faf720e4f2","pool_active":20,"pool_max":20,"pool_pending":63}
+{"ts":"2026-11-20T14:24:37.950Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"59e9990b1e0228c3","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:24:41.774Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"47653b494dbac19c"}
+{"ts":"2026-11-20T14:24:42.622Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"7110bda8a2b2713d","pool_active":20,"pool_max":20,"pool_pending":127}
+{"ts":"2026-11-20T14:24:43.927Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5a269d275e401bad"}
+{"ts":"2026-11-20T14:24:47.540Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"366d2acc803fc92c"}
+{"ts":"2026-11-20T14:24:48.194Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"00aff79003079187","pool_active":20,"pool_max":20,"pool_pending":81}
+{"ts":"2026-11-20T14:24:49.798Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"1552d8849cc73d36"}
+{"ts":"2026-11-20T14:24:53.929Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"a683137e1d3e8a6c"}
+{"ts":"2026-11-20T14:24:54.156Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"284164116b4b1430","pool_active":20,"pool_max":20,"pool_pending":43}
+{"ts":"2026-11-20T14:24:56.745Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"d5ae970fb82ddc9a","pool_active":20,"pool_max":20,"pool_pending":105}
+{"ts":"2026-11-20T14:24:59.491Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"bdfa38f3370fdfd3","pool_active":20,"pool_max":20,"pool_pending":91}
+{"ts":"2026-11-20T14:25:01.004Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5acea93a6835fb28","route":"/api/orders","status":200,"latency_ms":169}
+{"ts":"2026-11-20T14:25:01.567Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"5237aa64a5493850","route":"/api/orders/{id}","status":200,"latency_ms":83}
+{"ts":"2026-11-20T14:25:04.286Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"ba1b3908e77dd13d","pool_active":20,"pool_max":20,"pool_pending":107}
+{"ts":"2026-11-20T14:25:05.257Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ae252cce3d3ceec7","route":"/api/orders/{id}","status":200,"latency_ms":108}
+{"ts":"2026-11-20T14:25:06.725Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"41075bada4f59a6e","pool_active":20,"pool_max":20,"pool_pending":73}
+{"ts":"2026-11-20T14:25:09.374Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"1127f742b971b1b5","rows":3}
+{"ts":"2026-11-20T14:25:11.341Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"92ee32b33d3d25c7","pool_active":20,"pool_max":20,"pool_pending":31}
+{"ts":"2026-11-20T14:25:13.862Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"67bff8d26ff98fe8"}
+{"ts":"2026-11-20T14:25:17.260Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"46be28800f121c44","pool_active":20,"pool_max":20,"pool_pending":85}
+{"ts":"2026-11-20T14:25:20.224Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"e38abe9ea9def8d1","rows":3}
+{"ts":"2026-11-20T14:25:22.093Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"de5a07166adc1052","pool_active":20,"pool_max":20,"pool_pending":90}
+{"ts":"2026-11-20T14:25:23.032Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"005df7e3191b7418","route":"/api/orders","status":200,"latency_ms":115}
+{"ts":"2026-11-20T14:25:25.525Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"d15fd6e09a8c96a7","route":"/api/orders","status":200,"latency_ms":141}
+{"ts":"2026-11-20T14:25:26.746Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"5940489765bbaa65","pool_active":20,"pool_max":20,"pool_pending":38}
+{"ts":"2026-11-20T14:25:31.923Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"2b758c17d0ef3430","pool_active":20,"pool_max":20,"pool_pending":49}
+{"ts":"2026-11-20T14:25:35.101Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0ab5dbc959e7ce82","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:25:35.419Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"bec95bc6e50e0bd8","pool_active":20,"pool_max":20,"pool_pending":135}
+{"ts":"2026-11-20T14:25:39.398Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"6ffb394b2608e456","pool_active":20,"pool_max":20,"pool_pending":134}
+{"ts":"2026-11-20T14:25:43.455Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"e191bd3e28b88a61","pool_active":20,"pool_max":20,"pool_pending":62}
+{"ts":"2026-11-20T14:25:43.947Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"7a511865da22b8a2","rows":3}
+{"ts":"2026-11-20T14:25:45.010Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f08316a2b91ef8d7"}
+{"ts":"2026-11-20T14:25:46.627Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"f9219787ad8a8602"}
+{"ts":"2026-11-20T14:25:47.426Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"c2c7255f3273a2db","pool_active":20,"pool_max":20,"pool_pending":70}
+{"ts":"2026-11-20T14:25:48.167Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"2a8e9a1d01dd3fe0"}
+{"ts":"2026-11-20T14:25:51.760Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"a3ff50dbbbff469f","route":"/api/orders","status":200,"latency_ms":39}
+{"ts":"2026-11-20T14:25:53.124Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"4d7f779645f9f257","pool_active":20,"pool_max":20,"pool_pending":57}
+{"ts":"2026-11-20T14:25:53.735Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"97b44c8d617f9a5e","rows":3}
+{"ts":"2026-11-20T14:25:57.835Z","level":"ERROR","service":"orders-api","msg":"HikariPool-1 - Connection is not available, request timed out after 30000ms.","trace_id":"da7aa7f47ff4aa22","pool_active":20,"pool_max":20,"pool_pending":95}
+{"ts":"2026-11-20T14:25:58.615Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"4b49b129c6971f37","route":"/api/orders/{id}","status":200,"latency_ms":36}
+{"ts":"2026-11-20T14:26:03.957Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"83cee36d20936119"}
+{"ts":"2026-11-20T14:26:04.827Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"4676f57d73b9ad10"}
+{"ts":"2026-11-20T14:26:18.056Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f010bfff269ab8ae","route":"/api/orders/{id}","status":200,"latency_ms":51}
+{"ts":"2026-11-20T14:26:23.693Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"57b611dd4c66110e","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:30.616Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"e54561c8b43c0936"}
+{"ts":"2026-11-20T14:26:36.292Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6b658858d1c32c3c","route":"/api/orders","status":200,"latency_ms":19}
+{"ts":"2026-11-20T14:26:43.086Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6230a4fdb5c5555e","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:26:46.680Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"ec0aae7af3396e99"}
+{"ts":"2026-11-20T14:26:52.383Z","level":"INFO","service":"orders-api","msg":"retry succeeded for request to inventory-svc after 1 attempt(s)","trace_id":"50f79fc1047da81c"}
+{"ts":"2026-11-20T14:26:59.638Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c0a5d3396b6daa41","route":"/api/orders/{id}","status":200,"latency_ms":87}
+{"ts":"2026-11-20T14:27:08.174Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3a1c7cc06b5a8f8e","route":"/api/orders/{id}","status":200,"latency_ms":22}
+{"ts":"2026-11-20T14:27:10.377Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"3032eec5c857a14b","route":"/api/orders","status":200,"latency_ms":95}
+{"ts":"2026-11-20T14:27:11.234Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6536ccfa55ccdd1f","route":"/api/orders/{id}","status":200,"latency_ms":90}
+{"ts":"2026-11-20T14:27:17.277Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"dec474c57725ac47","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:27:28.785Z","level":"INFO","service":"orders-api","msg":"user session refreshed","trace_id":"0a7db2af8011ca00"}
+{"ts":"2026-11-20T14:27:29.348Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"4e2325a720f0ab66"}
+{"ts":"2026-11-20T14:27:30.506Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"5ca54aad8ffd5ba3","rows":3}
+{"ts":"2026-11-20T14:27:37.556Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"577852b6148647e5"}
+{"ts":"2026-11-20T14:27:39.346Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c2cabb446b96fa8c","route":"/api/orders","status":200,"latency_ms":50}
+{"ts":"2026-11-20T14:27:43.358Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"0d27ad61fd4a41d6","route":"/api/orders/{id}","status":200,"latency_ms":94}
+{"ts":"2026-11-20T14:27:46.145Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"e21bc4f42d844937"}
+{"ts":"2026-11-20T14:27:53.286Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"8a93552e43f06149"}
+{"ts":"2026-11-20T14:27:54.239Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"ae284d1949ddfbe6","route":"/api/orders","status":200,"latency_ms":174}
+{"ts":"2026-11-20T14:27:54.942Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"f1620e1b886da569","route":"/api/orders","status":200,"latency_ms":54}
+{"ts":"2026-11-20T14:27:59.409Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"0bebd88778e30e3a","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:02.788Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"da214d057ba020f9","route":"/api/orders/{id}","status":200,"latency_ms":62}
+{"ts":"2026-11-20T14:28:12.501Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"8322e5b66ac37591","route":"/api/orders","status":200,"latency_ms":151}
+{"ts":"2026-11-20T14:28:16.488Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"8517922fc98509d4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:20.666Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"84629a59b4351dee","route":"/api/orders/{id}","status":200,"latency_ms":15}
+{"ts":"2026-11-20T14:28:25.675Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"b93c032ae99eb7b3","route":"/api/orders","status":200,"latency_ms":84}
+{"ts":"2026-11-20T14:28:28.843Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"49f18604a9aa0036"}
+{"ts":"2026-11-20T14:28:31.927Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"235fb37448fd9fd8","rows":3}
+{"ts":"2026-11-20T14:28:34.776Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"107593d24e81c0b9"}
+{"ts":"2026-11-20T14:28:35.790Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"6f5b50050a915c9c","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:28:59.428Z","level":"WARN","service":"orders-api","msg":"slow request: GET /api/orders/4739 took 1210ms (threshold 1000ms)","trace_id":"56036d36d3105c51"}
+{"ts":"2026-11-20T14:29:05.311Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"2d78635d27c9f056","rows":3}
+{"ts":"2026-11-20T14:29:07.357Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"5576366f0caecc32"}
+{"ts":"2026-11-20T14:29:09.907Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"6b5b0e2b53a2f0a3","route":"/api/orders","status":200,"latency_ms":54}
+{"ts":"2026-11-20T14:29:15.731Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"187ff7ee8247a9a1","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:29:26.318Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"4cee8b3958ff4a03","rows":3}
+{"ts":"2026-11-20T14:29:28.886Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"6f4876f30cde9730","rows":3}
+{"ts":"2026-11-20T14:29:29.804Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"84fca9dc8b02f733"}
+{"ts":"2026-11-20T14:29:33.094Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"ed861b4a8db4c5ef","rows":3}
+{"ts":"2026-11-20T14:29:35.691Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"55e4ee64fedea36e","route":"/api/orders","status":200,"latency_ms":13}
+{"ts":"2026-11-20T14:29:37.624Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"f6252f99f1e3cac4","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:29:39.254Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"a1f20ecfadd1fb33","rows":3}
+{"ts":"2026-11-20T14:29:42.464Z","level":"DEBUG","service":"orders-api","msg":"cache lookup","trace_id":"45e84029857d3658","key_prefix":"order:","hit":true}
+{"ts":"2026-11-20T14:29:45.194Z","level":"INFO","service":"orders-api","msg":"request completed","trace_id":"c266c331ad8911ec","route":"/api/orders/{id}","status":200,"latency_ms":14}
+{"ts":"2026-11-20T14:29:47.291Z","level":"DEBUG","service":"orders-api","msg":"db query executed","trace_id":"8300d02e7e17c79d","rows":3}
+{"ts":"2026-11-20T14:29:50.513Z","level":"INFO","service":"orders-api","msg":"healthcheck ok","trace_id":"41ce354e2373ff70"}
+{"ts":"2026-11-20T14:29:53.165Z","level":"WARN","service":"orders-api","msg":"feature flag 'new-checkout-ui' not found, using default=false","trace_id":"b73795a89a4254ad"}

@@ -1,0 +1,397 @@
+2026-11-20T14:00:11.289Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:15.557Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:00:18.139Z INFO  [payments-api] processed payment intent pi_539b60486b amount=EUR 156.39
+2026-11-20T14:00:22.694Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:23.681Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:00:29.469Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:00:33.001Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:00:53.548Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:03.262Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:04.120Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:11.269Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:14.323Z INFO  [payments-api] processed payment intent pi_8d0bf16991 amount=EUR 889.68
+2026-11-20T14:01:17.989Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:01:19.805Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:27.261Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:41.229Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:01:48.325Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:01:55.268Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:01:57.860Z INFO  [payments-api] processed payment intent pi_2653bebda4 amount=EUR 736.30
+2026-11-20T14:02:03.483Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:04.976Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:02:19.437Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:02:21.642Z INFO  [payments-api] processed payment intent pi_c8f4730619 amount=EUR 335.77
+2026-11-20T14:02:25.053Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:02:26.677Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:02:45.211Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:01.798Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:07.801Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:03:13.494Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:03:25.404Z INFO  [payments-api] processed payment intent pi_7501f1bba9 amount=EUR 187.24
+2026-11-20T14:03:35.083Z INFO  [payments-api] processed payment intent pi_0394d5d7cc amount=EUR 646.99
+2026-11-20T14:03:41.377Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:03:58.340Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:16.064Z INFO  [payments-api] processed payment intent pi_7f3f6235f9 amount=EUR 507.17
+2026-11-20T14:04:21.366Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:04:23.873Z INFO  [payments-api] processed payment intent pi_7b581ec79c amount=EUR 743.11
+2026-11-20T14:04:28.678Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:04:39.871Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:04:46.059Z INFO  [payments-api] processed payment intent pi_7eca65a524 amount=EUR 77.13
+2026-11-20T14:04:47.541Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:05:08.029Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:11.648Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:17.940Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:05:21.045Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:05:25.554Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:05:35.584Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:52.847Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:05:57.225Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:06:01.962Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:03.312Z INFO  [payments-api] processed payment intent pi_383b8c790b amount=EUR 824.24
+2026-11-20T14:06:14.756Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:21.146Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:33.742Z INFO  [payments-api] processed payment intent pi_3b40483db5 amount=EUR 365.52
+2026-11-20T14:06:37.184Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:06:38.340Z INFO  [payments-api] processed payment intent pi_26d6b881c4 amount=EUR 316.41
+2026-11-20T14:06:40.250Z INFO  [payments-api] processed payment intent pi_596785581a amount=EUR 527.20
+2026-11-20T14:06:49.168Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:06:56.798Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:01.610Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:03.674Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:10.003Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:10.521Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:12.719Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:16.801Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:19.942Z INFO  [payments-api] processed payment intent pi_244cf63542 amount=EUR 10.33
+2026-11-20T14:07:22.319Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:26.178Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:36.804Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:37.752Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:07:40.771Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:07:43.891Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:44.384Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:07:46.434Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:07:48.762Z INFO  [payments-api] processed payment intent pi_644e0d5442 amount=EUR 242.14
+2026-11-20T14:08:02.297Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:08:03.490Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:06.672Z INFO  [payments-api] processed payment intent pi_d3900ad877 amount=EUR 884.85
+2026-11-20T14:08:21.421Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:23.713Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:08:28.002Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:08:42.663Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:08:46.268Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:08:51.049Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:09:03.176Z INFO  [payments-api] processed payment intent pi_dcde929a48 amount=EUR 489.90
+2026-11-20T14:09:06.710Z INFO  [payments-api] processed payment intent pi_2ebb3f86bd amount=EUR 208.06
+2026-11-20T14:09:10.776Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:09:14.631Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:17.744Z INFO  [payments-api] processed payment intent pi_5e5e2c95d9 amount=EUR 319.56
+2026-11-20T14:09:18.701Z INFO  [payments-api] processed payment intent pi_124b9a9ff0 amount=EUR 584.05
+2026-11-20T14:09:24.342Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:09:33.003Z INFO  [payments-api] processed payment intent pi_44a282b7a4 amount=EUR 363.69
+2026-11-20T14:09:41.308Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:49.057Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:09:51.827Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:09:55.696Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:14.091Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:16.573Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:19.631Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:10:21.921Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:28.597Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:10:46.867Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:47.829Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:10:48.978Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:10:52.724Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:02.107Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:11:06.325Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:13.398Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:11:25.750Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:38.606Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:45.380Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:50.355Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:11:53.576Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:11:54.207Z INFO  [payments-api] processed payment intent pi_8ddbaf4125 amount=EUR 480.51
+2026-11-20T14:11:55.734Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:11:57.116Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:11:59.803Z INFO  [payments-api] processed payment intent pi_54817ce88c amount=EUR 499.34
+2026-11-20T14:12:02.760Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:10.092Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:11.839Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:15.165Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:21.119Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:27.250Z INFO  [payments-api] processed payment intent pi_b39504523d amount=EUR 698.67
+2026-11-20T14:12:29.112Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:12:34.893Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:12:51.628Z INFO  [payments-api] processed payment intent pi_a28e07e801 amount=EUR 706.07
+2026-11-20T14:12:54.376Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:12:57.965Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:00.299Z INFO  [payments-api] processed payment intent pi_96fc24bdbe amount=EUR 414.99
+2026-11-20T14:13:00.827Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:01.948Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:11.142Z INFO  [payments-api] processed payment intent pi_f7324c3b62 amount=EUR 519.82
+2026-11-20T14:13:14.076Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:13:27.947Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:13:48.721Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:13:53.902Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:04.963Z INFO  [payments-api] processed payment intent pi_6f5267cf8b amount=EUR 50.34
+2026-11-20T14:14:12.000Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:14.529Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:14:17.086Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:14:19.602Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:20.464Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:21.713Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:14:23.400Z INFO  [payments-api] processed payment intent pi_12500d86e4 amount=EUR 779.07
+2026-11-20T14:14:26.641Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:27.007Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:14:35.005Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:36.063Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:42.198Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:46.276Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:14:46.694Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:14:49.758Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:54.230Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:14:59.084Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:07.746Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:11.460Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:15.015Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:23.902Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:24.184Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:25.192Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:28.340Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:30.075Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:15:32.329Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:15:34.468Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:41.363Z INFO  [payments-api] processed payment intent pi_938490c331 amount=EUR 634.08
+2026-11-20T14:15:42.527Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:47.072Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:49.550Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:51.175Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:52.399Z INFO  [payments-api] processed payment intent pi_e1d57a4ed2 amount=EUR 199.76
+2026-11-20T14:15:55.192Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:15:56.081Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:15:58.249Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:15:59.469Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:03.105Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:10.604Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:15.268Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:16.002Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:18.415Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:16:21.122Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:23.715Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:27.855Z INFO  [payments-api] processed payment intent pi_612d1d2bad amount=EUR 898.85
+2026-11-20T14:16:31.604Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:31.654Z INFO  [payments-api] processed payment intent pi_31bd24771a amount=EUR 546.69
+2026-11-20T14:16:39.521Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:46.022Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:16:47.471Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:16:48.227Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:16:48.470Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:16:56.978Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:04.096Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:05.666Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:17:09.991Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:17:11.898Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:17.223Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:17.629Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:22.230Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:17:25.835Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:31.219Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:17:32.677Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:39.143Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:42.256Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:43.845Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:45.487Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:49.973Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:17:55.431Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:17:58.681Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:03.988Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:04.500Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:11.111Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:18:12.581Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:14.132Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:15.415Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:18:16.916Z INFO  [payments-api] processed payment intent pi_6867e15dfe amount=EUR 389.57
+2026-11-20T14:18:19.026Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:23.964Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:24.463Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:28.019Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:30.611Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:32.076Z INFO  [payments-api] processed payment intent pi_b0b3f84e97 amount=EUR 326.76
+2026-11-20T14:18:34.085Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:36.245Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:18:40.304Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:18:41.171Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:47.052Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:18:49.843Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:18:53.322Z INFO  [payments-api] processed payment intent pi_16b1786374 amount=EUR 112.55
+2026-11-20T14:18:57.946Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:00.904Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:06.481Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:11.924Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:12.774Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:21.685Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:27.361Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:29.836Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:19:31.633Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:33.311Z INFO  [payments-api] processed payment intent pi_3de593aa8a amount=EUR 236.46
+2026-11-20T14:19:38.597Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:38.795Z INFO  [payments-api] processed payment intent pi_ce1cd6898e amount=EUR 492.61
+2026-11-20T14:19:43.060Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:49.644Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:53.767Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:19:54.069Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:19:54.883Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:19:58.881Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:02.994Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:03.762Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:07.282Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:09.677Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:17.811Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:20:18.142Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:23.126Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:25.150Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:25.542Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:26.174Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:27.199Z INFO  [payments-api] processed payment intent pi_f55c0ff4f6 amount=EUR 361.72
+2026-11-20T14:20:33.633Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:39.319Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:20:40.066Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:44.646Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:20:45.427Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:47.920Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:20:52.715Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:20:58.791Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:01.355Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:03.872Z INFO  [payments-api] processed payment intent pi_c4f2d23f5c amount=EUR 820.81
+2026-11-20T14:21:05.255Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:07.991Z INFO  [payments-api] processed payment intent pi_61cf945afa amount=EUR 503.71
+2026-11-20T14:21:13.298Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:17.233Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:17.731Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:21.739Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:22.256Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:21:24.419Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:25.414Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:29.510Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:29.787Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:21:32.480Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:21:35.089Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:38.586Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:41.113Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:21:42.978Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:49.595Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:21:55.587Z INFO  [payments-api] processed payment intent pi_cbad90cf5a amount=EUR 108.62
+2026-11-20T14:21:56.953Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:02.547Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:05.520Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:06.280Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:10.353Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:10.427Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:11.658Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:17.181Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:19.052Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:21.557Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:25.884Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:31.475Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:33.430Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:22:34.576Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:38.186Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:22:41.568Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:47.062Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:22:49.547Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:55.940Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:22:56.268Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:22:57.777Z INFO  [payments-api] processed payment intent pi_24b986bb81 amount=EUR 130.14
+2026-11-20T14:23:02.653Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:03.200Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:08.425Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:10.036Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:12.722Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:17.843Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:18.209Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:23.045Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:25.514Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:23:31.127Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:37.908Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:42.860Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:23:43.742Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:46.009Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:46.752Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:23:51.739Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:23:53.271Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:23:59.929Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:01.243Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:24:06.127Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:09.565Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:10.382Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:17.031Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:17.919Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:21.323Z INFO  [payments-api] processed payment intent pi_0008527e95 amount=EUR 648.00
+2026-11-20T14:24:23.670Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:25.471Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:31.796Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:32.463Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:34.383Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:24:39.361Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:45.819Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:49.133Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:51.766Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:24:51.944Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:24:59.941Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:03.702Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:06.500Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:13.922Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:18.123Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:18.313Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:23.174Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:28.185Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:33.508Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:33.981Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:37.827Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:41.356Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:25:42.230Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:25:46.095Z INFO  [payments-api] processed payment intent pi_3c8a08b48e amount=EUR 835.03
+2026-11-20T14:25:46.732Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:52.726Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:25:53.451Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:25:58.421Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:00.120Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:01.641Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:26:06.235Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:14.145Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:14.607Z INFO  [payments-api] processed payment intent pi_902e93c609 amount=EUR 235.44
+2026-11-20T14:26:19.939Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:22.325Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:24.073Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:28.425Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:26:30.163Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:35.420Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:41.219Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:41.453Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:47.073Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:26:47.684Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:26:52.251Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:26:55.249Z ERROR [payments-api] java.net.UnknownHostException: fraud-svc.production.svc.cluster.local: Temporary failure in name resolution
+2026-11-20T14:27:01.323Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:27:17.416Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:27:28.462Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:27:42.419Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:27:53.683Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:00.112Z INFO  [payments-api] processed payment intent pi_52fb87a8c6 amount=EUR 320.51
+2026-11-20T14:28:02.045Z INFO  [payments-api] processed payment intent pi_c1ab2f6606 amount=EUR 168.42
+2026-11-20T14:28:03.664Z INFO  [payments-api] processed payment intent pi_9187eda389 amount=EUR 730.92
+2026-11-20T14:28:22.144Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:23.876Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:29.282Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:37.993Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:28:43.647Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:28:54.634Z INFO  [payments-api] fx rates refreshed from cache (age=42s)
+2026-11-20T14:28:56.500Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:06.363Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:12.570Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:29:14.968Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:16.949Z INFO  [payments-api] processed payment intent pi_c28cf63ff7 amount=EUR 587.41
+2026-11-20T14:29:22.361Z DEBUG [payments-api] GC pause young generation 12ms
+2026-11-20T14:29:24.717Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-20T14:29:51.691Z WARN  [payments-api] deprecated config key 'payments.legacyMode' is set; it will be removed in v3
+2026-11-20T14:30:01.668Z INFO  [payments-api] fx rates refreshed from cache (age=42s)

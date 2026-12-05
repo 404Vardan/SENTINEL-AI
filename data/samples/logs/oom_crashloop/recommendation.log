@@ -1,0 +1,21 @@
+2026-11-20T14:08:00.000Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:10:52.951Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:13:25.451Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:17:21.660Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:20:20.460Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:22:54.624Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
+2026-11-20T14:26:38.104Z ERROR [recommendation] Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.shop.reco.EmbeddingCache.put(EmbeddingCache.java:88)
