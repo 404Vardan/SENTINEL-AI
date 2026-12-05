@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in the engine, API, CLI or UI does not work as documented.
+title: "[bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Do not paste secrets or production logs that contain personal data.**
+        Security issues go to a [private advisory](https://github.com/404Vardan/SENTINEL-AI/security/advisories/new), not here.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Engine / detection, Report schema, REST API, CLI, Web UI, Docker / start.sh, Evaluation, Documentation]
+    validations: { required: true }
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [offline (deterministic), auto (Claude-assisted), not applicable]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, sample name or a minimal (redacted) log excerpt.
+      render: shell
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes:
+      label: Relevant report fields
+      description: For a wrong result, paste `root_cause`, the relevant `findings`, `validation` and `generation` (redacted).
+      render: json
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      placeholder: "e.g. 63159f1, or engine_version from GET /api/v1/health"
+  - type: dropdown
+    id: run
+    attributes:
+      label: How are you running it?
+      options: [docker compose, ./start.sh --local, CLI only, other]

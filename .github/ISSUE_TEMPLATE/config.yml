@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/404Vardan/SENTINEL-AI/security/advisories/new
+    about: Please do not open public issues for vulnerabilities. Use a private security advisory.
+  - name: Read the docs
+    url: https://github.com/404Vardan/SENTINEL-AI/tree/main/docs
+    about: Architecture, security design, evaluation and the demo guide.

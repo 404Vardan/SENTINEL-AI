@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SENTINEL">
+  <title>SENTINEL</title>
+  <rect width="64" height="64" fill="#111110"/>
+  <!-- the three red slashes of the SENTINEL /// wordmark -->
+  <polygon points="14,50 24,14 30,14 20,50" fill="#ff3b1f"/>
+  <polygon points="27,50 37,14 43,14 33,50" fill="#ff3b1f"/>
+  <polygon points="40,50 50,14 56,14 46,50" fill="#ff3b1f"/>
+  <!-- hairline baseline: the paper rule -->
+  <rect x="8" y="55" width="48" height="2" fill="#e8e3d6"/>
+</svg>

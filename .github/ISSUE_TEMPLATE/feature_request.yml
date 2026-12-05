@@ -1,0 +1,30 @@
+name: Feature or detection request
+description: Suggest a feature, a new failure signature or a runbook.
+title: "[feature] "
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [New failure signature / missed wording, New runbook, Engine feature, API / CLI, Web UI, Evaluation, Other]
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can't you do today? For a missed detection, paste the (redacted) log wording SENTINEL left undetermined.
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations: { required: true }
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Design principles
+      description: SENTINEL never lets the model author commands, citations or the summary.
+      options:
+        - label: This keeps commands verbatim from runbooks and citations resolved by code.
+        - label: For a new signature, I understand it must be validated on new held-out data, not on the existing probes.

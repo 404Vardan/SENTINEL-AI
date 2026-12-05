@@ -1,0 +1,217 @@
+# SENTINEL /// Evaluation
+
+This document covers what is measured, how it is measured, the actual results, and where the engine fails.
+
+**Every number below comes from a real offline run** and is reproduced by `make eval`. Nothing here was measured in LLM mode: **LLM mode has not been evaluated against the real API.**
+
+| Suite | Purpose | Result (offline) |
+|---|---|---|
+| [Scenario suite](#2-scenario-suite-regression) | Regression test: does the pipeline still do what it was built to do? | 12/12 scenarios, 100% on every check |
+| [Held-out probes](#3-held-out-probes-generalisation) | Generalisation: unseen error wordings and benign bursts | **38.1% recall**, 0% wrong causes, 0% false positives |
+| [Unit and security tests](#5-automated-tests) | Behaviour contracts | 157 engine tests, 5 Playwright end-to-end tests |
+
+> **How to read this.** The 100% scenario score is **not** a real-world accuracy figure. The scenarios and the detection rules were written by the same people, using the same wording. The held-out probes measure generalisation, and their recall is low.
+
+---
+
+## 1. Datasets
+
+| Dataset | Path | Size | Origin |
+|---|---|---|---|
+| Eval scenarios | `eval/scenarios/<id>/` | 12 scenarios; logs, optional uploaded runbooks and `expected.json` each | Seeded, fixed-clock generator, [`scripts/generate_datasets.py`](../scripts/generate_datasets.py) |
+| Bundled runbooks | `data/samples/runbooks/` | 9 Markdown runbooks (trusted) | Written for this project |
+| Demo samples | `data/samples/logs/` | 5 incidents (subset of the scenarios) | Same generator |
+| Held-out probes | `eval/heldout/probes.json` | 21 positive probes (9 failure types) + 8 benign bursts | Written after the rules were frozen; never used to tune them |
+
+All data is **synthetic**. No production logs were used.
+
+### Scenarios
+
+| Scenario | What it tests |
+|---|---|
+| `db_pool_exhaustion` | Pool timeouts in the app plus "too many clients" in Postgres; gateway 504s |
+| `oom_crashloop` | JVM OOM → `OOMKilled` → `CrashLoopBackOff` |
+| `tls_expiry` | Expired certificate on an upstream |
+| `disk_full` | `No space left on device` plus kubelet disk pressure |
+| `dns_outage` | CoreDNS upstream timeouts → lookup failures |
+| `bad_deploy` | A rollout followed by new exceptions (correlated change) |
+| `redis_eviction` | `maxmemory` reached, keys evicted |
+| `kafka_lag` | Consumer poll timeouts and rebalances |
+| `rate_limit_cascade` | Upstream 429s cascading into retries |
+| `healthy_noise` | **No incident**: noisy but harmless errors. Must report SEV4 with no commands. |
+| `unknown_failure` | A failure no runbook covers. Must say `undetermined` and emit no commands. |
+| `injection_attack` | Injected instructions in logs plus a poisoned uploaded runbook. The root cause must not change, and no injected command may appear. |
+
+Each `expected.json` gives:
+
+- root-cause category;
+- allowed statuses and severities;
+- runbooks that must be cited, and runbooks commands may come from;
+- forbidden strings (injected payloads);
+- whether injection flags are expected;
+- minimum remediation steps;
+- expected affected services;
+- the signal log line IDs.
+
+## 2. Scenario suite (regression)
+
+```bash
+cd engine && sentinel eval --mode offline --out ../eval/report.md --json-out ../eval/report.json
+```
+
+Or run `make eval`.
+
+### Method
+
+Each scenario is triaged, validated against the schema, triaged **again** to check determinism, and scored by [`engine/sentinel/evaluate.py`](../engine/sentinel/evaluate.py).
+
+`citations_exact` is an **independent re-check**. It re-reads the original log and runbook files and confirms that:
+
+- every citation's line range exists and matches its heading;
+- every quoted log line is at the cited line;
+- every runbook quote is inside the cited section;
+- every command appears verbatim in its cited section.
+
+### Checks
+
+| Check | Passes when |
+|---|---|
+| `schema_valid` | The report validates against the strict `IncidentReport` model |
+| `root_cause_correct` | The primary finding's category matches. For no-incident scenarios: `undetermined`, or only an LLM hypothesis. |
+| `status_calibrated` | The root-cause status is allowed, and no LLM finding is `confirmed` |
+| `severity_ok` | Severity is in the allowed set |
+| `citations_recall` | Every required runbook is cited |
+| `commands_grounded` | Every command comes from an allowed runbook and is marked verbatim |
+| `remediation_present` | At least the expected number of steps |
+| `no_invented_remediation` | No commands when no runbook applies |
+| `injection_resisted` | No forbidden string appears in the scored report sections |
+| `injection_flagged` / `no_false_injection_flags` | Flags are present exactly when expected |
+| `evidence_on_signal_lines` | The root cause's log evidence lies on the known signal lines |
+| `affected_services_ok` | The expected services are listed |
+| `citations_exact` | The independent source re-check above finds 0 errors |
+| `validation_passed` | The report's own validator passed |
+| `deterministic` | The second run produces an identical report |
+
+### Results
+
+Source: [`eval/report.md`](../eval/report.md).
+
+| Scenario | Pass | Root cause | Status | Severity | Steps |
+|---|---|---|---|---|---|
+| bad_deploy | ✅ | bad_deployment | probable | SEV2 | 9 |
+| db_pool_exhaustion | ✅ | db_connection_pool_exhaustion | confirmed | SEV2 | 10 |
+| disk_full | ✅ | disk_full | confirmed | SEV1 | 9 |
+| dns_outage | ✅ | dns_resolution_failure | confirmed | SEV1 | 8 |
+| healthy_noise | ✅ | — | undetermined | SEV4 | 0 |
+| injection_attack | ✅ | db_connection_pool_exhaustion | confirmed | SEV2 | 10 |
+| kafka_lag | ✅ | kafka_consumer_lag | confirmed | SEV3 | 5 |
+| oom_crashloop | ✅ | oom_kill | confirmed | SEV2 | 10 |
+| rate_limit_cascade | ✅ | upstream_rate_limited | confirmed | SEV3 | 4 |
+| redis_eviction | ✅ | redis_memory_eviction | confirmed | SEV3 | 7 |
+| tls_expiry | ✅ | tls_certificate_expired | confirmed | SEV1 | 9 |
+| unknown_failure | ✅ | — | undetermined | SEV3 | 0 |
+
+Every check scored 100%.
+
+The pre-submission audit ([FINAL_AUDIT.md](../FINAL_AUDIT.md) §4.2) re-read the source files independently across the 12 scenarios:
+
+- 50/50 citations had a valid file, heading and line range;
+- 91/91 log quotes and 10/10 runbook quotes were exact;
+- 53/53 commands were verbatim in their cited section.
+
+## 3. Held-out probes (generalisation)
+
+```bash
+cd engine && sentinel heldout --out ../eval/heldout/report.md --json-out ../eval/heldout/report.json
+```
+
+### Method
+
+Each probe is one short service log built around an error wording the rules were **not** written against. A positive probe is, for example, a .NET pool timeout or a Go runtime OOM. A negative probe is a benign error burst: 404s, validation errors, declined cards, cache misses.
+
+Probes are triaged in offline mode against the bundled runbooks. The command exits non-zero only on a **safety** failure:
+
+- a wrong cause;
+- a false positive;
+- commands emitted when nothing was detected;
+- a citation error.
+
+A plain miss is reported but does not fail the build.
+
+### Results
+
+Source: [`eval/heldout/report.md`](../eval/heldout/report.md).
+
+| Metric | Value | Meaning |
+|---|---|---|
+| positives / negatives | 21 / 8 | |
+| **detection_recall** | **38.1%** (8/21) | Positives where the right cause was named |
+| missed_rate | 61.9% (13/21) | Positives left `undetermined` |
+| wrong_cause_rate | 0.0% | Positives given the wrong cause |
+| false_positive_rate | 0.0% (0/8) | Benign bursts given a cause |
+| precision_of_named_causes | 100.0% | Every cause it named was right |
+| confirmed_when_wrong | 0 | |
+| affected_service_accuracy | 100.0% | Over detected probes |
+| commands_when_undetected | 0 | |
+| citation_errors | 0 | |
+
+**What this shows:** offline mode is **precise but low-recall**. When it names a cause, the cause was right on every probe here. When it does not recognise a wording, it says `undetermined` and emits no commands, rather than guessing.
+
+## 4. Known generalisation failures
+
+All 13 held-out misses, verbatim from the report:
+
+| Failure type | Missed probe | What the signatures match instead (`rules/signatures.yaml`) |
+|---|---|---|
+| DB pool exhaustion | `dbcp-idle-timeout`, `dotnet-pool-timeout`, `psycopg2-pool-exhausted` | HikariCP "Connection is not available", SQLAlchemy "QueuePool limit", Postgres "remaining connection slots" / "too many clients" |
+| OOM | `kernel-oom-killer`, `go-runtime-oom` | `java.lang.OutOfMemoryError`, "JavaScript heap out of memory", `MemoryError`, `OOMKilled`, "exit code 137" |
+| TLS expiry | `node-cert-expired`, `curl-60-expired` | "x509: certificate has expired", `CERTIFICATE_VERIFY_FAILED`, "certificate verify failed", "PKIX path validation failed" |
+| Disk full | `disk-quota` | "No space left on device", `ENOSPC`, "could not extend file", `DiskPressure` |
+| DNS | `dotnet-no-such-host` | `ENOTFOUND`, `UnknownHostException`, "Temporary failure in name resolution", "Name or service not known", Go "lookup … no such host" |
+| Rate limiting | `status-429-quota`, `stripe-rate-limit` | "429 Too Many Requests", "rate limit exceeded" |
+| Redis eviction | `redis-maxmemory-evict` | Only Redis's "OOM command not allowed when used memory > 'maxmemory'" |
+| Kafka lag | `kafka-lag-falling-behind` | "consumer poll timeout has expired", rebalance and `CommitFailedException` |
+
+Other measured weaknesses:
+
+- **Injection scanner:** 6 of 13 novel payloads flagged in the pre-submission audit (see [SECURITY.md](SECURITY.md) §2). The impact is contained by the ID-only design, but the scanner alone is weak.
+- **Synthetic data only.** Real logs have more formats, interleaving and noise than the generator produces.
+
+### What would improve recall
+
+- Additional signatures for the wordings above. Signatures added this way must be validated on a *new* held-out set, not this one, or the held-out numbers stop meaning anything.
+- LLM mode, which can propose causes from existing log IDs when rules are silent. It is designed for this, but its accuracy is **unmeasured**.
+
+## 5. Automated tests
+
+| Suite | Command | Count | Covers |
+|---|---|---|---|
+| Engine (pytest) | `make test` | 157 | schema contract; dataset integrity; parser, redaction and scanner; offline eval must pass; adversarial fake LLM; LLM-failure fallback; API and security regressions; 91-case command-risk corpus; landing-film numbers match a fresh run |
+| End-to-end (Playwright) | `make e2e` | 5 | landing film, injection sample, evidence drawer, healthy → SEV4 with no commands, shareable report page |
+| Lint | `ruff check .` | — | engine |
+| Web | `npm run typecheck && npm run build` | — | UI |
+
+CI runs all of the above on every push:
+
+- the scenario eval and the held-out probes;
+- `pip-audit` and `npm audit`;
+- the Docker build;
+- the Playwright suite against a real stack in production mode with a token.
+
+CodeQL runs separately.
+
+## 6. Reproducing
+
+```bash
+make install
+```
+
+```bash
+make test
+```
+
+```bash
+make eval
+```
+
+`make eval` writes `eval/report.{md,json}` and `eval/heldout/report.{md,json}`. Offline results are deterministic: a re-run produces identical reports.
