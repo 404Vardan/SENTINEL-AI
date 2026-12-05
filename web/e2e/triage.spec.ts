@@ -3,6 +3,9 @@ import { expect, test } from "@playwright/test";
 test("landing film renders with real report numbers and no errors", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
+  page.on("console", (m) => {
+    if (m.type() === "error" && /Content Security Policy|Refused to/i.test(m.text())) errors.push(m.text());
+  });
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("cited root cause");
   await expect(page.getByTestId("film-canvas")).toBeVisible();

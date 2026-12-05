@@ -74,6 +74,87 @@ export interface IncidentReport {
   };
   validation: { passed: boolean; rejected_items: { item: string; reason: string }[]; ungrounded_claims_removed: number };
   limitations: string[];
+  investigation?: Investigation | null;
+}
+
+export type ClusterReason = "novel" | "rate" | "stopped";
+
+export interface AnomalyCluster {
+  id: string;
+  service: string;
+  template: string;
+  level: string;
+  reason: ClusterReason;
+  explanation: string;
+  first_flagged: string | null;
+  last_flagged: string | null;
+  flagged_minutes: number;
+  flagged_count: number;
+  baseline_per_min: number;
+  incident_per_min: number;
+  score: number;
+  first_event_id: string | null;
+  sample_event_ids: string[];
+  in_incident: boolean;
+}
+
+export interface Suspect {
+  rank: number;
+  service: string;
+  score: number;
+  onset: string | null;
+  category: string | null;
+  status: "probable" | "hypothesis";
+  reasons: string[];
+  evidence: EvidenceRef[];
+}
+
+export interface ServiceComparison {
+  service: string;
+  baseline_events_per_min: number;
+  incident_events_per_min: number;
+  baseline_error_ratio: number;
+  incident_error_ratio: number;
+  new_templates: number;
+  rate_changes: number;
+  stopped_templates: number;
+}
+
+export interface Investigation {
+  analyzer: string;
+  caveat: string;
+  baseline: Record<string, string | number>;
+  incident_detected: boolean;
+  onset: string | null;
+  clusters: AnomalyCluster[];
+  timeline: { ts: string; service: string; cluster_id: string; text: string }[];
+  services: { service: string; anomalous: boolean; onset: string | null; events: number }[];
+  edges: { source: string; target: string; evidence: string; example_event_id: string | null }[];
+  suspects: Suspect[];
+  comparison: ServiceComparison[];
+}
+
+export type Verdict = "confirmed" | "rejected" | "different_cause";
+
+export interface SimilarIncident {
+  report_id: string;
+  similarity: number;
+  title: string;
+  created_at: string;
+  root_cause_service: string | null;
+  cause_category: string | null;
+  shared_services: string[];
+  template_similarity: number;
+  feedback: Verdict | null;
+  resolution: string | null;
+}
+
+export interface SimilarResponse {
+  report_id: string;
+  feedback: { feedback: Verdict | null; feedback_cause_service: string | null; resolution: string | null; feedback_at: string | null };
+  ranked_cause: { service: string | null; category: string | null };
+  items: SimilarIncident[];
+  method: string;
 }
 
 export interface Sources {

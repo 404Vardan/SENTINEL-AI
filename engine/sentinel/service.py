@@ -122,6 +122,10 @@ class TriageService:
         ids = {ev["id"] for f in report["findings"] for ev in f["evidence"]}
         ids |= {c["id"] for s in report["remediation_checklist"] for c in s["citations"]}
         ids |= {c["id"] for c in report["citations"]} | {f["location"] for f in report["security"]["injection_flags"]}
+        inv = report.get("investigation") or {}
+        ids |= {ev["id"] for sp in inv.get("suspects", []) for ev in sp["evidence"]}
+        ids |= {x for c in inv.get("clusters", []) for x in [c.get("first_event_id"), *c.get("sample_event_ids", [])] if x}
+        ids |= {e["example_event_id"] for e in inv.get("edges", []) if e.get("example_event_id")}
         out: dict = {"logs": {}, "chunks": {}, "timeline": []}
         buckets: dict[str, dict[str, int]] = {}
         for e in parse_logs(logs)[0]:

@@ -13,6 +13,8 @@ import { SeverityBadge, StatusBadge } from "./badges";
 import { Checklist } from "./Checklist";
 import { EvidenceDrawer } from "./EvidenceDrawer";
 import { Findings } from "./Findings";
+import { AnomalyTimeline, Caveat, Comparison, DependencyGraph, Suspects } from "./Investigation";
+import { SimilarIncidents } from "./SimilarIncidents";
 import { Timeline } from "./Timeline";
 
 function download(report: IncidentReport) {
@@ -45,6 +47,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
   const steps = report.remediation_checklist;
   const commands = steps.filter((s) => s.command).length;
   const verbatim = steps.filter((s) => s.command?.verbatim).length;
+  const inv = report.investigation;
 
   return (
     <div className="space-y-5" data-testid="report">
@@ -125,12 +128,67 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
         </CardContent>
       </Card>
 
+      {inv && (
+        <section className="space-y-5" data-testid="investigation" aria-label="Investigation workspace">
+          <div className="grid gap-5 xl:grid-cols-5">
+            <Card className="min-w-0 xl:col-span-3">
+              <CardHeader>
+                <CardTitle code="01">Ranked suspects</CardTitle>
+                <span className="text-xs text-dim">{inv.analyzer}</span>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                <Caveat inv={inv} />
+                <Suspects inv={inv} onOpen={setOpen} />
+              </CardContent>
+            </Card>
+            <Card className="min-w-0 xl:col-span-2">
+              <CardHeader>
+                <CardTitle code="02">Dependency graph</CardTitle>
+                <span className="text-xs text-dim">declared + inferred</span>
+              </CardHeader>
+              <CardContent>
+                <DependencyGraph inv={inv} />
+              </CardContent>
+            </Card>
+          </div>
+          <Card>
+            <CardHeader>
+              <CardTitle code="03">Anomaly timeline</CardTitle>
+              <span className="text-xs text-dim">
+                {inv.clusters.length} cluster(s) vs a {String(inv.baseline.warmup_minutes ?? "?")}-min warm-up baseline · {String(inv.baseline.templates_learned ?? "?")} templates learned
+              </span>
+            </CardHeader>
+            <CardContent>
+              <AnomalyTimeline inv={inv} onOpen={setOpen} />
+            </CardContent>
+          </Card>
+          <div className="grid gap-5 xl:grid-cols-5">
+            <Card className="min-w-0 xl:col-span-3">
+              <CardHeader>
+                <CardTitle code="04">Healthy vs failed</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <Comparison rows={inv.comparison} />
+              </CardContent>
+            </Card>
+            <Card className="min-w-0 xl:col-span-2">
+              <CardHeader>
+                <CardTitle code="05">Incident memory</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <SimilarIncidents reportId={report.report_id} services={inv.services.map((s) => s.service)} />
+              </CardContent>
+            </Card>
+          </div>
+        </section>
+      )}
+
       <div className="grid gap-5 xl:grid-cols-3">
         <div className="min-w-0 space-y-5 xl:col-span-2">
           {sources && (
             <Card>
               <CardHeader>
-                <CardTitle code="01">Error events per minute</CardTitle>
+                <CardTitle code="06">Error events per minute</CardTitle>
                 <span className="text-xs text-dim">dashed box = incident window</span>
               </CardHeader>
               <CardContent>
@@ -140,7 +198,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
           )}
           <Card>
             <CardHeader>
-              <CardTitle code="02">Findings</CardTitle>
+              <CardTitle code="07">Findings</CardTitle>
             </CardHeader>
             <CardContent>
               <Findings report={report} onOpen={setOpen} />
@@ -148,7 +206,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
           </Card>
           <Card>
             <CardHeader>
-              <CardTitle code="03">Remediation checklist</CardTitle>
+              <CardTitle code="08">Remediation checklist</CardTitle>
               <span className="text-xs text-dim">commands are verbatim from cited runbooks</span>
             </CardHeader>
             <CardContent>
@@ -160,7 +218,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
         <div className="min-w-0 space-y-5">
           <Card className={sec.injection_flags.length ? "border-red-ink" : undefined}>
             <CardHeader>
-              <CardTitle code="04">Security</CardTitle>
+              <CardTitle code="09">Security</CardTitle>
               {sec.injection_flags.length > 0 && <Badge tone="red">Contained</Badge>}
             </CardHeader>
             <CardContent className="space-y-3 text-sm">
@@ -191,7 +249,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
 
           <Card>
             <CardHeader>
-              <CardTitle code="05">Citations</CardTitle>
+              <CardTitle code="10">Citations</CardTitle>
             </CardHeader>
             <CardContent className="space-y-2">
               {report.citations.length === 0 && <p className="text-sm text-dim">No runbook sections cited.</p>}
@@ -212,7 +270,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
 
           <Card>
             <CardHeader>
-              <CardTitle code="06">Validation &amp; limitations</CardTitle>
+              <CardTitle code="11">Validation &amp; limitations</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3 text-sm text-ink">
               <p>

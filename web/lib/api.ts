@@ -1,4 +1,4 @@
-import type { Health, IncidentReport, ReportSummary, Sample, Sources } from "./types";
+import type { Health, IncidentReport, ReportSummary, Sample, SimilarResponse, Sources, Verdict } from "./types";
 
 const BASE = "/api/v1";
 
@@ -25,6 +25,13 @@ export const api = {
   reports: () => req<ReportSummary[]>("/reports?limit=20"),
   report: (id: string) => req<IncidentReport>(`/reports/${encodeURIComponent(id)}`),
   sources: (id: string) => req<Sources>(`/reports/${encodeURIComponent(id)}/sources`),
+  similar: (id: string) => req<SimilarResponse>(`/reports/${encodeURIComponent(id)}/similar`),
+  feedback: (id: string, body: { verdict: Verdict; cause_service?: string; resolution?: string }) =>
+    req<{ feedback: Verdict }>(`/reports/${encodeURIComponent(id)}/feedback`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
   triageSample: (id: string, mode: Mode) =>
     req<IncidentReport>(`/samples/${encodeURIComponent(id)}/triage?mode=${mode}`, { method: "POST" }),
   triageFiles: (logs: File[], runbooks: File[], mode: Mode) => {
