@@ -1,0 +1,37 @@
+import type { Health, IncidentReport, ReportSummary, Sample, Sources } from "./types";
+
+const BASE = "/api/v1";
+
+async function req<T>(path: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(`${BASE}${path}`, { cache: "no-store", ...init });
+  if (!res.ok) {
+    let detail = res.statusText;
+    try {
+      const body = await res.json();
+      detail = typeof body.detail === "string" ? body.detail : JSON.stringify(body.detail);
+    } catch {
+      /* non-JSON error */
+    }
+    throw new Error(`${res.status}: ${detail}`);
+  }
+  return res.json() as Promise<T>;
+}
+
+export type Mode = "auto" | "offline";
+
+export const api = {
+  health: () => req<Health>("/health"),
+  samples: () => req<Sample[]>("/samples"),
+  reports: () => req<ReportSummary[]>("/reports?limit=20"),
+  report: (id: string) => req<IncidentReport>(`/reports/${encodeURIComponent(id)}`),
+  sources: (id: string) => req<Sources>(`/reports/${encodeURIComponent(id)}/sources`),
+  triageSample: (id: string, mode: Mode) =>
+    req<IncidentReport>(`/samples/${encodeURIComponent(id)}/triage?mode=${mode}`, { method: "POST" }),
+  triageFiles: (logs: File[], runbooks: File[], mode: Mode) => {
+    const fd = new FormData();
+    logs.forEach((f) => fd.append("logs", f, f.name));
+    runbooks.forEach((f) => fd.append("runbooks", f, f.name));
+    fd.append("mode", mode);
+    return req<IncidentReport>("/triage", { method: "POST", body: fd });
+  },
+};

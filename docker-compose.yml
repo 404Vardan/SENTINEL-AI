@@ -1,0 +1,34 @@
+# One command: docker compose up --build   ->  http://localhost:3000
+# No external database: the engine uses a SQLite file in the `sentinel-data` volume.
+# ANTHROPIC_API_KEY is optional; without it the engine runs in deterministic offline mode.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: engine/Dockerfile
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      SENTINEL_MODEL: ${SENTINEL_MODEL:-claude-opus-5-5}
+      SENTINEL_MODE: ${SENTINEL_MODE:-auto}
+      SENTINEL_API_TOKEN: ${SENTINEL_API_TOKEN:-}
+      SENTINEL_CORS_ORIGINS: ${SENTINEL_CORS_ORIGINS:-http://localhost:3000}
+    ports:
+      - "8000:8000"
+    volumes:
+      - sentinel-data:/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: web
+      args:
+        SENTINEL_API_URL: http://api:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  sentinel-data:

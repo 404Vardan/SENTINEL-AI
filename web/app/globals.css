@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #05070d;
+  --color-ink-900: #0a0e18;
+  --color-ink-850: #0e1320;
+  --color-ink-800: #131a2a;
+  --color-ink-700: #1d2638;
+  --color-ink-600: #2a3550;
+  --color-ink-400: #7a879f;
+  --color-ink-300: #a3aec2;
+  --color-ink-100: #e6ebf4;
+  --color-signal: #338ced;
+  --color-signal-soft: #1b3a63;
+  --color-cyan-glow: #4fd1ff;
+  --color-sev1: #ff5c5c;
+  --color-sev2: #ff9a3d;
+  --color-sev3: #f2c230;
+  --color-sev4: #7a879f;
+  --color-ok: #2fd48a;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--color-ink-950);
+  color: var(--color-ink-100);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(79, 209, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79, 209, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(19, 26, 42, 0.85), rgba(10, 14, 24, 0.85));
+  backdrop-filter: blur(12px);
+}
+
+::selection {
+  background: rgba(51, 140, 237, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

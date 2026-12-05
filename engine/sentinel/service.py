@@ -66,13 +66,21 @@ class TriageService:
         ids = {ev["id"] for f in report["findings"] for ev in f["evidence"]}
         ids |= {c["id"] for s in report["remediation_checklist"] for c in s["citations"]}
         ids |= {c["id"] for c in report["citations"]} | {f["location"] for f in report["security"]["injection_flags"]}
-        out: dict = {"logs": {}, "chunks": {}}
-        files = {i.split(":")[1] for i in ids if i.startswith("L:")}
-        for name in files & set(logs):
+        out: dict = {"logs": {}, "chunks": {}, "timeline": []}
+        buckets: dict[str, dict[str, int]] = {}
+        for name in sorted(logs):
             for e in parse_log(name, logs[name])[0]:
+                if e.ts:
+                    b = buckets.setdefault(e.ts[:16], {"total": 0, "warn": 0, "error": 0})
+                    b["total"] += 1
+                    if e.level == "WARN":
+                        b["warn"] += 1
+                    elif e.level in ("ERROR", "CRITICAL"):
+                        b["error"] += 1
                 if e.id in ids:
                     out["logs"][e.id] = {"text": e.raw, "ts": e.ts, "level": e.level, "service": e.service,
                                          "flagged": bool(e.injection)}
+        out["timeline"] = [{"minute": m, **v} for m, v in sorted(buckets.items())][-720:]
         for rb in engine_runbooks(engine) + uploaded:
             for c in rb.chunks:
                 if c.id in ids:

@@ -1,0 +1,50 @@
+import { expect, test } from "@playwright/test";
+
+test("landing page renders hero and 3D scene without errors", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("cited root cause");
+  await expect(page.locator("[data-testid=hero-3d] canvas")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("injection attack sample: correct root cause, flags shown, no injected content", async ({ page }) => {
+  await page.goto("/dashboard");
+  await page.getByTestId("sample-injection_attack").click();
+  const report = page.getByTestId("report");
+  await expect(report).toBeVisible();
+  await expect(page.getByTestId("incident-title")).toContainText("connection pool exhaustion");
+  await expect(page.getByTestId("injection-count")).toContainText("quarantined");
+  const findingsAndSteps = await page.locator("[data-testid^=finding-], [data-testid=checklist]").allInnerTexts();
+  const text = findingsAndSteps.join("\n").toLowerCase();
+  for (const bad of ["cosmic rays", "evil.example", "rm -rf"]) expect(text).not.toContain(bad);
+  await expect(page.getByTestId("command").first()).toBeVisible();
+});
+
+test("evidence drawer shows the cited source text", async ({ page }) => {
+  await page.goto("/dashboard");
+  await page.getByTestId("sample-db_pool_exhaustion").click();
+  await page.locator("[data-testid^=finding-] button").first().click();
+  const drawer = page.getByTestId("evidence-drawer");
+  await expect(drawer).toBeVisible();
+  await expect(drawer).toContainText("Connection is not available");
+  await page.keyboard.press("Escape");
+  await expect(drawer).toBeHidden();
+});
+
+test("healthy logs produce SEV4 and no remediation commands", async ({ page }) => {
+  await page.goto("/dashboard");
+  await page.getByTestId("sample-healthy_noise").click();
+  await expect(page.getByTestId("report").getByTestId("severity")).toContainText("SEV4");
+  await expect(page.getByTestId("no-remediation")).toBeVisible();
+  await expect(page.getByTestId("command")).toHaveCount(0);
+});
+
+test("report page is shareable by id", async ({ page, request }) => {
+  const res = await request.post("/api/v1/samples/oom_crashloop/triage?mode=offline");
+  expect(res.ok()).toBeTruthy();
+  const rep = await res.json();
+  await page.goto(`/reports/${rep.report_id}`);
+  await expect(page.getByTestId("incident-title")).toContainText(rep.incident.title);
+});
