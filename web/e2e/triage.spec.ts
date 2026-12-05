@@ -1,11 +1,14 @@
 import { expect, test } from "@playwright/test";
 
-test("landing page renders hero and 3D scene without errors", async ({ page }) => {
+test("landing film renders with real report numbers and no errors", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("cited root cause");
-  await expect(page.locator("[data-testid=hero-3d] canvas")).toBeVisible();
+  await expect(page.getByTestId("film-canvas")).toBeVisible();
+  // the numbers come from lib/film.json (a real engine run), e.g. "1,788 lines."
+  await expect(page.locator(".film-act").nth(1)).toContainText("lines.");
+  await expect(page.getByRole("link", { name: "Enter the console →" }).last()).toHaveAttribute("href", "/dashboard");
   expect(errors).toEqual([]);
 });
 

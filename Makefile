@@ -1,4 +1,4 @@
-.PHONY: up down local install test lint eval e2e schema datasets
+.PHONY: up down local install test lint eval e2e schema datasets film
 
 up:            ## Start the full stack with Docker Compose
 	docker compose up --build
@@ -31,3 +31,6 @@ schema:        ## Re-export JSON Schemas
 
 datasets:      ## Regenerate the deterministic evaluation scenarios
 	python3 scripts/generate_datasets.py
+
+film:          ## Refresh the landing-film numbers from a real engine run
+	python3 scripts/film_snapshot.py

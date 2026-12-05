@@ -42,7 +42,7 @@ Stages:
 ## 3. Technology stack
 - **Engine**: Python 3.12, FastAPI, Pydantic v2 (schema source of truth → exported JSON Schema), `anthropic` SDK, `rank-bm25` (or a small in-house BM25 for full determinism), `markdown-it-py` (chunking), PyYAML (rules), `typer` (CLI), SQLite via stdlib `sqlite3`/SQLModel, `pytest` + `hypothesis` for tests, `ruff` + `mypy`.
 - **LLM**: `claude-opus-5-5`, `thinking: {type: "adaptive"}`, `output_config: {effort: "high", format: <schema>}`, `fallbacks: "default"` (beta `server-side-fallback-2026-07-01`), stream + `get_final_message()`; handle `stop_reason == "refusal"` / `max_tokens` → deterministic fallback. (Sampling params are not accepted on this model; determinism comes from caching + validation, see §6.)
-- **UI**: Next.js 15 (App Router, TS), Tailwind + shadcn/ui, react-three-fiber + drei for the 3D landing (animated "log stream → neural core" scene), Recharts for timeline/error-rate charts, TanStack Query; types generated from the API's OpenAPI.
+- **UI** (as built): Next.js 16 (App Router, TS), Tailwind v4, plain Three.js for the scroll-driven landing film (data from `web/lib/film.json`), Recharts for the error-rate chart. The original plan named react-three-fiber; the film uses vanilla Three.js instead.
 - **Ops**: Dockerfile per service, `docker-compose.yml` (api + web; SQLite volume; no external DB), `make up` / `./start.sh` one-command startup, `.env.example`.
 
 ## 4. Data & document structures

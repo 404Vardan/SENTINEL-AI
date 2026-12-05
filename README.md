@@ -8,9 +8,20 @@ SENTINEL AI turns noisy production logs and Markdown runbooks into a **schema-va
 - Confirmed findings are kept apart from hypotheses.
 - It runs fully **offline** (deterministic) and uses Claude when an API key is present.
 
-![Landing](docs/screenshots/landing.png)
+The landing page is a scroll-driven Three.js film. Every number in it comes from a real engine run, captured by `scripts/film_snapshot.py` into `web/lib/film.json`, and a test fails if that file goes stale. The acts:
 
-| Dashboard (injection-attack sample) | Evidence drawer |
+1. Log dust forms the word SENTINEL.
+2. 1,788 lines drain to 639 error events and then to 10 cited evidence lines.
+3. The failure pulses from its origin service to downstream services.
+4. Six injection attempts are caged.
+5. Green beams link each verbatim command to the runbook it came from. The poisoned uploaded runbook gets none.
+
+| Landing film | Noise removed |
+|---|---|
+| ![Landing](docs/screenshots/landing.png) | ![Filter](docs/screenshots/film-filter.png) |
+| ![Injection attempts contained](docs/screenshots/film-attack.png) | ![Runbook citations](docs/screenshots/film-runbook.png) |
+
+| Console (injection-attack sample) | Evidence drawer |
 |---|---|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Evidence](docs/screenshots/evidence.png) |
 
@@ -227,7 +238,7 @@ Offline results ([`eval/report.md`](eval/report.md)) are **100% on every metric 
 
 ## Tests
 
-To run the engine suite, use `make test`, or `cd engine && ruff check . && pytest -q`. It has 41 tests:
+To run the engine suite, use `make test`, or `cd engine && ruff check . && pytest -q`. It has 42 tests:
 
 - schema contract;
 - dataset integrity;
@@ -235,11 +246,12 @@ To run the engine suite, use `make test`, or `cd engine && ruff check . && pytes
 - engine: the offline eval must pass;
 - an adversarial fake LLM that returns hallucinated commands, injected IDs and poisoned summaries, all of which must be rejected;
 - fallback on LLM failure;
-- the API.
+- the API;
+- the landing film's numbers matching a fresh engine run.
 
 To run the Playwright end-to-end suite, start the stack, then run `make e2e`, or `cd web && npx playwright test --trace off`. It has 5 tests:
 
-- the 3D landing page;
+- the landing film (real numbers, no page errors);
 - the injection sample;
 - the evidence drawer;
 - healthy logs giving SEV4 with no commands;
@@ -275,7 +287,7 @@ Runbooks are Markdown files with optional YAML front-matter (`id`, `title`, `tag
 | `engine/sentinel/{api,cli,service,store,evaluate}.py` | FastAPI, Typer CLI, SQLite store, eval harness |
 | `engine/sentinel/rules/signatures.yaml` | 19 failure signatures |
 | `engine/sentinel/prompts/triage_v1.md` | Versioned system prompt |
-| `web/` | Next.js 16 UI: React Three Fiber landing page and dashboard |
+| `web/` | Next.js 16 UI: scroll-driven Three.js landing film and the console (dashboard) |
 | `data/samples/` | 9 runbooks and 5 sample incidents |
 | `eval/` | Scenarios and results |
 | `docker-compose.yml`, `engine/Dockerfile`, `web/Dockerfile`, `start.sh`, `Makefile` | Packaging |

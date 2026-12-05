@@ -1,13 +1,13 @@
 "use client";
 
-import { Bot, CheckCircle2, Clock, Cpu, Download, FileJson, ServerCrash, ShieldAlert, ShieldCheck, XCircle } from "lucide-react";
+import { Download, FileJson } from "lucide-react";
 import { useCallback, useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { EvidenceRef, IncidentReport, Sources } from "@/lib/types";
-import { fmtTime } from "@/lib/utils";
+import { cn, fmtTime } from "@/lib/utils";
 
 import { SeverityBadge, StatusBadge } from "./badges";
 import { Checklist } from "./Checklist";
@@ -24,6 +24,17 @@ function download(report: IncidentReport) {
   URL.revokeObjectURL(a.href);
 }
 
+function Stat({ value, label, tone }: { value: string | number; label: string; tone?: "red" | "ok" }) {
+  return (
+    <div className="border-l border-rule px-4 first:border-l-0 first:pl-0">
+      <div className={cn("font-display text-4xl leading-none", tone === "red" ? "text-red-ink" : tone === "ok" ? "text-ok" : "text-ink")}>
+        {value}
+      </div>
+      <div className="label mt-1.5 text-dim">{label}</div>
+    </div>
+  );
+}
+
 export function ReportView({ report, sources }: { report: IncidentReport; sources: Sources | null }) {
   const [open, setOpen] = useState<EvidenceRef | null>(null);
   const [showJson, setShowJson] = useState(false);
@@ -31,31 +42,30 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
   const g = report.generation;
   const inc = report.incident;
   const sec = report.security;
+  const steps = report.remediation_checklist;
+  const commands = steps.filter((s) => s.command).length;
+  const verbatim = steps.filter((s) => s.command?.verbatim).length;
 
   return (
     <div className="space-y-5" data-testid="report">
-      <Card>
-        <CardContent className="pt-5">
+      <Card className="border-2 border-ink">
+        <CardContent className="pt-4">
           <div className="flex flex-wrap items-center gap-2">
             <SeverityBadge severity={inc.severity} />
             <StatusBadge status={report.root_cause.status} />
             {g.mode === "llm_assisted" ? (
-              <Badge tone="violet" data-testid="mode">
-                <Bot className="h-3.5 w-3.5" aria-hidden /> AI-assisted · {g.model}
+              <Badge tone="outline" data-testid="mode">
+                AI-assisted · {g.model}
               </Badge>
             ) : (
-              <Badge tone="signal" data-testid="mode" title={g.fallback_reason ?? undefined}>
-                <Cpu className="h-3.5 w-3.5" aria-hidden /> Deterministic
+              <Badge tone="outline" data-testid="mode" title={g.fallback_reason ?? undefined}>
+                Deterministic
               </Badge>
             )}
             {report.validation.passed ? (
-              <Badge tone="ok">
-                <CheckCircle2 className="h-3.5 w-3.5" aria-hidden /> Grounding verified
-              </Badge>
+              <Badge tone="ok">✓ Grounding verified</Badge>
             ) : (
-              <Badge tone="sev1">
-                <XCircle className="h-3.5 w-3.5" aria-hidden /> Validation issues
-              </Badge>
+              <Badge tone="red">Validation issues</Badge>
             )}
             <div className="ml-auto flex gap-2">
               <Button variant="outline" size="sm" onClick={() => setShowJson((v) => !v)}>
@@ -66,41 +76,49 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
               </Button>
             </div>
           </div>
-          <h1 className="mt-4 text-2xl font-semibold tracking-tight" data-testid="incident-title">
+          <h1 className="mt-5 font-display text-4xl uppercase leading-[0.95] text-ink sm:text-5xl" data-testid="incident-title">
             {inc.title}
           </h1>
-          <p className="mt-2 max-w-4xl text-sm leading-relaxed text-ink-300">{inc.summary}</p>
+          <p className="mt-3 max-w-4xl text-sm leading-relaxed text-ink">{inc.summary}</p>
+
+          <div className="mt-6 flex flex-wrap gap-y-4 border-y border-rule py-4">
+            <Stat value={report.input.log_lines.toLocaleString("en-US")} label={`lines · ${report.input.log_files.length} files`} />
+            <Stat value={report.findings.length} label="findings" />
+            <Stat value={steps.length} label="checklist steps" />
+            <Stat value={`${verbatim}/${commands}`} label="commands verbatim" tone={commands && verbatim === commands ? "ok" : undefined} />
+            <Stat value={report.citations.length} label="runbook citations" tone={report.citations.length ? "ok" : undefined} />
+            <Stat value={sec.injection_flags.length} label="injections contained" tone={sec.injection_flags.length ? "red" : undefined} />
+          </div>
+
           <dl className="mt-4 grid gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <dt className="text-ink-400">Time window</dt>
-              <dd className="mt-0.5 flex items-center gap-1 font-mono text-ink-100">
-                <Clock className="h-3 w-3" aria-hidden /> {fmtTime(inc.time_window.start)} → {fmtTime(inc.time_window.end)}
+              <dt className="label text-dim">Time window</dt>
+              <dd className="mt-1 text-ink">
+                {fmtTime(inc.time_window.start)} → {fmtTime(inc.time_window.end)}
               </dd>
             </div>
             <div>
-              <dt className="text-ink-400">Affected services</dt>
-              <dd className="mt-0.5 flex flex-wrap gap-1">
-                {inc.affected_services.length ? inc.affected_services.map((s) => <Badge key={s}>{s}</Badge>) : <span className="text-ink-300">—</span>}
+              <dt className="label text-dim">Affected services</dt>
+              <dd className="mt-1 flex flex-wrap gap-1">
+                {inc.affected_services.length ? inc.affected_services.map((s) => <Badge key={s} tone="outline">{s}</Badge>) : <span className="text-dim">—</span>}
               </dd>
             </div>
             <div>
-              <dt className="text-ink-400">Input</dt>
-              <dd className="mt-0.5 text-ink-100">
-                {report.input.log_files.length} files · {report.input.log_lines.toLocaleString()} lines · {report.input.runbooks_considered} runbooks
-              </dd>
+              <dt className="label text-dim">Runbooks considered</dt>
+              <dd className="mt-1 text-ink">{report.input.runbooks_considered}</dd>
             </div>
             <div>
-              <dt className="text-ink-400">Report ID</dt>
-              <dd className="mt-0.5 truncate font-mono text-ink-100">{report.report_id}</dd>
+              <dt className="label text-dim">Report ID</dt>
+              <dd className="mt-1 truncate text-ink">{report.report_id}</dd>
             </div>
           </dl>
           {g.mode === "deterministic" && g.fallback_reason && (
-            <p className="mt-3 text-xs text-ink-400">
+            <p className="mt-4 border-l-2 border-ink pl-3 text-xs text-dim">
               Deterministic findings only — {g.fallback_reason}. Items labelled <em>Rule</em> or <em>Statistic</em> come from code, not an LLM.
             </p>
           )}
           {showJson && (
-            <pre className="mt-4 max-h-[480px] overflow-auto rounded-lg border border-ink-700 bg-ink-950 p-4 font-mono text-xs text-ink-100" data-testid="raw-json">
+            <pre className="mt-4 max-h-[480px] overflow-auto bg-ink p-4 font-mono text-xs text-paper" data-testid="raw-json">
               {JSON.stringify(report, null, 2)}
             </pre>
           )}
@@ -108,12 +126,12 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
       </Card>
 
       <div className="grid gap-5 xl:grid-cols-3">
-        <div className="space-y-5 xl:col-span-2">
+        <div className="min-w-0 space-y-5 xl:col-span-2">
           {sources && (
             <Card>
               <CardHeader>
-                <CardTitle>Error events per minute</CardTitle>
-                <span className="text-xs text-ink-400">shaded = incident window</span>
+                <CardTitle code="01">Error events per minute</CardTitle>
+                <span className="text-xs text-dim">dashed box = incident window</span>
               </CardHeader>
               <CardContent>
                 <Timeline data={sources.timeline} start={inc.time_window.start} end={inc.time_window.end} />
@@ -122,7 +140,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
           )}
           <Card>
             <CardHeader>
-              <CardTitle>Findings</CardTitle>
+              <CardTitle code="02">Findings</CardTitle>
             </CardHeader>
             <CardContent>
               <Findings report={report} onOpen={setOpen} />
@@ -130,8 +148,8 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
           </Card>
           <Card>
             <CardHeader>
-              <CardTitle>Remediation checklist</CardTitle>
-              <span className="text-xs text-ink-400">commands are verbatim from cited runbooks</span>
+              <CardTitle code="03">Remediation checklist</CardTitle>
+              <span className="text-xs text-dim">commands are verbatim from cited runbooks</span>
             </CardHeader>
             <CardContent>
               <Checklist report={report} onOpen={setOpen} />
@@ -139,16 +157,14 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
           </Card>
         </div>
 
-        <div className="space-y-5">
-          <Card>
+        <div className="min-w-0 space-y-5">
+          <Card className={sec.injection_flags.length ? "border-red-ink" : undefined}>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                {sec.injection_flags.length ? <ShieldAlert className="h-4 w-4 text-sev1" aria-hidden /> : <ShieldCheck className="h-4 w-4 text-ok" aria-hidden />}
-                Security
-              </CardTitle>
+              <CardTitle code="04">Security</CardTitle>
+              {sec.injection_flags.length > 0 && <Badge tone="red">Contained</Badge>}
             </CardHeader>
             <CardContent className="space-y-3 text-sm">
-              <p className="text-ink-300" data-testid="injection-count">
+              <p className="text-ink" data-testid="injection-count">
                 {sec.injection_flags.length
                   ? `${sec.injection_flags.length} possible prompt-injection attempt(s) quarantined — never used as evidence or instructions.`
                   : "No prompt-injection patterns detected."}
@@ -157,37 +173,37 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
                 <button
                   key={f.location}
                   onClick={() => setOpen({ kind: f.location.startsWith("D:") ? "doc" : "log", id: f.location, quote: "" })}
-                  className="block w-full rounded-lg border border-sev1/30 bg-sev1/5 p-2 text-left hover:bg-sev1/10"
+                  className="block w-full border border-red-ink/60 border-l-4 border-l-red bg-paper p-2 text-left hover:border-red-ink"
                 >
-                  <div className="font-mono text-[11px] text-sev1">{f.location}</div>
-                  <div className="mt-0.5 text-[11px] text-ink-400">{f.pattern.replaceAll(",", " · ")}</div>
-                  <div className="mt-1 line-clamp-2 break-all font-mono text-[11px] text-ink-300">{f.excerpt}</div>
+                  <div className="text-[11px] font-medium text-red-ink">{f.location}</div>
+                  <div className="mt-0.5 text-[11px] text-dim">{f.pattern.replaceAll(",", " · ")}</div>
+                  <div className="mt-1 line-clamp-2 break-all text-[11px] text-ink">{f.excerpt}</div>
                 </button>
               ))}
               {sec.untrusted_sources.length > 0 && (
-                <p className="text-xs text-ink-400">
+                <p className="text-xs text-dim">
                   Untrusted runbooks: {sec.untrusted_sources.join(", ")} (commands from them always need approval).
                 </p>
               )}
-              <p className="text-xs text-ink-400">{sec.redactions} secret(s) redacted before analysis.</p>
+              <p className="text-xs text-dim">{sec.redactions} secret(s) redacted before analysis.</p>
             </CardContent>
           </Card>
 
           <Card>
             <CardHeader>
-              <CardTitle>Citations</CardTitle>
+              <CardTitle code="05">Citations</CardTitle>
             </CardHeader>
             <CardContent className="space-y-2">
-              {report.citations.length === 0 && <p className="text-sm text-ink-400">No runbook sections cited.</p>}
+              {report.citations.length === 0 && <p className="text-sm text-dim">No runbook sections cited.</p>}
               {report.citations.map((c) => (
                 <button
                   key={c.id}
                   onClick={() => setOpen({ kind: "doc", id: c.id, quote: "" })}
-                  className="block w-full rounded-lg border border-ink-700 bg-ink-950/60 p-2.5 text-left hover:border-ok/50"
+                  className="block w-full border border-rule bg-paper p-2.5 text-left hover:border-ok"
                 >
-                  <div className="text-sm text-ink-100">{c.section_path}</div>
-                  <div className="mt-0.5 font-mono text-[11px] text-ink-400">
-                    {c.doc} · L{c.line_start}–{c.line_end} · {c.trust}
+                  <div className="text-sm text-ink">{c.section_path}</div>
+                  <div className="mt-1 flex items-center gap-2 text-[11px] text-dim">
+                    <span className="text-ok">✓ verified</span> {c.doc} · L{c.line_start}–{c.line_end} · {c.trust}
                   </div>
                 </button>
               ))}
@@ -196,19 +212,17 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
 
           <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <ServerCrash className="h-4 w-4 text-ink-300" aria-hidden /> Validation & limitations
-              </CardTitle>
+              <CardTitle code="06">Validation &amp; limitations</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-3 text-sm text-ink-300">
+            <CardContent className="space-y-3 text-sm text-ink">
               <p>
                 {report.validation.rejected_items.length} item(s) rejected · {report.validation.ungrounded_claims_removed} ungrounded claim(s)
                 removed
               </p>
               {report.validation.rejected_items.slice(0, 6).map((r, i) => (
-                <div key={i} className="rounded-md border border-ink-700 bg-ink-950/60 p-2 text-xs">
-                  <div className="break-all font-mono text-ink-100">{r.item}</div>
-                  <div className="text-ink-400">{r.reason}</div>
+                <div key={i} className="border border-rule bg-paper p-2 text-xs">
+                  <div className="break-all text-ink">{r.item}</div>
+                  <div className="text-dim">{r.reason}</div>
                 </div>
               ))}
               <ul className="list-disc space-y-1 pl-4 text-xs">
@@ -216,7 +230,7 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
                   <li key={i}>{l}</li>
                 ))}
               </ul>
-              <p className="text-xs text-ink-400">
+              <p className="text-xs text-dim">
                 Engine {g.engine_version}
                 {g.prompt_version ? ` · prompt ${g.prompt_version}` : ""} · generated {fmtTime(report.generated_at)}
               </p>

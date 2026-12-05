@@ -1,6 +1,6 @@
 "use client";
 
-import { Bot, Cpu, FileUp, FlaskConical, History, Loader2, Play, Upload, X } from "lucide-react";
+import { FileUp, Loader2, Play, Upload, X } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -20,9 +20,9 @@ function FileList({ files, onRemove }: { files: File[]; onRemove: (i: number) =>
   return (
     <ul className="mt-2 space-y-1">
       {files.map((f, i) => (
-        <li key={f.name + i} className="flex items-center justify-between rounded-md bg-ink-900 px-2 py-1 font-mono text-xs text-ink-300">
+        <li key={f.name + i} className="flex items-center justify-between border border-rule bg-paper px-2 py-1 text-xs text-ink">
           <span className="truncate">{f.name}</span>
-          <button onClick={() => onRemove(i)} aria-label={`Remove ${f.name}`} className="text-ink-400 hover:text-ink-100">
+          <button onClick={() => onRemove(i)} aria-label={`Remove ${f.name}`} className="text-dim hover:text-red-ink">
             <X className="h-3 w-3" />
           </button>
         </li>
@@ -103,25 +103,25 @@ export function Dashboard() {
   };
 
   return (
-    <main className="mx-auto grid max-w-[1600px] gap-5 px-5 py-6 lg:grid-cols-[340px_1fr]">
-      <aside className="space-y-5">
+    <main className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)] gap-5 px-4 py-6 sm:px-5 lg:grid-cols-[320px_minmax(0,1fr)]">
+      <aside className="min-w-0 space-y-5">
         <Card>
           <CardHeader>
-            <CardTitle>Engine</CardTitle>
+            <CardTitle code="A">Engine</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm">
-            {healthErr && <p className="text-sev1">API unreachable: {healthErr}</p>}
+            {healthErr && <p className="border border-red-ink p-2 text-xs text-red-ink">API unreachable: {healthErr}</p>}
             {health && (
-              <p className="text-ink-300" data-testid="engine-status">
+              <p className="text-xs text-ink" data-testid="engine-status">
                 v{health.version} · {health.bundled_runbooks} runbooks ·{" "}
                 {health.llm_available ? (
-                  <span className="text-[#bcb2f5]">Claude ready ({health.model})</span>
+                  <span className="font-medium">Claude ready ({health.model})</span>
                 ) : (
-                  <span className="text-cyan-glow">offline (no API key)</span>
+                  <span className="font-medium">offline (no API key)</span>
                 )}
               </p>
             )}
-            <div className="grid grid-cols-2 gap-1 rounded-lg border border-ink-700 bg-ink-950 p-1" role="radiogroup" aria-label="Analysis mode">
+            <div className="grid grid-cols-2 border border-ink" role="radiogroup" aria-label="Analysis mode">
               {(["auto", "offline"] as Mode[]).map((m) => (
                 <button
                   key={m}
@@ -129,22 +129,21 @@ export function Dashboard() {
                   aria-checked={mode === m}
                   onClick={() => setMode(m)}
                   className={cn(
-                    "flex items-center justify-center gap-1.5 rounded-md py-1.5 text-xs",
-                    mode === m ? "bg-ink-700 text-ink-100" : "text-ink-400 hover:text-ink-100",
+                    "label py-2",
+                    mode === m ? "bg-ink text-paper" : "text-dim hover:text-ink",
                   )}
                 >
-                  {m === "auto" ? <Bot className="h-3.5 w-3.5" aria-hidden /> : <Cpu className="h-3.5 w-3.5" aria-hidden />}
                   {m === "auto" ? "AI-assisted" : "Deterministic"}
                 </button>
               ))}
             </div>
-            <p className="text-xs text-ink-400">AI-assisted falls back to deterministic automatically if Claude is unavailable.</p>
+            <p className="text-xs text-dim">AI-assisted falls back to deterministic automatically if Claude is unavailable.</p>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader>
-            <CardTitle>Investigate logs</CardTitle>
+            <CardTitle code="B">Investigate logs</CardTitle>
           </CardHeader>
           <CardContent>
             <label
@@ -155,13 +154,13 @@ export function Dashboard() {
               onDragLeave={() => setDrag(false)}
               onDrop={onDrop}
               className={cn(
-                "flex cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed p-5 text-center text-sm transition-colors",
-                drag ? "border-cyan-glow bg-cyan-glow/5" : "border-ink-600 hover:border-signal/60",
+                "flex cursor-pointer flex-col items-center justify-center border border-dashed p-6 text-center text-sm transition-colors",
+                drag ? "border-red bg-paper" : "border-ink hover:bg-paper",
               )}
             >
-              <Upload className="mb-2 h-5 w-5 text-cyan-glow" aria-hidden />
-              <span className="text-ink-100">Drop log files here</span>
-              <span className="text-xs text-ink-400">.log .txt .jsonl .json — .md files are added as runbooks</span>
+              <Upload className="mb-2 h-5 w-5 text-ink" aria-hidden />
+              <span className="label font-medium text-ink">Drop log files here</span>
+              <span className="mt-1 text-xs text-dim">.log .txt .jsonl .json — .md files are added as runbooks</span>
               <input
                 type="file"
                 multiple
@@ -172,7 +171,7 @@ export function Dashboard() {
               />
             </label>
             <FileList files={logs} onRemove={(i) => setLogs(logs.filter((_, j) => j !== i))} />
-            <label className="mt-3 flex cursor-pointer items-center gap-2 text-xs text-ink-300 hover:text-ink-100">
+            <label className="mt-3 flex cursor-pointer items-center gap-2 text-xs text-dim hover:text-ink">
               <FileUp className="h-3.5 w-3.5" aria-hidden /> Add extra runbooks (untrusted)
               <input
                 type="file"
@@ -191,9 +190,7 @@ export function Dashboard() {
 
         <Card>
           <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <FlaskConical className="h-4 w-4" aria-hidden /> Sample incidents
-            </CardTitle>
+            <CardTitle code="C">Sample incidents</CardTitle>
           </CardHeader>
           <CardContent className="space-y-2">
             {samples.map((s) => (
@@ -201,14 +198,14 @@ export function Dashboard() {
                 key={s.id}
                 disabled={!!busy}
                 onClick={() => run(s.id, () => api.triageSample(s.id, mode))}
-                className="w-full rounded-lg border border-ink-700 bg-ink-950/60 p-2.5 text-left hover:border-signal/60 disabled:opacity-50"
+                className="w-full border border-rule bg-paper p-2.5 text-left hover:border-ink disabled:opacity-50"
                 data-testid={`sample-${s.id}`}
               >
-                <div className="flex items-center justify-between font-mono text-xs text-cyan-glow">
+                <div className="flex items-center justify-between text-xs font-medium text-ink">
                   {s.id}
                   {busy === s.id && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                 </div>
-                <div className="mt-0.5 text-xs text-ink-400">{s.description}</div>
+                <div className="mt-0.5 text-xs text-dim">{s.description}</div>
               </button>
             ))}
           </CardContent>
@@ -217,19 +214,17 @@ export function Dashboard() {
         {history.length > 0 && (
           <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <History className="h-4 w-4" aria-hidden /> Recent reports
-              </CardTitle>
+              <CardTitle code="D">Recent reports</CardTitle>
             </CardHeader>
             <CardContent className="space-y-1.5">
               {history.slice(0, 8).map((h) => (
                 <Link
                   key={h.report_id}
                   href={`/reports/${h.report_id}`}
-                  className="block rounded-lg px-2 py-1.5 hover:bg-ink-800"
+                  className="block border-b border-rule px-1 py-2 last:border-b-0 hover:bg-paper"
                 >
-                  <div className="truncate text-xs text-ink-100">{h.title}</div>
-                  <div className="mt-0.5 flex items-center gap-2 text-[11px] text-ink-400">
+                  <div className="truncate text-xs text-ink">{h.title}</div>
+                  <div className="mt-1 flex items-center gap-2 text-[11px] text-dim">
                     <SeverityBadge severity={h.severity} /> {h.mode === "llm_assisted" ? "AI-assisted" : "deterministic"}
                   </div>
                 </Link>
@@ -239,15 +234,15 @@ export function Dashboard() {
         )}
       </aside>
 
-      <section aria-live="polite">
+      <section aria-live="polite" className="min-w-0">
         {error && (
-          <Card className="mb-5 border-sev1/50">
-            <CardContent className="pt-5 text-sm text-sev1">{error}</CardContent>
+          <Card className="mb-5 border-2 border-red-ink">
+            <CardContent className="text-sm text-red-ink" role="alert">{error}</CardContent>
           </Card>
         )}
         {busy && !report && (
           <Card>
-            <CardContent className="flex items-center gap-3 pt-5 text-sm text-ink-300">
+            <CardContent className="label flex items-center gap-3 text-ink">
               <Loader2 className="h-4 w-4 animate-spin" /> Parsing logs, detecting anomalies, retrieving runbooks, verifying citations…
             </CardContent>
           </Card>
@@ -256,10 +251,15 @@ export function Dashboard() {
           <ReportView report={report} sources={sources} />
         ) : (
           !busy && (
-            <Card className="grid-bg">
-              <CardContent className="flex min-h-[60vh] flex-col items-center justify-center gap-3 pt-5 text-center">
-                <h1 className="text-xl font-semibold">Start an investigation</h1>
-                <p className="max-w-md text-sm text-ink-400">
+            <Card>
+              <CardContent className="flex min-h-[60vh] flex-col justify-end gap-4 p-8">
+                <div className="label text-red-ink">§00 — no incident loaded</div>
+                <h1 className="font-display text-6xl uppercase leading-[0.9] text-ink sm:text-8xl">
+                  Drop the logs.
+                  <br />
+                  <span className="text-red-ink">Get the cause.</span>
+                </h1>
+                <p className="max-w-md text-sm text-dim">
                   Upload production logs or pick a sample incident. SENTINEL returns a cited root cause, a verified remediation
                   checklist and a strict JSON report.
                 </p>
