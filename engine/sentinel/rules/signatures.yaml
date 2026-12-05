@@ -1,0 +1,189 @@
+# Deterministic failure signatures.
+#
+# role:
+#   cause         – can be selected as a root cause (category must match a runbook tag to be "confirmed")
+#   contributing  – supports a cause of the same category but is never the root cause itself
+#   symptom       – downstream effect (5xx, refused connections); used for impact/severity only
+#   change        – a change event (deployment) used to correlate other signatures
+# requires: list of signature ids that must also be present *before* this one (within requires_window_min),
+#           otherwise the anomaly is kept only as a hypothesis.
+# severity: severity contributed when this signature's category is the root cause.
+
+signatures:
+  - id: db_pool_timeout
+    category: db_connection_pool_exhaustion
+    role: cause
+    severity: SEV2
+    description: Application could not obtain a pooled database connection
+    patterns:
+      - 'Connection is not available, request timed out after \d+ ?ms'
+      - 'QueuePool limit of size \d+ overflow \d+ reached'
+      - 'remaining connection slots are reserved'
+
+  - id: pg_too_many_clients
+    category: db_connection_pool_exhaustion
+    role: cause
+    severity: SEV2
+    description: PostgreSQL rejected connections because max_connections was reached
+    patterns:
+      - 'sorry, too many clients already'
+
+  - id: pg_slow_statement
+    category: db_connection_pool_exhaustion
+    role: contributing
+    severity: SEV3
+    description: Long-running statement holding a database connection
+    patterns:
+      - 'duration: \d{5,}(\.\d+)? ms\s+statement:'
+
+  - id: jvm_oom
+    category: oom_kill
+    role: cause
+    severity: SEV2
+    description: Process ran out of heap memory
+    patterns:
+      - 'java\.lang\.OutOfMemoryError'
+      - 'JavaScript heap out of memory'
+      - '\bMemoryError\b'
+
+  - id: k8s_oomkilled
+    category: oom_kill
+    role: cause
+    severity: SEV2
+    description: Container was OOMKilled by the kernel
+    patterns:
+      - '\bOOMKilled\b'
+      - 'exit code 137'
+
+  - id: k8s_crashloop
+    category: oom_kill
+    role: contributing
+    severity: SEV2
+    description: Kubernetes is back-off restarting a crashing container
+    patterns:
+      - 'Back-off restarting failed container'
+      - '\bCrashLoopBackOff\b'
+
+  - id: tls_cert_expired
+    category: tls_certificate_expired
+    role: cause
+    severity: SEV1
+    description: TLS handshake failed because a certificate is expired or invalid
+    patterns:
+      - 'x509: certificate has expired or is not yet valid'
+      - 'CERTIFICATE_VERIFY_FAILED'
+      - 'certificate verify failed'
+      - 'PKIX path validation failed'
+
+  - id: disk_no_space
+    category: disk_full
+    role: cause
+    severity: SEV1
+    description: Write failed because the filesystem is full
+    patterns:
+      - 'No space left on device'
+      - '\bENOSPC\b'
+      - 'could not extend file'
+
+  - id: k8s_disk_pressure
+    category: disk_full
+    role: cause
+    severity: SEV2
+    description: Kubernetes node reports disk pressure
+    patterns:
+      - 'NodeHasDiskPressure'
+      - '\bDiskPressure\b'
+
+  - id: dns_lookup_failed
+    category: dns_resolution_failure
+    role: cause
+    severity: SEV1
+    description: Host name could not be resolved
+    patterns:
+      - 'getaddrinfo ENOTFOUND'
+      - 'java\.net\.UnknownHostException'
+      - 'Temporary failure in name resolution'
+      - 'Name or service not known'
+      - 'dial tcp: lookup \S+.*no such host'
+
+  - id: coredns_upstream_timeout
+    category: dns_resolution_failure
+    role: cause
+    severity: SEV1
+    description: CoreDNS timed out forwarding a query
+    patterns:
+      - 'plugin/errors: \d+ \S+ \w+: read udp .*i/o timeout'
+
+  - id: k8s_rollout
+    category: bad_deployment
+    role: change
+    severity: SEV4
+    description: A new version was rolled out
+    patterns:
+      - 'Scaled up replica set \S+ to \d+'
+      - 'deployment \S+ (successfully )?rolled out'
+
+  - id: app_exception_after_deploy
+    category: bad_deployment
+    role: cause
+    severity: SEV2
+    description: Application exceptions that start after a rollout
+    requires: [k8s_rollout]
+    requires_window_min: 15
+    patterns:
+      - '\bTypeError: '
+      - '\bNullPointerException\b'
+      - '\bKeyError: '
+      - '\bReferenceError: '
+      - '\bAttributeError: '
+
+  - id: redis_maxmemory
+    category: redis_memory_eviction
+    role: cause
+    severity: SEV3
+    description: Redis rejected a write because maxmemory was reached
+    patterns:
+      - "OOM command not allowed when used memory > 'maxmemory'"
+
+  - id: kafka_poll_timeout
+    category: kafka_consumer_lag
+    role: cause
+    severity: SEV3
+    description: Kafka consumer exceeded max.poll.interval.ms and left the group
+    patterns:
+      - 'consumer poll timeout has expired'
+
+  - id: kafka_rebalance
+    category: kafka_consumer_lag
+    role: contributing
+    severity: SEV3
+    description: Consumer group rebalance / failed commit
+    patterns:
+      - 'Revoking previously assigned partitions'
+      - 'CommitFailedException'
+
+  - id: upstream_429
+    category: upstream_rate_limited
+    role: cause
+    severity: SEV3
+    description: Upstream dependency is rate limiting requests
+    patterns:
+      - '\b429 Too Many Requests\b'
+      - '(?i)rate limit exceeded'
+
+  - id: gateway_5xx
+    category: http_5xx
+    role: symptom
+    severity: SEV2
+    description: Gateway returned 5xx responses
+    patterns:
+      - 'HTTP/\d(\.\d)?" 5\d\d '
+
+  - id: dependency_connection_refused
+    category: dependency_unavailable
+    role: symptom
+    severity: SEV2
+    description: A dependency refused connections
+    patterns:
+      - 'Connection refused'
+      - '\bECONNREFUSED\b'
