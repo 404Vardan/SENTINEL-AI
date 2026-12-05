@@ -19,7 +19,7 @@ from sentinel.pipeline.sanitize import clean, scan_injection
 
 MAX_RUNBOOK_BYTES = 512_000
 SHELL_LANGS = {"", "bash", "sh", "shell", "console", "zsh", "sql", "psql"}
-RE_FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
+RE_FRONT = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 RE_HEADING = re.compile(r"^(#{1,3})\s+(.+?)\s*#*\s*$")
 RE_FENCE = re.compile(r"^\s*(```|~~~)\s*([\w+-]*)")
 RE_ENUM = re.compile(r"^\s*(\d+[.)]|[-*])\s+")
@@ -124,7 +124,7 @@ def _extract_commands_and_bullets(chunk: Chunk, lines: list[str], start: int, en
             if fence_lang not in SHELL_LANGS:
                 continue
             stripped = line.strip()
-            if not stripped or stripped.startswith("#") or stripped.startswith("--"):
+            if not stripped or stripped.startswith(("#", "--")):
                 continue
             if pending:
                 pending += "\n" + line

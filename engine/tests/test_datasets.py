@@ -11,7 +11,7 @@ RUNBOOKS = sorted((ROOT / "data" / "samples" / "runbooks").glob("*.md"))
 
 def front_matter(path: Path) -> dict:
     text = path.read_text()
-    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
     assert m, f"{path.name} has no front-matter"
     return yaml.safe_load(m.group(1))
 

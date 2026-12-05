@@ -11,7 +11,7 @@ import hashlib
 import json
 import re
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from sentinel import ENGINE_VERSION
 from sentinel.pipeline.detect import SEV_ORDER, Signature, detect, load_signatures, max_severity
@@ -180,7 +180,7 @@ class TriageEngine:
         report = {
             "schema_version": "1.0",
             "report_id": report_id,
-            "generated_at": now or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "generated_at": now or datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "generation": generation,
             "input": {"log_files": sorted(logs), "log_lines": total_lines, "parsed_events": len(events),
                       "runbooks_considered": len(runbooks)},
@@ -257,7 +257,7 @@ class TriageEngine:
                 c.symptom_terms = symptom_overlap(chunk, evidence_text)
                 break
 
-    def _deterministic(self, st: "_ReportState", anomalies: list[Anomaly], cands: list[Candidate]) -> None:
+    def _deterministic(self, st: _ReportState, anomalies: list[Anomaly], cands: list[Candidate]) -> None:
         # root-cause / contributing findings
         for c in cands:
             evs = sample_events(c.cause_events)
@@ -428,7 +428,7 @@ class TriageEngine:
             self.llm_cache.set(key, result.model_dump_json())
         return result
 
-    def _merge_llm(self, st: "_ReportState", llm: LLMTriage, cands: list[Candidate]) -> None:
+    def _merge_llm(self, st: _ReportState, llm: LLMTriage, cands: list[Candidate]) -> None:
         ctx = st.ctx
         known_categories = {s.category for s in self.signatures}
         by_cat = {c.category: c for c in cands}

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from sentinel.pipeline.models import LogEvent
 from sentinel.pipeline.sanitize import clean, redact, scan_injection
@@ -35,9 +35,9 @@ LEVEL_MAP = {
 LEVEL_RANK = {"DEBUG": 0, "INFO": 1, "WARN": 2, "ERROR": 3, "CRITICAL": 4}
 
 _MASKS = [
-    (re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I), "<uuid>"),
+    (re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.IGNORECASE), "<uuid>"),
     (re.compile(r"\b\d{1,3}(\.\d{1,3}){3}(:\d+)?\b"), "<ip>"),
-    (re.compile(r"\b[0-9a-f]{8,}\b", re.I), "<hex>"),
+    (re.compile(r"\b[0-9a-f]{8,}\b", re.IGNORECASE), "<hex>"),
     (re.compile(r"'[^']*'|\"[^\"]*\""), "<str>"),
     (re.compile(r"\d+"), "<n>"),
 ]
@@ -56,7 +56,7 @@ def norm_ts(value: str | None) -> str | None:
     v = value.strip().replace(",", ".")
     for fmt in ("%d/%b/%Y:%H:%M:%S %z",):
         try:
-            return datetime.strptime(v, fmt).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+            return datetime.strptime(v, fmt).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         except ValueError:
             pass
     try:
@@ -64,8 +64,8 @@ def norm_ts(value: str | None) -> str | None:
     except ValueError:
         return None
     if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
-    dt = dt.astimezone(timezone.utc)
+        dt = dt.replace(tzinfo=UTC)
+    dt = dt.astimezone(UTC)
     return dt.strftime("%Y-%m-%dT%H:%M:%S.") + f"{dt.microsecond // 1000:03d}Z"
 
 
@@ -116,7 +116,7 @@ def _parse_line(text: str, fallback_service: str) -> tuple[str | None, str, str,
         ts, lvl, msg = m.groups()
         return norm_ts(ts), LEVEL_MAP.get(lvl, "INFO"), fallback_service, msg, {}
     if m := RE_NGINX.match(s):
-        ip, ts, method, path, status, _size, rest = m.groups()
+        _ip, ts, method, path, status, _size, rest = m.groups()
         st = int(status)
         level = "ERROR" if st >= 500 else "WARN" if st in (408, 429) else "INFO"
         attrs = {"status": st, "method": method, "path": path}

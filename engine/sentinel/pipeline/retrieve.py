@@ -11,8 +11,7 @@ from collections import Counter
 
 from sentinel.pipeline.models import Chunk
 
-STOP = set("""a an and are as at be by for from has have if in into is it its of on or that the this to was
-were will with when then than not no can may must should all any each per via your you""".split())
+STOP = {"a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has", "have", "if", "in", "into", "is", "it", "its", "of", "on", "or", "that", "the", "this", "to", "was", "were", "will", "with", "when", "then", "than", "not", "no", "can", "may", "must", "should", "all", "any", "each", "per", "via", "your", "you"}
 RE_TOKEN = re.compile(r"[a-z][a-z0-9_]{1,}")
 
 
@@ -44,7 +43,7 @@ class BM25:
     def scores(self, query: str) -> list[float]:
         q = tokenize(query)
         out = []
-        for d, ln in zip(self.docs, self.lens):
+        for d, ln in zip(self.docs, self.lens, strict=True):
             s = 0.0
             for t in q:
                 tf = d.get(t, 0)

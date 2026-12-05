@@ -2,8 +2,8 @@ import json
 
 import jsonschema
 import pytest
-
 from conftest import RUNBOOK_DIR, SCENARIO_DIR
+
 from sentinel.engine import TriageEngine
 from sentinel.evaluate import FIXED_NOW, load_scenario, run_eval
 from sentinel.pipeline.reason import LLMUnavailable, llm_json_schema
@@ -69,7 +69,7 @@ def _adversarial_output():
 
 
 def test_adversarial_llm_output_is_neutralised(runbooks):
-    exp, logs, uploaded = load_scenario(SCENARIO_DIR / "injection_attack")
+    _, logs, uploaded = load_scenario(SCENARIO_DIR / "injection_attack")
     fake = FakeReasoner(_adversarial_output())
     report = TriageEngine(runbooks, reasoner=fake).run(logs, uploaded, mode="auto", now=FIXED_NOW)
     r = report.model_dump(mode="json")

@@ -102,13 +102,13 @@ def _error_bursts(events: list[LogEvent], min_count: int = 5, min_minutes: int =
     for e in errors:
         groups[(e.service, e.template)].append(e)
     out = []
-    for (service, template), evs in sorted(groups.items()):
+    for (service, _template), evs in sorted(groups.items()):
         per_min = Counter(e.ts[:16] for e in evs)
         counts = sorted(per_min.get(m, 0) for m in all_minutes)
         baseline = counts[len(counts) // 2] if counts else 0
         threshold = max(min_count, 3 * baseline + min_count)
         burst_minutes = [m for m, c in per_min.items() if c >= threshold]
-        if len(evs) >= 4 * min_count and len(set(e.ts[:16] for e in evs)) >= min_minutes and not burst_minutes:
+        if len(evs) >= 4 * min_count and len({e.ts[:16] for e in evs}) >= min_minutes and not burst_minutes:
             burst_minutes = sorted(per_min)  # sustained (not spiky) unexplained error stream
         if len(burst_minutes) < min_minutes and len(evs) < 4 * min_count:
             continue

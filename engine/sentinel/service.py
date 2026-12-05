@@ -1,0 +1,110 @@
+"""Application service shared by the REST API and the CLI."""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+from sentinel.config import Settings, get_settings
+from sentinel.engine import TriageEngine
+from sentinel.pipeline.models import Runbook
+from sentinel.pipeline.reason import Reasoner
+from sentinel.pipeline.runbooks import load_runbook_dir, parse_runbook
+from sentinel.schema.report import IncidentReport
+from sentinel.store import Store
+
+LOG_EXT = {".log", ".txt", ".jsonl", ".json", ".out"}
+RUNBOOK_EXT = {".md", ".markdown"}
+
+
+def safe_name(name: str, allowed: set[str]) -> str:
+    base = Path(name or "upload").name
+    base = re.sub(r"[^A-Za-z0-9._-]", "_", base).lstrip(".") or "upload"
+    if Path(base).suffix.lower() not in allowed:
+        raise ValueError(f"file type not allowed: {base} (allowed: {', '.join(sorted(allowed))})")
+    return base[:120]
+
+
+def decode(data: bytes) -> str:
+    if b"\x00" in data[:4096]:
+        raise ValueError("binary files are not accepted")
+    return data.decode("utf-8", errors="replace")
+
+
+class TriageService:
+    def __init__(self, settings: Settings | None = None, store: Store | None = None,
+                 reasoner: Reasoner | None = None):
+        self.settings = settings or get_settings()
+        self.store = store or Store(self.settings.db_path)
+        self.reasoner = reasoner if reasoner is not None else Reasoner(model=self.settings.model)
+        self.bundled = load_runbook_dir(self.settings.runbook_dir, trust="bundled")
+
+    def stored_runbooks(self) -> list[Runbook]:
+        return [parse_runbook(fn, content, trust="uploaded") for _, fn, content in self.store.list_runbooks()]
+
+    def engine(self) -> TriageEngine:
+        return TriageEngine(self.bundled + self.stored_runbooks(), reasoner=self.reasoner, llm_cache=self.store)
+
+    def triage(self, logs: dict[str, str], uploaded: list[Runbook] | None = None, mode: str | None = None,
+               source: str = "upload") -> IncidentReport:
+        mode = mode or self.settings.mode
+        if mode not in ("auto", "offline"):
+            raise ValueError("mode must be 'auto' or 'offline'")
+        if not logs:
+            raise ValueError("at least one log file is required")
+        engine = self.engine()
+        report = engine.run(logs, uploaded or [], mode=mode)
+        data = report.model_dump(mode="json")
+        self.store.save_report(data, self.sources(engine, logs, uploaded or [], data), source)
+        return report
+
+    @staticmethod
+    def sources(engine: TriageEngine, logs: dict[str, str], uploaded: list[Runbook], report: dict) -> dict:
+        """Full text of every log line / runbook section the report references (for the evidence viewer)."""
+        from sentinel.pipeline.parse import parse_log
+
+        ids = {ev["id"] for f in report["findings"] for ev in f["evidence"]}
+        ids |= {c["id"] for s in report["remediation_checklist"] for c in s["citations"]}
+        ids |= {c["id"] for c in report["citations"]} | {f["location"] for f in report["security"]["injection_flags"]}
+        out: dict = {"logs": {}, "chunks": {}}
+        files = {i.split(":")[1] for i in ids if i.startswith("L:")}
+        for name in files & set(logs):
+            for e in parse_log(name, logs[name])[0]:
+                if e.id in ids:
+                    out["logs"][e.id] = {"text": e.raw, "ts": e.ts, "level": e.level, "service": e.service,
+                                         "flagged": bool(e.injection)}
+        for rb in engine_runbooks(engine) + uploaded:
+            for c in rb.chunks:
+                if c.id in ids:
+                    out["chunks"][c.id] = {"text": c.text, "section_path": c.section_path, "doc": c.doc,
+                                           "line_start": c.line_start, "line_end": c.line_end, "trust": c.trust,
+                                           "flagged": bool(c.injection)}
+        return out
+
+    def samples(self) -> list[dict]:
+        out = []
+        for d in sorted(p for p in self.settings.samples_dir.iterdir() if p.is_dir()) \
+                if self.settings.samples_dir.exists() else []:
+            exp = self.settings.scenarios_dir / d.name / "expected.json"
+            desc = ""
+            if exp.exists():
+                import json
+                desc = json.loads(exp.read_text())["description"]
+            out.append({"id": d.name, "description": desc,
+                        "log_files": sorted(f.name for f in d.iterdir() if f.is_file()),
+                        "uploaded_runbooks": sorted(f.name for f in (d / "uploaded-runbooks").glob("*.md"))})
+        return out
+
+    def triage_sample(self, sample_id: str, mode: str | None = None) -> IncidentReport:
+        if not re.fullmatch(r"[a-z0-9_]+", sample_id):
+            raise ValueError("invalid sample id")
+        d = self.settings.samples_dir / sample_id
+        if not d.is_dir():
+            raise KeyError(sample_id)
+        logs = {f.name: f.read_text() for f in sorted(d.iterdir()) if f.is_file()}
+        uploaded = load_runbook_dir(d / "uploaded-runbooks", trust="uploaded")
+        return self.triage(logs, uploaded, mode, source=f"sample:{sample_id}")
+
+
+def engine_runbooks(engine: TriageEngine) -> list[Runbook]:
+    return engine.bundled
