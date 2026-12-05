@@ -84,6 +84,80 @@ Recorded before any Phase 2 change ([`eval/benchmark/baseline-rules.md`](../eval
 - **No time to detection** for hs07 and hs11: their Kafka and Redis timestamp formats are not parsed.
 - **On the development set**, top-1 is 72.7% because the rules attribute pool exhaustion and the DNS outage to the service that *reports* the error (`orders-api`), not the one where it *originates* (`postgres`, `coredns`).
 
+### Phase 2: behavioural analyzer (`behavioral-v1`, now the default)
+
+Reproduce with `cd engine && sentinel benchmark --out ../eval/benchmark/behavioral-v1.md --json-out ../eval/benchmark/behavioral-v1.json`. Full per-scenario tables: [`eval/benchmark/behavioral-v1.md`](../eval/benchmark/behavioral-v1.md).
+
+**What it does** (`engine/sentinel/behavior/`, standard library only, no new dependency):
+
+1. **Template extraction:** a Drain-style parser (fixed-depth tree, similarity 0.5, `<*>` wildcards), one per (service, level).
+2. **Behavioural baseline:** for every (service, level, template) a per-minute count series. After a 5-minute warm-up, each minute's trailing 3-minute window is tested against the series' own history (one-sided Poisson tail, α = 1e-4, at least 3 events). The history rate is max(median, smoothed mean) over *unflagged* minutes only, so an ongoing incident never becomes "normal". Reasons: `novel` (template never seen before), `rate` (known template, abnormal rate), `stopped` (a steady template disappears).
+3. **Incident reconstruction:** a persistent ERROR+ cluster (≥ 2 flagged minutes, ≥ 5 events) or a large WARN stream triggers an incident. Clusters starting up to 10 minutes earlier join it; the earliest is the onset. A chronological timeline lists the first flagged event per cluster.
+4. **Causal ranking:** dependency edges are inferred from the logs (`upstream`/`peer`/`host`/`pool`… fields and mentions of other services' names in WARN+ messages). Each abnormal service is scored on earliest onset, how many later-abnormal services depend on it, whether it itself depends on a service that broke first (victim penalty), evidence strength, and a failure-signature match. Every report says: *"temporal correlation and inferred dependencies, not proven causation"*. The top suspect is `probable` only with a clear margin; otherwise `hypothesis`. The statistics never produce `confirmed`; only the rule + runbook path can.
+
+The rules engine still runs inside the behavioural analyzer (signatures supply categories) and stays available on its own: `SENTINEL_ANALYZER=rules`.
+
+**Results** (offline, no API key)
+
+| Metric | Dev · rules (v0.1 parser) | Held-out · rules (v0.1 parser) | Held-out · rules + new parser | Dev · **behavioral** | **Held-out · behavioral** |
+|---|---|---|---|---|---|
+| detection precision | 100% | 100% | 81.8% | 100% | **90.0%** |
+| detection recall | 100% | 77.8% | 100% | 100% | **100%** (9/9) |
+| false-positive rate | 0% | 0% | 66.7% (2/3) | 0% | **33.3%** (1/3) |
+| root-cause top-1 | 72.7% | 22.2% | 44.4% | 72.7% | **55.6%** (5/9) |
+| root-cause top-3 | 72.7% | 33.3% | 55.6% | 100% | **66.7%** (6/9) |
+| category top-1 | 100% | 42.9% | 42.9% | 100% | **42.9%** (3/7) |
+| novel calibrated | 100% | 100% | 100% | 100% | 100% |
+| confirmed wrong | 0 | 0 | 0 | 0 | 0 |
+| median \|TTD\| | 0 s | 60 s | 130 s | 0 s | **0 s** |
+| TTD within 60 s | 100% | — | 33.3% | 100% | **77.8%** |
+
+Read this honestly:
+
+- The **new parser** (logfmt, epoch JSON, ECS, RFC 5424, envoy, klog, MySQL, Redis) fixes held-out recall for the rules too. It is shown as a separate column because those formats were chosen for the held-out set; part of the held-out gain is parser coverage, not detection.
+- Against the same parser, behavioural beats rules on the held-out set on top-1 (55.6% vs 44.4%), top-3 (66.7% vs 55.6%), false positives (1/3 vs 2/3) and TTD (77.8% vs 33.3% within 60 s). On that evidence it replaced rules as the default analyzer, as the plan required.
+- **Category accuracy did not improve** (42.9% on held-out): categories still come only from the signatures.
+- 9 held-out incidents and 3 healthy runs are a small sample: one scenario moves top-1 by 11 points.
+
+**Known generalisation failures (held-out, behavioural).** Recorded, not special-cased:
+
+| Scenario | What happened |
+|---|---|
+| hs02 Go OOM (klog) | Only `edge-proxy` ranked; `search-indexer` is not among the suspects. TTD 60 s. |
+| hs05 healthy traffic spike | **False positive** (top suspect `cart-svc`). Likely mechanism, not verified per line: absolute rate tests have no notion of "error *ratio* unchanged". |
+| hs06 bad config push | `pricing-svc`, `cart-svc`, `auth-svc` ranked; `config-service` is not among the suspects. |
+| hs08 clock skew (novel) | `auth-svc` ranked; the true source (`chronyd`/`node-3`) is not among the suspects. Calibrated, though: `hypothesis`, no category. |
+| hs09 node-local-dns | `profile-svc` first, `node-local-dns` second (top-3 hit). |
+
+**Development-set misses** (inspected, dev only). In `db_pool_exhaustion` and `injection_attack`, Postgres FATALs come 30 s after the API's pool errors, so the API looks earlier (`postgres` is second). In `dns_outage`, `coredns` is third.
+
+**Ablations** (all on the **development** set only)
+
+| Change from defaults | Dev top-1 | Dev top-3 | Notes |
+|---|---|---|---|
+| defaults (τ = 300 s, explain .30, victim .35, rule .30, time .45) | 72.7% | 100% | misses: db_pool, dns_outage, injection |
+| τ = 120 s | 72.7% | 100% | no change |
+| τ = 60 s | 63.6% | 100% | `disk_full` lost |
+| τ = 30 s | 72.7% | 100% | fixes `dns_outage`, loses `disk_full` |
+| rule = 0 / 0.15 | 72.7% | 100% | no change |
+| explain = 0 (no propagation term) | 63.6% | 100% | `disk_full` lost |
+| victim = 0 | 72.7% | 100% | no change |
+| time = 0 | 72.7% | 100% | no change |
+
+**Negative result:** the dev set (11 incidents) is too small to tell most ranking terms apart. Only τ and the propagation term make any difference, and only by a single scenario each. The defaults were kept because no ablation beat them on dev; none was tried on held-out. Detection settings (α, window, warm-up) were set once and not swept: dev detection was already 100% recall with 0% false positives.
+
+Two structural changes did help, both found on dev:
+- **Per-(service, level) Drain trees:** status-code masking had merged 200 and 5xx access lines, so the gateway ranked first.
+- **Adding signature-matched services to the candidates:** sparse OOM-kill lines never form a flagged cluster.
+
+**Isolation Forest: not added.** The plan allowed it only if a dev ablation improved a metric. Dev detection is saturated (100% recall, 0% false positives) and Isolation Forest does not rank causes, so no dev metric could improve. It would also be the first heavy dependency (scikit-learn). Recorded as not attempted, not as "tried and failed".
+
+**Contamination notes for this phase**
+
+- The held-out aggregate metrics were displayed once during development, for an early behavioural version (top-1 33.3%, false-positive rate 33.3%), before the per-level Drain fix. That fix was motivated by a dev-set failure (gateway first in `bad_deploy`). Still, the person tuning had seen a held-out number.
+- No held-out scenario, log line or failure was used to change code. The failures above were inspected only after the final run.
+
+
 ## 1. Datasets
 
 | Dataset | Path | Size | Origin |

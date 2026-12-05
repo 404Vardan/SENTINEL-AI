@@ -1,5 +1,137 @@
 {
   "$defs": {
+    "AnomalyCluster": {
+      "additionalProperties": false,
+      "properties": {
+        "baseline_per_min": {
+          "minimum": 0,
+          "title": "Baseline Per Min",
+          "type": "number"
+        },
+        "explanation": {
+          "title": "Explanation",
+          "type": "string"
+        },
+        "first_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Event Id"
+        },
+        "first_flagged": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "First Flagged"
+        },
+        "flagged_count": {
+          "minimum": 0,
+          "title": "Flagged Count",
+          "type": "integer"
+        },
+        "flagged_minutes": {
+          "minimum": 0,
+          "title": "Flagged Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^K\\d+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "in_incident": {
+          "default": false,
+          "title": "In Incident",
+          "type": "boolean"
+        },
+        "incident_per_min": {
+          "minimum": 0,
+          "title": "Incident Per Min",
+          "type": "number"
+        },
+        "last_flagged": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Flagged"
+        },
+        "level": {
+          "enum": [
+            "DEBUG",
+            "INFO",
+            "WARN",
+            "ERROR",
+            "CRITICAL"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "reason": {
+          "description": "novel: never seen in the baseline; rate: frequency far above the baseline; stopped: a steady baseline template disappeared",
+          "enum": [
+            "novel",
+            "rate",
+            "stopped"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "sample_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sample Event Ids",
+          "type": "array"
+        },
+        "score": {
+          "minimum": 0,
+          "title": "Score",
+          "type": "number"
+        },
+        "service": {
+          "title": "Service",
+          "type": "string"
+        },
+        "template": {
+          "description": "Log template learned by the Drain parser (<*> = variable)",
+          "title": "Template",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "service",
+        "template",
+        "level",
+        "reason",
+        "explanation",
+        "first_flagged",
+        "last_flagged",
+        "flagged_minutes",
+        "flagged_count",
+        "baseline_per_min",
+        "incident_per_min",
+        "score"
+      ],
+      "title": "AnomalyCluster",
+      "type": "object"
+    },
     "Citation": {
       "additionalProperties": false,
       "properties": {
@@ -84,6 +216,44 @@
         "source_doc_id"
       ],
       "title": "Command",
+      "type": "object"
+    },
+    "DependencyEdge": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "description": "How the dependency was inferred from the logs",
+          "title": "Evidence",
+          "type": "string"
+        },
+        "example_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Example Event Id"
+        },
+        "source": {
+          "description": "Caller (depends on target)",
+          "title": "Source",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "evidence"
+      ],
+      "title": "DependencyEdge",
       "type": "object"
     },
     "EvidenceRef": {
@@ -368,6 +538,115 @@
       "title": "InputSummary",
       "type": "object"
     },
+    "Investigation": {
+      "additionalProperties": false,
+      "properties": {
+        "analyzer": {
+          "title": "Analyzer",
+          "type": "string"
+        },
+        "baseline": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "title": "Baseline",
+          "type": "object"
+        },
+        "caveat": {
+          "default": "Ranking reflects temporal correlation and inferred dependencies, not proven causation.",
+          "title": "Caveat",
+          "type": "string"
+        },
+        "clusters": {
+          "items": {
+            "$ref": "#/$defs/AnomalyCluster"
+          },
+          "title": "Clusters",
+          "type": "array"
+        },
+        "comparison": {
+          "items": {
+            "$ref": "#/$defs/ServiceComparison"
+          },
+          "title": "Comparison",
+          "type": "array"
+        },
+        "edges": {
+          "items": {
+            "$ref": "#/$defs/DependencyEdge"
+          },
+          "title": "Edges",
+          "type": "array"
+        },
+        "incident_detected": {
+          "title": "Incident Detected",
+          "type": "boolean"
+        },
+        "onset": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Onset"
+        },
+        "services": {
+          "items": {
+            "$ref": "#/$defs/ServiceNode"
+          },
+          "title": "Services",
+          "type": "array"
+        },
+        "similar_incidents": {
+          "items": {
+            "$ref": "#/$defs/SimilarIncident"
+          },
+          "title": "Similar Incidents",
+          "type": "array"
+        },
+        "suspects": {
+          "items": {
+            "$ref": "#/$defs/Suspect"
+          },
+          "title": "Suspects",
+          "type": "array"
+        },
+        "timeline": {
+          "items": {
+            "$ref": "#/$defs/TimelineEntry"
+          },
+          "title": "Timeline",
+          "type": "array"
+        }
+      },
+      "required": [
+        "analyzer",
+        "baseline",
+        "incident_detected",
+        "clusters",
+        "timeline",
+        "services",
+        "edges",
+        "suspects",
+        "comparison"
+      ],
+      "title": "Investigation",
+      "type": "object"
+    },
     "Origin": {
       "enum": [
         "rule",
@@ -543,6 +822,101 @@
       "title": "Security",
       "type": "object"
     },
+    "ServiceComparison": {
+      "additionalProperties": false,
+      "properties": {
+        "baseline_error_ratio": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Baseline Error Ratio",
+          "type": "number"
+        },
+        "baseline_events_per_min": {
+          "minimum": 0,
+          "title": "Baseline Events Per Min",
+          "type": "number"
+        },
+        "incident_error_ratio": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Incident Error Ratio",
+          "type": "number"
+        },
+        "incident_events_per_min": {
+          "minimum": 0,
+          "title": "Incident Events Per Min",
+          "type": "number"
+        },
+        "new_templates": {
+          "minimum": 0,
+          "title": "New Templates",
+          "type": "integer"
+        },
+        "rate_changes": {
+          "minimum": 0,
+          "title": "Rate Changes",
+          "type": "integer"
+        },
+        "service": {
+          "title": "Service",
+          "type": "string"
+        },
+        "stopped_templates": {
+          "minimum": 0,
+          "title": "Stopped Templates",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "service",
+        "baseline_events_per_min",
+        "incident_events_per_min",
+        "baseline_error_ratio",
+        "incident_error_ratio",
+        "new_templates",
+        "rate_changes",
+        "stopped_templates"
+      ],
+      "title": "ServiceComparison",
+      "type": "object"
+    },
+    "ServiceNode": {
+      "additionalProperties": false,
+      "properties": {
+        "anomalous": {
+          "title": "Anomalous",
+          "type": "boolean"
+        },
+        "events": {
+          "minimum": 0,
+          "title": "Events",
+          "type": "integer"
+        },
+        "onset": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Onset"
+        },
+        "service": {
+          "title": "Service",
+          "type": "string"
+        }
+      },
+      "required": [
+        "service",
+        "anomalous",
+        "events"
+      ],
+      "title": "ServiceNode",
+      "type": "object"
+    },
     "Severity": {
       "enum": [
         "SEV1",
@@ -552,6 +926,155 @@
       ],
       "title": "Severity",
       "type": "string"
+    },
+    "SimilarIncident": {
+      "additionalProperties": false,
+      "properties": {
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "feedback": {
+          "anyOf": [
+            {
+              "enum": [
+                "confirmed",
+                "rejected",
+                "different_cause"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feedback"
+        },
+        "report_id": {
+          "title": "Report Id",
+          "type": "string"
+        },
+        "resolution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Engineer-recorded resolution (only if confirmed)",
+          "title": "Resolution"
+        },
+        "root_cause_service": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Root Cause Service"
+        },
+        "similarity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Similarity",
+          "type": "number"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "report_id",
+        "similarity",
+        "title",
+        "created_at"
+      ],
+      "title": "SimilarIncident",
+      "type": "object"
+    },
+    "Suspect": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Failure category if a signature matched this service",
+          "title": "Category"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "onset": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Onset"
+        },
+        "rank": {
+          "minimum": 1,
+          "title": "Rank",
+          "type": "integer"
+        },
+        "reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "service": {
+          "title": "Service",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "probable",
+            "hypothesis"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rank",
+        "service",
+        "score",
+        "onset",
+        "status",
+        "reasons",
+        "evidence"
+      ],
+      "title": "Suspect",
+      "type": "object"
     },
     "TimeWindow": {
       "additionalProperties": false,
@@ -584,6 +1107,35 @@
         }
       },
       "title": "TimeWindow",
+      "type": "object"
+    },
+    "TimelineEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "cluster_id": {
+          "title": "Cluster Id",
+          "type": "string"
+        },
+        "service": {
+          "title": "Service",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "ts": {
+          "title": "Ts",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ts",
+        "service",
+        "cluster_id",
+        "text"
+      ],
+      "title": "TimelineEntry",
       "type": "object"
     },
     "Validation": {
@@ -644,6 +1196,18 @@
     },
     "input": {
       "$ref": "#/$defs/InputSummary"
+    },
+    "investigation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Investigation"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Behavioural analysis: baseline anomalies, timeline, dependency graph, ranked suspects and similar past incidents (analyzer=behavioral)"
     },
     "limitations": {
       "items": {

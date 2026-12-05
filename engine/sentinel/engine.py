@@ -14,9 +14,10 @@ from dataclasses import dataclass, field
 from datetime import UTC, datetime
 
 from sentinel import ENGINE_VERSION
+from sentinel.behavior.analyze import analyze as analyze_behavior
 from sentinel.pipeline.detect import SEV_ORDER, Signature, detect, load_signatures, max_severity
 from sentinel.pipeline.models import Anomaly, Chunk, CommandEntry, LogEvent, Runbook
-from sentinel.pipeline.parse import LEVEL_RANK, parse_log
+from sentinel.pipeline.parse import LEVEL_RANK, parse_logs
 from sentinel.pipeline.reason import PROMPT_VERSION, LLMUnavailable, Reasoner
 from sentinel.pipeline.retrieve import rank, symptom_overlap
 from sentinel.pipeline.risk import classify_risk
@@ -117,9 +118,15 @@ def phase_of(chunk: Chunk) -> str | None:
     return None
 
 
+ANALYZERS = ("rules", "behavioral")
+
+
 class TriageEngine:
     def __init__(self, bundled_runbooks: list[Runbook], reasoner: Reasoner | None = None,
-                 signatures: list[Signature] | None = None, llm_cache=None):
+                 signatures: list[Signature] | None = None, llm_cache=None, analyzer: str = "rules"):
+        if analyzer not in ANALYZERS:
+            raise ValueError(f"unknown analyzer {analyzer!r}")
+        self.analyzer = analyzer  # "rules" (v0.1) or "behavioral" (baselines + causal ranking)
         self.bundled = bundled_runbooks
         self.reasoner = reasoner
         self.signatures = signatures or load_signatures()
@@ -130,20 +137,26 @@ class TriageEngine:
             mode: str = "auto", now: str | None = None) -> IncidentReport:
         uploaded = uploaded_runbooks or []
         runbooks = self.bundled + [r for r in uploaded if r.id not in {b.id for b in self.bundled}]
-        events, total_lines, redactions = [], 0, 0
-        for name in sorted(logs):
-            text = logs[name][:MAX_LOG_BYTES]
-            evs, n, red = parse_log(name, text)
-            events.extend(evs)
-            total_lines += n
-            redactions += red
+        events, total_lines, redactions = parse_logs(logs, MAX_LOG_BYTES)
         ctx = Context(events, runbooks)
         report_id = self._report_id(logs, runbooks, mode)
-        anomalies = detect(events, self.signatures)
+        behavioral = self.analyzer == "behavioral"
+        anomalies = detect(events, self.signatures, bursts=not behavioral)
         candidates = self._candidates(anomalies, ctx)
 
         state = _ReportState(ctx)
         self._deterministic(state, anomalies, candidates)
+        investigation = None
+        if behavioral:
+            cats = {svc: a.category for a in anomalies if a.role == "cause" and a.category for svc in a.services}
+            hits: dict[str, LogEvent] = {}
+            for a in anomalies:
+                if a.role == "cause" and a.requirement_met:
+                    for e in a.events:
+                        if e.ts and (e.service not in hits or e.ts < hits[e.service].ts):
+                            hits[e.service] = e
+            investigation = analyze_behavior(events, categories=cats, rule_hits=hits)
+            self._merge_behavior(state, investigation)
 
         generation = {"mode": "deterministic", "engine_version": ENGINE_VERSION, "model": None,
                       "prompt_version": None, "fallback_reason": None}
@@ -184,6 +197,8 @@ class TriageEngine:
             "validation": state.validation,
             "limitations": state.limitations,
         }
+        if investigation is not None:
+            report["investigation"] = investigation
         return IncidentReport.model_validate(report)
 
     # ------------------------------------------------------------------ stages
@@ -357,6 +372,41 @@ class TriageEngine:
         st.incident = {"title": title, "summary": summary, "severity": severity, "severity_basis": basis,
                        "affected_services": services,
                        "time_window": {"start": times[0] if times else None, "end": times[-1] if times else None}}
+
+    # ------------------------------------------------------------------ behavioural analysis
+    @staticmethod
+    def _merge_behavior(st: _ReportState, inv: dict) -> None:
+        st.limitations.append("Behavioural analysis: " + inv["caveat"])
+        if not inv["incident_detected"]:
+            return
+        inc = st.incident
+        anomalous = sorted(n["service"] for n in inv["services"] if n["anomalous"])
+        ends = [c["last_flagged"] for c in inv["clusters"] if c["in_incident"] and c["last_flagged"]]
+        inc["time_window"] = {"start": inv["onset"], "end": max(ends + [inc["time_window"].get("end") or ""]) or None}
+        inc["affected_services"] = sorted(set(inc["affected_services"]) | set(anomalous))
+        if st.primary_is_set() or not inv["suspects"]:
+            return
+        top = inv["suspects"][0]
+        fid = st.add_finding(
+            type="root_cause", status=top["status"], origin="statistic", category=top["category"],
+            statement=f"Abnormal behaviour started in {top['service']} (ranked first of {len(inv['suspects'])} "
+                      "suspects by onset time, propagation and evidence strength)",
+            evidence=top["evidence"], reasoning=" ".join(top["reasons"]) + " " + inv["caveat"], n_evidence=1)
+        alts = []
+        for sp in inv["suspects"][1:3]:
+            alts.append(st.add_finding(
+                type="contributing_factor", status="hypothesis", origin="statistic", category=sp["category"],
+                statement=f"Alternative suspect: {sp['service']}", evidence=sp["evidence"],
+                reasoning=" ".join(sp["reasons"]), n_evidence=1))
+        st.root_cause = {"primary_finding_id": fid, "status": top["status"], "alternatives": alts}
+        inc["title"] = f"Abnormal behaviour: suspected origin {top['service']} (unverified)"
+        inc["summary"] = (f"Behavioural baselines flagged abnormal activity from {inv['onset']} in "
+                          f"{', '.join(anomalous)}. The earliest and most explanatory suspect is {top['service']}. "
+                          "No known failure signature confirms a cause, so the root cause is a hypothesis; "
+                          "no remediation commands are suggested.")
+        if inc["severity"] == "SEV4":
+            inc["severity"] = "SEV3"
+        inc["severity_basis"] = [fid]
 
     # ------------------------------------------------------------------ LLM
     def _context_text(self, report_id: str, ctx: Context, anomalies: list[Anomaly], cands: list[Candidate]) -> str:

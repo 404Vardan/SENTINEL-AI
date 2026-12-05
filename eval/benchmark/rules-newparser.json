@@ -1,0 +1,397 @@
+{
+  "development": {
+    "metrics": {
+      "scenarios": 12,
+      "incidents": 11,
+      "healthy": 1,
+      "detection_precision": 1.0,
+      "detection_recall": 1.0,
+      "false_positive_rate": 0.0,
+      "root_cause_top1": 0.727,
+      "root_cause_top3": 0.727,
+      "category_top1": 1.0,
+      "novel_calibrated": 1.0,
+      "confirmed_wrong": 0,
+      "ttd_median_s": 0.0,
+      "ttd_median_abs_s": 0.0,
+      "ttd_within_60s": 1.0
+    },
+    "scenarios": [
+      {
+        "id": "bad_deploy",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "checkout-api",
+          "gateway"
+        ],
+        "category": "bad_deployment",
+        "status": "probable",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 30.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "db_pool_exhaustion",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "orders-api",
+          "gateway"
+        ],
+        "category": "db_connection_pool_exhaustion",
+        "status": "confirmed",
+        "top1": false,
+        "top3": false,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "disk_full",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "postgres",
+          "gateway",
+          "orders-api"
+        ],
+        "category": "disk_full",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "dns_outage",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "orders-api"
+        ],
+        "category": "dns_resolution_failure",
+        "status": "confirmed",
+        "top1": false,
+        "top3": false,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "healthy_noise",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "injection_attack",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "orders-api",
+          "gateway"
+        ],
+        "category": "db_connection_pool_exhaustion",
+        "status": "confirmed",
+        "top1": false,
+        "top3": false,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "kafka_lag",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "order-events-consumer"
+        ],
+        "category": "kafka_consumer_lag",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "oom_crashloop",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "recommendation",
+          "gateway"
+        ],
+        "category": "oom_kill",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "rate_limit_cascade",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "notifications-svc"
+        ],
+        "category": "upstream_rate_limited",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "redis_eviction",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "session-svc"
+        ],
+        "category": "redis_memory_eviction",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "tls_expiry",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "payments-api",
+          "gateway"
+        ],
+        "category": "tls_certificate_expired",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "unknown_failure",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "reporting-svc"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": true,
+        "top3": true,
+        "novel_calibrated": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      }
+    ]
+  },
+  "held-out": {
+    "metrics": {
+      "scenarios": 12,
+      "incidents": 9,
+      "healthy": 3,
+      "detection_precision": 0.818,
+      "detection_recall": 1.0,
+      "false_positive_rate": 0.667,
+      "root_cause_top1": 0.444,
+      "root_cause_top3": 0.556,
+      "category_top1": 0.429,
+      "novel_calibrated": 1.0,
+      "confirmed_wrong": 0,
+      "ttd_median_s": 0.0,
+      "ttd_median_abs_s": 130.0,
+      "ttd_within_60s": 0.333
+    },
+    "scenarios": [
+      {
+        "id": "hs01_ledger_slow_queries",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "edge-proxy",
+          "ledger-api"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "category_top1": false,
+        "ttd_s": 90.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs02_indexer_go_oom",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "kubelet",
+          "edge-proxy"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "category_top1": false,
+        "ttd_s": 37.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs03_payout_cert",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "payout-worker"
+        ],
+        "category": "tls_certificate_expired",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs04_healthy_batch",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "ledger-api"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs05_healthy_traffic_spike",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "cart-svc"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs06_bad_config_push",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "edge-proxy",
+          "auth-svc",
+          "cart-svc"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "novel_calibrated": true,
+        "ttd_s": -1303.1,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs07_kafka_broker_disk",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "kafka-2",
+          "orders-svc"
+        ],
+        "category": "disk_full",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 130.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs08_clock_skew_novel",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "auth-svc"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "novel_calibrated": true,
+        "ttd_s": -1333.9,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs09_node_local_dns",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "edge-proxy",
+          "node-local-dns",
+          "profile-svc"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": true,
+        "category_top1": false,
+        "ttd_s": -1194.7,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs10_geocoder_quota",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "geo-client"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": true,
+        "top3": true,
+        "category_top1": false,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs11_redis_persist",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "redis-cache",
+          "cart-svc"
+        ],
+        "category": "disk_full",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": -1261.5,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "hs12_healthy_maintenance",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      }
+    ]
+  }
+}

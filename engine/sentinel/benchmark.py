@@ -22,7 +22,7 @@ from datetime import datetime
 from pathlib import Path
 
 from sentinel.engine import TriageEngine
-from sentinel.pipeline.parse import parse_log
+from sentinel.pipeline.parse import parse_logs
 from sentinel.pipeline.runbooks import load_runbook_dir
 
 BENCH_NOW = "2026-12-02T00:00:00Z"
@@ -58,9 +58,8 @@ def ranked_suspects(report: dict, logs: dict[str, str]) -> list[dict]:
         return [{"service": s["service"], "category": s.get("category"), "status": s.get("status")}
                 for s in inv["suspects"]]
     svc_of: dict[str, str] = {}
-    for name, text in logs.items():
-        for e in parse_log(name, text)[0]:
-            svc_of[e.id] = e.service
+    for e in parse_logs(logs)[0]:
+        svc_of[e.id] = e.service
     findings = {f["id"]: f for f in report["findings"]}
     order = [report["root_cause"]["primary_finding_id"], *report["root_cause"]["alternatives"]]
     order = [x for x in order if x in findings] + [f for f in findings if f not in order]

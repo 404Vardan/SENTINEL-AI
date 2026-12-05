@@ -184,6 +184,95 @@ class InputSummary(_Strict):
     runbooks_considered: int = Field(ge=0)
 
 
+class AnomalyCluster(_Strict):
+    id: str = Field(pattern=r"^K\d+$")
+    service: str
+    template: str = Field(description="Log template learned by the Drain parser (<*> = variable)")
+    level: Literal["DEBUG", "INFO", "WARN", "ERROR", "CRITICAL"]
+    reason: Literal["novel", "rate", "stopped"] = Field(
+        description="novel: never seen in the baseline; rate: frequency far above the baseline; stopped: a steady "
+                    "baseline template disappeared")
+    explanation: str
+    first_flagged: str | None
+    last_flagged: str | None
+    flagged_minutes: int = Field(ge=0)
+    flagged_count: int = Field(ge=0)
+    baseline_per_min: float = Field(ge=0)
+    incident_per_min: float = Field(ge=0)
+    score: float = Field(ge=0)
+    first_event_id: str | None = None
+    sample_event_ids: list[str] = Field(default_factory=list)
+    in_incident: bool = False
+
+
+class TimelineEntry(_Strict):
+    ts: str
+    service: str
+    cluster_id: str
+    text: str
+
+
+class ServiceNode(_Strict):
+    service: str
+    anomalous: bool
+    onset: str | None = None
+    events: int = Field(ge=0)
+
+
+class DependencyEdge(_Strict):
+    source: str = Field(description="Caller (depends on target)")
+    target: str
+    evidence: str = Field(description="How the dependency was inferred from the logs")
+    example_event_id: str | None = None
+
+
+class Suspect(_Strict):
+    rank: int = Field(ge=1)
+    service: str
+    score: float
+    onset: str | None
+    category: str | None = Field(default=None, description="Failure category if a signature matched this service")
+    status: Literal["probable", "hypothesis"]
+    reasons: list[str]
+    evidence: list[EvidenceRef] = Field(min_length=1)
+
+
+class ServiceComparison(_Strict):
+    service: str
+    baseline_events_per_min: float = Field(ge=0)
+    incident_events_per_min: float = Field(ge=0)
+    baseline_error_ratio: float = Field(ge=0, le=1)
+    incident_error_ratio: float = Field(ge=0, le=1)
+    new_templates: int = Field(ge=0)
+    rate_changes: int = Field(ge=0)
+    stopped_templates: int = Field(ge=0)
+
+
+class SimilarIncident(_Strict):
+    report_id: str
+    similarity: float = Field(ge=0, le=1)
+    title: str
+    created_at: str
+    root_cause_service: str | None = None
+    feedback: Literal["confirmed", "rejected", "different_cause"] | None = None
+    resolution: str | None = Field(default=None, description="Engineer-recorded resolution (only if confirmed)")
+
+
+class Investigation(_Strict):
+    analyzer: str
+    caveat: str = "Ranking reflects temporal correlation and inferred dependencies, not proven causation."
+    baseline: dict[str, float | int | str]
+    incident_detected: bool
+    onset: str | None = None
+    clusters: list[AnomalyCluster]
+    timeline: list[TimelineEntry]
+    services: list[ServiceNode]
+    edges: list[DependencyEdge]
+    suspects: list[Suspect]
+    comparison: list[ServiceComparison]
+    similar_incidents: list[SimilarIncident] = Field(default_factory=list)
+
+
 class IncidentReport(_Strict):
     schema_version: Literal["1.0"] = SCHEMA_VERSION
     report_id: str = Field(pattern=r"^[0-9a-f]{16,64}$", description="Hash of inputs + engine version")
@@ -198,3 +287,6 @@ class IncidentReport(_Strict):
     security: Security
     validation: Validation
     limitations: list[str]
+    investigation: Investigation | None = Field(
+        default=None, description="Behavioural analysis: baseline anomalies, timeline, dependency graph, ranked "
+                                  "suspects and similar past incidents (analyzer=behavioral)")

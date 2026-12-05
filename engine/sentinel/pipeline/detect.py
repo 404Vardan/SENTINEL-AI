@@ -55,7 +55,7 @@ def _services(sig_role: str, events: list[LogEvent]) -> list[str]:
     return sorted(svcs)
 
 
-def detect(events: list[LogEvent], signatures: list[Signature] | None = None) -> list[Anomaly]:
+def detect(events: list[LogEvent], signatures: list[Signature] | None = None, bursts: bool = True) -> list[Anomaly]:
     signatures = signatures if signatures is not None else load_signatures()
     matched: dict[str, list[LogEvent]] = defaultdict(list)
     explained: set[str] = set()
@@ -86,7 +86,8 @@ def detect(events: list[LogEvent], signatures: list[Signature] | None = None) ->
                                  description=sig.description, severity=sig.severity, events=evs,
                                  services=_services(sig.role, evs), first_seen=first, last_seen=last,
                                  requirement_met=req_met))
-    anomalies.extend(_error_bursts([e for e in events if e.id not in explained and not e.injection]))
+    if bursts:  # v0.1 statistical fallback; the behavioural analyzer replaces it with per-template baselines
+        anomalies.extend(_error_bursts([e for e in events if e.id not in explained and not e.injection]))
     for i, a in enumerate(anomalies, start=1):
         a.id = f"A{i}"
     return anomalies

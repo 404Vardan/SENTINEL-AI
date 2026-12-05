@@ -44,7 +44,8 @@ class TriageService:
         return [parse_runbook(fn, content, trust="uploaded") for _, fn, content in self.store.list_runbooks(owner)]
 
     def engine(self, owner: str = PUBLIC_OWNER) -> TriageEngine:
-        return TriageEngine(self.bundled + self.stored_runbooks(owner), reasoner=self.reasoner, llm_cache=self.store)
+        return TriageEngine(self.bundled + self.stored_runbooks(owner), reasoner=self.reasoner, llm_cache=self.store,
+                            analyzer=self.settings.analyzer)
 
     def llm_budget_reason(self, owner: str = PUBLIC_OWNER) -> str | None:
         """Why an LLM call must NOT be made right now (spend protection), or None if it may proceed."""
@@ -81,25 +82,24 @@ class TriageService:
     @staticmethod
     def sources(engine: TriageEngine, logs: dict[str, str], uploaded: list[Runbook], report: dict) -> dict:
         """Full text of every log line / runbook section the report references (for the evidence viewer)."""
-        from sentinel.pipeline.parse import parse_log
+        from sentinel.pipeline.parse import parse_logs
 
         ids = {ev["id"] for f in report["findings"] for ev in f["evidence"]}
         ids |= {c["id"] for s in report["remediation_checklist"] for c in s["citations"]}
         ids |= {c["id"] for c in report["citations"]} | {f["location"] for f in report["security"]["injection_flags"]}
         out: dict = {"logs": {}, "chunks": {}, "timeline": []}
         buckets: dict[str, dict[str, int]] = {}
-        for name in sorted(logs):
-            for e in parse_log(name, logs[name])[0]:
-                if e.ts:
-                    b = buckets.setdefault(e.ts[:16], {"total": 0, "warn": 0, "error": 0})
-                    b["total"] += 1
-                    if e.level == "WARN":
-                        b["warn"] += 1
-                    elif e.level in ("ERROR", "CRITICAL"):
-                        b["error"] += 1
-                if e.id in ids:
-                    out["logs"][e.id] = {"text": e.raw, "ts": e.ts, "level": e.level, "service": e.service,
-                                         "flagged": bool(e.injection)}
+        for e in parse_logs(logs)[0]:
+            if e.ts:
+                b = buckets.setdefault(e.ts[:16], {"total": 0, "warn": 0, "error": 0})
+                b["total"] += 1
+                if e.level == "WARN":
+                    b["warn"] += 1
+                elif e.level in ("ERROR", "CRITICAL"):
+                    b["error"] += 1
+            if e.id in ids:
+                out["logs"][e.id] = {"text": e.raw, "ts": e.ts, "level": e.level, "service": e.service,
+                                     "flagged": bool(e.injection)}
         out["timeline"] = [{"minute": m, **v} for m, v in sorted(buckets.items())][-720:]
         for rb in engine_runbooks(engine) + uploaded:
             for c in rb.chunks:

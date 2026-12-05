@@ -35,6 +35,7 @@ class Settings:
     scenarios_dir: Path
     db_path: Path
     mode: str
+    analyzer: str  # "behavioral" (default: rules + learned baseline + ranking) or "rules" (v0.1 fallback)
     model: str
     api_token: str
     cors_origins: list[str]
@@ -68,6 +69,7 @@ def get_settings() -> Settings:
         scenarios_dir=_path("SENTINEL_SCENARIOS_DIR", REPO_ROOT / "eval" / "scenarios"),
         db_path=_path("SENTINEL_DB_PATH", REPO_ROOT / "data" / "runtime" / "sentinel.db"),
         mode=os.environ.get("SENTINEL_MODE", "auto"),
+        analyzer=os.environ.get("SENTINEL_ANALYZER", "behavioral").strip().lower(),
         model=os.environ.get("SENTINEL_MODEL", "claude-opus-5-5"),
         api_token=os.environ.get("SENTINEL_API_TOKEN", ""),
         cors_origins=[o.strip() for o in os.environ.get("SENTINEL_CORS_ORIGINS", default_cors).split(",") if o.strip()],

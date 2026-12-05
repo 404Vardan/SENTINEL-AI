@@ -34,7 +34,7 @@ def triage(
             files[f.name] = f.read_text(errors="replace")
     uploaded = [parse_runbook(p.name, p.read_text(), trust="uploaded") for p in (upload_runbook or [])]
     engine = TriageEngine(load_runbook_dir(runbooks or s.runbook_dir), reasoner=Reasoner(model=s.model),
-                          llm_cache=Store(s.db_path))
+                          llm_cache=Store(s.db_path), analyzer=s.analyzer)
     report = engine.run(files, uploaded, mode="offline" if offline else s.mode)
     text = report_json(report)
     if out:
@@ -62,7 +62,7 @@ def evaluate(
     s = get_settings()
     engine = TriageEngine(load_runbook_dir(runbooks or s.runbook_dir),
                           reasoner=Reasoner(model=s.model) if mode == "auto" else None,
-                          llm_cache=Store(s.db_path))
+                          llm_cache=Store(s.db_path), analyzer=s.analyzer)
     results, metrics = run_eval(scenarios or s.scenarios_dir, runbooks or s.runbook_dir, engine, mode=mode)
     md = markdown_report(results, metrics, mode)
     typer.echo(md)
@@ -103,15 +103,25 @@ def benchmark(
     runbooks: Annotated[Path | None, typer.Option(help="Runbook directory")] = None,
     out: Annotated[Path | None, typer.Option(help="Write a Markdown report here")] = None,
     json_out: Annotated[Path | None, typer.Option(help="Write metrics JSON here")] = None,
+    analyzers: Annotated[str, typer.Option(help="Comma-separated analyzers to compare")] = "rules,behavioral",
+    sets: Annotated[str, typer.Option(help="development, held-out or both (comma-separated)")] = "development,held-out",
 ):
     """Incident-level benchmark on the development set and the frozen held-out set (offline): detection
     precision/recall, false positives on healthy logs, root-cause top-1/top-3, time to detection, calibration."""
     from sentinel.benchmark import benchmark_markdown, run_benchmark
+    from sentinel.engine import TriageEngine
+    from sentinel.pipeline.runbooks import load_runbook_dir
 
     s = get_settings()
     rb = runbooks or s.runbook_dir
-    sets = {"development": s.scenarios_dir, "held-out": s.scenarios_dir.parent / "heldout" / "scenarios"}
-    results = {name: run_benchmark(path, rb) for name, path in sets.items()}
+    all_sets = {"development": s.scenarios_dir, "held-out": s.scenarios_dir.parent / "heldout" / "scenarios"}
+    chosen = {x.strip() for x in sets.split(",")}
+    sets = {k: v for k, v in all_sets.items() if k in chosen}
+    results = {}
+    for analyzer in analyzers.split(","):
+        engine = TriageEngine(load_runbook_dir(rb), analyzer=analyzer.strip())
+        for name, path in sets.items():
+            results[f"{name} · {analyzer.strip()}"] = run_benchmark(path, rb, engine=engine)
     md = benchmark_markdown(results, "SENTINEL incident benchmark (offline)")
     typer.echo(md)
     if out:
