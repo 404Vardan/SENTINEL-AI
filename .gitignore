@@ -35,3 +35,6 @@ data/runtime/
 web/test-results/
 web/playwright-report/
 web/tsconfig.tsbuildinfo
+
+# Local scratch (post images etc.)
+linkedin/

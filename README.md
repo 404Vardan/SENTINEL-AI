@@ -106,6 +106,20 @@ If the call fails for any reason (no key, a network error, a refusal, truncation
 | Engine only | `pip install -e "engine[dev]" && sentinel serve` |
 | Web only (dev) | `cd web && npm ci && SENTINEL_API_URL=http://127.0.0.1:8000 npm run dev` |
 
+### Deploying (one container)
+
+The root `Dockerfile` builds a single image for platforms that run one container on `$PORT`, such as Cloud Run and Render. The engine listens on `127.0.0.1` only, the Next.js server is the only public port, and the API token is generated at start-up and never reaches the browser. It runs offline; no key is needed.
+
+```bash
+gcloud run deploy sentinel --source . --region asia-south1 --allow-unauthenticated --max-instances 1 --memory 2Gi
+```
+
+The image itself was tested locally with the same settings; the `gcloud` command has **not** been run end to end (no billing account was available).
+
+On Render, create a **Web Service** from this repository with runtime **Docker**; no settings are needed. The public demo runs this way on Render: https://sentinel-ai-uti1.onrender.com.
+
+**Storage is not persistent** in this mode. SQLite lives in the container's `/tmp`, so reports, uploaded runbooks, incident memory and feedback are lost when the instance restarts or sleeps. Keep a single instance so every request sees the same data.
+
 ## Architecture
 
 ```mermaid
