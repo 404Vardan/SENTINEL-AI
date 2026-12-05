@@ -38,7 +38,7 @@ from sentinel import ENGINE_VERSION
 from sentinel.config import get_settings
 from sentinel.pipeline.runbooks import parse_runbook
 from sentinel.schema.export import report_schema
-from sentinel.schema.report import IncidentReport
+from sentinel.schema.report import IncidentReport, SimilarIncident
 from sentinel.service import LOG_EXT, RUNBOOK_EXT, TriageService, decode, safe_name
 from sentinel.store import PUBLIC_OWNER
 
@@ -429,6 +429,48 @@ def report_sources(report_id: str, _: Reader):
     if not found:
         raise HTTPException(404, "report not found")
     return found[1]
+
+
+class FeedbackRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    verdict: Literal["confirmed", "rejected", "different_cause"] = Field(
+        description="Engineer verdict on the ranked root cause. Nothing counts as correct until 'confirmed'.")
+    cause_service: str | None = Field(default=None, min_length=1, max_length=128,
+                                      pattern=r"^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+                                      description="The actual cause service (required with 'different_cause')")
+    resolution: str | None = Field(default=None, max_length=2000, description="How it was resolved (redacted)")
+
+
+class SimilarResponse(BaseModel):
+    report_id: str
+    feedback: dict
+    ranked_cause: dict
+    items: list[SimilarIncident]
+    method: str
+
+
+@app.get("/api/v1/reports/{report_id}/similar", response_model=SimilarResponse, tags=["memory"],
+         summary="Past incidents of the calling session that resemble this one")
+def similar_incidents(report_id: str, who: Reader, k: Annotated[int, Query(ge=1, le=20)] = 5):
+    found = service().similar_incidents(report_id, who.owner, k) if RE_REPORT_ID.fullmatch(report_id) else None
+    if found is None:
+        raise HTTPException(404, "no incident with this id in your session's memory")
+    return found
+
+
+@app.post("/api/v1/reports/{report_id}/feedback", tags=["memory"],
+          summary="Record an engineer's verdict on a report's ranked root cause")
+def report_feedback(report_id: str, who: Writer, body: FeedbackRequest):
+    if not RE_REPORT_ID.fullmatch(report_id):
+        raise HTTPException(404, "no incident with this id in your session's memory")
+    try:
+        out = service().record_feedback(report_id, body.verdict, body.cause_service, body.resolution, who.owner)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    if out is None:
+        raise HTTPException(404, "no incident with this id in your session's memory")
+    return out
 
 
 @app.get("/api/v1/runbooks", tags=["runbooks"], summary="Bundled runbooks plus the caller's own uploads")

@@ -7,9 +7,11 @@ from pathlib import Path
 
 from sentinel.config import Settings, get_settings
 from sentinel.engine import TriageEngine
+from sentinel.memory import fingerprint, similar
 from sentinel.pipeline.models import Runbook
 from sentinel.pipeline.reason import Reasoner
 from sentinel.pipeline.runbooks import load_runbook_dir, parse_runbook
+from sentinel.pipeline.sanitize import clean, redact
 from sentinel.schema.report import IncidentReport
 from sentinel.store import PUBLIC_OWNER, Store
 
@@ -77,7 +79,40 @@ class TriageService:
             report.limitations = [x.replace("offline mode requested", capped) for x in report.limitations]
         data = report.model_dump(mode="json")
         self.store.save_report(data, self.sources(engine, logs, uploaded or [], data), source, owner)
+        fp = fingerprint(data, logs)
+        if fp:
+            self.store.save_fingerprint(fp, owner)
         return report
+
+    def similar_incidents(self, report_id: str, owner: str = PUBLIC_OWNER, k: int = 5) -> dict | None:
+        """Past incidents of this session that resemble `report_id`, or None if that report is not in its memory."""
+        query = self.store.get_fingerprint(report_id, owner)
+        if query is None:
+            return None
+        past = self.store.list_fingerprints(owner)
+        return {"report_id": report_id,
+                "feedback": {k_: query[k_] for k_ in ("feedback", "feedback_cause_service", "resolution",
+                                                      "feedback_at")},
+                "ranked_cause": {"service": query["cause_service"], "category": query["cause_category"]},
+                "items": similar(query, past, k),
+                "method": "TF-IDF cosine of WARN+ template distributions (0.70) + shared services (0.15) + same "
+                          "cause category (0.15); scoped to this session's incidents"}
+
+    def record_feedback(self, report_id: str, verdict: str, cause_service: str | None, resolution: str | None,
+                        owner: str = PUBLIC_OWNER) -> dict | None:
+        if verdict == "different_cause" and not cause_service:
+            raise ValueError("'different_cause' needs cause_service")
+        if verdict != "different_cause" and cause_service:
+            raise ValueError("cause_service is only accepted with 'different_cause'")
+        if verdict == "rejected" and resolution:
+            raise ValueError("a resolution is only accepted with 'confirmed' or 'different_cause'")
+        if resolution:
+            resolution = redact(clean(resolution))[0].strip() or None
+        if not self.store.set_feedback(report_id, verdict, cause_service, resolution, owner):
+            return None
+        fp = self.store.get_fingerprint(report_id, owner) or {}
+        return {"report_id": report_id, "feedback": verdict, "feedback_cause_service": cause_service,
+                "resolution": resolution, "feedback_at": fp.get("feedback_at")}
 
     @staticmethod
     def sources(engine: TriageEngine, logs: dict[str, str], uploaded: list[Runbook], report: dict) -> dict:

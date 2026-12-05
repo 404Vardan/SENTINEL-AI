@@ -158,6 +158,28 @@ Two structural changes did help, both found on dev:
 - No held-out scenario, log line or failure was used to change code. The failures above were inspected only after the final run.
 
 
+### Phase 3: incident memory
+
+`engine/sentinel/memory.py` uses the standard library only (SQLite table `incident_memory`) and adds no new dependency.
+
+- **Fingerprint** of every detected incident (SEV1–SEV3): the masked templates of its WARN+ events inside the incident window, with sublinear term frequency, plus its affected services and ranked cause (service and category). Healthy reports are not remembered.
+- **Similarity:** 0.70 × TF-IDF cosine (IDF over the session's stored incidents) + 0.15 × Jaccard of affected services + 0.15 × same cause category. Every result exposes `template_similarity` and `shared_services`, so the score can be inspected.
+- **Endpoints:**
+  - `GET /api/v1/reports/{id}/similar?k=5`
+  - `POST /api/v1/reports/{id}/feedback` with `{"verdict": "confirmed" | "rejected" | "different_cause", "cause_service"?, "resolution"?}`
+  - Both need the API token and are scoped to the calling session: another session gets 404. Inputs are validated: unknown fields, `different_cause` without a service, and a resolution on `rejected` are all refused. Resolutions are redacted before storage.
+- **Nothing counts as correct until a human confirms it:** past incidents without feedback show "unverified", and their resolution is never shown. Deleting a report also deletes its fingerprint.
+
+**Measured retrieval** (scratch measurement, not a gate). The 11 development incidents were put in memory, then each held-out incident was used as the query. Did the nearest past incident have the true category?
+
+| Result | Value |
+|---|---|
+| Top-1 neighbour has the right category (known categories) | **3/7** (hs03 TLS, hs07 and hs11 disk full) |
+| Held-out incidents with *any* neighbour above the 0.05 floor | 3/9 |
+| Template cosine of those 3 matches | **0.0**: all three matched only on the cause-category term |
+
+**Limitation:** exact masked templates do not carry over to new wording. Memory works for *recurrences* of the same failure in the same system; for example, two pool-exhaustion incidents on the development samples score 0.995. It does not find "the same kind of failure, worded differently". A token-level representation might, but it was not tried, because this result was seen on the held-out set and changing the method in response would be tuning on it.
+
 ## 1. Datasets
 
 | Dataset | Path | Size | Origin |

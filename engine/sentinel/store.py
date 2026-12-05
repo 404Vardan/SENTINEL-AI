@@ -36,6 +36,20 @@ CREATE TABLE IF NOT EXISTS runbooks_v2 (
 """
 
 
+# Incident memory (fingerprints + human feedback), scoped per owner like everything else.
+MEMORY = """
+CREATE TABLE IF NOT EXISTS incident_memory (
+  owner TEXT NOT NULL, report_id TEXT NOT NULL, created_at TEXT NOT NULL, title TEXT NOT NULL,
+  services_json TEXT NOT NULL, cause_service TEXT, cause_category TEXT, terms_json TEXT NOT NULL,
+  feedback TEXT, feedback_cause_service TEXT, resolution TEXT, feedback_at TEXT,
+  PRIMARY KEY (owner, report_id)
+);
+CREATE INDEX IF NOT EXISTS idx_memory_owner ON incident_memory(owner, created_at);
+"""
+MEMORY_COLS = ["report_id", "created_at", "title", "services", "cause_service", "cause_category", "terms",
+               "feedback", "feedback_cause_service", "resolution", "feedback_at"]
+
+
 def _now() -> str:
     return datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -61,6 +75,7 @@ class Store:
         self._db.execute(
             "INSERT OR IGNORE INTO runbooks_v2 SELECT ?, runbook_id, filename, created_at, content FROM runbooks",
             (PUBLIC_OWNER,))
+        self._db.executescript(MEMORY)
 
     # LLM cache (duck-typed interface used by TriageEngine)
     def get(self, key: str) -> str | None:
@@ -103,6 +118,7 @@ class Store:
         """Delete a report and its stored source text; only the session that created it may do so."""
         with self._lock:
             cur = self._db.execute("DELETE FROM reports WHERE report_id=? AND owner=?", (report_id, owner))
+            self._db.execute("DELETE FROM incident_memory WHERE report_id=? AND owner=?", (report_id, owner))
             self._db.commit()
         return cur.rowcount > 0
 
@@ -145,6 +161,53 @@ class Store:
             self._db.commit()
         return cur.rowcount > 0
 
+    # ---------------------------------------------------------- incident memory
+    def save_fingerprint(self, fp: dict, owner: str = PUBLIC_OWNER) -> None:
+        """Insert or refresh a fingerprint; feedback already recorded for the same report is kept."""
+        with self._lock:
+            self._db.execute(
+                "INSERT INTO incident_memory (owner, report_id, created_at, title, services_json, cause_service, "
+                "cause_category, terms_json) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(owner, report_id) DO UPDATE SET "
+                "title=excluded.title, services_json=excluded.services_json, cause_service=excluded.cause_service, "
+                "cause_category=excluded.cause_category, terms_json=excluded.terms_json",
+                (owner, fp["report_id"], _now(), fp["title"], json.dumps(fp["services"]), fp["cause_service"],
+                 fp["cause_category"], json.dumps(fp["terms"])))
+            self._db.commit()
+
+    _MEMORY_SELECT = ("SELECT report_id, created_at, title, services_json, cause_service, cause_category, "
+                      "terms_json, feedback, feedback_cause_service, resolution, feedback_at FROM incident_memory ")
+
+    @staticmethod
+    def _memory_dicts(rows: list) -> list[dict]:
+        out = []
+        for r in rows:
+            d = dict(zip(MEMORY_COLS, r, strict=True))
+            d["services"], d["terms"] = json.loads(d["services"]), json.loads(d["terms"])
+            out.append(d)
+        return out
+
+    def get_fingerprint(self, report_id: str, owner: str = PUBLIC_OWNER) -> dict | None:
+        with self._lock:
+            rows = self._db.execute(self._MEMORY_SELECT + "WHERE owner=? AND report_id=?",
+                                    (owner, report_id)).fetchall()
+        found = self._memory_dicts(rows)
+        return found[0] if found else None
+
+    def list_fingerprints(self, owner: str = PUBLIC_OWNER, limit: int = 500) -> list[dict]:
+        with self._lock:
+            rows = self._db.execute(self._MEMORY_SELECT + "WHERE owner=? ORDER BY created_at DESC, report_id LIMIT ?",
+                                    (owner, limit)).fetchall()
+        return self._memory_dicts(rows)
+
+    def set_feedback(self, report_id: str, verdict: str, cause_service: str | None, resolution: str | None,
+                     owner: str = PUBLIC_OWNER) -> bool:
+        with self._lock:
+            cur = self._db.execute(
+                "UPDATE incident_memory SET feedback=?, feedback_cause_service=?, resolution=?, feedback_at=? "
+                "WHERE owner=? AND report_id=?", (verdict, cause_service, resolution, _now(), owner, report_id))
+            self._db.commit()
+        return cur.rowcount > 0
+
     # -------------------------------------------------------------- retention
     def prune(self, max_reports: int, retention_days: int) -> dict[str, int]:
         """Bound disk growth: drop expired rows, then keep only the newest `max_reports` reports."""
@@ -153,8 +216,9 @@ class Store:
             old_reports = self._db.execute("DELETE FROM reports WHERE created_at < ?", (cutoff,)).rowcount
             old_cache = self._db.execute("DELETE FROM llm_cache WHERE created_at < ?", (cutoff,)).rowcount
             old_rb = self._db.execute("DELETE FROM runbooks_v2 WHERE created_at < ?", (cutoff,)).rowcount
+            old_mem = self._db.execute("DELETE FROM incident_memory WHERE created_at < ?", (cutoff,)).rowcount
             over = self._db.execute(
                 "DELETE FROM reports WHERE report_id IN (SELECT report_id FROM reports "
                 "ORDER BY created_at DESC, report_id LIMIT -1 OFFSET ?)", (max_reports,)).rowcount
             self._db.commit()
-        return {"reports": old_reports + over, "llm_cache": old_cache, "runbooks": old_rb}
+        return {"reports": old_reports + over, "llm_cache": old_cache, "runbooks": old_rb, "memory": old_mem}

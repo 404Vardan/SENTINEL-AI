@@ -930,6 +930,18 @@
     "SimilarIncident": {
       "additionalProperties": false,
       "properties": {
+        "cause_category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cause Category"
+        },
         "created_at": {
           "title": "Created At",
           "type": "string"
@@ -949,6 +961,7 @@
             }
           ],
           "default": null,
+          "description": "Engineer feedback; null means the ranked cause was never verified",
           "title": "Feedback"
         },
         "report_id": {
@@ -965,7 +978,7 @@
             }
           ],
           "default": null,
-          "description": "Engineer-recorded resolution (only if confirmed)",
+          "description": "Engineer-recorded resolution (only shown when an engineer confirmed or corrected the cause)",
           "title": "Resolution"
         },
         "root_cause_service": {
@@ -978,12 +991,28 @@
             }
           ],
           "default": null,
+          "description": "Ranked cause of the past incident, or the engineer's correction when the feedback was 'different_cause'",
           "title": "Root Cause Service"
+        },
+        "shared_services": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Shared Services",
+          "type": "array"
         },
         "similarity": {
           "maximum": 1,
           "minimum": 0,
           "title": "Similarity",
+          "type": "number"
+        },
+        "template_similarity": {
+          "default": 0,
+          "description": "TF-IDF cosine of the template distributions (the main similarity component)",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Template Similarity",
           "type": "number"
         },
         "title": {

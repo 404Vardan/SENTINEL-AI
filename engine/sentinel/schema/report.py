@@ -253,9 +253,16 @@ class SimilarIncident(_Strict):
     similarity: float = Field(ge=0, le=1)
     title: str
     created_at: str
-    root_cause_service: str | None = None
-    feedback: Literal["confirmed", "rejected", "different_cause"] | None = None
-    resolution: str | None = Field(default=None, description="Engineer-recorded resolution (only if confirmed)")
+    root_cause_service: str | None = Field(default=None, description="Ranked cause of the past incident, or the "
+                                           "engineer's correction when the feedback was 'different_cause'")
+    cause_category: str | None = None
+    shared_services: list[str] = Field(default_factory=list)
+    template_similarity: float = Field(default=0, ge=0, le=1, description="TF-IDF cosine of the template "
+                                       "distributions (the main similarity component)")
+    feedback: Literal["confirmed", "rejected", "different_cause"] | None = Field(
+        default=None, description="Engineer feedback; null means the ranked cause was never verified")
+    resolution: str | None = Field(default=None, description="Engineer-recorded resolution (only shown when an "
+                                   "engineer confirmed or corrected the cause)")
 
 
 class Investigation(_Strict):

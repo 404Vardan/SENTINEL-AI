@@ -53,7 +53,8 @@ def test_every_data_endpoint_requires_the_token(make):
                ("GET", f"/api/v1/reports/{rid}/sources"), ("GET", "/api/v1/runbooks"),
                ("GET", "/api/v1/runbooks/disk-full"), ("POST", "/api/v1/triage"), ("POST", "/api/v1/triage/json"),
                ("POST", "/api/v1/samples/oom_crashloop/triage"), ("POST", "/api/v1/runbooks"),
-               ("DELETE", "/api/v1/runbooks/x")]
+               ("DELETE", "/api/v1/runbooks/x"), ("GET", f"/api/v1/reports/{rid}/similar"),
+               ("POST", f"/api/v1/reports/{rid}/feedback")]
     for method, path in guarded:
         assert client.request(method, path).status_code == 401, (method, path)
         assert client.request(method, path, headers={"X-API-Key": "wrong"}).status_code == 401, (method, path)
