@@ -22,6 +22,7 @@ lint:
 
 eval:          ## Offline evaluation over eval/scenarios -> eval/report.md
 	cd engine && sentinel eval --mode offline --out ../eval/report.md --json-out ../eval/report.json
+	cd engine && sentinel heldout --out ../eval/heldout/report.md --json-out ../eval/heldout/report.json
 
 e2e:           ## Playwright E2E (requires the stack running on :3000)
 	cd web && npm run test:e2e

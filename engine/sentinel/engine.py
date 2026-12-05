@@ -19,6 +19,7 @@ from sentinel.pipeline.models import Anomaly, Chunk, CommandEntry, LogEvent, Run
 from sentinel.pipeline.parse import LEVEL_RANK, parse_log
 from sentinel.pipeline.reason import PROMPT_VERSION, LLMUnavailable, Reasoner
 from sentinel.pipeline.retrieve import rank, symptom_overlap
+from sentinel.pipeline.risk import classify_risk
 from sentinel.pipeline.sanitize import defang, scan_injection
 from sentinel.schema.llm_output import LLMTriage
 from sentinel.schema.report import IncidentReport
@@ -32,14 +33,6 @@ PHASE_KEYWORDS = [
     ("resolve", r"resol|fix|remediat|prevent|long.term"),
     ("verify", r"verif|validat|confirm|check.*recover"),
 ]
-HIGH_RISK = re.compile(
-    r"(?i)\brm\s+-|\bdelete\b|\bdrop\b|\btruncate\b|\bpg_terminate_backend\b|\bmkfs\b|\bdd\s+if=|"
-    r"\bkill\b|--force\b|\bflushall\b|\bdel\b|"
-    # download-and-execute: piped into a shell, or saved and then run
-    r"\b(curl|wget)\b[^|\n]*\|\s*(sudo\s+)?(ba|z)?sh\b|\b(curl|wget)\b.*(&&|;)\s*(sudo\s+)?((ba|z)?sh|chmod)\b")
-MEDIUM_RISK = re.compile(
-    r"(?i)\brollout\s+(restart|undo|pause)\b|\bscale\b|\bset\s+resources\b|\bCONFIG\s+SET\b|\brestart\b|"
-    r"\bcmctl\s+renew\b|\bcrictl\s+rmi\b|\bresize|\bapply\b|\bpatch\b|\bedit\b")
 CATEGORY_LABELS = {
     "db_connection_pool_exhaustion": "Database connection pool exhaustion",
     "oom_kill": "Container out-of-memory crash loop",
@@ -114,14 +107,6 @@ def sample_events(events: list[LogEvent], k: int = MAX_EVIDENCE_PER_FINDING) -> 
 def log_quote(e: LogEvent, limit: int = 240) -> str:
     first = e.raw.split("\n", 1)[0]
     return first[:limit]
-
-
-def classify_risk(command: str) -> str:
-    if HIGH_RISK.search(command):
-        return "high"
-    if MEDIUM_RISK.search(command):
-        return "medium"
-    return "low"
 
 
 def phase_of(chunk: Chunk) -> str | None:
@@ -228,7 +213,9 @@ class TriageEngine:
             n_ev = len(c.cause_events)
             if not c.requirement_met:
                 c.status = "hypothesis"
-            elif c.runbook and len(c.symptom_terms) >= 2:
+            # only a trusted (bundled) runbook can corroborate a rule match into "confirmed": an uploaded document
+            # is untrusted input and must not be able to raise certainty on its own
+            elif c.runbook and c.runbook.trust == "bundled" and len(c.symptom_terms) >= 2:
                 c.status = "confirmed"
             elif n_ev >= 2:
                 c.status = "probable"
@@ -286,6 +273,8 @@ class TriageEngine:
                 reasoning.append(f"Runbook '{c.runbook.title}' covers this category"
                                  + (f"; its symptoms section matches the evidence on terms: "
                                     f"{', '.join(sorted(c.symptom_terms)[:8])}." if c.symptom_terms else "."))
+                if c.runbook.trust != "bundled":
+                    reasoning.append("That runbook was uploaded (untrusted), so it cannot confirm the root cause.")
             else:
                 reasoning.append("No runbook covers this category.")
             c.finding_id = st.add_finding(
@@ -458,7 +447,7 @@ class TriageEngine:
             category = h.category if h.category in known_categories else None
             if category and category in by_cat:  # agrees with a deterministic finding: annotate, don't duplicate
                 f = st.finding(by_cat[category].finding_id)
-                f["reasoning"] += f" LLM analysis concurs: {h.reasoning.strip()}"
+                f["reasoning"] += f" [Model commentary, not verified against the evidence: {h.reasoning.strip()}]"
                 if i == llm.primary_hypothesis_index:
                     llm_primary_fid = f["id"]
                 continue
@@ -469,7 +458,8 @@ class TriageEngine:
                 evidence.append({"kind": "doc", "id": d, "quote": ctx.chunks[d].heading})
                 st.cite(ctx.chunks[d])
             fid = st.add_finding(type=h.finding_type, status=status, origin="llm", category=category,
-                                 statement=h.statement.strip(), evidence=evidence, reasoning=h.reasoning.strip(),
+                                 statement=h.statement.strip(), evidence=evidence,
+                                 reasoning=f"Model reasoning, not verified against the evidence: {h.reasoning.strip()}",
                                  n_evidence=len(logs))
             if i == llm.primary_hypothesis_index:
                 llm_primary_fid = fid
@@ -505,12 +495,16 @@ class TriageEngine:
                             extra_cites=[ctx.chunks[c] for c in cites[1:]])
             elif not cites:
                 st.reject(f"remediation[{i}]", "no valid runbook citation")
-        # model prose replaces the deterministic title/summary only when the model's primary hypothesis is the
-        # verified primary finding; otherwise it could describe a cause the evidence does not support
-        if (llm_primary_fid is not None and llm_primary_fid == rc["primary_finding_id"]
-                and not _unsafe_text(llm.incident_title) and not _unsafe_text(llm.incident_summary)):
-            st.incident["title"] = llm.incident_title.strip()[:160]
-            st.incident["summary"] = llm.incident_summary.strip()[:1200]
+        # The incident title and summary stay deterministic: model-written prose is never shown as the summary,
+        # because agreeing on a finding ID does not make its free-text wording accurate.
+        if rc["primary_finding_id"] == llm_primary_fid and llm_primary_fid is not None \
+                and st.finding(llm_primary_fid)["origin"] == "llm":
+            n = len(st.finding(llm_primary_fid)["evidence"])
+            st.incident["title"] = "Unexplained errors: model-proposed hypothesis (unverified)"
+            st.incident["summary"] = (
+                f"No known failure signature or trusted runbook explains these errors. The model proposed a hypothesis "
+                f"({llm_primary_fid}, {rc['status']}) citing {n} evidence item(s); it is not confirmed by any rule. "
+                "Review the cited log lines before acting.")
 
 
 RE_CMDLIKE = re.compile(

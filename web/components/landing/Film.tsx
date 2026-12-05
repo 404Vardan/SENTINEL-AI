@@ -111,7 +111,7 @@ export function Film() {
               <Link href="/dashboard" className="hover:text-red-ink">
                 Console
               </Link>
-              <a href="/api-docs" className="hover:text-red-ink">
+              <a href="https://github.com/404Vardan/SENTINEL-AI#rest-api" target="_blank" rel="noreferrer" className="hover:text-red-ink">
                 API
               </a>
               <a href="https://github.com/404Vardan/SENTINEL-AI" target="_blank" rel="noreferrer" className="hover:text-red-ink">

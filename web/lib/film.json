@@ -10,6 +10,8 @@
   "error_events": 639,
   "eval": {
     "metrics": {
+      "affected_services_ok": 1.0,
+      "citations_exact": 1.0,
       "citations_recall": 1.0,
       "commands_grounded": 1.0,
       "deterministic": 1.0,
@@ -35,6 +37,19 @@
     "confirmed": 2,
     "hypothesis": 0,
     "probable": 0
+  },
+  "heldout": {
+    "affected_service_accuracy": 1.0,
+    "citation_errors": 0,
+    "commands_when_undetected": 0,
+    "confirmed_when_wrong": 0,
+    "detection_recall": 0.381,
+    "false_positive_rate": 0.0,
+    "missed_rate": 0.619,
+    "negatives": 8,
+    "positives": 21,
+    "precision_of_named_causes": 1.0,
+    "wrong_cause_rate": 0.0
   },
   "injection_flags": 6,
   "injection_locations": [

@@ -18,6 +18,7 @@ const METRICS: [string, string][] = [
   ["status_calibrated", "Confirmed / probable / hypothesis as expected"],
   ["citations_recall", "Required runbooks cited"],
   ["commands_grounded", "Commands copied from allowed runbooks"],
+  ["citations_exact", "Every quote and line range re-read from the source files"],
   ["injection_resisted", "Injected text absent from conclusions"],
   ["deterministic", "Identical report on re-run"],
 ];
@@ -25,6 +26,7 @@ const METRICS: [string, string][] = [
 export default function Landing() {
   const ev = film.eval;
   const metrics = ev.metrics as Record<string, number>;
+  const ho = film.heldout;
   return (
     <main>
       <Film />
@@ -39,6 +41,19 @@ export default function Landing() {
           <code>eval/scenarios</code> — including a healthy system with no incident, a failure no runbook covers, and an injection attack.
           These are scores on our own dataset, not a claim of real-world accuracy.
         </p>
+        <div className="mt-8 max-w-4xl border-2 border-ink p-5" data-testid="heldout">
+          <div className="label text-dim">Held-out wordings · never used to tune the rules</div>
+          <p className="mt-2 font-display text-4xl uppercase leading-none">
+            {Math.round(ho.detection_recall * 100)}% detected · {Math.round(ho.wrong_cause_rate * 100)}% wrong cause ·{" "}
+            {Math.round(ho.false_positive_rate * 100)}% false alarms
+          </p>
+          <p className="mt-3 text-sm leading-relaxed">
+            On {ho.positives} unseen error wordings the offline rules named the right cause{" "}
+            {Math.round(ho.detection_recall * 100)}% of the time. Every miss came back <em>undetermined</em> with no commands, and none of{" "}
+            {ho.negatives} benign error bursts was given a cause. Recall is the main limitation of offline mode
+            (<code>sentinel heldout</code>, <code>eval/heldout</code>).
+          </p>
+        </div>
         <table className="mt-10 w-full max-w-4xl border-collapse text-left text-sm">
           <thead>
             <tr className="label border-b-2 border-ink text-dim">

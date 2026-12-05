@@ -1,6 +1,6 @@
 # SENTINEL AI — Final pre-submission audit
 
-Audit date: 2026-12-05. Audited `main` starting at `778e5d9`. Fix C1 was pushed as `0c08f87`; fix H1 and this report are in the following commit.
+Audit date: 2026-12-05. Audited `main` starting at `bb197ba` (originally `778e5d9`; hashes changed when commit authorship was corrected). Fix C1 was pushed as `51eb00d` (originally `0c08f87`); fix H1 and this report are in `5cf78dc`.
 
 Role: independent evaluator, SRE, security auditor and QA. Each result below comes from a command or script run during this audit. Where something was **not** tested, this report says so.
 
@@ -43,7 +43,7 @@ The audit found and fixed two defects:
 | Suite | Where | Result |
 |---|---|---|
 | `pytest` (engine) | working tree after fixes | **44 passed** (42 before the audit + 2 regression tests for C1/H1) |
-| `pytest` | clean clone of `0c08f87` | 43 passed |
+| `pytest` | clean clone of `51eb00d` (originally `0c08f87`) | 43 passed |
 | `ruff check .` | engine | all checks passed |
 | Offline eval, 12 scenarios | `make eval` | 12/12 pass; `eval/report.*` unchanged by the fixes |
 | `tsc --noEmit` | clean clone, web | pass |
@@ -225,3 +225,39 @@ Caveats to state to judges:
 - The injection scanner is heuristic (6/13); safety comes from the ID-only architecture, not from the scanner.
 - LLM mode was verified with a mocked transport only.
 - Uploaded runbooks can still confirm findings (H2).
+
+---
+
+## 9. Follow-up after external review (2026-12-05)
+
+A second review raised the items below. All were fixed in the commit that adds this section; each fix has a regression test.
+
+| Item | Was | Now |
+|---|---|---|
+| **P0** Sensitive reads unauthenticated; engine port published; UI could not send a token | `GET /reports`, `/reports/{id}`, `/sources`, `/runbooks`, `/runbooks/{id}` open; compose published `8000:8000` | Every data endpoint requires `X-API-Key` (constant-time, lockout after failed attempts). Production mode refuses to start without a 24+ character token. The Next.js tier is a server-side proxy that holds the token, so the browser never sees it. Compose publishes only the UI, on 127.0.0.1. Reports and uploads are scoped to an anonymous session. |
+| **P1** Uploaded runbook could make a finding `confirmed` (H2) | open | Only a **bundled** runbook can confirm. With only an uploaded runbook the finding is at most `probable`, and its reasoning says why. |
+| **P1** Command risk defaulted to `low` | unknown → `low` | `low` only when every pipeline stage is on a read-only allowlist. Unknown → `medium` (approval). High covers destructive filesystem, permission, process, Kubernetes, Helm, container-volume, cloud/IaC, database-write, cache-flush and download-and-execute commands. 91-case corpus in `tests/test_risk.py`. |
+| **P1** Model summary only checked by finding ID | model prose shown when the IDs agreed | Title and summary are always written by code. Model reasoning attached to findings is labelled "not verified against the evidence". |
+| **P1** README showed `runbooks` on `/triage/json`; extra fields ignored | silent ignore | Docs corrected; unknown fields → 422. |
+| **P2** Duplicate file names overwrote each other; JSON file count not limited; size counted in characters | silent data loss | Duplicates → 422; JSON file count capped; size counted in UTF-8 bytes. |
+| **P2** No retention or deletion | none | Retention (`SENTINEL_RETENTION_DAYS`, `SENTINEL_MAX_REPORTS`) and `DELETE /reports/{id}` for the owning session. |
+| Accuracy measured only on in-house scenarios (H3, M3) | `affected_services` unscored; no generalisation metric | `affected_services_ok` and `citations_exact` (quotes re-read from the files) are scored. New held-out probe set (`eval/heldout`, `sentinel heldout`): 21 positives, 8 benign. **Recall 38%**, 0% wrong cause, 0% false alarms, 0 citation errors. Rules were not tuned to it. |
+| CI lacked E2E (M4) | build only | New `e2e` job starts the engine in production mode with a token plus the web proxy, checks a direct unauthenticated read gets 401, runs Playwright, and uploads traces on failure. Also: held-out probes, `pip-audit`, `npm audit`, CodeQL, Dependabot. |
+| `.env.example` stale `NEXT_PUBLIC_API_URL` | present | Removed. |
+
+Verified in this session:
+
+- `pytest`: 157 passed. `ruff`: clean.
+- `make eval`: 12/12 scenarios, with `citations_exact` and `affected_services_ok` at 100%.
+- `sentinel heldout`: numbers as above.
+- `tsc`: clean.
+- Playwright: 5/5 against the token-protected production-mode stack.
+- Proxy checks: a cross-origin write → 403; a path not on the allowlist → 404; the session cookie is `HttpOnly; SameSite=strict`; a direct engine read without the token → 401.
+
+Still open:
+
+- Offline recall on unseen wordings (38%).
+- The injection scanner's heuristic coverage.
+- LLM mode untested against the live API.
+- No real user accounts (sessions are anonymous cookies).
+- `main` has no branch protection; that is a GitHub repository setting, not a code change.

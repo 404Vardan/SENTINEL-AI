@@ -2,6 +2,8 @@
 
 | Metric | Score |
 |---|---|
+| affected_services_ok | 100.0% |
+| citations_exact | 100.0% |
 | citations_recall | 100.0% |
 | commands_grounded | 100.0% |
 | deterministic | 100.0% |

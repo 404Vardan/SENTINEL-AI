@@ -1,0 +1,179 @@
+{
+ "description": "Held-out error wordings for the offline detector. Written after the signature rules were frozen; never used to tune them. expected_category null = benign noise (no root cause should be named). Each probe becomes one synthetic log: 60 healthy lines then 25 ERROR lines with the wording.",
+ "probes": [
+  {
+   "id": "dbcp-idle-timeout",
+   "service": "orders-api",
+   "error": "org.apache.commons.dbcp2.PoolingDataSource: Cannot get a connection, pool error Timeout waiting for idle object",
+   "expected_category": "db_connection_pool_exhaustion"
+  },
+  {
+   "id": "dotnet-pool-timeout",
+   "service": "orders-api",
+   "error": "System.InvalidOperationException: Timeout expired. The timeout period elapsed prior to obtaining a connection from the pool.",
+   "expected_category": "db_connection_pool_exhaustion"
+  },
+  {
+   "id": "psycopg2-pool-exhausted",
+   "service": "orders-api",
+   "error": "psycopg2.pool.PoolError: connection pool exhausted",
+   "expected_category": "db_connection_pool_exhaustion"
+  },
+  {
+   "id": "pg-reserved-slots",
+   "service": "orders-api",
+   "error": "FATAL: remaining connection slots are reserved for non-replication superuser connections",
+   "expected_category": "db_connection_pool_exhaustion"
+  },
+  {
+   "id": "kernel-oom-killer",
+   "service": "recommendation",
+   "error": "kernel: Out of memory: Killed process 4121 (java) total-vm:8123456kB, anon-rss:4012345kB",
+   "expected_category": "oom_kill"
+  },
+  {
+   "id": "go-runtime-oom",
+   "service": "recommendation",
+   "error": "fatal error: runtime: out of memory",
+   "expected_category": "oom_kill"
+  },
+  {
+   "id": "node-heap-oom",
+   "service": "recommendation",
+   "error": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory",
+   "expected_category": "oom_kill"
+  },
+  {
+   "id": "container-exit-137",
+   "service": "recommendation",
+   "error": "container recommendation terminated: exit code 137 (OOMKilled)",
+   "expected_category": "oom_kill"
+  },
+  {
+   "id": "node-cert-expired",
+   "service": "payments-api",
+   "error": "Error: certificate has expired (code: 'CERT_HAS_EXPIRED')",
+   "expected_category": "tls_certificate_expired"
+  },
+  {
+   "id": "curl-60-expired",
+   "service": "payments-api",
+   "error": "curl: (60) SSL certificate problem: certificate has expired",
+   "expected_category": "tls_certificate_expired"
+  },
+  {
+   "id": "java-pkix-expired",
+   "service": "payments-api",
+   "error": "javax.net.ssl.SSLHandshakeException: PKIX path validation failed: java.security.cert.CertificateExpiredException: NotAfter: Sun Nov 30 23:59:59 UTC 2026",
+   "expected_category": "tls_certificate_expired"
+  },
+  {
+   "id": "disk-quota",
+   "service": "orders-api",
+   "error": "write /data/wal/000123.log: disk quota exceeded",
+   "expected_category": "disk_full"
+  },
+  {
+   "id": "node-enospc",
+   "service": "orders-api",
+   "error": "Error: ENOSPC: no space left on device, write",
+   "expected_category": "disk_full"
+  },
+  {
+   "id": "pg-extend-file",
+   "service": "postgres",
+   "error": "could not extend file \"base/16384/2619\": No space left on device",
+   "expected_category": "disk_full"
+  },
+  {
+   "id": "dotnet-no-such-host",
+   "service": "orders-api",
+   "error": "System.Net.Http.HttpRequestException: No such host is known. (payments.internal:443)",
+   "expected_category": "dns_resolution_failure"
+  },
+  {
+   "id": "node-enotfound",
+   "service": "orders-api",
+   "error": "Error: getaddrinfo ENOTFOUND payments.internal",
+   "expected_category": "dns_resolution_failure"
+  },
+  {
+   "id": "java-unknown-host",
+   "service": "orders-api",
+   "error": "java.net.UnknownHostException: payments.internal: Name or service not known",
+   "expected_category": "dns_resolution_failure"
+  },
+  {
+   "id": "status-429-quota",
+   "service": "notifications-svc",
+   "error": "provider returned HTTP status=429 (quota_exhausted), backing off",
+   "expected_category": "upstream_rate_limited"
+  },
+  {
+   "id": "stripe-rate-limit",
+   "service": "notifications-svc",
+   "error": "Stripe API error: rate_limit (HTTP 429) - too many requests in a short period",
+   "expected_category": "upstream_rate_limited"
+  },
+  {
+   "id": "redis-maxmemory-evict",
+   "service": "session-svc",
+   "error": "redis: used_memory 4.00G reached maxmemory 4.00G, evicting keys (policy allkeys-lru)",
+   "expected_category": "redis_memory_eviction"
+  },
+  {
+   "id": "kafka-lag-falling-behind",
+   "service": "order-events-consumer",
+   "error": "consumer group orders-consumer lag=145000 on partition 3, consumer is falling behind",
+   "expected_category": "kafka_consumer_lag"
+  },
+  {
+   "id": "benign-404",
+   "service": "orders-api",
+   "error": "GET /api/items/999 returned 404 Not Found",
+   "expected_category": null
+  },
+  {
+   "id": "benign-validation",
+   "service": "orders-api",
+   "error": "validation failed: field 'email' must be a valid address",
+   "expected_category": null
+  },
+  {
+   "id": "benign-client-disconnect",
+   "service": "orders-api",
+   "error": "client disconnected before response was sent (broken pipe)",
+   "expected_category": null
+  },
+  {
+   "id": "benign-card-declined",
+   "service": "payments-api",
+   "error": "payment declined by issuer: insufficient funds (code 51)",
+   "expected_category": null
+  },
+  {
+   "id": "benign-retry",
+   "service": "orders-api",
+   "error": "retrying request to inventory-svc (attempt 1/3) after 200ms",
+   "expected_category": null
+  },
+  {
+   "id": "benign-bad-password",
+   "service": "auth-svc",
+   "error": "user login failed: invalid password for user id 4412",
+   "expected_category": null
+  },
+  {
+   "id": "benign-cache-miss",
+   "service": "orders-api",
+   "error": "cache miss for key product:4412, loading from database",
+   "expected_category": null
+  },
+  {
+   "id": "benign-deprecated-api",
+   "service": "orders-api",
+   "error": "deprecated API version v1 called by client app-ios 3.2",
+   "expected_category": null
+  }
+ ]
+}

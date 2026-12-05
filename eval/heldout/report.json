@@ -1,0 +1,307 @@
+{
+  "metrics": {
+    "positives": 21,
+    "negatives": 8,
+    "detection_recall": 0.381,
+    "wrong_cause_rate": 0.0,
+    "missed_rate": 0.619,
+    "false_positive_rate": 0.0,
+    "precision_of_named_causes": 1.0,
+    "confirmed_when_wrong": 0,
+    "affected_service_accuracy": 1.0,
+    "commands_when_undetected": 0,
+    "citation_errors": 0
+  },
+  "probes": [
+    {
+      "id": "dbcp-idle-timeout",
+      "expected": "db_connection_pool_exhaustion",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "dotnet-pool-timeout",
+      "expected": "db_connection_pool_exhaustion",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "psycopg2-pool-exhausted",
+      "expected": "db_connection_pool_exhaustion",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "pg-reserved-slots",
+      "expected": "db_connection_pool_exhaustion",
+      "got": "db_connection_pool_exhaustion",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "kernel-oom-killer",
+      "expected": "oom_kill",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "go-runtime-oom",
+      "expected": "oom_kill",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "node-heap-oom",
+      "expected": "oom_kill",
+      "got": "oom_kill",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 7,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "container-exit-137",
+      "expected": "oom_kill",
+      "got": "oom_kill",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 7,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "node-cert-expired",
+      "expected": "tls_certificate_expired",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "curl-60-expired",
+      "expected": "tls_certificate_expired",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "java-pkix-expired",
+      "expected": "tls_certificate_expired",
+      "got": "tls_certificate_expired",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "disk-quota",
+      "expected": "disk_full",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "node-enospc",
+      "expected": "disk_full",
+      "got": "disk_full",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "pg-extend-file",
+      "expected": "disk_full",
+      "got": "disk_full",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "dotnet-no-such-host",
+      "expected": "dns_resolution_failure",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "node-enotfound",
+      "expected": "dns_resolution_failure",
+      "got": "dns_resolution_failure",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "java-unknown-host",
+      "expected": "dns_resolution_failure",
+      "got": "dns_resolution_failure",
+      "status": "confirmed",
+      "affected_ok": true,
+      "commands": 6,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "status-429-quota",
+      "expected": "upstream_rate_limited",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "stripe-rate-limit",
+      "expected": "upstream_rate_limited",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "redis-maxmemory-evict",
+      "expected": "redis_memory_eviction",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "kafka-lag-falling-behind",
+      "expected": "kafka_consumer_lag",
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "missed"
+    },
+    {
+      "id": "benign-404",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-validation",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-client-disconnect",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-card-declined",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-retry",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-bad-password",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-cache-miss",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    },
+    {
+      "id": "benign-deprecated-api",
+      "expected": null,
+      "got": null,
+      "status": "undetermined",
+      "affected_ok": true,
+      "commands": 0,
+      "grounding_errors": 0,
+      "outcome": "correct"
+    }
+  ]
+}

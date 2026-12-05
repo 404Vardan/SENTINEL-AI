@@ -80,6 +80,7 @@ def build() -> dict:
             "passed": sum(1 for s in ev["scenarios"] if s["passed"]),
             "metrics": ev["metrics"],
         },
+        "heldout": json.loads((ROOT / "eval" / "heldout" / "report.json").read_text())["metrics"],
     }
 
 

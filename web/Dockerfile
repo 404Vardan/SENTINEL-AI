@@ -6,9 +6,8 @@ RUN npm ci --no-audit --no-fund
 
 FROM node:22-slim AS build
 WORKDIR /app
-# Rewrites to the engine are resolved at build time.
-ARG SENTINEL_API_URL=http://api:8000
-ENV SENTINEL_API_URL=$SENTINEL_API_URL NEXT_TELEMETRY_DISABLED=1
+# The engine URL and token are read at runtime by the server-side proxy; nothing secret is baked into the image.
+ENV NEXT_TELEMETRY_DISABLED=1
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 RUN npm run build

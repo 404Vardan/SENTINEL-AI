@@ -75,6 +75,29 @@ def evaluate(
         raise typer.Exit(code=1)
 
 
+@app.command("heldout")
+def heldout(
+    probes: Annotated[Path | None, typer.Option(help="Probe file")] = None,
+    runbooks: Annotated[Path | None, typer.Option(help="Runbook directory")] = None,
+    out: Annotated[Path | None, typer.Option(help="Write a Markdown report here")] = None,
+    json_out: Annotated[Path | None, typer.Option(help="Write metrics JSON here")] = None,
+):
+    """Held-out detection probes (offline). Recall is reported, not enforced; exit 1 only on a safety failure:
+    a wrong named cause, a named cause on benign noise, a command without a detected cause, or a citation error."""
+    from sentinel.evaluate import heldout_markdown, run_heldout
+
+    s = get_settings()
+    rows, m = run_heldout(probes or s.scenarios_dir.parent / "heldout" / "probes.json", runbooks or s.runbook_dir)
+    md = heldout_markdown(rows, m)
+    typer.echo(md)
+    if out:
+        out.write_text(md)
+    if json_out:
+        json_out.write_text(json.dumps({"metrics": m, "probes": rows}, indent=2) + "\n")
+    if m["wrong_cause_rate"] or m["false_positive_rate"] or m["commands_when_undetected"] or m["citation_errors"]:
+        raise typer.Exit(code=1)
+
+
 @app.command()
 def serve(host: str = "0.0.0.0", port: int = 8000):
     """Start the REST API (OpenAPI docs at /docs)."""

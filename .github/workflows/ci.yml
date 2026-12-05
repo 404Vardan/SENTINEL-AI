@@ -4,6 +4,13 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   engine:
     runs-on: ubuntu-latest
@@ -18,7 +25,11 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check .
       - run: pytest -q
+      - name: Dependency vulnerability audit
+        run: pip install pip-audit && pip-audit --skip-editable
       - run: sentinel eval --mode offline --out ../eval/report.md
+      - name: Held-out probes (fails only on a wrong cause, a false alarm or a citation error)
+        run: sentinel heldout
 
   web:
     runs-on: ubuntu-latest
@@ -34,10 +45,50 @@ jobs:
           cache-dependency-path: web/package-lock.json
       - run: npm ci
       - run: npm run typecheck
+      - name: Dependency vulnerability audit
+        run: npm audit --omit=dev --audit-level=high
       - run: npm run build
 
   docker:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: docker compose config -q
       - run: docker compose build
+
+  e2e:
+    runs-on: ubuntu-latest
+    env:
+      SENTINEL_API_TOKEN: ci-e2e-token-not-a-secret-0123456789
+      SENTINEL_ENV: production
+      SENTINEL_API_URL: http://127.0.0.1:8000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: pip install -e "engine[dev]"
+      - working-directory: web
+        run: npm ci && npx playwright install --with-deps chromium && npm run build
+      - name: Start the engine and the web tier (token-protected, as in production)
+        run: |
+          (cd engine && uvicorn sentinel.api:app --host 127.0.0.1 --port 8000 > ../engine.log 2>&1 &)
+          (cd web && npx next start -H 127.0.0.1 -p 3000 > ../web.log 2>&1 &)
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:3000/api/v1/health && break; sleep 2; done
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/api/v1/reports)" = 401
+      - working-directory: web
+        run: npx playwright test --trace retain-on-failure
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-traces
+          path: |
+            web/test-results
+            engine.log
+            web.log
+          retention-days: 7

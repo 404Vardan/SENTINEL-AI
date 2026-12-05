@@ -1,8 +1,18 @@
-# One command: docker compose up --build   ->  http://localhost:3000
-# No external database: the engine uses a SQLite file in the `sentinel-data` volume.
-# ANTHROPIC_API_KEY is optional; without it the engine runs in deterministic offline mode.
+# One command: ./start.sh (generates a token for you)  or  docker compose up --build  ->  http://localhost:3000
+# Network layout: only the web tier is published (to localhost by default). The engine has NO host port:
+# it is reachable only from the web container over the private compose network, and the web tier's
+# server-side proxy holds the API token, so the browser never sees it.
+# For anything beyond a laptop set SENTINEL_ENV=production and a SENTINEL_API_TOKEN (>= 24 chars):
+# production mode refuses to start without one.
+x-hardening: &hardening
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  restart: unless-stopped
+
 services:
   api:
+    <<: *hardening
     build:
       context: .
       dockerfile: engine/Dockerfile
@@ -10,25 +20,40 @@ services:
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
       SENTINEL_MODEL: ${SENTINEL_MODEL:-claude-opus-5-5}
       SENTINEL_MODE: ${SENTINEL_MODE:-auto}
+      SENTINEL_ENV: ${SENTINEL_ENV:-development}
       SENTINEL_API_TOKEN: ${SENTINEL_API_TOKEN:-}
-      SENTINEL_CORS_ORIGINS: ${SENTINEL_CORS_ORIGINS:-http://localhost:3000}
-    ports:
-      - "8000:8000"
+      SENTINEL_CORS_ORIGINS: ""
+      SENTINEL_MAX_UPLOAD_MB: ${SENTINEL_MAX_UPLOAD_MB:-20}
+      SENTINEL_LLM_DAILY_CAP: ${SENTINEL_LLM_DAILY_CAP:-100}
+      SENTINEL_LLM_OWNER_DAILY_CAP: ${SENTINEL_LLM_OWNER_DAILY_CAP:-10}
+    expose:
+      - "8000"
     volumes:
       - sentinel-data:/data
-    restart: unless-stopped
+    tmpfs:
+      - /tmp
+    mem_limit: 1g
+    pids_limit: 256
 
   web:
+    <<: *hardening
     build:
       context: web
-      args:
-        SENTINEL_API_URL: http://api:8000
+    environment:
+      SENTINEL_API_URL: http://api:8000
+      SENTINEL_API_TOKEN: ${SENTINEL_API_TOKEN:-}
+      SENTINEL_TRUST_PROXY: ${SENTINEL_TRUST_PROXY:-0}
+      SENTINEL_MAX_UPLOAD_MB: ${SENTINEL_MAX_UPLOAD_MB:-20}
     ports:
-      - "3000:3000"
+      - "${SENTINEL_BIND:-127.0.0.1}:3000:3000"
     depends_on:
       api:
         condition: service_healthy
-    restart: unless-stopped
+    tmpfs:
+      - /tmp
+      - /app/.next/cache
+    mem_limit: 512m
+    pids_limit: 256
 
 volumes:
   sentinel-data:

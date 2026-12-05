@@ -1,14 +1,38 @@
-"""SENTINEL AI REST API (FastAPI). OpenAPI docs at /docs."""
+"""SENTINEL AI REST API (FastAPI).
+
+Security model (see SECURITY.md):
+  * Every data endpoint requires ``X-API-Key`` when ``SENTINEL_API_TOKEN`` is set (reads included).
+    ``SENTINEL_ENV=production`` refuses to start without a strong token.
+  * The token is compared in constant time; failed attempts are counted per socket IP *before* the
+    comparison, so token guessing is locked out.
+  * Data is scoped to an anonymous session owner: reports and uploaded runbooks are listed, mutated and
+    applied only for the session that created them. A single report stays readable by anyone who holds its
+    128-bit id (shareable link) but cannot be enumerated.
+  * Request bodies are size-capped before they are parsed; responses carry strict security headers; unexpected
+    errors return a generic message plus a request id (no stack traces); docs are off in production.
+"""
 
 from __future__ import annotations
 
+import hmac
+import ipaddress
+import json
+import logging
+import re
+import threading
 import time
-from collections import defaultdict, deque
+import uuid
+from collections import deque
+from collections.abc import Callable
+from contextlib import asynccontextmanager
+from dataclasses import dataclass
 from typing import Annotated, Literal
 
-from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Request, UploadFile
+from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel, Field
+from fastapi.responses import JSONResponse
+from pydantic import BaseModel, ConfigDict, Field
+from starlette.datastructures import MutableHeaders
 
 from sentinel import ENGINE_VERSION
 from sentinel.config import get_settings
@@ -16,12 +40,17 @@ from sentinel.pipeline.runbooks import parse_runbook
 from sentinel.schema.export import report_schema
 from sentinel.schema.report import IncidentReport
 from sentinel.service import LOG_EXT, RUNBOOK_EXT, TriageService, decode, safe_name
+from sentinel.store import PUBLIC_OWNER
 
-app = FastAPI(
-    title="SENTINEL AI",
-    version=ENGINE_VERSION,
-    description="Grounded, injection-resistant incident triage: logs + runbooks in, cited JSON incident reports out.",
-)
+log = logging.getLogger("sentinel.security")
+
+MIN_TOKEN_LEN = 24
+BODY_SLACK_BYTES = 1024 * 1024  # multipart framing overhead allowed on top of max_upload_bytes
+RE_REPORT_ID = re.compile(r"[0-9a-f]{32}")
+RE_RUNBOOK_ID = re.compile(r"[A-Za-z0-9._-]{1,120}")
+RE_SESSION_ID = re.compile(r"[A-Za-z0-9_-]{16,64}")
+
+_boot = get_settings()
 _service: TriageService | None = None
 
 
@@ -38,27 +67,235 @@ def configure(svc: TriageService) -> None:
     _service = svc
 
 
-app.add_middleware(CORSMiddleware, allow_origins=get_settings().cors_origins,
-                   allow_methods=["GET", "POST", "DELETE"], allow_headers=["*"])
-
-_hits: dict[str, deque] = defaultdict(deque)
-
-
-def guard(request: Request, x_api_key: Annotated[str | None, Header()] = None) -> None:
+@asynccontextmanager
+async def lifespan(_: FastAPI):
     svc = service()
-    token = svc.settings.api_token
-    if token and x_api_key != token:
-        raise HTTPException(401, "invalid or missing X-API-Key")
-    ip = request.client.host if request.client else "unknown"
-    now = time.monotonic()
-    q = _hits[ip]
-    while q and now - q[0] > 60:
-        q.popleft()
-    if len(q) >= svc.settings.rate_limit_per_min:
-        raise HTTPException(429, "rate limit exceeded, retry in a minute")
-    q.append(now)
+    s = svc.settings
+    if s.production:
+        if not s.api_token:
+            raise RuntimeError("SENTINEL_ENV=production requires SENTINEL_API_TOKEN: refusing to start an open API")
+        if len(s.api_token) < MIN_TOKEN_LEN:
+            raise RuntimeError(f"SENTINEL_API_TOKEN must be at least {MIN_TOKEN_LEN} characters")
+    elif not s.api_token:
+        log.warning("SENTINEL_API_TOKEN is not set: the API is OPEN (fine for local development only)")
+    removed = svc.store.prune(s.max_reports, s.retention_days)
+    if any(removed.values()):
+        log.info("retention: removed %s", removed)
+    yield
 
 
+app = FastAPI(
+    title="SENTINEL AI",
+    version=ENGINE_VERSION,
+    description="Grounded, injection-resistant incident triage: logs + runbooks in, cited JSON incident reports out.",
+    lifespan=lifespan,
+    docs_url="/docs" if _boot.enable_docs else None,
+    redoc_url="/redoc" if _boot.enable_docs else None,
+    openapi_url="/openapi.json" if _boot.enable_docs else None,
+)
+
+
+# ------------------------------------------------------------------ middleware (pure ASGI)
+async def _reply(send, status: int, detail: str) -> None:
+    body = json.dumps({"detail": detail}).encode()
+    await send({"type": "http.response.start", "status": status,
+                "headers": [(b"content-type", b"application/json"), (b"content-length", str(len(body)).encode())]})
+    await send({"type": "http.response.body", "body": body})
+
+
+class _TooLarge(Exception):
+    pass
+
+
+class BodyLimitMiddleware:
+    """Reject oversized request bodies *before* they are parsed (declared length and streamed length)."""
+
+    def __init__(self, app, limit: Callable[[], int]):
+        self.app = app
+        self.limit = limit
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+        limit = self.limit()
+        declared = dict(scope["headers"]).get(b"content-length")
+        if declared and declared.isdigit() and int(declared) > limit:
+            return await _reply(send, 413, "request body too large")
+        received = 0
+        exceeded = False
+        started = False
+
+        async def limited_receive():
+            nonlocal received, exceeded
+            msg = await receive()
+            if msg["type"] == "http.request":
+                received += len(msg.get("body", b""))
+                if received > limit:
+                    exceeded = True  # the framework may swallow the exception below: remember it
+                    raise _TooLarge
+            return msg
+
+        async def tracking_send(msg):
+            nonlocal started
+            if exceeded:  # whatever the app answered (e.g. a generic 400), the truthful answer is 413
+                if msg["type"] == "http.response.start" and not started:
+                    started = True
+                    await _reply(send, 413, "request body too large")
+                return
+            if msg["type"] == "http.response.start":
+                started = True
+            await send(msg)
+
+        try:
+            await self.app(scope, limited_receive, tracking_send)
+        except _TooLarge:
+            if not started:
+                await _reply(send, 413, "request body too large")
+
+
+class SecurityHeadersMiddleware:
+    """Strict defaults on every response; JSON API responses are never cacheable and cannot be framed/scripted."""
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+        is_api = scope["path"].startswith("/api/")
+        rid = uuid.uuid4().hex
+
+        async def send_with_headers(message):
+            if message["type"] == "http.response.start":
+                h = MutableHeaders(scope=message)
+                h["X-Content-Type-Options"] = "nosniff"
+                h["X-Frame-Options"] = "DENY"
+                h["Referrer-Policy"] = "no-referrer"
+                h["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+                h["Cross-Origin-Resource-Policy"] = "same-origin"
+                h["X-Request-ID"] = rid
+                if is_api:
+                    h["Cache-Control"] = "no-store"
+                    h["Content-Security-Policy"] = "default-src 'none'; frame-ancestors 'none'"
+            await send(message)
+
+        await self.app(scope, receive, send_with_headers)
+
+
+if _boot.cors_origins:  # same-origin deployments (the Next.js proxy) need no CORS at all
+    app.add_middleware(CORSMiddleware, allow_origins=_boot.cors_origins, allow_methods=["GET", "POST", "DELETE"],
+                       allow_headers=["Content-Type", "X-API-Key"])
+app.add_middleware(BodyLimitMiddleware, limit=lambda: service().settings.max_upload_bytes + BODY_SLACK_BYTES)
+app.add_middleware(SecurityHeadersMiddleware)  # added last = outermost: also covers 413s and CORS replies
+
+
+@app.exception_handler(Exception)
+async def _unhandled(request: Request, exc: Exception):
+    rid = uuid.uuid4().hex
+    log.exception("unhandled error request_id=%s path=%s", rid, request.url.path)
+    return JSONResponse({"detail": "internal server error", "request_id": rid}, status_code=500)
+
+
+# ------------------------------------------------------------------ rate limiting + auth
+class RateLimiter:
+    """Sliding-window limiter with bounded memory (expired keys are purged; hard cap on tracked keys)."""
+
+    WINDOW = 60.0
+
+    def __init__(self, max_keys: int = 20000):
+        self._hits: dict[str, deque[float]] = {}
+        self._lock = threading.Lock()
+        self.max_keys = max_keys
+
+    def hit(self, key: str, limit: int) -> bool:
+        """Record one event; False (and not recorded) if `key` already has `limit` events in the window."""
+        now = time.monotonic()
+        with self._lock:
+            q = self._hits.get(key)
+            if q is None:
+                if len(self._hits) >= self.max_keys:
+                    self._purge(now)
+                q = self._hits[key] = deque()
+            while q and now - q[0] > self.WINDOW:
+                q.popleft()
+            if len(q) >= limit:
+                return False
+            q.append(now)
+            return True
+
+    def count(self, key: str) -> int:
+        now = time.monotonic()
+        with self._lock:
+            q = self._hits.get(key)
+            if not q:
+                return 0
+            while q and now - q[0] > self.WINDOW:
+                q.popleft()
+            return len(q)
+
+    def _purge(self, now: float) -> None:
+        for k in [k for k, q in self._hits.items() if not q or now - q[-1] > self.WINDOW]:
+            del self._hits[k]
+        if len(self._hits) >= self.max_keys:  # still full: under attack, shed the oldest half
+            for k in list(self._hits)[: self.max_keys // 2]:
+                del self._hits[k]
+
+    def clear(self) -> None:
+        with self._lock:
+            self._hits.clear()
+
+
+_hits = RateLimiter()
+
+
+@dataclass(frozen=True)
+class Principal:
+    owner: str  # anonymous session id (or "public"): scopes every list/mutation
+    client: str  # address used for rate limiting
+
+
+def _make_guard(kind: Literal["read", "write"]):
+    def guard(request: Request,
+              x_api_key: Annotated[str | None, Header()] = None,
+              x_sentinel_session: Annotated[str | None, Header()] = None,
+              x_sentinel_client_ip: Annotated[str | None, Header()] = None) -> Principal:
+        s = service().settings
+        sock = request.client.host if request.client else "unknown"
+        authed = False
+        if s.api_token:
+            if _hits.count(f"authfail:{sock}") >= s.preauth_limit_per_min:
+                raise HTTPException(429, "too many failed attempts, retry in a minute")
+            if not hmac.compare_digest((x_api_key or "").encode(), s.api_token.encode()):
+                _hits.hit(f"authfail:{sock}", s.preauth_limit_per_min)
+                log.warning("auth failure ip=%s path=%s", sock, request.url.path)
+                raise HTTPException(401, "invalid or missing X-API-Key")
+            authed = True
+        owner, client = PUBLIC_OWNER, sock
+        if authed:  # these headers are honoured ONLY from a caller that proved it holds the token (the web tier)
+            if x_sentinel_session and RE_SESSION_ID.fullmatch(x_sentinel_session):
+                owner = x_sentinel_session
+            if x_sentinel_client_ip:
+                try:
+                    client = str(ipaddress.ip_address(x_sentinel_client_ip.strip()))
+                except ValueError:
+                    pass
+        limit = s.rate_limit_per_min if kind == "write" else s.read_limit_per_min
+        if not _hits.hit(f"{kind}:{client}", limit) or (
+                owner != PUBLIC_OWNER and not _hits.hit(f"{kind}-sid:{owner}", limit)):
+            raise HTTPException(429, "rate limit exceeded, retry in a minute")
+        return Principal(owner, client)
+
+    return guard
+
+
+guard_read = _make_guard("read")
+guard_write = _make_guard("write")
+guard = guard_write  # backwards-compatible name
+Reader = Annotated[Principal, Depends(guard_read)]
+Writer = Annotated[Principal, Depends(guard_write)]
+
+
+# ------------------------------------------------------------------ helpers
 async def _read_uploads(files: list[UploadFile], allowed: set[str], svc: TriageService) -> dict[str, str]:
     if len(files) > svc.settings.max_files:
         raise HTTPException(413, f"too many files (max {svc.settings.max_files})")
@@ -71,9 +308,12 @@ async def _read_uploads(files: list[UploadFile], allowed: set[str], svc: TriageS
             raise HTTPException(413, "upload too large")
         try:
             name = safe_name(f.filename or "upload", allowed)
-            out[name] = decode(data)
+            text = decode(data)
         except ValueError as exc:
             raise HTTPException(415, str(exc)) from exc
+        if name in out:  # never let one upload silently replace another
+            raise HTTPException(422, f"duplicate file name after sanitising: {name}")
+        out[name] = text
     return out
 
 
@@ -88,16 +328,20 @@ class HealthResponse(BaseModel):
 
 
 class JsonTriageRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")  # unknown fields (e.g. "runbooks") are an error, not silently ignored
+
     logs: dict[str, str] = Field(description="Mapping of log file name to log text")
     mode: Literal["auto", "offline"] = "auto"
 
 
+# ------------------------------------------------------------------ routes
 @app.get("/api/v1/health", response_model=HealthResponse, tags=["meta"])
 def health():
+    """Liveness probe: deliberately unauthenticated (Docker/orchestrator health checks) and non-sensitive."""
     svc = service()
     return {"status": "ok", "version": ENGINE_VERSION, "llm_available": svc.reasoner.available,
             "model": svc.reasoner.model, "default_mode": svc.settings.mode,
-            "bundled_runbooks": len(svc.bundled), "uploaded_runbooks": len(svc.store.list_runbooks())}
+            "bundled_runbooks": len(svc.bundled), "uploaded_runbooks": 0}
 
 
 @app.get("/api/v1/schema", tags=["meta"], summary="JSON Schema of IncidentReport v1")
@@ -105,9 +349,9 @@ def schema():
     return report_schema()
 
 
-@app.post("/api/v1/triage", response_model=IncidentReport, tags=["triage"], dependencies=[Depends(guard)],
+@app.post("/api/v1/triage", response_model=IncidentReport, tags=["triage"],
           summary="Triage uploaded log files (multipart)")
-async def triage(logs: Annotated[list[UploadFile], File(description="Log files")],
+async def triage(who: Writer, logs: Annotated[list[UploadFile], File(description="Log files")],
                  runbooks: Annotated[list[UploadFile] | None, File(description="Optional extra Markdown runbooks "
                                                                               "(treated as untrusted)")] = None,
                  mode: Annotated[Literal["auto", "offline"], Form()] = "auto"):
@@ -116,72 +360,82 @@ async def triage(logs: Annotated[list[UploadFile], File(description="Log files")
     rb_texts = await _read_uploads(runbooks or [], RUNBOOK_EXT, svc)
     uploaded = [parse_runbook(n, t, trust="uploaded") for n, t in rb_texts.items()]
     try:
-        return svc.triage(log_texts, uploaded, mode)
+        return svc.triage(log_texts, uploaded, mode, owner=who.owner)
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
 
 
-@app.post("/api/v1/triage/json", response_model=IncidentReport, tags=["triage"], dependencies=[Depends(guard)],
-          summary="Triage logs sent as JSON")
-def triage_json(body: JsonTriageRequest):
+@app.post("/api/v1/triage/json", response_model=IncidentReport, tags=["triage"], summary="Triage logs sent as JSON")
+def triage_json(who: Writer, body: JsonTriageRequest):
     svc = service()
-    logs = {}
+    if len(body.logs) > svc.settings.max_files:
+        raise HTTPException(413, f"too many files (max {svc.settings.max_files})")
+    logs: dict[str, str] = {}
     for name, text in body.logs.items():
         try:
-            logs[safe_name(name, LOG_EXT)] = text
+            safe = safe_name(name, LOG_EXT)
         except ValueError as exc:
             raise HTTPException(415, str(exc)) from exc
-    if sum(len(t) for t in logs.values()) > svc.settings.max_upload_bytes:
+        if safe in logs:
+            raise HTTPException(422, f"duplicate file name after sanitising: {safe}")
+        logs[safe] = text
+    if sum(len(t.encode("utf-8")) for t in logs.values()) > svc.settings.max_upload_bytes:
         raise HTTPException(413, "upload too large")
     try:
-        return svc.triage(logs, [], body.mode, source="json")
+        return svc.triage(logs, [], body.mode, source="json", owner=who.owner)
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
 
 
 @app.get("/api/v1/samples", tags=["samples"])
-def samples():
+def samples(_: Reader):
     return service().samples()
 
 
-@app.post("/api/v1/samples/{sample_id}/triage", response_model=IncidentReport, tags=["samples"],
-          dependencies=[Depends(guard)])
-def triage_sample(sample_id: str, mode: Literal["auto", "offline"] = "auto"):
+@app.post("/api/v1/samples/{sample_id}/triage", response_model=IncidentReport, tags=["samples"])
+def triage_sample(sample_id: str, who: Writer, mode: Literal["auto", "offline"] = "auto"):
     try:
-        return service().triage_sample(sample_id, mode)
+        return service().triage_sample(sample_id, mode, owner=who.owner)
     except KeyError as exc:
         raise HTTPException(404, "sample not found") from exc
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
 
 
-@app.get("/api/v1/reports", tags=["reports"])
-def reports(limit: int = 50):
-    return service().store.list_reports(min(max(limit, 1), 200))
+@app.get("/api/v1/reports", tags=["reports"], summary="Reports created by the calling session")
+def reports(who: Reader, limit: Annotated[int, Query(ge=1, le=200)] = 50):
+    return service().store.list_reports(limit, who.owner)
 
 
 @app.get("/api/v1/reports/{report_id}", response_model=IncidentReport, tags=["reports"])
-def report(report_id: str):
-    found = service().store.get_report(report_id)
+def report(report_id: str, _: Reader):
+    found = service().store.get_report(report_id) if RE_REPORT_ID.fullmatch(report_id) else None
     if not found:
         raise HTTPException(404, "report not found")
     return found[0]
 
 
+@app.delete("/api/v1/reports/{report_id}", tags=["reports"], summary="Delete a report you created, with its stored sources")
+def delete_report(report_id: str, who: Writer):
+    if not RE_REPORT_ID.fullmatch(report_id) or not service().store.delete_report(report_id, who.owner):
+        raise HTTPException(404, "report not found")
+    return {"deleted": report_id}
+
+
 @app.get("/api/v1/reports/{report_id}/sources", tags=["reports"],
          summary="Full text of every log line and runbook section referenced by a report")
-def report_sources(report_id: str):
-    found = service().store.get_report(report_id)
+def report_sources(report_id: str, _: Reader):
+    found = service().store.get_report(report_id) if RE_REPORT_ID.fullmatch(report_id) else None
     if not found:
         raise HTTPException(404, "report not found")
     return found[1]
 
 
-@app.get("/api/v1/runbooks", tags=["runbooks"])
-def runbooks():
+@app.get("/api/v1/runbooks", tags=["runbooks"], summary="Bundled runbooks plus the caller's own uploads")
+def runbooks(who: Reader):
     svc = service()
     out = []
-    for rb in svc.bundled + svc.stored_runbooks():
+    for rb in svc.bundled + svc.stored_runbooks(who.owner):
         out.append({"id": rb.id, "title": rb.title, "doc": rb.doc, "tags": rb.tags, "trust": rb.trust,
                     "severity": rb.severity, "sections": [c.heading for c in rb.chunks],
                     "commands": sum(len(c.commands) for c in rb.chunks),
@@ -190,37 +444,41 @@ def runbooks():
 
 
 @app.get("/api/v1/runbooks/{runbook_id}", tags=["runbooks"])
-def runbook(runbook_id: str):
+def runbook(runbook_id: str, who: Reader):
     svc = service()
-    for rb in svc.bundled + svc.stored_runbooks():
-        if rb.id == runbook_id:
-            return {"id": rb.id, "title": rb.title, "doc": rb.doc, "trust": rb.trust, "tags": rb.tags,
-                    "chunks": [{"id": c.id, "section_path": c.section_path, "line_start": c.line_start,
-                                "line_end": c.line_end, "text": c.text, "flagged": c.injection,
-                                "commands": [{"id": x.id, "text": x.text} for x in c.commands]}
-                               for c in rb.chunks]}
+    if RE_RUNBOOK_ID.fullmatch(runbook_id):
+        for rb in svc.bundled + svc.stored_runbooks(who.owner):
+            if rb.id == runbook_id:
+                return {"id": rb.id, "title": rb.title, "doc": rb.doc, "trust": rb.trust, "tags": rb.tags,
+                        "chunks": [{"id": c.id, "section_path": c.section_path, "line_start": c.line_start,
+                                    "line_end": c.line_end, "text": c.text, "flagged": c.injection,
+                                    "commands": [{"id": x.id, "text": x.text} for x in c.commands]}
+                                   for c in rb.chunks]}
     raise HTTPException(404, "runbook not found")
 
 
-@app.post("/api/v1/runbooks", tags=["runbooks"], dependencies=[Depends(guard)],
-          summary="Upload Markdown runbooks (stored as untrusted)")
-async def upload_runbooks(files: Annotated[list[UploadFile], File()]):
+@app.post("/api/v1/runbooks", tags=["runbooks"], summary="Upload Markdown runbooks (stored as untrusted, private to the session)")
+async def upload_runbooks(who: Writer, files: Annotated[list[UploadFile], File()]):
     svc = service()
     texts = await _read_uploads(files, RUNBOOK_EXT, svc)
     bundled_ids = {r.id for r in svc.bundled}
-    out = []
-    for name, text in texts.items():
-        rb = parse_runbook(name, text, trust="uploaded")
+    parsed = [(name, text, parse_runbook(name, text, trust="uploaded")) for name, text in texts.items()]
+    for _, _, rb in parsed:
         if rb.id in bundled_ids:
             raise HTTPException(409, f"runbook id '{rb.id}' collides with a bundled runbook")
-        svc.store.save_runbook(rb.id, name, text)
+    new = sum(1 for _, _, rb in parsed if not svc.store.has_runbook(rb.id, who.owner))
+    if svc.store.count_runbooks(who.owner) + new > svc.settings.max_runbooks_per_owner:
+        raise HTTPException(409, f"too many stored runbooks (max {svc.settings.max_runbooks_per_owner}); delete some first")
+    out = []
+    for name, text, rb in parsed:
+        svc.store.save_runbook(rb.id, name, text, who.owner)
         out.append({"id": rb.id, "title": rb.title, "sections": len(rb.chunks),
                     "flagged_sections": [c.id for c in rb.chunks if c.injection]})
     return out
 
 
-@app.delete("/api/v1/runbooks/{runbook_id}", tags=["runbooks"], dependencies=[Depends(guard)])
-def delete_runbook(runbook_id: str):
-    if not service().store.delete_runbook(runbook_id):
+@app.delete("/api/v1/runbooks/{runbook_id}", tags=["runbooks"])
+def delete_runbook(runbook_id: str, who: Writer):
+    if not RE_RUNBOOK_ID.fullmatch(runbook_id) or not service().store.delete_runbook(runbook_id, who.owner):
         raise HTTPException(404, "uploaded runbook not found (bundled runbooks cannot be deleted)")
     return {"deleted": runbook_id}

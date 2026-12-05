@@ -11,7 +11,7 @@ export function Nav() {
           <Link href="/dashboard" className="label text-dim hover:text-ink">
             Console
           </Link>
-          <a href="/api-docs" className="label text-dim hover:text-ink">
+          <a href="https://github.com/404Vardan/SENTINEL-AI#rest-api" className="label text-dim hover:text-ink" rel="noreferrer" target="_blank">
             API
           </a>
           <a href="https://github.com/404Vardan/SENTINEL-AI" className="label text-dim hover:text-ink" rel="noreferrer" target="_blank">

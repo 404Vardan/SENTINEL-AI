@@ -11,7 +11,7 @@ from sentinel.pipeline.models import Runbook
 from sentinel.pipeline.reason import Reasoner
 from sentinel.pipeline.runbooks import load_runbook_dir, parse_runbook
 from sentinel.schema.report import IncidentReport
-from sentinel.store import Store
+from sentinel.store import PUBLIC_OWNER, Store
 
 LOG_EXT = {".log", ".txt", ".jsonl", ".json", ".out"}
 RUNBOOK_EXT = {".md", ".markdown"}
@@ -39,23 +39,43 @@ class TriageService:
         self.reasoner = reasoner if reasoner is not None else Reasoner(model=self.settings.model)
         self.bundled = load_runbook_dir(self.settings.runbook_dir, trust="bundled")
 
-    def stored_runbooks(self) -> list[Runbook]:
-        return [parse_runbook(fn, content, trust="uploaded") for _, fn, content in self.store.list_runbooks()]
+    def stored_runbooks(self, owner: str = PUBLIC_OWNER) -> list[Runbook]:
+        """Uploaded runbooks belonging to `owner` only: one visitor's upload never reaches another's reports."""
+        return [parse_runbook(fn, content, trust="uploaded") for _, fn, content in self.store.list_runbooks(owner)]
 
-    def engine(self) -> TriageEngine:
-        return TriageEngine(self.bundled + self.stored_runbooks(), reasoner=self.reasoner, llm_cache=self.store)
+    def engine(self, owner: str = PUBLIC_OWNER) -> TriageEngine:
+        return TriageEngine(self.bundled + self.stored_runbooks(owner), reasoner=self.reasoner, llm_cache=self.store)
+
+    def llm_budget_reason(self, owner: str = PUBLIC_OWNER) -> str | None:
+        """Why an LLM call must NOT be made right now (spend protection), or None if it may proceed."""
+        s = self.settings
+        if s.llm_daily_cap <= 0:
+            return "LLM reasoning is disabled on this instance"
+        if self.store.count_llm_reports_today() >= s.llm_daily_cap:
+            return "the instance's daily LLM budget is used up"
+        if self.store.count_llm_reports_today(owner) >= s.llm_owner_daily_cap:
+            return "this session's daily LLM limit is used up"
+        return None
 
     def triage(self, logs: dict[str, str], uploaded: list[Runbook] | None = None, mode: str | None = None,
-               source: str = "upload") -> IncidentReport:
+               source: str = "upload", owner: str = PUBLIC_OWNER) -> IncidentReport:
         mode = mode or self.settings.mode
         if mode not in ("auto", "offline"):
             raise ValueError("mode must be 'auto' or 'offline'")
         if not logs:
             raise ValueError("at least one log file is required")
-        engine = self.engine()
+        capped: str | None = None
+        if mode == "auto" and getattr(self.reasoner, "available", False):
+            capped = self.llm_budget_reason(owner)
+            if capped:
+                mode = "offline"  # fall back to the deterministic engine instead of spending money
+        engine = self.engine(owner)
         report = engine.run(logs, uploaded or [], mode=mode)
+        if capped:
+            report.generation.fallback_reason = f"{capped}; deterministic mode used"
+            report.limitations = [x.replace("offline mode requested", capped) for x in report.limitations]
         data = report.model_dump(mode="json")
-        self.store.save_report(data, self.sources(engine, logs, uploaded or [], data), source)
+        self.store.save_report(data, self.sources(engine, logs, uploaded or [], data), source, owner)
         return report
 
     @staticmethod
@@ -103,7 +123,7 @@ class TriageService:
                         "uploaded_runbooks": sorted(f.name for f in (d / "uploaded-runbooks").glob("*.md"))})
         return out
 
-    def triage_sample(self, sample_id: str, mode: str | None = None) -> IncidentReport:
+    def triage_sample(self, sample_id: str, mode: str | None = None, owner: str = PUBLIC_OWNER) -> IncidentReport:
         if not re.fullmatch(r"[a-z0-9_]+", sample_id):
             raise ValueError("invalid sample id")
         d = self.settings.samples_dir / sample_id
@@ -111,7 +131,7 @@ class TriageService:
             raise KeyError(sample_id)
         logs = {f.name: f.read_text() for f in sorted(d.iterdir()) if f.is_file()}
         uploaded = load_runbook_dir(d / "uploaded-runbooks", trust="uploaded")
-        return self.triage(logs, uploaded, mode, source=f"sample:{sample_id}")
+        return self.triage(logs, uploaded, mode, source=f"sample:{sample_id}", owner=owner)
 
 
 def engine_runbooks(engine: TriageEngine) -> list[Runbook]:
