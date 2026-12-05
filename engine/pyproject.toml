@@ -16,7 +16,7 @@ dependencies = [
   "uvicorn[standard]>=0.30",
   "python-multipart>=0.0.9",
   "typer>=0.12",
-  "anthropic>=0.70",
+  "anthropic>=2.16.0",
 ]
 
 [project.optional-dependencies]
