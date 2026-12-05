@@ -1,0 +1,13 @@
+{
+  "id": "kafka_lag",
+  "incident": true,
+  "onset": "2026-11-20T14:10:00.000Z",
+  "root_cause_services": [
+    "order-events-consumer"
+  ],
+  "root_cause_category": "kafka_consumer_lag",
+  "affected_services": [
+    "order-events-consumer"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

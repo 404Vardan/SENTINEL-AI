@@ -1,0 +1,10 @@
+{
+  "id": "hs05_healthy_traffic_spike",
+  "description": "Healthy: marketing push triples traffic for 10 minutes; latency stays fine. No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (volume spike)"
+}

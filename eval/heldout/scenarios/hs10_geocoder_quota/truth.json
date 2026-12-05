@@ -1,0 +1,15 @@
+{
+  "id": "hs10_geocoder_quota",
+  "description": "Third-party geocoder quota exhausted; geo-client gets 429 JSON bodies; shipping estimates degrade.",
+  "incident": true,
+  "onset": "2026-12-01T09:17:00.000Z",
+  "root_cause_services": [
+    "geo-client"
+  ],
+  "root_cause_category": "upstream_rate_limited",
+  "affected_services": [
+    "geo-client",
+    "orders-svc"
+  ],
+  "kind": "known-type, new wording"
+}

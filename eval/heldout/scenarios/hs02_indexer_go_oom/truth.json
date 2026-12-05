@@ -1,0 +1,15 @@
+{
+  "id": "hs02_indexer_go_oom",
+  "description": "Go runtime OOM in search-indexer, restarts via kubelet (klog). Root: search-indexer.",
+  "incident": true,
+  "onset": "2026-12-01T09:21:00.000Z",
+  "root_cause_services": [
+    "search-indexer"
+  ],
+  "root_cause_category": "oom_kill",
+  "affected_services": [
+    "search-indexer",
+    "edge-proxy"
+  ],
+  "kind": "known-type, new wording"
+}

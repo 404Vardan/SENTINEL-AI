@@ -1,0 +1,1134 @@
+2026-12-01 09:00:00,000 INFO [payouts.runner] job completed id=78020 in 56ms
+2026-12-01 09:00:04,687 INFO [payouts.runner] job completed id=97359 in 334ms
+2026-12-01 09:00:08,032 INFO [payouts.runner] job picked up id=11899
+2026-12-01 09:00:12,560 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:00:16,905 INFO [payouts.runner] job picked up id=59029
+2026-12-01 09:00:20,045 INFO [payouts.runner] job picked up id=55357
+2026-12-01 09:00:23,557 INFO [payouts.runner] job completed id=31089 in 475ms
+2026-12-01 09:00:27,995 INFO [payouts.runner] job picked up id=81148
+2026-12-01 09:00:31,085 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:00:34,743 INFO [payouts.runner] job picked up id=80438
+2026-12-01 09:00:38,121 INFO [payouts.runner] job picked up id=12749
+2026-12-01 09:00:41,391 INFO [payouts.runner] job picked up id=37048
+2026-12-01 09:00:44,010 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:00:47,946 INFO [payouts.runner] job completed id=44895 in 655ms
+2026-12-01 09:00:52,383 INFO [payouts.runner] job completed id=20237 in 668ms
+2026-12-01 09:00:55,782 INFO [payouts.runner] job picked up id=89266
+2026-12-01 09:00:59,917 INFO [payouts.runner] job completed id=87139 in 628ms
+2026-12-01 09:01:04,292 INFO [payouts.runner] job picked up id=37418
+2026-12-01 09:01:08,829 INFO [payouts.runner] job picked up id=86076
+2026-12-01 09:01:10,897 INFO [payouts.runner] job picked up id=99219
+2026-12-01 09:01:13,965 INFO [payouts.runner] job completed id=97365 in 365ms
+2026-12-01 09:01:16,558 INFO [payouts.runner] job completed id=42192 in 559ms
+2026-12-01 09:01:19,016 INFO [payouts.runner] job completed id=60893 in 212ms
+2026-12-01 09:01:23,668 INFO [payouts.runner] job picked up id=84190
+2026-12-01 09:01:26,846 INFO [payouts.runner] job picked up id=68109
+2026-12-01 09:01:29,768 INFO [payouts.runner] job picked up id=79538
+2026-12-01 09:01:32,737 INFO [payouts.runner] job completed id=13470 in 605ms
+2026-12-01 09:01:36,322 WARNING [payouts.runner] retrying job id=70490 after transient error (attempt 1)
+2026-12-01 09:01:39,559 INFO [payouts.runner] job completed id=35510 in 185ms
+2026-12-01 09:01:44,411 INFO [payouts.runner] job picked up id=47104
+2026-12-01 09:01:48,337 INFO [payouts.runner] job completed id=67096 in 391ms
+2026-12-01 09:01:52,418 INFO [payouts.runner] job completed id=18499 in 754ms
+2026-12-01 09:01:55,320 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:01:57,732 INFO [payouts.runner] job completed id=63348 in 426ms
+2026-12-01 09:02:01,989 INFO [payouts.runner] job picked up id=67549
+2026-12-01 09:02:05,649 INFO [payouts.runner] job completed id=67255 in 456ms
+2026-12-01 09:02:08,768 INFO [payouts.runner] job completed id=14036 in 851ms
+2026-12-01 09:02:12,875 INFO [payouts.runner] job completed id=97281 in 190ms
+2026-12-01 09:02:15,300 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:02:18,492 INFO [payouts.runner] job completed id=98332 in 596ms
+2026-12-01 09:02:21,202 INFO [payouts.runner] job picked up id=78719
+2026-12-01 09:02:24,501 INFO [payouts.runner] job picked up id=71754
+2026-12-01 09:02:27,122 INFO [payouts.runner] job completed id=61472 in 313ms
+2026-12-01 09:02:30,465 INFO [payouts.runner] job picked up id=81410
+2026-12-01 09:02:33,267 INFO [payouts.runner] job picked up id=15974
+2026-12-01 09:02:36,664 INFO [payouts.runner] job picked up id=24986
+2026-12-01 09:02:40,874 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:02:43,414 INFO [payouts.runner] job completed id=54076 in 207ms
+2026-12-01 09:02:46,821 INFO [payouts.runner] job picked up id=28835
+2026-12-01 09:02:49,476 INFO [payouts.runner] job completed id=96831 in 776ms
+2026-12-01 09:02:52,571 INFO [payouts.runner] job picked up id=53165
+2026-12-01 09:02:56,468 INFO [payouts.runner] job picked up id=33221
+2026-12-01 09:02:58,746 INFO [payouts.runner] job completed id=56327 in 525ms
+2026-12-01 09:03:01,130 INFO [payouts.runner] job picked up id=81193
+2026-12-01 09:03:03,589 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:03:06,647 INFO [payouts.runner] job picked up id=50003
+2026-12-01 09:03:08,735 INFO [payouts.runner] job picked up id=18556
+2026-12-01 09:03:13,238 INFO [payouts.runner] job completed id=55236 in 498ms
+2026-12-01 09:03:15,988 INFO [payouts.runner] job picked up id=25898
+2026-12-01 09:03:20,642 INFO [payouts.runner] job completed id=17565 in 328ms
+2026-12-01 09:03:23,322 INFO [payouts.runner] job picked up id=78931
+2026-12-01 09:03:25,467 INFO [payouts.runner] job completed id=91743 in 240ms
+2026-12-01 09:03:28,456 INFO [payouts.runner] job completed id=97230 in 142ms
+2026-12-01 09:03:32,795 INFO [payouts.runner] job picked up id=26927
+2026-12-01 09:03:36,002 INFO [payouts.runner] job picked up id=97345
+2026-12-01 09:03:39,027 INFO [payouts.runner] job picked up id=15350
+2026-12-01 09:03:41,066 INFO [payouts.runner] job completed id=75722 in 288ms
+2026-12-01 09:03:43,371 INFO [payouts.runner] job picked up id=97150
+2026-12-01 09:03:46,338 INFO [payouts.runner] job completed id=39249 in 737ms
+2026-12-01 09:03:51,081 WARNING [payouts.runner] retrying job id=59333 after transient error (attempt 1)
+2026-12-01 09:03:54,506 INFO [payouts.runner] job completed id=34794 in 884ms
+2026-12-01 09:03:57,357 INFO [payouts.runner] job picked up id=81651
+2026-12-01 09:04:01,968 INFO [payouts.runner] job completed id=27273 in 390ms
+2026-12-01 09:04:05,436 INFO [payouts.runner] job completed id=36962 in 112ms
+2026-12-01 09:04:09,907 INFO [payouts.runner] job picked up id=34769
+2026-12-01 09:04:14,447 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:04:18,807 INFO [payouts.runner] job completed id=56043 in 113ms
+2026-12-01 09:04:22,986 INFO [payouts.runner] job picked up id=10851
+2026-12-01 09:04:25,740 INFO [payouts.runner] job completed id=58219 in 542ms
+2026-12-01 09:04:28,747 INFO [payouts.runner] job completed id=87308 in 843ms
+2026-12-01 09:04:30,795 INFO [payouts.runner] job picked up id=40346
+2026-12-01 09:04:33,153 INFO [payouts.runner] job completed id=17200 in 408ms
+2026-12-01 09:04:37,495 INFO [payouts.runner] job picked up id=54948
+2026-12-01 09:04:39,503 INFO [payouts.runner] job picked up id=50084
+2026-12-01 09:04:43,053 INFO [payouts.runner] job picked up id=13544
+2026-12-01 09:04:46,527 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:04:49,803 INFO [payouts.runner] job completed id=99296 in 483ms
+2026-12-01 09:04:54,356 INFO [payouts.runner] job picked up id=52983
+2026-12-01 09:04:57,420 INFO [payouts.runner] job picked up id=11830
+2026-12-01 09:05:01,059 INFO [payouts.runner] job completed id=59843 in 632ms
+2026-12-01 09:05:03,718 INFO [payouts.runner] job completed id=46251 in 683ms
+2026-12-01 09:05:07,128 INFO [payouts.runner] job picked up id=57328
+2026-12-01 09:05:12,127 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:05:14,952 INFO [payouts.runner] job completed id=63855 in 173ms
+2026-12-01 09:05:18,308 INFO [payouts.runner] job picked up id=95067
+2026-12-01 09:05:20,366 INFO [payouts.runner] job picked up id=22767
+2026-12-01 09:05:25,223 WARNING [payouts.runner] retrying job id=51191 after transient error (attempt 1)
+2026-12-01 09:05:28,906 INFO [payouts.runner] job picked up id=98870
+2026-12-01 09:05:33,818 INFO [payouts.runner] job completed id=57407 in 477ms
+2026-12-01 09:05:38,309 INFO [payouts.runner] job picked up id=41081
+2026-12-01 09:05:43,166 INFO [payouts.runner] job completed id=74017 in 813ms
+2026-12-01 09:05:47,290 INFO [payouts.runner] job completed id=32808 in 540ms
+2026-12-01 09:05:50,840 INFO [payouts.runner] job picked up id=18211
+2026-12-01 09:05:55,583 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:05:57,585 INFO [payouts.runner] job completed id=85673 in 292ms
+2026-12-01 09:05:59,750 INFO [payouts.runner] job completed id=93554 in 251ms
+2026-12-01 09:06:03,680 INFO [payouts.runner] job picked up id=99686
+2026-12-01 09:06:06,185 INFO [payouts.runner] job picked up id=37237
+2026-12-01 09:06:08,228 INFO [payouts.runner] job completed id=79418 in 332ms
+2026-12-01 09:06:10,897 INFO [payouts.runner] job completed id=80426 in 734ms
+2026-12-01 09:06:15,447 WARNING [payouts.runner] retrying job id=31056 after transient error (attempt 1)
+2026-12-01 09:06:20,064 INFO [payouts.runner] job picked up id=58384
+2026-12-01 09:06:22,978 INFO [payouts.runner] job completed id=52135 in 110ms
+2026-12-01 09:06:25,831 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:06:28,549 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:06:32,998 INFO [payouts.runner] job picked up id=37874
+2026-12-01 09:06:37,814 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:06:40,583 INFO [payouts.runner] job completed id=16000 in 130ms
+2026-12-01 09:06:43,060 INFO [payouts.runner] job picked up id=64249
+2026-12-01 09:06:46,520 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:06:49,498 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:06:53,453 INFO [payouts.runner] job picked up id=11955
+2026-12-01 09:06:56,637 INFO [payouts.runner] job picked up id=92675
+2026-12-01 09:07:00,451 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:07:04,376 INFO [payouts.runner] job picked up id=94902
+2026-12-01 09:07:07,123 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:07:11,939 INFO [payouts.runner] job picked up id=13312
+2026-12-01 09:07:16,756 INFO [payouts.runner] job picked up id=16801
+2026-12-01 09:07:20,239 INFO [payouts.runner] job completed id=97590 in 185ms
+2026-12-01 09:07:22,769 INFO [payouts.runner] job completed id=94841 in 35ms
+2026-12-01 09:07:24,959 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:07:29,533 INFO [payouts.runner] job completed id=76225 in 318ms
+2026-12-01 09:07:31,831 INFO [payouts.runner] job picked up id=51053
+2026-12-01 09:07:36,502 INFO [payouts.runner] job completed id=33288 in 696ms
+2026-12-01 09:07:40,797 INFO [payouts.runner] job picked up id=86697
+2026-12-01 09:07:43,706 INFO [payouts.runner] job completed id=66723 in 423ms
+2026-12-01 09:07:46,127 INFO [payouts.runner] job completed id=91058 in 566ms
+2026-12-01 09:07:49,510 INFO [payouts.runner] job completed id=93398 in 763ms
+2026-12-01 09:07:51,838 INFO [payouts.runner] job completed id=50775 in 634ms
+2026-12-01 09:07:56,462 INFO [payouts.runner] job completed id=85396 in 267ms
+2026-12-01 09:08:01,177 INFO [payouts.runner] job completed id=24931 in 294ms
+2026-12-01 09:08:04,944 INFO [payouts.runner] job completed id=86102 in 594ms
+2026-12-01 09:08:07,393 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:08:10,201 INFO [payouts.runner] job picked up id=67418
+2026-12-01 09:08:15,175 INFO [payouts.runner] job picked up id=87911
+2026-12-01 09:08:17,975 INFO [payouts.runner] job picked up id=82600
+2026-12-01 09:08:21,633 INFO [payouts.runner] job completed id=14328 in 325ms
+2026-12-01 09:08:24,203 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:08:26,528 INFO [payouts.runner] job picked up id=32359
+2026-12-01 09:08:29,823 INFO [payouts.runner] job completed id=81184 in 722ms
+2026-12-01 09:08:33,066 INFO [payouts.runner] job completed id=29396 in 496ms
+2026-12-01 09:08:36,010 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:08:38,040 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:08:42,897 INFO [payouts.runner] job picked up id=65324
+2026-12-01 09:08:46,549 INFO [payouts.runner] job picked up id=39941
+2026-12-01 09:08:48,797 INFO [payouts.runner] job completed id=96616 in 777ms
+2026-12-01 09:08:52,629 INFO [payouts.runner] job completed id=53051 in 796ms
+2026-12-01 09:08:54,891 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:08:58,260 INFO [payouts.runner] job picked up id=55978
+2026-12-01 09:09:01,295 INFO [payouts.runner] job completed id=34473 in 661ms
+2026-12-01 09:09:05,799 INFO [payouts.runner] job completed id=19045 in 672ms
+2026-12-01 09:09:08,529 INFO [payouts.runner] job completed id=83593 in 33ms
+2026-12-01 09:09:10,612 INFO [payouts.runner] job completed id=69569 in 228ms
+2026-12-01 09:09:13,578 INFO [payouts.runner] job completed id=25905 in 159ms
+2026-12-01 09:09:16,245 INFO [payouts.runner] job picked up id=98169
+2026-12-01 09:09:20,202 INFO [payouts.runner] job completed id=65977 in 371ms
+2026-12-01 09:09:24,209 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:09:26,772 INFO [payouts.runner] job completed id=47528 in 325ms
+2026-12-01 09:09:30,009 INFO [payouts.runner] job picked up id=95280
+2026-12-01 09:09:33,894 INFO [payouts.runner] job picked up id=88046
+2026-12-01 09:09:36,013 INFO [payouts.runner] job completed id=37675 in 456ms
+2026-12-01 09:09:39,984 INFO [payouts.runner] job picked up id=37358
+2026-12-01 09:09:44,267 WARNING [payouts.runner] retrying job id=69593 after transient error (attempt 1)
+2026-12-01 09:09:49,226 WARNING [payouts.runner] retrying job id=42562 after transient error (attempt 1)
+2026-12-01 09:09:52,209 INFO [payouts.runner] job completed id=28181 in 888ms
+2026-12-01 09:09:54,327 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:09:57,274 INFO [payouts.runner] job picked up id=50981
+2026-12-01 09:10:00,422 INFO [payouts.runner] job picked up id=91100
+2026-12-01 09:10:03,669 INFO [payouts.runner] job picked up id=89991
+2026-12-01 09:10:08,168 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:10:11,431 INFO [payouts.runner] job completed id=41668 in 637ms
+2026-12-01 09:10:16,316 INFO [payouts.runner] job completed id=27022 in 793ms
+2026-12-01 09:10:19,476 WARNING [payouts.runner] retrying job id=35136 after transient error (attempt 1)
+2026-12-01 09:10:21,762 INFO [payouts.runner] job completed id=54709 in 421ms
+2026-12-01 09:10:25,073 INFO [payouts.runner] job picked up id=23049
+2026-12-01 09:10:27,681 INFO [payouts.runner] job picked up id=80679
+2026-12-01 09:10:30,477 INFO [payouts.runner] job completed id=54877 in 174ms
+2026-12-01 09:10:32,590 INFO [payouts.runner] job picked up id=32185
+2026-12-01 09:10:36,453 WARNING [payouts.runner] retrying job id=75647 after transient error (attempt 1)
+2026-12-01 09:10:38,532 INFO [payouts.runner] job picked up id=84309
+2026-12-01 09:10:42,807 INFO [payouts.runner] job picked up id=24178
+2026-12-01 09:10:47,696 INFO [payouts.runner] job picked up id=74454
+2026-12-01 09:10:49,956 INFO [payouts.runner] job completed id=14640 in 246ms
+2026-12-01 09:10:54,715 INFO [payouts.runner] job picked up id=54133
+2026-12-01 09:10:57,947 INFO [payouts.runner] job picked up id=98555
+2026-12-01 09:11:00,431 INFO [payouts.runner] job picked up id=83101
+2026-12-01 09:11:04,254 INFO [payouts.runner] job completed id=42805 in 162ms
+2026-12-01 09:11:08,862 INFO [payouts.runner] job picked up id=38582
+2026-12-01 09:11:11,861 INFO [payouts.runner] job picked up id=97632
+2026-12-01 09:11:15,750 INFO [payouts.runner] job completed id=29880 in 40ms
+2026-12-01 09:11:17,962 INFO [payouts.runner] job completed id=76944 in 794ms
+2026-12-01 09:11:20,993 INFO [payouts.runner] job picked up id=32613
+2026-12-01 09:11:25,556 INFO [payouts.runner] job completed id=91115 in 197ms
+2026-12-01 09:11:29,956 INFO [payouts.runner] job picked up id=92580
+2026-12-01 09:11:34,089 INFO [payouts.runner] job completed id=29176 in 835ms
+2026-12-01 09:11:38,587 INFO [payouts.runner] job completed id=39180 in 237ms
+2026-12-01 09:11:42,233 INFO [payouts.runner] job picked up id=42963
+2026-12-01 09:11:44,514 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:11:47,248 INFO [payouts.runner] job picked up id=26613
+2026-12-01 09:11:50,843 INFO [payouts.runner] job picked up id=91023
+2026-12-01 09:11:54,896 INFO [payouts.runner] job picked up id=69792
+2026-12-01 09:11:59,009 INFO [payouts.runner] job picked up id=92798
+2026-12-01 09:12:03,837 INFO [payouts.runner] job completed id=19083 in 787ms
+2026-12-01 09:12:06,170 INFO [payouts.runner] job picked up id=18695
+2026-12-01 09:12:11,021 INFO [payouts.runner] job picked up id=98804
+2026-12-01 09:12:15,044 INFO [payouts.runner] job completed id=27867 in 79ms
+2026-12-01 09:12:18,809 WARNING [payouts.runner] retrying job id=96795 after transient error (attempt 1)
+2026-12-01 09:12:23,268 INFO [payouts.runner] job completed id=66620 in 665ms
+2026-12-01 09:12:26,589 INFO [payouts.runner] job completed id=29760 in 66ms
+2026-12-01 09:12:31,002 INFO [payouts.runner] job picked up id=78214
+2026-12-01 09:12:33,579 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:12:36,380 WARNING [payouts.runner] retrying job id=15609 after transient error (attempt 1)
+2026-12-01 09:12:38,704 INFO [payouts.runner] job picked up id=55838
+2026-12-01 09:12:43,689 INFO [payouts.runner] job picked up id=65243
+2026-12-01 09:12:46,494 INFO [payouts.runner] job picked up id=81192
+2026-12-01 09:12:49,056 INFO [payouts.runner] job completed id=39332 in 568ms
+2026-12-01 09:12:51,369 INFO [payouts.runner] job completed id=44667 in 447ms
+2026-12-01 09:12:55,378 INFO [payouts.runner] job completed id=12222 in 115ms
+2026-12-01 09:12:59,161 INFO [payouts.runner] job picked up id=60609
+2026-12-01 09:13:01,961 INFO [payouts.runner] job picked up id=15189
+2026-12-01 09:13:06,356 INFO [payouts.runner] job picked up id=34964
+2026-12-01 09:13:09,871 INFO [payouts.runner] job picked up id=52966
+2026-12-01 09:13:11,963 INFO [payouts.runner] job picked up id=99936
+2026-12-01 09:13:15,409 INFO [payouts.runner] job picked up id=74999
+2026-12-01 09:13:19,452 WARNING [payouts.runner] retrying job id=58097 after transient error (attempt 1)
+2026-12-01 09:13:23,051 INFO [payouts.runner] job picked up id=56178
+2026-12-01 09:13:25,786 INFO [payouts.runner] job completed id=55131 in 426ms
+2026-12-01 09:13:28,619 INFO [payouts.runner] job completed id=48320 in 623ms
+2026-12-01 09:13:32,152 INFO [payouts.runner] job picked up id=69190
+2026-12-01 09:13:35,051 INFO [payouts.runner] job picked up id=28241
+2026-12-01 09:13:38,898 INFO [payouts.runner] job completed id=39706 in 793ms
+2026-12-01 09:13:41,187 INFO [payouts.runner] job completed id=57688 in 644ms
+2026-12-01 09:13:44,876 INFO [payouts.runner] job completed id=74755 in 818ms
+2026-12-01 09:13:48,671 INFO [payouts.runner] job picked up id=61564
+2026-12-01 09:13:51,629 WARNING [payouts.runner] retrying job id=67393 after transient error (attempt 1)
+2026-12-01 09:13:54,610 INFO [payouts.runner] job picked up id=88999
+2026-12-01 09:13:59,413 WARNING [payouts.runner] retrying job id=66870 after transient error (attempt 1)
+2026-12-01 09:14:03,655 INFO [payouts.runner] job completed id=86618 in 853ms
+2026-12-01 09:14:08,192 INFO [payouts.runner] job completed id=24034 in 763ms
+2026-12-01 09:14:10,936 INFO [payouts.runner] job picked up id=35487
+2026-12-01 09:14:15,423 INFO [payouts.runner] job picked up id=82886
+2026-12-01 09:14:18,630 INFO [payouts.runner] job completed id=49304 in 708ms
+2026-12-01 09:14:22,217 INFO [payouts.runner] job completed id=14303 in 758ms
+2026-12-01 09:14:24,962 INFO [payouts.runner] job picked up id=11179
+2026-12-01 09:14:29,293 INFO [payouts.runner] job picked up id=42359
+2026-12-01 09:14:32,691 INFO [payouts.runner] job completed id=90941 in 478ms
+2026-12-01 09:14:35,819 INFO [payouts.runner] job picked up id=60319
+2026-12-01 09:14:38,357 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:14:43,239 INFO [payouts.runner] job picked up id=55252
+2026-12-01 09:14:45,621 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:14:47,812 INFO [payouts.runner] job completed id=18539 in 245ms
+2026-12-01 09:14:52,255 INFO [payouts.runner] job completed id=56039 in 473ms
+2026-12-01 09:14:56,312 INFO [payouts.runner] job picked up id=20068
+2026-12-01 09:14:59,409 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:15:04,356 INFO [payouts.runner] job completed id=39444 in 421ms
+2026-12-01 09:15:07,581 INFO [payouts.runner] job completed id=78563 in 355ms
+2026-12-01 09:15:12,060 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:15:14,164 INFO [payouts.runner] job completed id=47817 in 588ms
+2026-12-01 09:15:18,265 INFO [payouts.runner] job picked up id=12381
+2026-12-01 09:15:20,855 INFO [payouts.runner] job completed id=92264 in 466ms
+2026-12-01 09:15:24,081 INFO [payouts.runner] job picked up id=71959
+2026-12-01 09:15:26,562 INFO [payouts.runner] job picked up id=23407
+2026-12-01 09:15:29,666 INFO [payouts.runner] job completed id=51356 in 420ms
+2026-12-01 09:15:31,821 INFO [payouts.runner] job picked up id=92405
+2026-12-01 09:15:34,170 INFO [payouts.runner] job completed id=35145 in 596ms
+2026-12-01 09:15:37,917 INFO [payouts.runner] job completed id=53251 in 168ms
+2026-12-01 09:15:40,182 INFO [payouts.runner] job completed id=60620 in 510ms
+2026-12-01 09:15:42,303 INFO [payouts.runner] job completed id=52893 in 277ms
+2026-12-01 09:15:46,299 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:15:49,876 INFO [payouts.runner] job completed id=83971 in 32ms
+2026-12-01 09:15:52,879 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:15:57,289 INFO [payouts.runner] job picked up id=66012
+2026-12-01 09:16:00,777 INFO [payouts.runner] job picked up id=39801
+2026-12-01 09:16:04,570 INFO [payouts.runner] job picked up id=11294
+2026-12-01 09:16:08,700 INFO [payouts.runner] job completed id=64268 in 280ms
+2026-12-01 09:16:10,820 INFO [payouts.runner] job completed id=81072 in 536ms
+2026-12-01 09:16:13,324 INFO [payouts.runner] job completed id=61653 in 880ms
+2026-12-01 09:16:17,850 INFO [payouts.runner] job picked up id=26372
+2026-12-01 09:16:21,841 INFO [payouts.runner] job picked up id=18095
+2026-12-01 09:16:24,468 INFO [payouts.runner] job picked up id=19614
+2026-12-01 09:16:28,389 INFO [payouts.runner] job picked up id=76249
+2026-12-01 09:16:30,753 INFO [payouts.runner] job picked up id=25934
+2026-12-01 09:16:34,437 INFO [payouts.runner] job picked up id=83511
+2026-12-01 09:16:38,375 INFO [payouts.runner] job picked up id=47547
+2026-12-01 09:16:41,097 INFO [payouts.runner] job picked up id=24171
+2026-12-01 09:16:43,129 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:16:46,443 INFO [payouts.runner] job picked up id=69405
+2026-12-01 09:16:51,269 INFO [payouts.runner] job picked up id=40718
+2026-12-01 09:16:55,669 INFO [payouts.runner] job picked up id=37651
+2026-12-01 09:16:58,541 INFO [payouts.runner] job completed id=59077 in 254ms
+2026-12-01 09:17:03,483 INFO [payouts.runner] job completed id=71502 in 307ms
+2026-12-01 09:17:08,465 INFO [payouts.runner] job picked up id=13950
+2026-12-01 09:17:11,350 INFO [payouts.runner] job picked up id=91855
+2026-12-01 09:17:15,585 INFO [payouts.runner] job picked up id=20764
+2026-12-01 09:17:17,592 INFO [payouts.runner] job completed id=15256 in 708ms
+2026-12-01 09:17:21,330 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:17:25,043 INFO [payouts.runner] job picked up id=27152
+2026-12-01 09:17:27,320 INFO [payouts.runner] job completed id=26333 in 631ms
+2026-12-01 09:17:31,084 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:17:33,675 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:17:38,426 INFO [payouts.runner] job completed id=48331 in 808ms
+2026-12-01 09:17:42,412 INFO [payouts.runner] job picked up id=82157
+2026-12-01 09:17:45,034 INFO [payouts.runner] job completed id=96107 in 342ms
+2026-12-01 09:17:48,022 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:17:50,653 INFO [payouts.runner] job completed id=44691 in 497ms
+2026-12-01 09:17:52,701 INFO [payouts.runner] job picked up id=98661
+2026-12-01 09:17:57,581 INFO [payouts.runner] job picked up id=87061
+2026-12-01 09:18:00,000 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:01,851 INFO [payouts.runner] job picked up id=26154
+2026-12-01 09:18:04,449 INFO [payouts.runner] job picked up id=15384
+2026-12-01 09:18:06,318 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:08,731 INFO [payouts.runner] job picked up id=38664
+2026-12-01 09:18:10,440 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:11,831 INFO [payouts.runner] job completed id=63244 in 723ms
+2026-12-01 09:18:16,308 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:16,612 INFO [payouts.runner] job picked up id=25770
+2026-12-01 09:18:18,697 INFO [payouts.runner] job picked up id=62376
+2026-12-01 09:18:21,467 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:22,929 INFO [payouts.runner] job completed id=58336 in 580ms
+2026-12-01 09:18:24,993 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:26,421 INFO [payouts.runner] job picked up id=98540
+2026-12-01 09:18:30,639 INFO [payouts.runner] job completed id=31242 in 61ms
+2026-12-01 09:18:30,738 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:35,295 INFO [payouts.runner] job picked up id=24983
+2026-12-01 09:18:36,839 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:39,468 INFO [payouts.runner] job completed id=39356 in 468ms
+2026-12-01 09:18:42,156 INFO [payouts.runner] job picked up id=61174
+2026-12-01 09:18:43,510 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:46,091 INFO [payouts.runner] job picked up id=55921
+2026-12-01 09:18:47,587 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:50,450 INFO [payouts.runner] job completed id=97597 in 810ms
+2026-12-01 09:18:52,734 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:54,655 INFO [payouts.runner] job picked up id=16469
+2026-12-01 09:18:57,390 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:18:58,001 INFO [payouts.runner] job picked up id=50160
+2026-12-01 09:19:00,000 WARNING [payouts.runner] payout batch 981 parked: 0/59 transfers succeeded
+2026-12-01 09:19:01,502 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:02,923 INFO [payouts.runner] job picked up id=10821
+2026-12-01 09:19:06,080 INFO [payouts.runner] job picked up id=58120
+2026-12-01 09:19:06,446 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:09,324 INFO [payouts.runner] job picked up id=48737
+2026-12-01 09:19:11,235 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:14,064 INFO [payouts.runner] job picked up id=77490
+2026-12-01 09:19:17,924 INFO [payouts.runner] job completed id=47953 in 270ms
+2026-12-01 09:19:17,933 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:21,953 INFO [payouts.runner] job completed id=82061 in 281ms
+2026-12-01 09:19:24,483 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:26,503 INFO [payouts.runner] job completed id=91588 in 501ms
+2026-12-01 09:19:28,661 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:19:28,744 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:30,479 WARNING [payouts.runner] payout batch 710 parked: 0/79 transfers succeeded
+2026-12-01 09:19:31,288 INFO [payouts.runner] job picked up id=18087
+2026-12-01 09:19:33,806 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:36,007 INFO [payouts.runner] job completed id=57217 in 783ms
+2026-12-01 09:19:39,332 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:39,462 INFO [payouts.runner] job picked up id=42212
+2026-12-01 09:19:42,590 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:44,027 INFO [payouts.runner] job picked up id=44241
+2026-12-01 09:19:47,148 INFO [payouts.runner] job picked up id=17683
+2026-12-01 09:19:49,027 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:51,491 INFO [payouts.runner] job completed id=42905 in 536ms
+2026-12-01 09:19:53,937 INFO [payouts.runner] job picked up id=32790
+2026-12-01 09:19:55,739 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:19:56,370 INFO [payouts.runner] job picked up id=34272
+2026-12-01 09:20:01,008 WARNING [payouts.runner] retrying job id=84835 after transient error (attempt 1)
+2026-12-01 09:20:01,694 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:02,954 WARNING [payouts.runner] payout batch 912 parked: 0/53 transfers succeeded
+2026-12-01 09:20:05,990 INFO [payouts.runner] job picked up id=29414
+2026-12-01 09:20:07,165 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:08,255 INFO [payouts.runner] job completed id=69620 in 783ms
+2026-12-01 09:20:11,355 INFO [payouts.runner] job completed id=48097 in 554ms
+2026-12-01 09:20:12,236 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:15,095 INFO [payouts.runner] job picked up id=30214
+2026-12-01 09:20:19,077 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:19,102 INFO [payouts.runner] job completed id=42681 in 146ms
+2026-12-01 09:20:22,812 INFO [payouts.runner] job picked up id=74437
+2026-12-01 09:20:24,979 INFO [payouts.runner] job picked up id=73871
+2026-12-01 09:20:25,592 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:29,671 INFO [payouts.runner] job completed id=60387 in 635ms
+2026-12-01 09:20:30,923 WARNING [payouts.runner] payout batch 172 parked: 0/70 transfers succeeded
+2026-12-01 09:20:31,118 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:32,605 INFO [payouts.runner] job completed id=36076 in 534ms
+2026-12-01 09:20:34,788 INFO [payouts.runner] job completed id=82743 in 805ms
+2026-12-01 09:20:37,302 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:38,115 INFO [payouts.runner] job completed id=72493 in 700ms
+2026-12-01 09:20:41,396 INFO [payouts.runner] job picked up id=29295
+2026-12-01 09:20:41,988 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:45,102 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:45,282 INFO [payouts.runner] job completed id=93408 in 239ms
+2026-12-01 09:20:48,080 INFO [payouts.runner] job picked up id=23203
+2026-12-01 09:20:49,805 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:52,093 INFO [payouts.runner] job completed id=49425 in 260ms
+2026-12-01 09:20:52,997 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:55,051 INFO [payouts.runner] job picked up id=90425
+2026-12-01 09:20:57,458 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:20:59,513 INFO [payouts.runner] job picked up id=62734
+2026-12-01 09:21:01,753 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:03,057 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:21:06,547 INFO [payouts.runner] job picked up id=90391
+2026-12-01 09:21:08,616 WARNING [payouts.runner] payout batch 975 parked: 0/38 transfers succeeded
+2026-12-01 09:21:08,691 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:09,731 INFO [payouts.runner] job completed id=24527 in 427ms
+2026-12-01 09:21:12,613 INFO [payouts.runner] job completed id=45205 in 110ms
+2026-12-01 09:21:14,150 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:17,343 INFO [payouts.runner] job picked up id=55426
+2026-12-01 09:21:18,046 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:19,837 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:21:22,386 INFO [payouts.runner] job completed id=90362 in 376ms
+2026-12-01 09:21:22,923 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:24,654 INFO [payouts.runner] job picked up id=83815
+2026-12-01 09:21:28,288 INFO [payouts.runner] job completed id=28485 in 721ms
+2026-12-01 09:21:28,389 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:31,687 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:32,627 INFO [payouts.runner] job completed id=79200 in 850ms
+2026-12-01 09:21:33,273 WARNING [payouts.runner] payout batch 576 parked: 0/75 transfers succeeded
+2026-12-01 09:21:35,201 INFO [payouts.runner] job completed id=96788 in 879ms
+2026-12-01 09:21:36,887 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:38,840 INFO [payouts.runner] job completed id=63612 in 733ms
+2026-12-01 09:21:42,648 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:43,033 INFO [payouts.runner] job picked up id=93356
+2026-12-01 09:21:45,674 INFO [payouts.runner] job completed id=19626 in 155ms
+2026-12-01 09:21:47,419 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:49,279 INFO [payouts.runner] job completed id=74151 in 173ms
+2026-12-01 09:21:51,371 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:52,397 INFO [payouts.runner] job completed id=62417 in 215ms
+2026-12-01 09:21:55,148 INFO [payouts.runner] job completed id=18082 in 593ms
+2026-12-01 09:21:56,002 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:21:57,831 INFO [payouts.runner] job completed id=88650 in 389ms
+2026-12-01 09:22:00,146 INFO [payouts.runner] job picked up id=27870
+2026-12-01 09:22:01,762 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:02,485 INFO [payouts.runner] job picked up id=67004
+2026-12-01 09:22:05,282 INFO [payouts.runner] job picked up id=45448
+2026-12-01 09:22:08,320 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:08,346 WARNING [payouts.runner] payout batch 478 parked: 0/79 transfers succeeded
+2026-12-01 09:22:09,836 INFO [payouts.runner] job completed id=24679 in 880ms
+2026-12-01 09:22:11,626 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:13,411 INFO [payouts.runner] job picked up id=59626
+2026-12-01 09:22:16,071 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:16,591 INFO [payouts.runner] job completed id=57536 in 438ms
+2026-12-01 09:22:18,980 INFO [payouts.runner] job completed id=42057 in 56ms
+2026-12-01 09:22:21,870 INFO [payouts.runner] job picked up id=70900
+2026-12-01 09:22:22,617 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:24,416 INFO [payouts.runner] job completed id=91931 in 451ms
+2026-12-01 09:22:28,015 INFO [payouts.runner] job completed id=66498 in 622ms
+2026-12-01 09:22:29,367 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:30,062 INFO [payouts.runner] job completed id=42873 in 356ms
+2026-12-01 09:22:34,137 INFO [payouts.runner] job completed id=91109 in 827ms
+2026-12-01 09:22:35,098 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:37,580 INFO [payouts.runner] job completed id=10730 in 140ms
+2026-12-01 09:22:38,297 WARNING [payouts.runner] payout batch 555 parked: 0/77 transfers succeeded
+2026-12-01 09:22:40,181 INFO [payouts.runner] job picked up id=33958
+2026-12-01 09:22:41,815 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:42,309 INFO [payouts.runner] job picked up id=36185
+2026-12-01 09:22:45,501 INFO [payouts.runner] job picked up id=96016
+2026-12-01 09:22:46,481 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:49,214 INFO [payouts.runner] job picked up id=95234
+2026-12-01 09:22:50,375 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:51,329 INFO [payouts.runner] job picked up id=93887
+2026-12-01 09:22:55,583 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:22:55,705 INFO [payouts.runner] job completed id=79989 in 436ms
+2026-12-01 09:22:59,340 INFO [payouts.runner] job completed id=44054 in 143ms
+2026-12-01 09:23:00,112 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:03,805 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:04,245 INFO [payouts.runner] job completed id=74942 in 392ms
+2026-12-01 09:23:06,936 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:23:10,395 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:11,247 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:23:14,134 INFO [payouts.runner] job picked up id=83321
+2026-12-01 09:23:14,709 WARNING [payouts.runner] payout batch 235 parked: 0/71 transfers succeeded
+2026-12-01 09:23:16,077 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:18,643 INFO [payouts.runner] job picked up id=60037
+2026-12-01 09:23:22,110 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:22,897 INFO [payouts.runner] job picked up id=43222
+2026-12-01 09:23:27,653 INFO [payouts.runner] job picked up id=60014
+2026-12-01 09:23:27,873 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:30,620 INFO [payouts.runner] job picked up id=45132
+2026-12-01 09:23:31,604 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:32,922 INFO [payouts.runner] job picked up id=48500
+2026-12-01 09:23:36,631 INFO [payouts.runner] job picked up id=60345
+2026-12-01 09:23:37,833 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:39,137 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:23:41,743 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:44,061 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:23:47,165 INFO [payouts.runner] job picked up id=52977
+2026-12-01 09:23:47,672 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:50,371 INFO [payouts.runner] job completed id=45087 in 292ms
+2026-12-01 09:23:53,136 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:23:53,840 INFO [payouts.runner] job picked up id=45377
+2026-12-01 09:23:54,449 WARNING [payouts.runner] payout batch 499 parked: 0/64 transfers succeeded
+2026-12-01 09:23:57,721 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:23:58,313 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:00,711 INFO [payouts.runner] job picked up id=59230
+2026-12-01 09:24:04,606 INFO [payouts.runner] job picked up id=54169
+2026-12-01 09:24:04,637 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:08,881 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:09,545 INFO [payouts.runner] job picked up id=39766
+2026-12-01 09:24:12,181 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:24:14,716 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:15,782 INFO [payouts.runner] job completed id=41821 in 827ms
+2026-12-01 09:24:19,122 INFO [payouts.runner] job picked up id=78282
+2026-12-01 09:24:20,370 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:21,437 INFO [payouts.runner] job completed id=80832 in 196ms
+2026-12-01 09:24:25,319 INFO [payouts.runner] job picked up id=25855
+2026-12-01 09:24:26,249 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:27,870 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:24:31,098 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:32,614 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:24:33,966 WARNING [payouts.runner] payout batch 978 parked: 0/79 transfers succeeded
+2026-12-01 09:24:35,653 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:36,772 INFO [payouts.runner] job completed id=35348 in 216ms
+2026-12-01 09:24:39,216 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:39,273 INFO [payouts.runner] job picked up id=34413
+2026-12-01 09:24:43,518 INFO [payouts.runner] job picked up id=51945
+2026-12-01 09:24:45,607 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:46,148 INFO [payouts.runner] job completed id=93896 in 95ms
+2026-12-01 09:24:48,162 INFO [payouts.runner] job completed id=34620 in 490ms
+2026-12-01 09:24:49,477 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:52,748 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:52,774 INFO [payouts.runner] job completed id=81242 in 448ms
+2026-12-01 09:24:56,354 INFO [payouts.runner] job completed id=38930 in 79ms
+2026-12-01 09:24:56,471 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:24:57,626 WARNING [payouts.runner] payout batch 107 parked: 0/34 transfers succeeded
+2026-12-01 09:24:58,729 INFO [payouts.runner] job completed id=23919 in 368ms
+2026-12-01 09:25:00,819 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:02,978 INFO [payouts.runner] job picked up id=84884
+2026-12-01 09:25:05,698 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:06,929 INFO [payouts.runner] job picked up id=19152
+2026-12-01 09:25:10,285 INFO [payouts.runner] job completed id=17614 in 633ms
+2026-12-01 09:25:12,020 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:14,326 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:25:15,457 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:16,993 INFO [payouts.runner] job picked up id=83510
+2026-12-01 09:25:19,075 INFO [payouts.runner] job completed id=26501 in 852ms
+2026-12-01 09:25:20,451 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:20,756 WARNING [payouts.runner] payout batch 960 parked: 0/23 transfers succeeded
+2026-12-01 09:25:23,948 INFO [payouts.runner] job picked up id=39675
+2026-12-01 09:25:24,489 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:28,161 INFO [payouts.runner] job picked up id=56918
+2026-12-01 09:25:30,152 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:31,791 INFO [payouts.runner] job picked up id=57779
+2026-12-01 09:25:35,379 INFO [payouts.runner] job picked up id=24615
+2026-12-01 09:25:36,393 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:39,936 INFO [payouts.runner] job picked up id=45546
+2026-12-01 09:25:40,658 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:42,780 INFO [payouts.runner] job picked up id=34661
+2026-12-01 09:25:45,886 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:47,130 WARNING [payouts.runner] payout batch 995 parked: 0/51 transfers succeeded
+2026-12-01 09:25:47,236 INFO [payouts.runner] job picked up id=26511
+2026-12-01 09:25:49,388 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:25:50,674 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:52,532 INFO [payouts.runner] job completed id=48680 in 866ms
+2026-12-01 09:25:54,123 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:56,303 INFO [payouts.runner] job completed id=43939 in 610ms
+2026-12-01 09:25:57,591 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:25:59,180 INFO [payouts.runner] job completed id=50398 in 440ms
+2026-12-01 09:26:02,933 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:03,539 INFO [payouts.runner] job completed id=92814 in 113ms
+2026-12-01 09:26:05,821 INFO [payouts.runner] job completed id=17070 in 210ms
+2026-12-01 09:26:06,692 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:08,359 INFO [payouts.runner] job completed id=63671 in 81ms
+2026-12-01 09:26:10,768 INFO [payouts.runner] job completed id=98821 in 472ms
+2026-12-01 09:26:10,889 WARNING [payouts.runner] payout batch 589 parked: 0/55 transfers succeeded
+2026-12-01 09:26:11,209 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:14,324 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:15,202 INFO [payouts.runner] job completed id=21350 in 884ms
+2026-12-01 09:26:18,680 INFO [payouts.runner] job completed id=18508 in 176ms
+2026-12-01 09:26:19,975 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:23,223 INFO [payouts.runner] job completed id=26302 in 553ms
+2026-12-01 09:26:23,865 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:26,156 INFO [payouts.runner] job completed id=65105 in 804ms
+2026-12-01 09:26:28,099 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:29,350 INFO [payouts.runner] job completed id=26775 in 45ms
+2026-12-01 09:26:32,057 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:33,321 INFO [payouts.runner] job completed id=75012 in 465ms
+2026-12-01 09:26:37,913 INFO [payouts.runner] job completed id=84897 in 461ms
+2026-12-01 09:26:38,546 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:42,452 INFO [payouts.runner] job completed id=39023 in 159ms
+2026-12-01 09:26:44,822 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:47,309 INFO [payouts.runner] job picked up id=27029
+2026-12-01 09:26:49,181 WARNING [payouts.runner] payout batch 218 parked: 0/55 transfers succeeded
+2026-12-01 09:26:51,719 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:52,179 INFO [payouts.runner] job picked up id=46181
+2026-12-01 09:26:55,005 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:26:56,651 INFO [payouts.runner] job completed id=54851 in 881ms
+2026-12-01 09:26:58,661 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:27:00,224 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:03,115 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:27:04,510 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:08,113 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:27:10,859 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:11,272 INFO [payouts.runner] job picked up id=90235
+2026-12-01 09:27:14,981 INFO [payouts.runner] job completed id=69655 in 441ms
+2026-12-01 09:27:15,552 WARNING [payouts.runner] payout batch 359 parked: 0/72 transfers succeeded
+2026-12-01 09:27:15,796 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:18,983 INFO [payouts.runner] job completed id=17583 in 818ms
+2026-12-01 09:27:22,496 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:23,036 INFO [payouts.runner] job picked up id=80402
+2026-12-01 09:27:26,232 INFO [payouts.runner] job completed id=82157 in 289ms
+2026-12-01 09:27:29,267 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:30,394 INFO [payouts.runner] job completed id=53273 in 872ms
+2026-12-01 09:27:33,378 INFO [payouts.runner] job completed id=42649 in 165ms
+2026-12-01 09:27:36,107 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:36,190 INFO [payouts.runner] job picked up id=93833
+2026-12-01 09:27:39,694 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:27:40,676 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:43,693 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:27:44,879 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:48,554 INFO [payouts.runner] job picked up id=48951
+2026-12-01 09:27:50,811 INFO [payouts.runner] job picked up id=30012
+2026-12-01 09:27:50,917 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:27:51,618 WARNING [payouts.runner] payout batch 618 parked: 0/48 transfers succeeded
+2026-12-01 09:27:55,383 INFO [payouts.runner] job completed id=93072 in 112ms
+2026-12-01 09:27:57,747 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:00,205 INFO [payouts.runner] job completed id=27507 in 824ms
+2026-12-01 09:28:02,748 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:03,449 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:28:08,127 INFO [payouts.runner] job picked up id=65007
+2026-12-01 09:28:08,204 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:12,560 INFO [payouts.runner] job completed id=26749 in 626ms
+2026-12-01 09:28:14,193 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:16,297 INFO [payouts.runner] job completed id=32197 in 611ms
+2026-12-01 09:28:18,939 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:19,177 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:28:21,919 INFO [payouts.runner] job picked up id=85087
+2026-12-01 09:28:22,947 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:24,075 WARNING [payouts.runner] payout batch 890 parked: 0/49 transfers succeeded
+2026-12-01 09:28:26,883 INFO [payouts.runner] job completed id=73502 in 471ms
+2026-12-01 09:28:29,135 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:31,323 INFO [payouts.runner] job completed id=85891 in 771ms
+2026-12-01 09:28:33,366 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:34,647 INFO [payouts.runner] job completed id=56809 in 35ms
+2026-12-01 09:28:38,063 INFO [payouts.runner] job picked up id=31119
+2026-12-01 09:28:38,787 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:42,582 INFO [payouts.runner] job completed id=24350 in 770ms
+2026-12-01 09:28:45,702 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:46,387 INFO [payouts.runner] job picked up id=48531
+2026-12-01 09:28:49,561 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:28:51,156 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:51,584 WARNING [payouts.runner] payout batch 573 parked: 0/49 transfers succeeded
+2026-12-01 09:28:54,194 INFO [payouts.runner] job picked up id=53258
+2026-12-01 09:28:56,842 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:28:58,837 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:29:00,946 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:03,245 INFO [payouts.runner] job completed id=80656 in 446ms
+2026-12-01 09:29:06,283 INFO [payouts.runner] job picked up id=32588
+2026-12-01 09:29:06,305 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:10,523 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:10,618 INFO [payouts.runner] job completed id=12195 in 326ms
+2026-12-01 09:29:11,948 WARNING [payouts.runner] payout batch 828 parked: 0/76 transfers succeeded
+2026-12-01 09:29:13,062 INFO [payouts.runner] job picked up id=77779
+2026-12-01 09:29:16,130 INFO [payouts.runner] job picked up id=59661
+2026-12-01 09:29:17,231 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:20,413 INFO [payouts.runner] job picked up id=48753
+2026-12-01 09:29:21,391 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:24,383 INFO [payouts.runner] job picked up id=45830
+2026-12-01 09:29:26,333 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:28,259 INFO [payouts.runner] job completed id=51513 in 879ms
+2026-12-01 09:29:29,659 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:32,033 INFO [payouts.runner] job completed id=41160 in 255ms
+2026-12-01 09:29:33,625 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:34,376 INFO [payouts.runner] job completed id=82043 in 740ms
+2026-12-01 09:29:37,241 INFO [payouts.runner] job completed id=22598 in 42ms
+2026-12-01 09:29:38,395 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:39,549 WARNING [payouts.runner] payout batch 878 parked: 0/45 transfers succeeded
+2026-12-01 09:29:40,413 INFO [payouts.runner] job completed id=70066 in 139ms
+2026-12-01 09:29:42,772 INFO [payouts.runner] job completed id=87927 in 735ms
+2026-12-01 09:29:43,799 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:47,359 INFO [payouts.runner] job completed id=19831 in 646ms
+2026-12-01 09:29:50,315 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:29:50,679 INFO [payouts.runner] job picked up id=95506
+2026-12-01 09:29:53,216 INFO [payouts.runner] job completed id=98938 in 302ms
+2026-12-01 09:29:55,734 INFO [payouts.runner] job picked up id=55021
+2026-12-01 09:29:56,767 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:00,406 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:00,576 INFO [payouts.runner] job picked up id=90585
+2026-12-01 09:30:03,915 INFO [payouts.runner] job picked up id=47276
+2026-12-01 09:30:05,913 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:08,874 INFO [payouts.runner] job completed id=86749 in 701ms
+2026-12-01 09:30:09,196 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:13,087 INFO [payouts.runner] job picked up id=86854
+2026-12-01 09:30:15,229 INFO [payouts.runner] job completed id=49092 in 745ms
+2026-12-01 09:30:15,654 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:17,570 WARNING [payouts.runner] payout batch 235 parked: 0/26 transfers succeeded
+2026-12-01 09:30:20,083 INFO [payouts.runner] job completed id=51029 in 730ms
+2026-12-01 09:30:22,073 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:24,790 INFO [payouts.runner] job completed id=93826 in 876ms
+2026-12-01 09:30:25,670 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:28,128 INFO [payouts.runner] job picked up id=41779
+2026-12-01 09:30:30,379 INFO [payouts.runner] job completed id=98784 in 417ms
+2026-12-01 09:30:32,058 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:32,764 INFO [payouts.runner] job picked up id=30445
+2026-12-01 09:30:35,923 INFO [payouts.runner] job completed id=40146 in 839ms
+2026-12-01 09:30:36,456 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:38,594 INFO [payouts.runner] job completed id=60649 in 831ms
+2026-12-01 09:30:39,751 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:40,183 WARNING [payouts.runner] payout batch 977 parked: 0/50 transfers succeeded
+2026-12-01 09:30:41,945 INFO [payouts.runner] job completed id=79797 in 331ms
+2026-12-01 09:30:44,673 INFO [payouts.runner] job picked up id=58096
+2026-12-01 09:30:46,077 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:48,083 INFO [payouts.runner] job completed id=41086 in 711ms
+2026-12-01 09:30:52,518 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:30:52,570 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:30:56,691 INFO [payouts.runner] job picked up id=79123
+2026-12-01 09:30:59,199 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:00,744 INFO [payouts.runner] job picked up id=63590
+2026-12-01 09:31:04,475 INFO [payouts.runner] job completed id=98132 in 331ms
+2026-12-01 09:31:05,071 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:05,459 WARNING [payouts.runner] payout batch 791 parked: 0/24 transfers succeeded
+2026-12-01 09:31:07,385 INFO [payouts.runner] job completed id=85966 in 737ms
+2026-12-01 09:31:09,738 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:11,730 INFO [payouts.runner] job completed id=68546 in 202ms
+2026-12-01 09:31:15,376 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:31:15,676 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:18,675 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:31:18,849 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:20,986 INFO [payouts.runner] job picked up id=90279
+2026-12-01 09:31:22,505 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:23,625 INFO [payouts.runner] job completed id=60987 in 575ms
+2026-12-01 09:31:28,462 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:31:29,002 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:31,655 INFO [payouts.runner] job picked up id=39412
+2026-12-01 09:31:33,779 INFO [payouts.runner] job completed id=55030 in 109ms
+2026-12-01 09:31:34,812 WARNING [payouts.runner] payout batch 756 parked: 0/47 transfers succeeded
+2026-12-01 09:31:35,788 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:38,575 INFO [payouts.runner] job completed id=69786 in 95ms
+2026-12-01 09:31:39,145 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:40,755 INFO [payouts.runner] job picked up id=82089
+2026-12-01 09:31:42,933 INFO [payouts.runner] job completed id=30446 in 391ms
+2026-12-01 09:31:43,836 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:47,318 INFO [payouts.runner] job picked up id=26319
+2026-12-01 09:31:50,716 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:31:52,053 INFO [payouts.runner] job completed id=55093 in 755ms
+2026-12-01 09:31:54,063 INFO [payouts.runner] job picked up id=92539
+2026-12-01 09:31:56,471 INFO [payouts.runner] job completed id=85351 in 878ms
+2026-12-01 09:31:57,426 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:00,026 INFO [payouts.runner] job picked up id=93055
+2026-12-01 09:32:00,895 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:02,694 WARNING [payouts.runner] payout batch 247 parked: 0/48 transfers succeeded
+2026-12-01 09:32:03,602 INFO [payouts.runner] job picked up id=55680
+2026-12-01 09:32:05,542 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:08,588 INFO [payouts.runner] job completed id=11245 in 285ms
+2026-12-01 09:32:10,432 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:12,826 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:32:14,250 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:16,926 INFO [payouts.runner] job completed id=70686 in 354ms
+2026-12-01 09:32:17,985 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:20,287 INFO [payouts.runner] job completed id=22334 in 63ms
+2026-12-01 09:32:22,719 INFO [payouts.runner] job picked up id=69925
+2026-12-01 09:32:22,869 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:26,381 INFO [payouts.runner] job picked up id=43910
+2026-12-01 09:32:27,334 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:29,705 INFO [payouts.runner] job completed id=46889 in 779ms
+2026-12-01 09:32:30,488 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:32,439 INFO [payouts.runner] job completed id=87372 in 725ms
+2026-12-01 09:32:34,424 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:35,352 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:32:37,429 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:32:40,848 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:41,140 INFO [payouts.runner] job completed id=29807 in 482ms
+2026-12-01 09:32:42,247 WARNING [payouts.runner] payout batch 705 parked: 0/20 transfers succeeded
+2026-12-01 09:32:44,753 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:32:44,755 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:48,823 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:32:50,629 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:53,551 INFO [payouts.runner] job picked up id=24717
+2026-12-01 09:32:54,006 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:32:58,294 INFO [payouts.runner] job completed id=15555 in 154ms
+2026-12-01 09:32:59,538 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:00,910 INFO [payouts.runner] job completed id=74794 in 407ms
+2026-12-01 09:33:03,731 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:04,827 INFO [payouts.runner] job completed id=81355 in 299ms
+2026-12-01 09:33:08,187 INFO [payouts.runner] job completed id=13491 in 612ms
+2026-12-01 09:33:08,547 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:12,209 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:13,082 INFO [payouts.runner] job completed id=86009 in 189ms
+2026-12-01 09:33:14,152 WARNING [payouts.runner] payout batch 859 parked: 0/37 transfers succeeded
+2026-12-01 09:33:16,955 INFO [payouts.runner] job completed id=52465 in 675ms
+2026-12-01 09:33:17,946 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:21,340 INFO [payouts.runner] job completed id=14559 in 350ms
+2026-12-01 09:33:24,422 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:25,563 INFO [payouts.runner] job completed id=45006 in 626ms
+2026-12-01 09:33:27,607 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:27,643 INFO [payouts.runner] job completed id=27491 in 170ms
+2026-12-01 09:33:30,586 INFO [payouts.runner] job completed id=61472 in 455ms
+2026-12-01 09:33:32,600 INFO [payouts.runner] job completed id=86165 in 850ms
+2026-12-01 09:33:34,554 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:34,619 INFO [payouts.runner] job picked up id=53099
+2026-12-01 09:33:36,938 INFO [payouts.runner] job picked up id=53286
+2026-12-01 09:33:38,138 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:39,828 INFO [payouts.runner] job picked up id=16608
+2026-12-01 09:33:43,782 INFO [payouts.runner] job picked up id=94851
+2026-12-01 09:33:44,842 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:48,006 INFO [payouts.runner] job completed id=50513 in 300ms
+2026-12-01 09:33:48,276 WARNING [payouts.runner] payout batch 859 parked: 0/71 transfers succeeded
+2026-12-01 09:33:50,538 INFO [payouts.runner] job picked up id=83084
+2026-12-01 09:33:51,188 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:54,882 INFO [payouts.runner] job completed id=15579 in 649ms
+2026-12-01 09:33:57,002 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:33:59,422 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:34:02,515 INFO [payouts.runner] job picked up id=67743
+2026-12-01 09:34:03,448 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:05,041 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:34:09,542 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:09,679 INFO [payouts.runner] job completed id=68224 in 351ms
+2026-12-01 09:34:13,079 INFO [payouts.runner] job completed id=80373 in 809ms
+2026-12-01 09:34:13,219 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:15,474 INFO [payouts.runner] job completed id=88663 in 863ms
+2026-12-01 09:34:17,401 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:19,589 INFO [payouts.runner] job picked up id=63800
+2026-12-01 09:34:21,073 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:22,634 WARNING [payouts.runner] payout batch 242 parked: 0/44 transfers succeeded
+2026-12-01 09:34:23,998 INFO [payouts.runner] job picked up id=38578
+2026-12-01 09:34:26,224 INFO [payouts.runner] job picked up id=26376
+2026-12-01 09:34:26,517 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:29,689 INFO [payouts.runner] job completed id=73273 in 533ms
+2026-12-01 09:34:32,381 INFO [payouts.runner] job completed id=39208 in 417ms
+2026-12-01 09:34:32,696 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:36,161 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:36,952 INFO [payouts.runner] job completed id=52171 in 736ms
+2026-12-01 09:34:39,445 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:41,431 INFO [payouts.runner] job picked up id=74649
+2026-12-01 09:34:42,617 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:45,532 INFO [payouts.runner] job picked up id=42293
+2026-12-01 09:34:48,052 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:48,054 INFO [payouts.runner] job picked up id=98812
+2026-12-01 09:34:51,449 WARNING [payouts.runner] payout batch 602 parked: 0/55 transfers succeeded
+2026-12-01 09:34:51,870 INFO [payouts.runner] job picked up id=16793
+2026-12-01 09:34:53,508 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:34:56,677 INFO [payouts.runner] job picked up id=44224
+2026-12-01 09:34:56,961 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:00,027 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:35:00,525 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:02,062 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:35:05,007 INFO [payouts.runner] job picked up id=12860
+2026-12-01 09:35:06,075 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:08,622 INFO [payouts.runner] job picked up id=60407
+2026-12-01 09:35:09,641 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:12,831 INFO [payouts.runner] job picked up id=42278
+2026-12-01 09:35:15,743 WARNING [payouts.runner] payout batch 723 parked: 0/38 transfers succeeded
+2026-12-01 09:35:16,525 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:17,466 INFO [payouts.runner] job picked up id=50887
+2026-12-01 09:35:20,064 INFO [payouts.runner] job completed id=31553 in 278ms
+2026-12-01 09:35:22,442 INFO [payouts.runner] job completed id=78425 in 443ms
+2026-12-01 09:35:22,948 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:25,327 INFO [payouts.runner] job completed id=43834 in 817ms
+2026-12-01 09:35:28,737 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:30,177 INFO [payouts.runner] job picked up id=43706
+2026-12-01 09:35:32,171 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:32,685 INFO [payouts.runner] job completed id=28492 in 59ms
+2026-12-01 09:35:36,692 INFO [payouts.runner] job completed id=97679 in 224ms
+2026-12-01 09:35:37,202 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:39,169 INFO [payouts.runner] job picked up id=11499
+2026-12-01 09:35:41,611 INFO [payouts.runner] job picked up id=86688
+2026-12-01 09:35:44,198 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:44,905 WARNING [payouts.runner] payout batch 839 parked: 0/72 transfers succeeded
+2026-12-01 09:35:45,367 INFO [payouts.runner] job completed id=58910 in 121ms
+2026-12-01 09:35:47,680 WARNING [payouts.runner] retrying job id=28385 after transient error (attempt 1)
+2026-12-01 09:35:50,305 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:52,570 INFO [payouts.runner] job completed id=25482 in 104ms
+2026-12-01 09:35:55,698 INFO [payouts.runner] job completed id=23292 in 484ms
+2026-12-01 09:35:57,055 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:35:59,608 INFO [payouts.runner] job completed id=14062 in 335ms
+2026-12-01 09:36:03,548 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:03,770 INFO [payouts.runner] job completed id=50814 in 506ms
+2026-12-01 09:36:06,576 WARNING [payouts.runner] retrying job id=57726 after transient error (attempt 1)
+2026-12-01 09:36:08,623 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:08,773 INFO [payouts.runner] job picked up id=76918
+2026-12-01 09:36:13,472 INFO [payouts.runner] job picked up id=12389
+2026-12-01 09:36:14,364 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:16,810 INFO [payouts.runner] job picked up id=34831
+2026-12-01 09:36:18,725 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:19,191 WARNING [payouts.runner] payout batch 610 parked: 0/75 transfers succeeded
+2026-12-01 09:36:20,723 INFO [payouts.runner] job completed id=86348 in 143ms
+2026-12-01 09:36:22,317 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:24,614 INFO [payouts.runner] job picked up id=25458
+2026-12-01 09:36:25,898 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:28,033 INFO [payouts.runner] job picked up id=46673
+2026-12-01 09:36:30,338 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:31,799 INFO [payouts.runner] job completed id=37464 in 702ms
+2026-12-01 09:36:34,862 INFO [payouts.runner] job completed id=49309 in 522ms
+2026-12-01 09:36:37,273 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:38,221 INFO [payouts.runner] job completed id=30143 in 590ms
+2026-12-01 09:36:41,852 INFO [payouts.runner] job picked up id=64068
+2026-12-01 09:36:43,037 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:46,483 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:46,554 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:36:47,489 WARNING [payouts.runner] payout batch 224 parked: 0/53 transfers succeeded
+2026-12-01 09:36:50,487 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:51,101 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:36:54,983 INFO [payouts.runner] job picked up id=91352
+2026-12-01 09:36:55,737 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:36:57,023 INFO [payouts.runner] job picked up id=59877
+2026-12-01 09:37:00,671 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:00,724 INFO [payouts.runner] job picked up id=51486
+2026-12-01 09:37:03,642 INFO [payouts.runner] job picked up id=20837
+2026-12-01 09:37:03,809 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:08,262 INFO [payouts.runner] job completed id=51495 in 677ms
+2026-12-01 09:37:08,426 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:12,540 INFO [payouts.runner] job picked up id=10934
+2026-12-01 09:37:13,173 WARNING [payouts.runner] payout batch 147 parked: 0/77 transfers succeeded
+2026-12-01 09:37:14,632 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:15,306 INFO [payouts.runner] job picked up id=39725
+2026-12-01 09:37:18,526 INFO [payouts.runner] job completed id=45322 in 796ms
+2026-12-01 09:37:18,991 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:22,762 INFO [payouts.runner] job picked up id=78134
+2026-12-01 09:37:23,987 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:25,661 INFO [payouts.runner] job completed id=80002 in 849ms
+2026-12-01 09:37:27,610 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:30,135 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:37:30,874 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:34,604 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:37:37,452 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:38,319 INFO [payouts.runner] job completed id=51737 in 389ms
+2026-12-01 09:37:41,287 INFO [payouts.runner] job picked up id=77191
+2026-12-01 09:37:42,901 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:44,010 WARNING [payouts.runner] payout batch 758 parked: 0/54 transfers succeeded
+2026-12-01 09:37:45,400 INFO [payouts.runner] job picked up id=53491
+2026-12-01 09:37:47,871 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:49,553 WARNING [payouts.runner] retrying job id=57295 after transient error (attempt 1)
+2026-12-01 09:37:52,740 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:53,010 INFO [payouts.runner] job completed id=35972 in 320ms
+2026-12-01 09:37:57,621 INFO [payouts.runner] job picked up id=16888
+2026-12-01 09:37:58,940 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:37:59,742 INFO [payouts.runner] job completed id=96254 in 101ms
+2026-12-01 09:38:01,943 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:02,849 INFO [payouts.runner] job completed id=96189 in 147ms
+2026-12-01 09:38:06,443 INFO [payouts.runner] job picked up id=37456
+2026-12-01 09:38:07,427 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:11,081 INFO [payouts.runner] job completed id=20364 in 77ms
+2026-12-01 09:38:11,240 WARNING [payouts.runner] payout batch 438 parked: 0/54 transfers succeeded
+2026-12-01 09:38:13,032 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:14,300 INFO [payouts.runner] job completed id=60431 in 169ms
+2026-12-01 09:38:18,744 INFO [payouts.runner] job picked up id=98937
+2026-12-01 09:38:19,438 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:23,137 INFO [payouts.runner] job completed id=20013 in 535ms
+2026-12-01 09:38:24,506 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:26,889 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:38:29,110 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:31,836 INFO [payouts.runner] job completed id=99938 in 877ms
+2026-12-01 09:38:32,526 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:34,870 WARNING [payouts.runner] payout batch 988 parked: 0/43 transfers succeeded
+2026-12-01 09:38:36,778 INFO [payouts.runner] job completed id=12614 in 384ms
+2026-12-01 09:38:37,342 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:41,606 INFO [payouts.runner] job completed id=50004 in 869ms
+2026-12-01 09:38:41,954 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:46,378 INFO [payouts.runner] job picked up id=61499
+2026-12-01 09:38:46,615 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:49,543 INFO [payouts.runner] job picked up id=63347
+2026-12-01 09:38:49,840 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:53,080 INFO [payouts.runner] job completed id=94828 in 327ms
+2026-12-01 09:38:55,815 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:38:56,515 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:39:01,457 INFO [payouts.runner] job picked up id=52723
+2026-12-01 09:39:01,541 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:05,566 INFO [payouts.runner] job picked up id=17552
+2026-12-01 09:39:05,921 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:08,590 WARNING [payouts.runner] retrying job id=37633 after transient error (attempt 1)
+2026-12-01 09:39:11,269 INFO [payouts.runner] job picked up id=72843
+2026-12-01 09:39:11,595 WARNING [payouts.runner] payout batch 716 parked: 0/36 transfers succeeded
+2026-12-01 09:39:11,833 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:15,056 INFO [payouts.runner] job picked up id=24383
+2026-12-01 09:39:15,605 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:19,149 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:39:22,380 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:24,008 INFO [payouts.runner] job completed id=82990 in 134ms
+2026-12-01 09:39:27,106 INFO [payouts.runner] job completed id=56668 in 463ms
+2026-12-01 09:39:27,824 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:31,612 INFO [payouts.runner] job completed id=20604 in 245ms
+2026-12-01 09:39:32,483 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:35,977 INFO [payouts.runner] job completed id=98570 in 627ms
+2026-12-01 09:39:39,037 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:40,695 WARNING [payouts.runner] payout batch 257 parked: 0/52 transfers succeeded
+2026-12-01 09:39:40,789 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:39:42,849 INFO [payouts.runner] job picked up id=27467
+2026-12-01 09:39:43,153 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:47,848 INFO [payouts.runner] job completed id=11637 in 665ms
+2026-12-01 09:39:50,125 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:52,250 INFO [payouts.runner] job picked up id=79612
+2026-12-01 09:39:54,301 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:39:56,011 INFO [payouts.runner] job completed id=96657 in 131ms
+2026-12-01 09:39:59,946 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:00,389 INFO [payouts.runner] job completed id=96774 in 577ms
+2026-12-01 09:40:02,395 WARNING [payouts.runner] payout batch 109 parked: 0/60 transfers succeeded
+2026-12-01 09:40:03,887 INFO [payouts.runner] job completed id=35918 in 162ms
+2026-12-01 09:40:04,834 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:07,626 INFO [payouts.runner] job completed id=10244 in 175ms
+2026-12-01 09:40:09,350 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:12,130 INFO [payouts.runner] job completed id=99783 in 231ms
+2026-12-01 09:40:14,281 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:17,033 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:40:19,608 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:20,957 INFO [payouts.runner] job completed id=50240 in 555ms
+2026-12-01 09:40:25,186 INFO [payouts.runner] job completed id=39953 in 824ms
+2026-12-01 09:40:26,090 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:27,775 INFO [payouts.runner] job completed id=65900 in 64ms
+2026-12-01 09:40:30,692 WARNING [payouts.runner] payout batch 704 parked: 0/24 transfers succeeded
+2026-12-01 09:40:31,998 INFO [payouts.runner] job completed id=94728 in 869ms
+2026-12-01 09:40:32,645 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:35,271 INFO [payouts.runner] job picked up id=91291
+2026-12-01 09:40:35,923 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:37,294 INFO [payouts.runner] job picked up id=42438
+2026-12-01 09:40:41,304 INFO [payouts.runner] job picked up id=87623
+2026-12-01 09:40:41,987 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:43,540 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:40:46,425 INFO [payouts.runner] job completed id=21743 in 648ms
+2026-12-01 09:40:47,884 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:49,863 INFO [payouts.runner] job picked up id=63578
+2026-12-01 09:40:52,487 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:53,949 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:40:57,181 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:40:58,710 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:41:00,938 INFO [payouts.runner] job picked up id=31935
+2026-12-01 09:41:02,481 WARNING [payouts.runner] payout batch 694 parked: 0/65 transfers succeeded
+2026-12-01 09:41:03,079 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:05,546 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:41:08,085 INFO [payouts.runner] job picked up id=68178
+2026-12-01 09:41:09,181 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:12,912 INFO [payouts.runner] job picked up id=54097
+2026-12-01 09:41:14,855 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:15,706 INFO [payouts.runner] job picked up id=14429
+2026-12-01 09:41:18,089 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:41:20,725 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:21,249 INFO [payouts.runner] job completed id=82862 in 136ms
+2026-12-01 09:41:23,743 INFO [payouts.runner] job picked up id=60039
+2026-12-01 09:41:25,814 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:26,988 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:41:27,616 WARNING [payouts.runner] payout batch 758 parked: 0/24 transfers succeeded
+2026-12-01 09:41:29,886 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:31,732 INFO [payouts.runner] job picked up id=72876
+2026-12-01 09:41:35,207 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:35,913 INFO [payouts.runner] job picked up id=17468
+2026-12-01 09:41:40,176 INFO [payouts.runner] job completed id=22550 in 116ms
+2026-12-01 09:41:40,204 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:44,264 INFO [payouts.runner] job picked up id=20459
+2026-12-01 09:41:44,731 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:47,632 INFO [payouts.runner] job completed id=22676 in 686ms
+2026-12-01 09:41:49,703 INFO [payouts.runner] job picked up id=78539
+2026-12-01 09:41:50,239 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:53,050 INFO [payouts.runner] job picked up id=11592
+2026-12-01 09:41:55,400 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:41:55,978 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:41:58,387 INFO [payouts.runner] job picked up id=97092
+2026-12-01 09:41:59,629 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:02,476 INFO [payouts.runner] job picked up id=33019
+2026-12-01 09:42:02,708 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:04,697 WARNING [payouts.runner] payout batch 585 parked: 0/69 transfers succeeded
+2026-12-01 09:42:07,197 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:42:07,590 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:11,846 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:42:14,041 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:16,741 INFO [payouts.runner] job completed id=91051 in 376ms
+2026-12-01 09:42:17,159 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:20,776 INFO [payouts.runner] job completed id=59625 in 386ms
+2026-12-01 09:42:23,919 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:24,475 INFO [payouts.runner] job completed id=39999 in 326ms
+2026-12-01 09:42:27,566 INFO [payouts.runner] job completed id=85810 in 716ms
+2026-12-01 09:42:27,848 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:30,309 INFO [payouts.runner] job completed id=12568 in 421ms
+2026-12-01 09:42:31,834 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:33,455 INFO [payouts.runner] job picked up id=51546
+2026-12-01 09:42:34,871 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:37,890 INFO [payouts.runner] job picked up id=91864
+2026-12-01 09:42:39,786 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:40,658 WARNING [payouts.runner] payout batch 631 parked: 0/42 transfers succeeded
+2026-12-01 09:42:41,584 INFO [payouts.runner] job completed id=96725 in 640ms
+2026-12-01 09:42:45,235 INFO [payouts.runner] job picked up id=33913
+2026-12-01 09:42:45,875 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:47,436 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:42:51,293 INFO [payouts.runner] job completed id=35856 in 757ms
+2026-12-01 09:42:51,712 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:56,065 INFO [payouts.runner] job completed id=46298 in 479ms
+2026-12-01 09:42:56,127 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:42:59,786 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:01,065 INFO [payouts.runner] job completed id=57578 in 375ms
+2026-12-01 09:43:02,953 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:04,941 INFO [payouts.runner] job completed id=59827 in 628ms
+2026-12-01 09:43:09,358 INFO [payouts.runner] job completed id=14661 in 547ms
+2026-12-01 09:43:09,496 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:12,511 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:12,692 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:43:15,554 INFO [payouts.runner] job picked up id=37664
+2026-12-01 09:43:17,644 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:18,536 WARNING [payouts.runner] payout batch 553 parked: 0/33 transfers succeeded
+2026-12-01 09:43:20,087 INFO [payouts.runner] job completed id=49747 in 225ms
+2026-12-01 09:43:21,921 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:22,725 INFO [payouts.runner] job completed id=77097 in 572ms
+2026-12-01 09:43:26,279 INFO [payouts.runner] job completed id=16967 in 260ms
+2026-12-01 09:43:28,297 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:28,432 INFO [payouts.runner] job picked up id=26785
+2026-12-01 09:43:30,920 INFO [payouts.runner] job picked up id=48858
+2026-12-01 09:43:32,194 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:33,430 INFO [payouts.runner] job completed id=92973 in 786ms
+2026-12-01 09:43:35,480 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:37,381 INFO [payouts.runner] job completed id=68422 in 872ms
+2026-12-01 09:43:39,827 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:41,974 INFO [payouts.runner] job completed id=51504 in 622ms
+2026-12-01 09:43:43,203 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:44,666 INFO [payouts.runner] job picked up id=67373
+2026-12-01 09:43:47,706 INFO [payouts.runner] job picked up id=10578
+2026-12-01 09:43:49,404 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:50,388 INFO [payouts.runner] job picked up id=70267
+2026-12-01 09:43:53,979 ERROR [payouts.bank_client] POST https://api.partnerbank.example/v3/transfers failed: SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)'))
+2026-12-01 09:43:54,731 INFO [payouts.runner] job completed id=80669 in 45ms
+2026-12-01 09:43:56,664 WARNING [payouts.runner] payout batch 441 parked: 0/79 transfers succeeded
+2026-12-01 09:43:56,892 INFO [payouts.runner] job completed id=45398 in 825ms
+2026-12-01 09:43:59,649 INFO [payouts.runner] job completed id=44948 in 86ms
+2026-12-01 09:44:01,983 INFO [payouts.runner] job picked up id=61501
+2026-12-01 09:44:04,035 INFO [payouts.runner] job picked up id=61097
+2026-12-01 09:44:06,149 INFO [payouts.runner] job picked up id=96666
+2026-12-01 09:44:09,275 INFO [payouts.runner] job picked up id=25919
+2026-12-01 09:44:13,353 INFO [payouts.runner] job completed id=85334 in 702ms
+2026-12-01 09:44:15,682 INFO [payouts.runner] job completed id=45699 in 343ms
+2026-12-01 09:44:19,256 INFO [payouts.runner] job picked up id=78379
+2026-12-01 09:44:22,294 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:44:26,470 INFO [payouts.runner] job picked up id=74845
+2026-12-01 09:44:31,007 INFO [payouts.runner] job completed id=73695 in 524ms
+2026-12-01 09:44:35,630 INFO [payouts.runner] job picked up id=97956
+2026-12-01 09:44:38,568 DEBUG [payouts.runner] heartbeat ok
+2026-12-01 09:44:41,681 INFO [payouts.runner] job completed id=29640 in 89ms
+2026-12-01 09:44:44,745 INFO [payouts.runner] job completed id=59069 in 249ms
+2026-12-01 09:44:47,373 INFO [payouts.runner] job completed id=49334 in 140ms
+2026-12-01 09:44:51,242 INFO [payouts.runner] job picked up id=14530
+2026-12-01 09:44:54,913 INFO [payouts.runner] job picked up id=34324
+2026-12-01 09:44:59,670 INFO [payouts.runner] job picked up id=50033

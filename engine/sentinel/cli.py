@@ -98,6 +98,29 @@ def heldout(
         raise typer.Exit(code=1)
 
 
+@app.command("benchmark")
+def benchmark(
+    runbooks: Annotated[Path | None, typer.Option(help="Runbook directory")] = None,
+    out: Annotated[Path | None, typer.Option(help="Write a Markdown report here")] = None,
+    json_out: Annotated[Path | None, typer.Option(help="Write metrics JSON here")] = None,
+):
+    """Incident-level benchmark on the development set and the frozen held-out set (offline): detection
+    precision/recall, false positives on healthy logs, root-cause top-1/top-3, time to detection, calibration."""
+    from sentinel.benchmark import benchmark_markdown, run_benchmark
+
+    s = get_settings()
+    rb = runbooks or s.runbook_dir
+    sets = {"development": s.scenarios_dir, "held-out": s.scenarios_dir.parent / "heldout" / "scenarios"}
+    results = {name: run_benchmark(path, rb) for name, path in sets.items()}
+    md = benchmark_markdown(results, "SENTINEL incident benchmark (offline)")
+    typer.echo(md)
+    if out:
+        out.write_text(md)
+    if json_out:
+        json_out.write_text(json.dumps({n: {"metrics": m, "scenarios": rows} for n, (rows, m) in results.items()},
+                                       indent=2) + "\n")
+
+
 @app.command()
 def serve(host: str = "0.0.0.0", port: int = 8000):
     """Start the REST API (OpenAPI docs at /docs)."""

@@ -1,0 +1,14 @@
+{
+  "id": "oom_crashloop",
+  "incident": true,
+  "onset": "2026-11-20T14:08:00.000Z",
+  "root_cause_services": [
+    "recommendation"
+  ],
+  "root_cause_category": "oom_kill",
+  "affected_services": [
+    "recommendation",
+    "gateway"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

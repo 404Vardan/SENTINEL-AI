@@ -1,0 +1,801 @@
+2026-12-01 09:00:00,000 INFO [shipments.consumer] job completed id=17995 in 655ms
+2026-12-01 09:00:03,072 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:00:06,759 INFO [shipments.consumer] job completed id=14249 in 698ms
+2026-12-01 09:00:10,440 INFO [shipments.consumer] job picked up id=92024
+2026-12-01 09:00:13,885 INFO [shipments.consumer] job picked up id=12943
+2026-12-01 09:00:16,381 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:00:19,617 INFO [shipments.consumer] job picked up id=73917
+2026-12-01 09:00:23,335 INFO [shipments.consumer] job completed id=47590 in 554ms
+2026-12-01 09:00:25,861 INFO [shipments.consumer] job completed id=64777 in 569ms
+2026-12-01 09:00:30,720 INFO [shipments.consumer] job picked up id=12116
+2026-12-01 09:00:34,497 INFO [shipments.consumer] job picked up id=86986
+2026-12-01 09:00:37,174 INFO [shipments.consumer] job picked up id=48646
+2026-12-01 09:00:40,168 INFO [shipments.consumer] job completed id=88190 in 522ms
+2026-12-01 09:00:42,693 INFO [shipments.consumer] job completed id=78661 in 773ms
+2026-12-01 09:00:45,124 INFO [shipments.consumer] job completed id=74589 in 782ms
+2026-12-01 09:00:47,408 INFO [shipments.consumer] job completed id=67597 in 192ms
+2026-12-01 09:00:49,516 INFO [shipments.consumer] job picked up id=43212
+2026-12-01 09:00:51,849 INFO [shipments.consumer] job completed id=28557 in 96ms
+2026-12-01 09:00:54,932 INFO [shipments.consumer] job completed id=93884 in 257ms
+2026-12-01 09:00:59,111 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:01:01,709 INFO [shipments.consumer] job completed id=72714 in 379ms
+2026-12-01 09:01:04,738 INFO [shipments.consumer] job picked up id=84644
+2026-12-01 09:01:09,514 INFO [shipments.consumer] job completed id=46590 in 176ms
+2026-12-01 09:01:11,519 INFO [shipments.consumer] job picked up id=84676
+2026-12-01 09:01:14,744 INFO [shipments.consumer] job completed id=96302 in 573ms
+2026-12-01 09:01:17,325 INFO [shipments.consumer] job completed id=23896 in 256ms
+2026-12-01 09:01:21,170 INFO [shipments.consumer] job completed id=14794 in 52ms
+2026-12-01 09:01:24,756 INFO [shipments.consumer] job picked up id=63197
+2026-12-01 09:01:29,148 INFO [shipments.consumer] job picked up id=50396
+2026-12-01 09:01:33,462 INFO [shipments.consumer] job completed id=46164 in 277ms
+2026-12-01 09:01:36,224 INFO [shipments.consumer] job picked up id=44565
+2026-12-01 09:01:39,862 INFO [shipments.consumer] job completed id=40560 in 859ms
+2026-12-01 09:01:42,270 INFO [shipments.consumer] job completed id=54630 in 244ms
+2026-12-01 09:01:45,689 INFO [shipments.consumer] job picked up id=75782
+2026-12-01 09:01:49,013 INFO [shipments.consumer] job completed id=42701 in 486ms
+2026-12-01 09:01:53,135 INFO [shipments.consumer] job picked up id=34167
+2026-12-01 09:01:56,114 INFO [shipments.consumer] job completed id=83208 in 163ms
+2026-12-01 09:02:00,862 WARNING [shipments.consumer] retrying job id=46480 after transient error (attempt 1)
+2026-12-01 09:02:04,582 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:02:09,455 INFO [shipments.consumer] job completed id=75833 in 584ms
+2026-12-01 09:02:14,161 INFO [shipments.consumer] job completed id=30146 in 842ms
+2026-12-01 09:02:18,994 INFO [shipments.consumer] job picked up id=37676
+2026-12-01 09:02:22,753 INFO [shipments.consumer] job picked up id=95627
+2026-12-01 09:02:27,024 INFO [shipments.consumer] job completed id=50611 in 646ms
+2026-12-01 09:02:30,802 INFO [shipments.consumer] job picked up id=46841
+2026-12-01 09:02:32,857 INFO [shipments.consumer] job completed id=44728 in 810ms
+2026-12-01 09:02:36,531 INFO [shipments.consumer] job picked up id=73022
+2026-12-01 09:02:38,639 INFO [shipments.consumer] job picked up id=19539
+2026-12-01 09:02:41,308 INFO [shipments.consumer] job completed id=40647 in 461ms
+2026-12-01 09:02:45,952 INFO [shipments.consumer] job picked up id=80626
+2026-12-01 09:02:48,696 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:02:51,256 INFO [shipments.consumer] job completed id=98907 in 735ms
+2026-12-01 09:02:53,281 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:02:57,247 INFO [shipments.consumer] job picked up id=44990
+2026-12-01 09:02:59,870 INFO [shipments.consumer] job completed id=40831 in 206ms
+2026-12-01 09:03:03,051 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:03:06,020 INFO [shipments.consumer] job picked up id=79289
+2026-12-01 09:03:10,641 INFO [shipments.consumer] job picked up id=74780
+2026-12-01 09:03:15,345 INFO [shipments.consumer] job completed id=19150 in 202ms
+2026-12-01 09:03:19,664 INFO [shipments.consumer] job completed id=89397 in 836ms
+2026-12-01 09:03:23,247 INFO [shipments.consumer] job picked up id=65527
+2026-12-01 09:03:26,129 INFO [shipments.consumer] job picked up id=81154
+2026-12-01 09:03:30,146 INFO [shipments.consumer] job picked up id=42122
+2026-12-01 09:03:33,039 INFO [shipments.consumer] job completed id=62723 in 338ms
+2026-12-01 09:03:36,556 INFO [shipments.consumer] job picked up id=75696
+2026-12-01 09:03:39,197 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:03:42,561 INFO [shipments.consumer] job completed id=90742 in 809ms
+2026-12-01 09:03:45,946 INFO [shipments.consumer] job picked up id=98837
+2026-12-01 09:03:48,898 INFO [shipments.consumer] job picked up id=56172
+2026-12-01 09:03:53,526 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:03:58,274 INFO [shipments.consumer] job completed id=38780 in 482ms
+2026-12-01 09:04:01,973 INFO [shipments.consumer] job picked up id=73987
+2026-12-01 09:04:05,906 INFO [shipments.consumer] job completed id=73657 in 855ms
+2026-12-01 09:04:10,071 INFO [shipments.consumer] job completed id=72031 in 574ms
+2026-12-01 09:04:12,706 INFO [shipments.consumer] job picked up id=98365
+2026-12-01 09:04:16,198 INFO [shipments.consumer] job picked up id=85502
+2026-12-01 09:04:18,908 INFO [shipments.consumer] job completed id=79757 in 515ms
+2026-12-01 09:04:22,419 INFO [shipments.consumer] job completed id=45019 in 445ms
+2026-12-01 09:04:25,756 INFO [shipments.consumer] job picked up id=26217
+2026-12-01 09:04:28,662 INFO [shipments.consumer] job picked up id=24905
+2026-12-01 09:04:33,055 INFO [shipments.consumer] job picked up id=94255
+2026-12-01 09:04:36,303 INFO [shipments.consumer] job picked up id=94240
+2026-12-01 09:04:41,202 INFO [shipments.consumer] job completed id=87536 in 501ms
+2026-12-01 09:04:44,106 INFO [shipments.consumer] job completed id=57110 in 717ms
+2026-12-01 09:04:47,188 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:04:49,229 INFO [shipments.consumer] job completed id=97471 in 522ms
+2026-12-01 09:04:51,377 INFO [shipments.consumer] job completed id=50750 in 809ms
+2026-12-01 09:04:54,544 INFO [shipments.consumer] job picked up id=94563
+2026-12-01 09:04:58,740 INFO [shipments.consumer] job picked up id=30780
+2026-12-01 09:05:02,162 INFO [shipments.consumer] job completed id=22934 in 868ms
+2026-12-01 09:05:07,121 INFO [shipments.consumer] job picked up id=62958
+2026-12-01 09:05:09,840 INFO [shipments.consumer] job picked up id=11129
+2026-12-01 09:05:12,365 INFO [shipments.consumer] job completed id=71712 in 729ms
+2026-12-01 09:05:15,042 INFO [shipments.consumer] job completed id=54156 in 706ms
+2026-12-01 09:05:19,951 INFO [shipments.consumer] job picked up id=57939
+2026-12-01 09:05:22,103 INFO [shipments.consumer] job picked up id=27924
+2026-12-01 09:05:25,274 INFO [shipments.consumer] job completed id=71592 in 432ms
+2026-12-01 09:05:28,747 INFO [shipments.consumer] job picked up id=83974
+2026-12-01 09:05:32,755 INFO [shipments.consumer] job completed id=79383 in 691ms
+2026-12-01 09:05:35,106 INFO [shipments.consumer] job completed id=58570 in 774ms
+2026-12-01 09:05:39,918 INFO [shipments.consumer] job completed id=27475 in 576ms
+2026-12-01 09:05:44,551 INFO [shipments.consumer] job picked up id=48387
+2026-12-01 09:05:48,137 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:05:52,095 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:05:54,317 INFO [shipments.consumer] job picked up id=65832
+2026-12-01 09:05:57,067 INFO [shipments.consumer] job picked up id=28968
+2026-12-01 09:05:59,805 INFO [shipments.consumer] job picked up id=18686
+2026-12-01 09:06:03,216 INFO [shipments.consumer] job picked up id=61783
+2026-12-01 09:06:07,269 INFO [shipments.consumer] job completed id=65602 in 718ms
+2026-12-01 09:06:12,239 INFO [shipments.consumer] job completed id=85928 in 839ms
+2026-12-01 09:06:14,436 INFO [shipments.consumer] job completed id=76841 in 42ms
+2026-12-01 09:06:17,913 INFO [shipments.consumer] job picked up id=46325
+2026-12-01 09:06:20,750 INFO [shipments.consumer] job completed id=81343 in 432ms
+2026-12-01 09:06:23,822 INFO [shipments.consumer] job completed id=96077 in 565ms
+2026-12-01 09:06:27,132 INFO [shipments.consumer] job picked up id=78098
+2026-12-01 09:06:29,195 INFO [shipments.consumer] job completed id=24519 in 429ms
+2026-12-01 09:06:32,374 INFO [shipments.consumer] job picked up id=21654
+2026-12-01 09:06:35,544 INFO [shipments.consumer] job completed id=76306 in 370ms
+2026-12-01 09:06:38,734 INFO [shipments.consumer] job picked up id=21686
+2026-12-01 09:06:41,143 INFO [shipments.consumer] job picked up id=20123
+2026-12-01 09:06:43,579 INFO [shipments.consumer] job completed id=19049 in 388ms
+2026-12-01 09:06:46,730 INFO [shipments.consumer] job picked up id=99320
+2026-12-01 09:06:48,818 INFO [shipments.consumer] job completed id=10636 in 783ms
+2026-12-01 09:06:52,814 INFO [shipments.consumer] job completed id=62093 in 446ms
+2026-12-01 09:06:55,904 INFO [shipments.consumer] job completed id=63188 in 582ms
+2026-12-01 09:06:59,439 INFO [shipments.consumer] job completed id=76637 in 579ms
+2026-12-01 09:07:01,506 INFO [shipments.consumer] job completed id=92628 in 488ms
+2026-12-01 09:07:05,952 INFO [shipments.consumer] job completed id=80718 in 580ms
+2026-12-01 09:07:09,728 INFO [shipments.consumer] job completed id=72653 in 127ms
+2026-12-01 09:07:13,406 INFO [shipments.consumer] job completed id=74215 in 561ms
+2026-12-01 09:07:18,193 INFO [shipments.consumer] job picked up id=26055
+2026-12-01 09:07:20,369 INFO [shipments.consumer] job picked up id=57967
+2026-12-01 09:07:23,391 INFO [shipments.consumer] job picked up id=74193
+2026-12-01 09:07:25,449 INFO [shipments.consumer] job completed id=63314 in 199ms
+2026-12-01 09:07:28,586 INFO [shipments.consumer] job completed id=69384 in 350ms
+2026-12-01 09:07:31,940 INFO [shipments.consumer] job completed id=21825 in 586ms
+2026-12-01 09:07:34,277 INFO [shipments.consumer] job picked up id=24399
+2026-12-01 09:07:37,684 INFO [shipments.consumer] job completed id=53751 in 513ms
+2026-12-01 09:07:40,704 INFO [shipments.consumer] job picked up id=87413
+2026-12-01 09:07:42,903 INFO [shipments.consumer] job picked up id=24946
+2026-12-01 09:07:45,897 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:07:48,583 INFO [shipments.consumer] job picked up id=60218
+2026-12-01 09:07:51,605 INFO [shipments.consumer] job picked up id=97145
+2026-12-01 09:07:53,972 INFO [shipments.consumer] job picked up id=60399
+2026-12-01 09:07:56,551 INFO [shipments.consumer] job picked up id=23934
+2026-12-01 09:08:00,342 INFO [shipments.consumer] job picked up id=61492
+2026-12-01 09:08:04,353 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:08:09,082 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:08:11,452 INFO [shipments.consumer] job completed id=31412 in 443ms
+2026-12-01 09:08:14,907 INFO [shipments.consumer] job picked up id=54279
+2026-12-01 09:08:19,735 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:08:22,541 INFO [shipments.consumer] job picked up id=22701
+2026-12-01 09:08:27,435 INFO [shipments.consumer] job picked up id=15025
+2026-12-01 09:08:30,030 INFO [shipments.consumer] job completed id=14574 in 266ms
+2026-12-01 09:08:32,608 INFO [shipments.consumer] job picked up id=65860
+2026-12-01 09:08:34,812 INFO [shipments.consumer] job completed id=63313 in 796ms
+2026-12-01 09:08:36,906 INFO [shipments.consumer] job picked up id=37260
+2026-12-01 09:08:41,294 WARNING [shipments.consumer] retrying job id=40657 after transient error (attempt 1)
+2026-12-01 09:08:44,768 INFO [shipments.consumer] job completed id=86999 in 384ms
+2026-12-01 09:08:47,446 INFO [shipments.consumer] job picked up id=34186
+2026-12-01 09:08:51,442 WARNING [shipments.consumer] retrying job id=92803 after transient error (attempt 1)
+2026-12-01 09:08:54,036 INFO [shipments.consumer] job picked up id=41645
+2026-12-01 09:08:57,826 INFO [shipments.consumer] job completed id=64188 in 508ms
+2026-12-01 09:09:00,341 INFO [shipments.consumer] job completed id=25147 in 157ms
+2026-12-01 09:09:04,415 INFO [shipments.consumer] job picked up id=63885
+2026-12-01 09:09:07,574 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:09:12,072 INFO [shipments.consumer] job picked up id=59799
+2026-12-01 09:09:14,778 INFO [shipments.consumer] job picked up id=55405
+2026-12-01 09:09:17,073 INFO [shipments.consumer] job picked up id=30903
+2026-12-01 09:09:21,868 INFO [shipments.consumer] job completed id=22483 in 511ms
+2026-12-01 09:09:25,451 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:09:27,996 INFO [shipments.consumer] job completed id=37386 in 91ms
+2026-12-01 09:09:31,488 INFO [shipments.consumer] job completed id=83826 in 260ms
+2026-12-01 09:09:33,521 WARNING [shipments.consumer] retrying job id=40354 after transient error (attempt 1)
+2026-12-01 09:09:35,658 INFO [shipments.consumer] job completed id=78448 in 585ms
+2026-12-01 09:09:39,339 INFO [shipments.consumer] job picked up id=47392
+2026-12-01 09:09:44,261 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:09:47,458 INFO [shipments.consumer] job picked up id=13131
+2026-12-01 09:09:51,007 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:09:53,975 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:09:58,333 INFO [shipments.consumer] job picked up id=84954
+2026-12-01 09:10:00,340 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:10:03,508 INFO [shipments.consumer] job picked up id=66421
+2026-12-01 09:10:06,914 INFO [shipments.consumer] job picked up id=91824
+2026-12-01 09:10:09,621 INFO [shipments.consumer] job completed id=60095 in 898ms
+2026-12-01 09:10:14,272 INFO [shipments.consumer] job completed id=89180 in 872ms
+2026-12-01 09:10:17,252 INFO [shipments.consumer] job picked up id=60699
+2026-12-01 09:10:20,960 INFO [shipments.consumer] job completed id=89875 in 759ms
+2026-12-01 09:10:25,657 INFO [shipments.consumer] job picked up id=35093
+2026-12-01 09:10:28,800 INFO [shipments.consumer] job completed id=24787 in 62ms
+2026-12-01 09:10:31,112 INFO [shipments.consumer] job completed id=19384 in 534ms
+2026-12-01 09:10:34,321 INFO [shipments.consumer] job picked up id=29326
+2026-12-01 09:10:38,753 INFO [shipments.consumer] job completed id=77304 in 183ms
+2026-12-01 09:10:43,669 INFO [shipments.consumer] job completed id=30402 in 31ms
+2026-12-01 09:10:47,601 INFO [shipments.consumer] job picked up id=74346
+2026-12-01 09:10:49,920 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:10:54,206 INFO [shipments.consumer] job picked up id=71317
+2026-12-01 09:10:58,097 INFO [shipments.consumer] job completed id=68222 in 662ms
+2026-12-01 09:11:02,520 INFO [shipments.consumer] job completed id=92769 in 732ms
+2026-12-01 09:11:06,685 INFO [shipments.consumer] job picked up id=42721
+2026-12-01 09:11:10,554 INFO [shipments.consumer] job completed id=52529 in 875ms
+2026-12-01 09:11:14,667 INFO [shipments.consumer] job picked up id=20883
+2026-12-01 09:11:16,999 INFO [shipments.consumer] job completed id=70492 in 220ms
+2026-12-01 09:11:19,596 INFO [shipments.consumer] job picked up id=78456
+2026-12-01 09:11:23,996 INFO [shipments.consumer] job picked up id=69966
+2026-12-01 09:11:27,814 INFO [shipments.consumer] job picked up id=28666
+2026-12-01 09:11:32,038 INFO [shipments.consumer] job picked up id=66889
+2026-12-01 09:11:36,788 INFO [shipments.consumer] job completed id=28976 in 312ms
+2026-12-01 09:11:41,076 INFO [shipments.consumer] job completed id=35442 in 190ms
+2026-12-01 09:11:45,057 INFO [shipments.consumer] job picked up id=69814
+2026-12-01 09:11:47,797 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:11:51,846 INFO [shipments.consumer] job completed id=36782 in 198ms
+2026-12-01 09:11:55,371 INFO [shipments.consumer] job completed id=34174 in 380ms
+2026-12-01 09:11:59,674 INFO [shipments.consumer] job picked up id=20305
+2026-12-01 09:12:02,957 INFO [shipments.consumer] job picked up id=62277
+2026-12-01 09:12:07,356 INFO [shipments.consumer] job picked up id=98043
+2026-12-01 09:12:10,371 INFO [shipments.consumer] job picked up id=41510
+2026-12-01 09:12:13,087 INFO [shipments.consumer] job completed id=13411 in 540ms
+2026-12-01 09:12:15,710 INFO [shipments.consumer] job picked up id=26203
+2026-12-01 09:12:17,760 INFO [shipments.consumer] job completed id=85624 in 243ms
+2026-12-01 09:12:20,094 INFO [shipments.consumer] job completed id=23735 in 455ms
+2026-12-01 09:12:24,852 INFO [shipments.consumer] job picked up id=35388
+2026-12-01 09:12:27,885 INFO [shipments.consumer] job completed id=65954 in 520ms
+2026-12-01 09:12:32,386 INFO [shipments.consumer] job completed id=98780 in 545ms
+2026-12-01 09:12:34,570 INFO [shipments.consumer] job completed id=95675 in 726ms
+2026-12-01 09:12:38,216 INFO [shipments.consumer] job picked up id=74667
+2026-12-01 09:12:42,565 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:12:46,000 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:12:50,615 WARNING [shipments.consumer] retrying job id=17286 after transient error (attempt 1)
+2026-12-01 09:12:53,471 INFO [shipments.consumer] job completed id=17925 in 777ms
+2026-12-01 09:12:58,163 INFO [shipments.consumer] job completed id=19833 in 447ms
+2026-12-01 09:13:02,455 INFO [shipments.consumer] job completed id=35966 in 356ms
+2026-12-01 09:13:06,573 INFO [shipments.consumer] job completed id=53545 in 576ms
+2026-12-01 09:13:09,712 INFO [shipments.consumer] job completed id=78962 in 204ms
+2026-12-01 09:13:12,995 INFO [shipments.consumer] job picked up id=19782
+2026-12-01 09:13:17,424 INFO [shipments.consumer] job completed id=94240 in 127ms
+2026-12-01 09:13:21,290 INFO [shipments.consumer] job picked up id=90727
+2026-12-01 09:13:25,779 INFO [shipments.consumer] job completed id=69810 in 92ms
+2026-12-01 09:13:29,933 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:13:34,633 INFO [shipments.consumer] job picked up id=41797
+2026-12-01 09:13:38,118 INFO [shipments.consumer] job picked up id=18479
+2026-12-01 09:13:41,381 INFO [shipments.consumer] job completed id=67681 in 675ms
+2026-12-01 09:13:46,127 INFO [shipments.consumer] job picked up id=22315
+2026-12-01 09:13:48,189 INFO [shipments.consumer] job completed id=19392 in 200ms
+2026-12-01 09:13:53,118 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:13:57,160 INFO [shipments.consumer] job picked up id=83832
+2026-12-01 09:13:59,324 INFO [shipments.consumer] job picked up id=62527
+2026-12-01 09:14:02,039 INFO [shipments.consumer] job picked up id=21466
+2026-12-01 09:14:04,144 INFO [shipments.consumer] job picked up id=13990
+2026-12-01 09:14:06,355 INFO [shipments.consumer] job picked up id=14427
+2026-12-01 09:14:09,391 INFO [shipments.consumer] job completed id=26538 in 844ms
+2026-12-01 09:14:14,096 INFO [shipments.consumer] job picked up id=43187
+2026-12-01 09:14:17,951 INFO [shipments.consumer] job completed id=63221 in 68ms
+2026-12-01 09:14:20,650 INFO [shipments.consumer] job picked up id=31535
+2026-12-01 09:14:25,297 INFO [shipments.consumer] job completed id=19414 in 612ms
+2026-12-01 09:14:28,739 INFO [shipments.consumer] job picked up id=13719
+2026-12-01 09:14:33,192 INFO [shipments.consumer] job picked up id=42200
+2026-12-01 09:14:36,907 INFO [shipments.consumer] job picked up id=49690
+2026-12-01 09:14:40,749 INFO [shipments.consumer] job completed id=93342 in 693ms
+2026-12-01 09:14:44,205 INFO [shipments.consumer] job completed id=81333 in 526ms
+2026-12-01 09:14:46,850 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:14:51,607 INFO [shipments.consumer] job completed id=73203 in 289ms
+2026-12-01 09:14:54,049 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:14:58,278 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:15:01,541 INFO [shipments.consumer] job completed id=52207 in 653ms
+2026-12-01 09:15:05,252 INFO [shipments.consumer] job picked up id=14566
+2026-12-01 09:15:08,847 INFO [shipments.consumer] job picked up id=82084
+2026-12-01 09:15:12,038 INFO [shipments.consumer] job picked up id=33889
+2026-12-01 09:15:16,413 INFO [shipments.consumer] job completed id=43238 in 154ms
+2026-12-01 09:15:19,675 INFO [shipments.consumer] job completed id=34800 in 878ms
+2026-12-01 09:15:23,717 INFO [shipments.consumer] job completed id=48303 in 146ms
+2026-12-01 09:15:26,552 INFO [shipments.consumer] job picked up id=55120
+2026-12-01 09:15:28,842 INFO [shipments.consumer] job picked up id=22985
+2026-12-01 09:15:31,119 INFO [shipments.consumer] job completed id=11906 in 737ms
+2026-12-01 09:15:34,832 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:15:38,879 INFO [shipments.consumer] job completed id=11132 in 611ms
+2026-12-01 09:15:43,711 WARNING [shipments.consumer] retrying job id=63689 after transient error (attempt 1)
+2026-12-01 09:15:47,389 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:15:51,248 INFO [shipments.consumer] job completed id=55672 in 731ms
+2026-12-01 09:15:54,899 INFO [shipments.consumer] job picked up id=36412
+2026-12-01 09:15:57,162 INFO [shipments.consumer] job picked up id=41387
+2026-12-01 09:16:01,041 INFO [shipments.consumer] job completed id=39273 in 159ms
+2026-12-01 09:16:04,884 INFO [shipments.consumer] job completed id=64364 in 513ms
+2026-12-01 09:16:07,088 INFO [shipments.consumer] job completed id=42124 in 558ms
+2026-12-01 09:16:09,756 INFO [shipments.consumer] job picked up id=70490
+2026-12-01 09:16:12,851 INFO [shipments.consumer] job completed id=44648 in 890ms
+2026-12-01 09:16:15,366 INFO [shipments.consumer] job completed id=94834 in 410ms
+2026-12-01 09:16:17,548 INFO [shipments.consumer] job completed id=15700 in 765ms
+2026-12-01 09:16:20,932 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:16:23,875 INFO [shipments.consumer] job completed id=57092 in 450ms
+2026-12-01 09:16:26,722 INFO [shipments.consumer] job completed id=64355 in 846ms
+2026-12-01 09:16:31,073 INFO [shipments.consumer] job completed id=42538 in 893ms
+2026-12-01 09:16:33,732 INFO [shipments.consumer] job completed id=16421 in 205ms
+2026-12-01 09:16:37,323 INFO [shipments.consumer] job picked up id=36359
+2026-12-01 09:16:39,705 INFO [shipments.consumer] job completed id=18267 in 366ms
+2026-12-01 09:16:42,895 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:16:46,195 INFO [shipments.consumer] job completed id=44680 in 333ms
+2026-12-01 09:16:50,157 INFO [shipments.consumer] job picked up id=30635
+2026-12-01 09:16:53,863 INFO [shipments.consumer] job picked up id=59802
+2026-12-01 09:16:57,616 INFO [shipments.consumer] job completed id=52091 in 308ms
+2026-12-01 09:16:59,878 INFO [shipments.consumer] job picked up id=75617
+2026-12-01 09:17:04,015 INFO [shipments.consumer] job completed id=86182 in 843ms
+2026-12-01 09:17:08,129 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:12,682 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:16,607 INFO [shipments.consumer] job picked up id=53165
+2026-12-01 09:17:20,055 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:24,901 INFO [shipments.consumer] job completed id=87445 in 461ms
+2026-12-01 09:17:29,672 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:33,017 INFO [shipments.consumer] job picked up id=81907
+2026-12-01 09:17:37,428 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:42,018 INFO [shipments.consumer] job picked up id=56320
+2026-12-01 09:17:45,484 INFO [shipments.consumer] job picked up id=10534
+2026-12-01 09:17:49,758 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:54,452 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:56,923 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:17:59,290 INFO [shipments.consumer] job completed id=93204 in 820ms
+2026-12-01 09:18:03,816 INFO [shipments.consumer] job picked up id=40473
+2026-12-01 09:18:07,335 INFO [shipments.consumer] job picked up id=68107
+2026-12-01 09:18:12,264 INFO [shipments.consumer] job picked up id=55674
+2026-12-01 09:18:16,089 INFO [shipments.consumer] job completed id=99614 in 573ms
+2026-12-01 09:18:18,478 INFO [shipments.consumer] job picked up id=48141
+2026-12-01 09:18:22,487 INFO [shipments.consumer] job picked up id=78409
+2026-12-01 09:18:25,906 INFO [shipments.consumer] job completed id=14080 in 828ms
+2026-12-01 09:18:29,012 INFO [shipments.consumer] job completed id=47399 in 778ms
+2026-12-01 09:18:33,334 INFO [shipments.consumer] job picked up id=51307
+2026-12-01 09:18:35,451 INFO [shipments.consumer] job completed id=27286 in 302ms
+2026-12-01 09:18:38,307 INFO [shipments.consumer] job completed id=37966 in 838ms
+2026-12-01 09:18:42,806 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:18:45,956 INFO [shipments.consumer] job completed id=20579 in 378ms
+2026-12-01 09:18:50,771 INFO [shipments.consumer] job picked up id=57124
+2026-12-01 09:18:55,374 INFO [shipments.consumer] job picked up id=76812
+2026-12-01 09:18:57,981 INFO [shipments.consumer] job completed id=11770 in 241ms
+2026-12-01 09:19:00,225 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:19:03,778 INFO [shipments.consumer] job completed id=30062 in 277ms
+2026-12-01 09:19:08,409 INFO [shipments.consumer] job picked up id=97820
+2026-12-01 09:19:11,300 INFO [shipments.consumer] job picked up id=35283
+2026-12-01 09:19:13,580 INFO [shipments.consumer] job picked up id=27152
+2026-12-01 09:19:17,376 INFO [shipments.consumer] job completed id=96592 in 31ms
+2026-12-01 09:19:19,992 INFO [shipments.consumer] job picked up id=75792
+2026-12-01 09:19:22,702 INFO [shipments.consumer] job completed id=23881 in 350ms
+2026-12-01 09:19:25,726 INFO [shipments.consumer] job picked up id=69027
+2026-12-01 09:19:30,100 INFO [shipments.consumer] job picked up id=91884
+2026-12-01 09:19:34,535 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:19:36,831 INFO [shipments.consumer] job completed id=69721 in 223ms
+2026-12-01 09:19:41,634 INFO [shipments.consumer] job picked up id=96753
+2026-12-01 09:19:43,746 INFO [shipments.consumer] job picked up id=76266
+2026-12-01 09:19:47,862 INFO [shipments.consumer] job completed id=88993 in 451ms
+2026-12-01 09:19:51,020 INFO [shipments.consumer] job picked up id=36375
+2026-12-01 09:19:53,496 INFO [shipments.consumer] job picked up id=53900
+2026-12-01 09:19:57,114 INFO [shipments.consumer] job completed id=68854 in 463ms
+2026-12-01 09:19:59,524 INFO [shipments.consumer] job picked up id=43992
+2026-12-01 09:20:03,439 INFO [shipments.consumer] job picked up id=41523
+2026-12-01 09:20:08,200 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:20:12,681 INFO [shipments.consumer] job picked up id=57456
+2026-12-01 09:20:14,981 INFO [shipments.consumer] job completed id=78737 in 175ms
+2026-12-01 09:20:18,467 INFO [shipments.consumer] job picked up id=20872
+2026-12-01 09:20:21,872 INFO [shipments.consumer] job picked up id=71996
+2026-12-01 09:20:25,953 INFO [shipments.consumer] job picked up id=51398
+2026-12-01 09:20:29,729 INFO [shipments.consumer] job picked up id=86139
+2026-12-01 09:20:34,700 INFO [shipments.consumer] job completed id=72868 in 799ms
+2026-12-01 09:20:38,493 INFO [shipments.consumer] job completed id=14771 in 463ms
+2026-12-01 09:20:42,528 INFO [shipments.consumer] job picked up id=40889
+2026-12-01 09:20:46,744 INFO [shipments.consumer] job picked up id=43068
+2026-12-01 09:20:50,967 INFO [shipments.consumer] job completed id=64676 in 352ms
+2026-12-01 09:20:54,229 INFO [shipments.consumer] job completed id=16064 in 85ms
+2026-12-01 09:20:58,210 INFO [shipments.consumer] job completed id=91457 in 386ms
+2026-12-01 09:21:01,385 INFO [shipments.consumer] job completed id=83393 in 79ms
+2026-12-01 09:21:06,236 INFO [shipments.consumer] job completed id=60379 in 463ms
+2026-12-01 09:21:09,816 INFO [shipments.consumer] job picked up id=87900
+2026-12-01 09:21:13,364 INFO [shipments.consumer] job picked up id=60652
+2026-12-01 09:21:16,626 INFO [shipments.consumer] job picked up id=46646
+2026-12-01 09:21:20,306 INFO [shipments.consumer] job completed id=58194 in 65ms
+2026-12-01 09:21:24,541 INFO [shipments.consumer] job completed id=38839 in 33ms
+2026-12-01 09:21:27,710 INFO [shipments.consumer] job picked up id=84123
+2026-12-01 09:21:30,454 INFO [shipments.consumer] job picked up id=71635
+2026-12-01 09:21:33,517 INFO [shipments.consumer] job completed id=30742 in 623ms
+2026-12-01 09:21:36,103 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:21:40,141 INFO [shipments.consumer] job picked up id=57798
+2026-12-01 09:21:43,588 INFO [shipments.consumer] job completed id=23555 in 341ms
+2026-12-01 09:21:47,997 INFO [shipments.consumer] job completed id=14854 in 434ms
+2026-12-01 09:21:50,321 INFO [shipments.consumer] job picked up id=59424
+2026-12-01 09:21:54,986 INFO [shipments.consumer] job picked up id=41659
+2026-12-01 09:21:58,318 INFO [shipments.consumer] job completed id=72920 in 87ms
+2026-12-01 09:22:02,305 INFO [shipments.consumer] job completed id=43182 in 56ms
+2026-12-01 09:22:06,960 INFO [shipments.consumer] job completed id=59058 in 566ms
+2026-12-01 09:22:09,761 INFO [shipments.consumer] job picked up id=39563
+2026-12-01 09:22:13,054 INFO [shipments.consumer] job picked up id=74968
+2026-12-01 09:22:17,486 INFO [shipments.consumer] job completed id=67931 in 714ms
+2026-12-01 09:22:21,321 INFO [shipments.consumer] job completed id=91826 in 319ms
+2026-12-01 09:22:24,586 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:22:28,580 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:22:32,700 INFO [shipments.consumer] job picked up id=47614
+2026-12-01 09:22:34,996 INFO [shipments.consumer] job completed id=78732 in 192ms
+2026-12-01 09:22:38,577 INFO [shipments.consumer] job completed id=79117 in 42ms
+2026-12-01 09:22:40,626 INFO [shipments.consumer] job picked up id=95226
+2026-12-01 09:22:44,790 INFO [shipments.consumer] job picked up id=70640
+2026-12-01 09:22:49,357 INFO [shipments.consumer] job picked up id=42359
+2026-12-01 09:22:53,411 INFO [shipments.consumer] job picked up id=25137
+2026-12-01 09:22:55,624 INFO [shipments.consumer] job completed id=62569 in 138ms
+2026-12-01 09:22:59,276 INFO [shipments.consumer] job picked up id=10906
+2026-12-01 09:23:00,000 WARNING [shipments.consumer] consumer lag on orders is 46179 messages
+2026-12-01 09:23:03,407 INFO [shipments.consumer] job picked up id=63788
+2026-12-01 09:23:06,071 INFO [shipments.consumer] job completed id=46299 in 702ms
+2026-12-01 09:23:10,766 INFO [shipments.consumer] job completed id=37368 in 43ms
+2026-12-01 09:23:14,946 INFO [shipments.consumer] job picked up id=79605
+2026-12-01 09:23:18,657 INFO [shipments.consumer] job completed id=43480 in 629ms
+2026-12-01 09:23:22,842 INFO [shipments.consumer] job completed id=39358 in 107ms
+2026-12-01 09:23:25,505 INFO [shipments.consumer] job picked up id=16451
+2026-12-01 09:23:28,998 INFO [shipments.consumer] job completed id=93333 in 784ms
+2026-12-01 09:23:31,529 INFO [shipments.consumer] job completed id=89613 in 667ms
+2026-12-01 09:23:35,726 INFO [shipments.consumer] job picked up id=14280
+2026-12-01 09:23:37,975 INFO [shipments.consumer] job completed id=49273 in 851ms
+2026-12-01 09:23:41,924 WARNING [shipments.consumer] consumer lag on orders is 17360 messages
+2026-12-01 09:23:42,715 INFO [shipments.consumer] job picked up id=50588
+2026-12-01 09:23:47,577 INFO [shipments.consumer] job picked up id=75852
+2026-12-01 09:23:49,675 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:23:52,565 INFO [shipments.consumer] job picked up id=15281
+2026-12-01 09:23:57,153 INFO [shipments.consumer] job picked up id=79262
+2026-12-01 09:24:01,141 INFO [shipments.consumer] job picked up id=34887
+2026-12-01 09:24:04,260 INFO [shipments.consumer] job completed id=12432 in 624ms
+2026-12-01 09:24:07,978 INFO [shipments.consumer] job completed id=43222 in 527ms
+2026-12-01 09:24:10,543 INFO [shipments.consumer] job completed id=10826 in 334ms
+2026-12-01 09:24:14,696 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:24:19,082 INFO [shipments.consumer] job completed id=89124 in 262ms
+2026-12-01 09:24:22,827 INFO [shipments.consumer] job completed id=56527 in 620ms
+2026-12-01 09:24:27,512 INFO [shipments.consumer] job completed id=41964 in 592ms
+2026-12-01 09:24:30,381 WARNING [shipments.consumer] consumer lag on orders is 46925 messages
+2026-12-01 09:24:32,257 INFO [shipments.consumer] job picked up id=56090
+2026-12-01 09:24:34,310 INFO [shipments.consumer] job picked up id=68925
+2026-12-01 09:24:36,485 INFO [shipments.consumer] job completed id=77017 in 40ms
+2026-12-01 09:24:40,999 INFO [shipments.consumer] job completed id=87184 in 766ms
+2026-12-01 09:24:44,199 WARNING [shipments.consumer] retrying job id=74571 after transient error (attempt 1)
+2026-12-01 09:24:46,911 INFO [shipments.consumer] job completed id=68067 in 253ms
+2026-12-01 09:24:50,793 INFO [shipments.consumer] job completed id=21587 in 260ms
+2026-12-01 09:24:55,643 INFO [shipments.consumer] job picked up id=24768
+2026-12-01 09:24:58,963 INFO [shipments.consumer] job completed id=34187 in 742ms
+2026-12-01 09:25:01,267 INFO [shipments.consumer] job picked up id=88727
+2026-12-01 09:25:04,256 INFO [shipments.consumer] job picked up id=99372
+2026-12-01 09:25:07,121 INFO [shipments.consumer] job completed id=64655 in 363ms
+2026-12-01 09:25:11,802 INFO [shipments.consumer] job picked up id=98236
+2026-12-01 09:25:15,826 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:25:18,505 INFO [shipments.consumer] job picked up id=86044
+2026-12-01 09:25:23,412 INFO [shipments.consumer] job picked up id=43741
+2026-12-01 09:25:27,925 INFO [shipments.consumer] job picked up id=39773
+2026-12-01 09:25:29,169 WARNING [shipments.consumer] consumer lag on orders is 51417 messages
+2026-12-01 09:25:32,731 INFO [shipments.consumer] job completed id=52857 in 733ms
+2026-12-01 09:25:36,209 INFO [shipments.consumer] job completed id=53982 in 189ms
+2026-12-01 09:25:40,085 INFO [shipments.consumer] job completed id=20930 in 748ms
+2026-12-01 09:25:44,621 INFO [shipments.consumer] job picked up id=85352
+2026-12-01 09:25:47,631 INFO [shipments.consumer] job picked up id=26261
+2026-12-01 09:25:50,421 INFO [shipments.consumer] job picked up id=13074
+2026-12-01 09:25:55,037 INFO [shipments.consumer] job completed id=73149 in 580ms
+2026-12-01 09:25:59,640 INFO [shipments.consumer] job completed id=42419 in 805ms
+2026-12-01 09:26:04,439 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:26:08,026 INFO [shipments.consumer] job completed id=33594 in 651ms
+2026-12-01 09:26:11,539 INFO [shipments.consumer] job completed id=66102 in 854ms
+2026-12-01 09:26:15,455 WARNING [shipments.consumer] consumer lag on orders is 67225 messages
+2026-12-01 09:26:15,621 INFO [shipments.consumer] job picked up id=20298
+2026-12-01 09:26:19,337 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:26:21,584 INFO [shipments.consumer] job completed id=82499 in 332ms
+2026-12-01 09:26:24,074 INFO [shipments.consumer] job completed id=75287 in 527ms
+2026-12-01 09:26:28,239 INFO [shipments.consumer] job completed id=92476 in 248ms
+2026-12-01 09:26:31,649 INFO [shipments.consumer] job picked up id=78416
+2026-12-01 09:26:34,657 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:26:39,621 INFO [shipments.consumer] job picked up id=56176
+2026-12-01 09:26:43,968 INFO [shipments.consumer] job completed id=14291 in 626ms
+2026-12-01 09:26:48,345 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:26:51,003 INFO [shipments.consumer] job picked up id=84326
+2026-12-01 09:26:53,162 INFO [shipments.consumer] job picked up id=44885
+2026-12-01 09:26:57,702 INFO [shipments.consumer] job completed id=78563 in 778ms
+2026-12-01 09:26:59,905 INFO [shipments.consumer] job picked up id=72062
+2026-12-01 09:27:03,810 INFO [shipments.consumer] job picked up id=86218
+2026-12-01 09:27:07,671 INFO [shipments.consumer] job completed id=79270 in 566ms
+2026-12-01 09:27:10,146 INFO [shipments.consumer] job picked up id=38004
+2026-12-01 09:27:13,540 WARNING [shipments.consumer] consumer lag on orders is 19970 messages
+2026-12-01 09:27:14,829 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:27:18,337 INFO [shipments.consumer] job completed id=74829 in 827ms
+2026-12-01 09:27:21,621 INFO [shipments.consumer] job picked up id=38627
+2026-12-01 09:27:24,888 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:27:29,014 INFO [shipments.consumer] job completed id=71042 in 327ms
+2026-12-01 09:27:31,497 INFO [shipments.consumer] job completed id=54450 in 717ms
+2026-12-01 09:27:36,098 INFO [shipments.consumer] job completed id=24731 in 80ms
+2026-12-01 09:27:40,415 WARNING [shipments.consumer] retrying job id=83432 after transient error (attempt 1)
+2026-12-01 09:27:43,778 WARNING [shipments.consumer] retrying job id=47289 after transient error (attempt 1)
+2026-12-01 09:27:46,824 INFO [shipments.consumer] job completed id=76058 in 417ms
+2026-12-01 09:27:48,884 INFO [shipments.consumer] job completed id=80726 in 553ms
+2026-12-01 09:27:50,940 INFO [shipments.consumer] job picked up id=13883
+2026-12-01 09:27:53,669 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:27:57,195 INFO [shipments.consumer] job picked up id=46437
+2026-12-01 09:27:59,369 WARNING [shipments.consumer] consumer lag on orders is 85051 messages
+2026-12-01 09:28:02,103 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:28:05,650 INFO [shipments.consumer] job completed id=22237 in 373ms
+2026-12-01 09:28:08,068 INFO [shipments.consumer] job picked up id=95788
+2026-12-01 09:28:11,159 INFO [shipments.consumer] job picked up id=36230
+2026-12-01 09:28:14,156 INFO [shipments.consumer] job completed id=70632 in 159ms
+2026-12-01 09:28:18,453 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:28:22,211 INFO [shipments.consumer] job picked up id=25487
+2026-12-01 09:28:24,798 INFO [shipments.consumer] job picked up id=87819
+2026-12-01 09:28:28,910 INFO [shipments.consumer] job completed id=80468 in 606ms
+2026-12-01 09:28:32,716 INFO [shipments.consumer] job picked up id=96619
+2026-12-01 09:28:35,273 INFO [shipments.consumer] job picked up id=50516
+2026-12-01 09:28:37,511 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:28:42,462 INFO [shipments.consumer] job completed id=16865 in 655ms
+2026-12-01 09:28:45,201 INFO [shipments.consumer] job picked up id=85693
+2026-12-01 09:28:50,129 INFO [shipments.consumer] job completed id=98702 in 719ms
+2026-12-01 09:28:54,879 INFO [shipments.consumer] job picked up id=64496
+2026-12-01 09:28:57,817 WARNING [shipments.consumer] consumer lag on orders is 83233 messages
+2026-12-01 09:28:59,263 INFO [shipments.consumer] job completed id=29633 in 874ms
+2026-12-01 09:29:01,987 INFO [shipments.consumer] job picked up id=30267
+2026-12-01 09:29:05,125 INFO [shipments.consumer] job picked up id=81541
+2026-12-01 09:29:08,733 INFO [shipments.consumer] job completed id=92831 in 547ms
+2026-12-01 09:29:11,050 INFO [shipments.consumer] job completed id=88495 in 813ms
+2026-12-01 09:29:13,550 INFO [shipments.consumer] job completed id=25356 in 829ms
+2026-12-01 09:29:17,457 INFO [shipments.consumer] job completed id=80537 in 463ms
+2026-12-01 09:29:21,148 INFO [shipments.consumer] job picked up id=15614
+2026-12-01 09:29:24,296 INFO [shipments.consumer] job completed id=60152 in 642ms
+2026-12-01 09:29:27,377 INFO [shipments.consumer] job picked up id=48243
+2026-12-01 09:29:31,079 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:29:34,952 INFO [shipments.consumer] job completed id=38922 in 148ms
+2026-12-01 09:29:37,162 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:29:39,368 INFO [shipments.consumer] job picked up id=98605
+2026-12-01 09:29:43,235 INFO [shipments.consumer] job picked up id=83184
+2026-12-01 09:29:46,212 INFO [shipments.consumer] job completed id=22185 in 464ms
+2026-12-01 09:29:46,742 WARNING [shipments.consumer] consumer lag on orders is 71580 messages
+2026-12-01 09:29:48,483 INFO [shipments.consumer] job completed id=46425 in 323ms
+2026-12-01 09:29:52,044 INFO [shipments.consumer] job picked up id=62342
+2026-12-01 09:29:54,951 INFO [shipments.consumer] job picked up id=36657
+2026-12-01 09:29:57,617 INFO [shipments.consumer] job completed id=50479 in 385ms
+2026-12-01 09:29:59,874 INFO [shipments.consumer] job picked up id=75079
+2026-12-01 09:30:03,808 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:30:08,599 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:30:12,028 INFO [shipments.consumer] job completed id=92602 in 68ms
+2026-12-01 09:30:15,689 INFO [shipments.consumer] job completed id=48407 in 159ms
+2026-12-01 09:30:18,791 INFO [shipments.consumer] job picked up id=51170
+2026-12-01 09:30:22,284 WARNING [shipments.consumer] retrying job id=42000 after transient error (attempt 1)
+2026-12-01 09:30:26,462 INFO [shipments.consumer] job completed id=85629 in 616ms
+2026-12-01 09:30:29,490 WARNING [shipments.consumer] consumer lag on orders is 55821 messages
+2026-12-01 09:30:30,171 INFO [shipments.consumer] job picked up id=18877
+2026-12-01 09:30:34,846 WARNING [shipments.consumer] retrying job id=72565 after transient error (attempt 1)
+2026-12-01 09:30:37,496 INFO [shipments.consumer] job completed id=66575 in 830ms
+2026-12-01 09:30:41,599 INFO [shipments.consumer] job picked up id=10344
+2026-12-01 09:30:43,714 INFO [shipments.consumer] job picked up id=83356
+2026-12-01 09:30:48,696 INFO [shipments.consumer] job picked up id=69615
+2026-12-01 09:30:52,687 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:30:57,103 INFO [shipments.consumer] job picked up id=55378
+2026-12-01 09:31:00,388 INFO [shipments.consumer] job picked up id=46590
+2026-12-01 09:31:04,755 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:31:09,093 INFO [shipments.consumer] job completed id=89252 in 328ms
+2026-12-01 09:31:12,882 INFO [shipments.consumer] job picked up id=98399
+2026-12-01 09:31:16,815 INFO [shipments.consumer] job completed id=94951 in 556ms
+2026-12-01 09:31:19,724 INFO [shipments.consumer] job picked up id=20790
+2026-12-01 09:31:22,069 WARNING [shipments.consumer] retrying job id=58303 after transient error (attempt 1)
+2026-12-01 09:31:24,447 WARNING [shipments.consumer] consumer lag on orders is 38723 messages
+2026-12-01 09:31:24,459 INFO [shipments.consumer] job picked up id=21687
+2026-12-01 09:31:27,583 INFO [shipments.consumer] job completed id=31718 in 569ms
+2026-12-01 09:31:30,279 WARNING [shipments.consumer] retrying job id=26717 after transient error (attempt 1)
+2026-12-01 09:31:34,184 INFO [shipments.consumer] job completed id=32858 in 788ms
+2026-12-01 09:31:36,689 INFO [shipments.consumer] job picked up id=23065
+2026-12-01 09:31:41,320 INFO [shipments.consumer] job picked up id=57884
+2026-12-01 09:31:44,792 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:31:46,967 INFO [shipments.consumer] job picked up id=28444
+2026-12-01 09:31:50,333 INFO [shipments.consumer] job picked up id=78214
+2026-12-01 09:31:53,943 INFO [shipments.consumer] job picked up id=96517
+2026-12-01 09:31:58,475 INFO [shipments.consumer] job completed id=22833 in 492ms
+2026-12-01 09:32:02,801 INFO [shipments.consumer] job completed id=77105 in 632ms
+2026-12-01 09:32:04,634 WARNING [shipments.consumer] consumer lag on orders is 25831 messages
+2026-12-01 09:32:05,368 INFO [shipments.consumer] job completed id=69692 in 579ms
+2026-12-01 09:32:07,882 INFO [shipments.consumer] job picked up id=15487
+2026-12-01 09:32:11,619 INFO [shipments.consumer] job picked up id=22208
+2026-12-01 09:32:14,387 INFO [shipments.consumer] job picked up id=72054
+2026-12-01 09:32:18,743 INFO [shipments.consumer] job picked up id=30414
+2026-12-01 09:32:21,355 INFO [shipments.consumer] job completed id=68043 in 32ms
+2026-12-01 09:32:25,370 INFO [shipments.consumer] job completed id=41103 in 412ms
+2026-12-01 09:32:28,265 INFO [shipments.consumer] job completed id=40921 in 338ms
+2026-12-01 09:32:31,159 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:32:33,489 INFO [shipments.consumer] job completed id=37032 in 408ms
+2026-12-01 09:32:36,468 INFO [shipments.consumer] job completed id=19797 in 100ms
+2026-12-01 09:32:38,657 INFO [shipments.consumer] job completed id=16787 in 300ms
+2026-12-01 09:32:39,177 WARNING [shipments.consumer] consumer lag on orders is 83126 messages
+2026-12-01 09:32:42,127 INFO [shipments.consumer] job completed id=52034 in 894ms
+2026-12-01 09:32:46,559 WARNING [shipments.consumer] retrying job id=77336 after transient error (attempt 1)
+2026-12-01 09:32:50,416 INFO [shipments.consumer] job picked up id=35653
+2026-12-01 09:32:54,270 INFO [shipments.consumer] job completed id=37235 in 837ms
+2026-12-01 09:32:57,240 INFO [shipments.consumer] job completed id=36817 in 105ms
+2026-12-01 09:32:59,508 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:33:02,604 INFO [shipments.consumer] job picked up id=48415
+2026-12-01 09:33:06,328 INFO [shipments.consumer] job completed id=78574 in 493ms
+2026-12-01 09:33:09,483 WARNING [shipments.consumer] consumer lag on orders is 54084 messages
+2026-12-01 09:33:10,617 INFO [shipments.consumer] job completed id=69805 in 194ms
+2026-12-01 09:33:12,719 INFO [shipments.consumer] job picked up id=16646
+2026-12-01 09:33:14,983 INFO [shipments.consumer] job picked up id=35234
+2026-12-01 09:33:19,300 WARNING [shipments.consumer] retrying job id=99458 after transient error (attempt 1)
+2026-12-01 09:33:22,526 INFO [shipments.consumer] job picked up id=98679
+2026-12-01 09:33:24,767 INFO [shipments.consumer] job completed id=64417 in 174ms
+2026-12-01 09:33:29,717 INFO [shipments.consumer] job completed id=53372 in 106ms
+2026-12-01 09:33:33,294 INFO [shipments.consumer] job picked up id=53686
+2026-12-01 09:33:38,041 INFO [shipments.consumer] job picked up id=52138
+2026-12-01 09:33:42,069 INFO [shipments.consumer] job picked up id=23255
+2026-12-01 09:33:44,499 WARNING [shipments.consumer] consumer lag on orders is 13764 messages
+2026-12-01 09:33:45,439 INFO [shipments.consumer] job completed id=63410 in 603ms
+2026-12-01 09:33:48,726 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:33:51,690 WARNING [shipments.consumer] retrying job id=10404 after transient error (attempt 1)
+2026-12-01 09:33:54,842 INFO [shipments.consumer] job picked up id=25206
+2026-12-01 09:33:58,216 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:34:01,811 INFO [shipments.consumer] job completed id=10830 in 810ms
+2026-12-01 09:34:04,978 INFO [shipments.consumer] job completed id=59049 in 336ms
+2026-12-01 09:34:09,004 INFO [shipments.consumer] job picked up id=55176
+2026-12-01 09:34:13,783 INFO [shipments.consumer] job completed id=24509 in 45ms
+2026-12-01 09:34:18,351 INFO [shipments.consumer] job picked up id=62359
+2026-12-01 09:34:20,956 INFO [shipments.consumer] job completed id=12270 in 313ms
+2026-12-01 09:34:25,285 INFO [shipments.consumer] job picked up id=27041
+2026-12-01 09:34:30,176 INFO [shipments.consumer] job picked up id=43340
+2026-12-01 09:34:33,404 INFO [shipments.consumer] job picked up id=76561
+2026-12-01 09:34:33,482 WARNING [shipments.consumer] consumer lag on orders is 50185 messages
+2026-12-01 09:34:36,989 INFO [shipments.consumer] job picked up id=46627
+2026-12-01 09:34:39,238 INFO [shipments.consumer] job picked up id=30850
+2026-12-01 09:34:43,781 INFO [shipments.consumer] job picked up id=82272
+2026-12-01 09:34:47,197 INFO [shipments.consumer] job picked up id=60408
+2026-12-01 09:34:51,989 INFO [shipments.consumer] job picked up id=24023
+2026-12-01 09:34:55,020 INFO [shipments.consumer] job picked up id=85101
+2026-12-01 09:34:58,461 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:35:03,234 INFO [shipments.consumer] job picked up id=66454
+2026-12-01 09:35:07,592 INFO [shipments.consumer] job picked up id=60700
+2026-12-01 09:35:11,614 INFO [shipments.consumer] job picked up id=44883
+2026-12-01 09:35:13,694 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:35:13,809 WARNING [shipments.consumer] consumer lag on orders is 41278 messages
+2026-12-01 09:35:16,239 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:35:20,288 INFO [shipments.consumer] job picked up id=58375
+2026-12-01 09:35:24,498 INFO [shipments.consumer] job completed id=10263 in 324ms
+2026-12-01 09:35:28,730 INFO [shipments.consumer] job picked up id=79851
+2026-12-01 09:35:31,412 INFO [shipments.consumer] job completed id=55436 in 675ms
+2026-12-01 09:35:35,544 INFO [shipments.consumer] job completed id=46266 in 652ms
+2026-12-01 09:35:39,272 INFO [shipments.consumer] job picked up id=76974
+2026-12-01 09:35:44,225 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:35:46,634 INFO [shipments.consumer] job completed id=86405 in 514ms
+2026-12-01 09:35:49,625 INFO [shipments.consumer] job completed id=70267 in 532ms
+2026-12-01 09:35:50,671 WARNING [shipments.consumer] consumer lag on orders is 66656 messages
+2026-12-01 09:35:54,479 INFO [shipments.consumer] job completed id=40242 in 716ms
+2026-12-01 09:35:58,167 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:36:02,332 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:36:05,703 INFO [shipments.consumer] job completed id=83696 in 190ms
+2026-12-01 09:36:08,098 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:36:12,234 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:36:16,934 INFO [shipments.consumer] job picked up id=84101
+2026-12-01 09:36:19,922 INFO [shipments.consumer] job completed id=44320 in 502ms
+2026-12-01 09:36:22,573 INFO [shipments.consumer] job completed id=30892 in 378ms
+2026-12-01 09:36:27,037 INFO [shipments.consumer] job picked up id=97125
+2026-12-01 09:36:30,670 INFO [shipments.consumer] job picked up id=21880
+2026-12-01 09:36:33,926 INFO [shipments.consumer] job completed id=99459 in 550ms
+2026-12-01 09:36:36,440 INFO [shipments.consumer] job picked up id=47844
+2026-12-01 09:36:38,045 WARNING [shipments.consumer] consumer lag on orders is 33270 messages
+2026-12-01 09:36:38,633 INFO [shipments.consumer] job picked up id=47151
+2026-12-01 09:36:43,174 INFO [shipments.consumer] job picked up id=41804
+2026-12-01 09:36:48,012 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:36:50,419 INFO [shipments.consumer] job completed id=24515 in 384ms
+2026-12-01 09:36:53,790 INFO [shipments.consumer] job completed id=19396 in 621ms
+2026-12-01 09:36:56,555 INFO [shipments.consumer] job picked up id=39430
+2026-12-01 09:37:01,432 INFO [shipments.consumer] job completed id=56573 in 221ms
+2026-12-01 09:37:05,986 INFO [shipments.consumer] job picked up id=40173
+2026-12-01 09:37:09,026 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:37:11,502 INFO [shipments.consumer] job picked up id=50336
+2026-12-01 09:37:15,969 INFO [shipments.consumer] job picked up id=13136
+2026-12-01 09:37:19,269 INFO [shipments.consumer] job picked up id=73011
+2026-12-01 09:37:23,593 INFO [shipments.consumer] job picked up id=89603
+2026-12-01 09:37:25,812 WARNING [shipments.consumer] consumer lag on orders is 43557 messages
+2026-12-01 09:37:27,121 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:37:30,636 INFO [shipments.consumer] job completed id=72615 in 760ms
+2026-12-01 09:37:32,896 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:37:35,209 INFO [shipments.consumer] job completed id=51298 in 140ms
+2026-12-01 09:37:39,514 INFO [shipments.consumer] job picked up id=51057
+2026-12-01 09:37:42,732 INFO [shipments.consumer] job completed id=41304 in 210ms
+2026-12-01 09:37:46,384 INFO [shipments.consumer] job completed id=23043 in 883ms
+2026-12-01 09:37:49,483 INFO [shipments.consumer] job picked up id=21543
+2026-12-01 09:37:52,501 INFO [shipments.consumer] job picked up id=57201
+2026-12-01 09:37:55,590 INFO [shipments.consumer] job completed id=33614 in 794ms
+2026-12-01 09:37:57,783 WARNING [shipments.consumer] consumer lag on orders is 46583 messages
+2026-12-01 09:37:58,102 INFO [shipments.consumer] job completed id=35405 in 182ms
+2026-12-01 09:38:00,411 INFO [shipments.consumer] job picked up id=39192
+2026-12-01 09:38:04,922 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:38:09,462 INFO [shipments.consumer] job completed id=66061 in 530ms
+2026-12-01 09:38:13,198 INFO [shipments.consumer] job completed id=41463 in 232ms
+2026-12-01 09:38:16,456 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:38:19,031 INFO [shipments.consumer] job completed id=32562 in 559ms
+2026-12-01 09:38:22,785 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:38:27,656 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:38:29,996 INFO [shipments.consumer] job completed id=53386 in 113ms
+2026-12-01 09:38:34,329 INFO [shipments.consumer] job completed id=76421 in 687ms
+2026-12-01 09:38:39,141 INFO [shipments.consumer] job picked up id=63537
+2026-12-01 09:38:43,726 INFO [shipments.consumer] job completed id=61489 in 620ms
+2026-12-01 09:38:46,967 INFO [shipments.consumer] job completed id=21276 in 584ms
+2026-12-01 09:38:50,557 WARNING [shipments.consumer] retrying job id=45495 after transient error (attempt 1)
+2026-12-01 09:38:50,902 WARNING [shipments.consumer] consumer lag on orders is 81245 messages
+2026-12-01 09:38:55,334 INFO [shipments.consumer] job completed id=90545 in 540ms
+2026-12-01 09:38:58,812 INFO [shipments.consumer] job completed id=41182 in 725ms
+2026-12-01 09:39:02,445 INFO [shipments.consumer] job completed id=14277 in 864ms
+2026-12-01 09:39:06,512 INFO [shipments.consumer] job picked up id=55422
+2026-12-01 09:39:10,344 INFO [shipments.consumer] job completed id=67662 in 853ms
+2026-12-01 09:39:15,176 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:39:17,205 INFO [shipments.consumer] job picked up id=52477
+2026-12-01 09:39:19,860 INFO [shipments.consumer] job picked up id=59554
+2026-12-01 09:39:23,267 INFO [shipments.consumer] job picked up id=88800
+2026-12-01 09:39:25,942 INFO [shipments.consumer] job picked up id=19716
+2026-12-01 09:39:26,111 WARNING [shipments.consumer] consumer lag on orders is 70907 messages
+2026-12-01 09:39:28,702 INFO [shipments.consumer] job completed id=28611 in 284ms
+2026-12-01 09:39:30,843 INFO [shipments.consumer] job completed id=76109 in 46ms
+2026-12-01 09:39:34,741 INFO [shipments.consumer] job picked up id=94642
+2026-12-01 09:39:37,030 INFO [shipments.consumer] job picked up id=75762
+2026-12-01 09:39:41,168 INFO [shipments.consumer] job completed id=29699 in 644ms
+2026-12-01 09:39:46,103 INFO [shipments.consumer] job completed id=28810 in 82ms
+2026-12-01 09:39:50,616 INFO [shipments.consumer] job picked up id=12075
+2026-12-01 09:39:53,566 INFO [shipments.consumer] job completed id=75494 in 442ms
+2026-12-01 09:39:57,909 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:40:02,141 WARNING [shipments.consumer] retrying job id=12056 after transient error (attempt 1)
+2026-12-01 09:40:04,830 INFO [shipments.consumer] job completed id=60908 in 808ms
+2026-12-01 09:40:07,374 INFO [shipments.consumer] job picked up id=78091
+2026-12-01 09:40:12,235 INFO [shipments.consumer] job picked up id=97566
+2026-12-01 09:40:14,341 INFO [shipments.consumer] job completed id=61589 in 92ms
+2026-12-01 09:40:16,873 INFO [shipments.consumer] job completed id=14128 in 376ms
+2026-12-01 09:40:17,315 WARNING [shipments.consumer] consumer lag on orders is 47722 messages
+2026-12-01 09:40:21,368 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:40:23,958 INFO [shipments.consumer] job completed id=19727 in 717ms
+2026-12-01 09:40:26,532 INFO [shipments.consumer] job picked up id=44230
+2026-12-01 09:40:28,537 INFO [shipments.consumer] job completed id=49922 in 669ms
+2026-12-01 09:40:32,817 INFO [shipments.consumer] job picked up id=56683
+2026-12-01 09:40:36,951 INFO [shipments.consumer] job completed id=83010 in 383ms
+2026-12-01 09:40:41,026 INFO [shipments.consumer] job completed id=45655 in 243ms
+2026-12-01 09:40:45,938 INFO [shipments.consumer] job picked up id=83436
+2026-12-01 09:40:50,410 INFO [shipments.consumer] job picked up id=93458
+2026-12-01 09:40:54,004 INFO [shipments.consumer] job completed id=14509 in 253ms
+2026-12-01 09:40:57,948 INFO [shipments.consumer] job picked up id=33540
+2026-12-01 09:41:02,358 INFO [shipments.consumer] job picked up id=15897
+2026-12-01 09:41:05,417 INFO [shipments.consumer] job picked up id=49958
+2026-12-01 09:41:08,471 INFO [shipments.consumer] job picked up id=74852
+2026-12-01 09:41:12,020 WARNING [shipments.consumer] consumer lag on orders is 25119 messages
+2026-12-01 09:41:13,087 INFO [shipments.consumer] job picked up id=11661
+2026-12-01 09:41:15,430 INFO [shipments.consumer] job completed id=46849 in 624ms
+2026-12-01 09:41:20,366 INFO [shipments.consumer] job picked up id=97843
+2026-12-01 09:41:23,853 INFO [shipments.consumer] job completed id=82270 in 619ms
+2026-12-01 09:41:28,642 INFO [shipments.consumer] job picked up id=31636
+2026-12-01 09:41:33,486 INFO [shipments.consumer] job completed id=25858 in 374ms
+2026-12-01 09:41:36,043 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:41:39,760 INFO [shipments.consumer] job completed id=37460 in 593ms
+2026-12-01 09:41:43,867 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:41:45,961 INFO [shipments.consumer] job picked up id=13468
+2026-12-01 09:41:49,602 INFO [shipments.consumer] job completed id=22694 in 878ms
+2026-12-01 09:41:52,378 WARNING [shipments.consumer] consumer lag on orders is 76977 messages
+2026-12-01 09:41:54,110 INFO [shipments.consumer] job picked up id=23052
+2026-12-01 09:41:56,527 INFO [shipments.consumer] job picked up id=60972
+2026-12-01 09:42:01,503 INFO [shipments.consumer] job picked up id=97872
+2026-12-01 09:42:04,051 INFO [shipments.consumer] job completed id=73743 in 306ms
+2026-12-01 09:42:08,047 INFO [shipments.consumer] job completed id=27201 in 406ms
+2026-12-01 09:42:12,502 INFO [shipments.consumer] job picked up id=43384
+2026-12-01 09:42:14,748 INFO [shipments.consumer] job picked up id=64471
+2026-12-01 09:42:18,559 INFO [shipments.consumer] job picked up id=96486
+2026-12-01 09:42:22,002 INFO [shipments.consumer] job completed id=94292 in 530ms
+2026-12-01 09:42:26,809 INFO [shipments.consumer] job completed id=66297 in 155ms
+2026-12-01 09:42:29,947 INFO [shipments.consumer] job picked up id=74971
+2026-12-01 09:42:33,894 INFO [shipments.consumer] job completed id=30469 in 713ms
+2026-12-01 09:42:35,357 WARNING [shipments.consumer] consumer lag on orders is 76026 messages
+2026-12-01 09:42:37,356 INFO [shipments.consumer] job picked up id=70155
+2026-12-01 09:42:39,421 INFO [shipments.consumer] job completed id=66584 in 300ms
+2026-12-01 09:42:42,621 INFO [shipments.consumer] job completed id=97957 in 859ms
+2026-12-01 09:42:45,363 INFO [shipments.consumer] job completed id=37618 in 121ms
+2026-12-01 09:42:49,237 INFO [shipments.consumer] job picked up id=63198
+2026-12-01 09:42:52,929 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:42:57,772 INFO [shipments.consumer] job picked up id=77093
+2026-12-01 09:43:00,489 INFO [shipments.consumer] job completed id=86772 in 87ms
+2026-12-01 09:43:04,432 INFO [shipments.consumer] job completed id=69673 in 331ms
+2026-12-01 09:43:08,933 INFO [shipments.consumer] job picked up id=63576
+2026-12-01 09:43:13,523 INFO [shipments.consumer] job picked up id=83501
+2026-12-01 09:43:15,996 INFO [shipments.consumer] job picked up id=17319
+2026-12-01 09:43:20,936 INFO [shipments.consumer] job completed id=92921 in 824ms
+2026-12-01 09:43:21,921 WARNING [shipments.consumer] consumer lag on orders is 60071 messages
+2026-12-01 09:43:23,478 INFO [shipments.consumer] job completed id=21700 in 594ms
+2026-12-01 09:43:27,546 INFO [shipments.consumer] job completed id=99924 in 662ms
+2026-12-01 09:43:31,494 INFO [shipments.consumer] job picked up id=86037
+2026-12-01 09:43:34,222 INFO [shipments.consumer] job completed id=65077 in 246ms
+2026-12-01 09:43:38,742 INFO [shipments.consumer] job picked up id=96737
+2026-12-01 09:43:43,155 INFO [shipments.consumer] job picked up id=55094
+2026-12-01 09:43:46,664 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:43:49,072 INFO [shipments.consumer] job completed id=83437 in 245ms
+2026-12-01 09:43:52,352 INFO [shipments.consumer] job completed id=82598 in 455ms
+2026-12-01 09:43:55,617 DEBUG [shipments.consumer] heartbeat ok
+2026-12-01 09:43:57,818 INFO [shipments.consumer] job picked up id=77178
+2026-12-01 09:44:00,842 INFO [shipments.consumer] job picked up id=68451
+2026-12-01 09:44:03,847 INFO [shipments.consumer] job picked up id=82818
+2026-12-01 09:44:07,870 INFO [shipments.consumer] job picked up id=67419
+2026-12-01 09:44:12,232 INFO [shipments.consumer] job picked up id=43927
+2026-12-01 09:44:14,534 INFO [shipments.consumer] job picked up id=63930
+2026-12-01 09:44:16,803 INFO [shipments.consumer] job picked up id=95821
+2026-12-01 09:44:19,431 WARNING [shipments.consumer] retrying job id=73298 after transient error (attempt 1)
+2026-12-01 09:44:23,860 INFO [shipments.consumer] job picked up id=74827
+2026-12-01 09:44:27,155 INFO [shipments.consumer] job completed id=56378 in 159ms
+2026-12-01 09:44:30,307 INFO [shipments.consumer] job picked up id=52578
+2026-12-01 09:44:33,835 INFO [shipments.consumer] job completed id=73994 in 155ms
+2026-12-01 09:44:37,914 INFO [shipments.consumer] job picked up id=94234
+2026-12-01 09:44:41,534 INFO [shipments.consumer] job picked up id=23439
+2026-12-01 09:44:45,973 INFO [shipments.consumer] job picked up id=27096
+2026-12-01 09:44:50,023 INFO [shipments.consumer] job picked up id=61764
+2026-12-01 09:44:54,974 INFO [shipments.consumer] job completed id=42136 in 886ms
+2026-12-01 09:44:57,688 INFO [shipments.consumer] job completed id=73608 in 310ms

@@ -1,0 +1,14 @@
+{
+  "id": "bad_deploy",
+  "incident": true,
+  "onset": "2026-11-20T14:15:00.000Z",
+  "root_cause_services": [
+    "checkout-api"
+  ],
+  "root_cause_category": "bad_deployment",
+  "affected_services": [
+    "checkout-api",
+    "gateway"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

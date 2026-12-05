@@ -1,0 +1,1350 @@
+time=2026-12-01T09:00:00.000Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:01.306Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:00:02.562Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:00:04.377Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:06.845Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:08.722Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:11.201Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:12.816Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:14.175Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:15.435Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:00:17.652Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:19.631Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:21.040Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:22.945Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:25.833Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:27.485Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:29.618Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:31.473Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:00:33.635Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:35.484Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:36.796Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:38.774Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:40.258Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:43.248Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:44.491Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:47.165Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:50.039Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:51.297Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:53.377Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:54.710Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:56.064Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:57.794Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:58.822Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:00.912Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:03.303Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:05.116Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:07.720Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:09.948Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:11.799Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:14.266Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:15.642Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:16.830Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:19.094Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:21.860Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:24.260Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:26.694Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:27.832Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:29.727Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:31.617Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:33.712Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:36.343Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:01:37.813Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:39.795Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:42.015Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:43.145Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:44.562Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:47.444Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:48.578Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:50.355Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:52.022Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:01:54.619Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:56.211Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:57.614Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:00.259Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:01.884Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:02:03.950Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:05.568Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:02:08.364Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:10.943Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:02:13.075Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:14.351Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:16.907Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:18.117Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:20.571Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:22.971Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:25.010Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:02:27.424Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:28.913Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:30.987Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:32.970Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:34.721Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:35.834Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:38.423Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:40.093Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:42.678Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:45.382Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:47.715Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:50.597Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:52.598Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:54.318Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:55.734Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:57.712Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:02:58.741Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:00.759Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:02.899Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:04.433Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:06.365Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:08.058Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:10.778Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:12.014Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:13.950Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:16.116Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:18.430Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:20.836Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:22.293Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:23.769Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:26.127Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:28.849Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:30.843Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:32.465Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:35.274Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:37.667Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:03:39.332Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:41.056Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:43.204Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:44.818Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:47.080Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:48.345Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:49.527Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:51.091Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:52.640Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:55.404Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:58.268Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:03:59.327Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:04:01.576Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:02.771Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:04:04.801Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:04:06.262Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:08.079Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:10.566Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:13.367Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:15.998Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:18.070Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:20.894Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:22.503Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:24.247Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:27.246Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:04:29.066Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:30.969Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:33.847Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:36.808Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:04:38.545Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:04:41.100Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:42.601Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:44.295Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:04:45.984Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:04:48.170Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:49.390Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:51.430Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:52.868Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:54.298Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:57.225Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:59.145Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:01.447Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:03.658Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:06.640Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:08.919Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:11.188Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:13.015Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:14.935Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:16.730Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:19.177Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:05:20.886Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:23.813Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:05:25.167Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:27.025Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:28.369Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:31.220Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:33.836Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:35.557Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:37.899Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:40.502Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:43.024Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:44.964Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:46.081Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:48.379Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:49.924Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:52.825Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:55.018Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:05:56.461Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:05:59.115Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:01.156Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:02.606Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:05.394Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:08.280Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:09.325Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:06:10.868Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:13.366Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:14.610Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:15.970Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:18.052Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:06:21.021Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:23.316Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:25.161Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:27.135Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:29.611Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:31.082Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:06:33.320Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:36.259Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:06:38.444Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:39.875Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:41.671Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:43.802Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:06:46.739Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:47.813Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:49.998Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:51.948Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:53.204Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:06:56.025Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:57.940Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:00.243Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:02.328Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:07:04.114Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:07:05.793Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:08.092Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:10.760Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:11.888Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:13.243Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:14.372Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:16.658Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:17.705Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:20.292Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:23.164Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:24.835Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:26.123Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:27.331Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:30.324Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:32.052Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:34.299Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:07:36.383Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:38.695Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:41.692Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:44.033Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:46.274Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:47.355Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:50.061Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:52.689Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:54.528Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:56.762Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:58.908Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:00.732Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:02.051Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:03.610Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:04.943Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:07.425Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:09.455Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:12.192Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:14.022Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:15.489Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:18.247Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:20.257Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:22.027Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:23.741Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:25.662Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:27.947Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:08:29.994Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:32.771Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:35.077Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:37.209Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:40.093Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:08:41.703Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:44.524Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:08:47.398Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:49.927Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:51.359Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:53.865Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:55.276Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:56.302Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:08:57.471Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:08:58.486Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:59.715Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:01.219Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:04.215Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:07.073Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:08.744Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:11.372Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:12.750Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:15.266Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:17.871Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:19.429Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:22.194Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:23.375Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:25.906Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:26.908Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:09:29.416Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:30.667Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:32.603Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:09:34.395Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:35.800Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:37.636Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:40.287Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:42.876Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:44.492Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:45.725Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:48.255Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:51.123Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:53.106Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:55.909Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:57.979Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:00.187Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:01.602Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:02.634Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:04.724Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:05.901Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:07.680Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:08.804Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:10.731Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:12.648Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:14.058Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:17.045Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:19.042Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:20.540Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:22.420Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:24.514Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:26.855Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:29.082Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:30.394Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:31.739Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:34.000Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:35.493Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:36.651Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:10:38.286Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:41.235Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:43.214Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:46.078Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:48.829Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:50.489Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:52.323Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:10:54.577Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:56.269Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:57.553Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:59.796Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:01.879Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:11:03.447Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:11:06.370Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:08.303Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:11:11.151Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:13.078Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:14.995Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:11:17.567Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:20.247Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:11:23.137Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:11:24.217Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:26.183Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:27.671Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:30.061Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:11:32.924Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:35.347Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:36.379Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:11:38.000Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:39.354Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:40.437Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:42.207Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:45.159Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:11:46.184Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:47.712Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:11:49.206Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:11:50.384Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:11:52.572Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:11:54.880Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:56.482Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:59.091Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:12:00.522Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:02.641Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:05.254Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:06.307Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:08.565Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:11.464Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:12.477Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:14.176Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:15.973Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:18.729Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:19.884Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:12:21.636Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:24.182Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:25.981Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:27.515Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:30.297Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:32.287Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:12:34.817Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:36.172Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:37.916Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:40.556Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:41.782Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:43.932Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:45.663Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:47.626Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:49.779Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:12:51.589Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:52.699Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:54.500Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:56.792Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:58.816Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:13:00.080Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:03.076Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:05.860Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:07.949Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:09.741Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:12.636Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:13:14.520Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:17.176Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:20.073Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:22.346Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:13:24.209Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:25.893Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:28.679Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:31.602Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:32.647Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:35.133Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:37.810Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:40.418Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:43.088Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:45.805Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:13:48.318Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:51.159Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:52.955Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:54.232Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:56.891Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:59.114Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:00.813Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:03.514Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:05.345Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:07.314Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:09.664Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:11.760Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:13.190Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:14.221Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:16.073Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:17.768Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:20.129Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:14:21.728Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:23.577Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:26.319Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:27.429Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:29.923Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:32.681Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:34.026Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:14:36.273Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:37.642Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:39.904Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:41.688Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:43.363Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:44.866Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:47.810Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:48.901Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:51.524Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:53.987Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:55.228Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:56.466Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:14:59.396Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:02.068Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:03.199Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:15:04.682Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:07.382Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:08.677Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:10.411Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:12.585Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:14.424Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:15.491Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:17.517Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:18.650Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:15:21.208Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:23.309Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:24.897Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:27.011Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:29.697Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:31.851Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:33.754Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:15:36.718Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:38.137Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:15:39.446Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:40.666Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:15:42.238Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:43.967Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:15:46.665Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:48.343Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:50.856Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:53.270Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:54.723Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:56.210Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:59.001Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:01.975Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:03.538Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:05.207Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:16:06.845Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:08.354Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:09.572Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:12.364Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:13.769Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:16:14.967Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:16:17.750Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:19.457Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:21.351Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:23.287Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:25.862Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:16:27.526Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:28.833Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:16:30.677Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:32.787Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:35.775Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:36.786Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:38.614Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:40.561Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:16:43.325Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:44.390Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:47.380Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:50.195Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:52.996Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:54.727Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:57.473Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:59.599Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:00.998Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:02.306Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:05.152Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:17:06.240Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:07.917Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:10.561Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:17:12.031Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:14.622Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:16.743Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:19.620Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:17:20.855Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:23.289Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:25.352Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:26.478Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:28.762Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:31.405Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:33.812Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:36.619Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:38.585Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:40.758Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:43.130Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:45.538Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:47.117Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:49.881Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:52.389Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:55.194Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:17:56.500Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:58.302Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:00.211Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:03.160Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:05.832Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:08.194Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:18:10.979Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:13.211Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:14.560Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:16.085Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:17.636Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:19.685Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:22.279Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:24.219Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:27.014Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:29.545Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:31.126Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:33.350Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:18:35.640Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:38.619Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:40.930Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:42.539Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:43.737Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:46.632Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:47.677Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:48.990Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:50.585Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:51.998Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:54.735Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:18:56.993Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:18:58.248Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:59.646Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:01.569Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:19:03.744Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:06.572Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:08.768Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:11.617Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:13.420Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:14.475Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:16.585Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:18.326Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:19.665Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:19:22.385Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:23.557Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:24.924Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:27.779Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:30.416Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:32.077Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:33.504Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:36.172Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:38.260Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:41.068Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:43.260Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:44.464Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:47.139Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:48.142Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:50.693Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:51.881Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:54.427Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:55.470Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:56.745Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:19:58.241Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:19:59.691Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:02.219Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:04.843Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:05.997Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:08.665Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:10.244Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:12.188Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:14.638Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:16.040Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:17.891Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:19.594Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:21.414Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:23.617Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:26.404Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:28.296Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:29.981Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:32.380Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:34.551Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:36.990Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:38.936Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:40.403Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:41.578Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:42.683Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:45.347Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:48.320Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:51.317Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:53.338Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:55.404Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:57.826Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:20:59.958Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:02.334Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:03.802Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:05.849Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:07.494Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:09.670Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:10.863Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:12.725Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:13.979Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:15.602Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:17.473Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:18.588Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:19.755Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:22.548Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:25.330Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:27.606Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:29.098Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:30.877Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:33.220Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:34.962Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:36.377Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:37.801Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:38.970Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:41.179Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:43.852Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:45.130Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:47.374Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:49.458Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:50.668Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:52.435Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:54.572Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:56.454Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:21:57.840Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:59.406Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:22:01.316Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:03.665Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:06.439Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:08.229Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:09.932Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:11.438Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:12.864Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:15.044Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:16.722Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:18.258Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:19.690Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:21.602Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:23.620Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:25.383Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:27.919Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:30.130Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:32.686Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:35.349Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:37.805Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:39.778Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:41.229Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:42.523Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:45.016Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:47.327Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:49.264Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:51.971Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:53.217Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:54.663Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:56.814Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:22:58.745Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:23:00.971Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:03.744Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:05.264Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:08.135Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:09.827Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:23:11.675Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:12.815Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:15.273Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:23:16.787Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:18.597Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:23:19.641Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:21.911Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:23.175Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:23:24.363Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:25.727Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:26.775Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:23:29.554Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:30.741Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:31.751Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:34.368Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:36.282Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:23:37.716Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:40.279Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:42.211Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:44.965Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:23:47.220Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:49.529Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:51.385Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:53.011Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:54.164Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:56.840Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:23:59.269Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:00.588Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:02.932Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:05.393Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:07.794Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:09.848Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:12.271Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:14.775Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:16.658Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:17.760Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:20.380Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:23.142Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:24.853Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:27.059Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:28.199Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:29.919Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:32.042Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:33.386Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:34.970Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:37.678Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:39.970Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:42.734Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:43.802Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:24:45.097Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:47.681Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:50.526Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:24:52.476Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:53.935Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:56.067Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:58.251Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:01.039Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:03.942Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:04.991Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:07.325Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:09.778Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:11.985Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:14.759Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:17.011Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:19.869Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:22.552Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:24.089Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:25.975Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:27.563Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:29.500Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:30.990Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:33.128Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:35.875Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:25:37.220Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:39.299Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:41.197Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:25:42.904Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:44.577Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:46.275Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:47.931Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:49.472Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:51.219Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:52.693Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:54.556Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:55.694Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:57.119Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:25:59.921Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:02.872Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:04.552Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:07.350Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:08.933Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:10.925Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:13.426Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:26:15.221Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:17.232Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:26:18.573Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:20.659Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:22.569Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:25.379Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:26.466Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:29.271Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:26:31.522Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:26:34.059Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:26:36.477Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:37.580Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:39.622Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:41.824Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:43.660Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:46.446Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:48.579Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:49.834Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:51.978Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:53.536Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:55.927Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:57.065Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:58.852Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:00.557Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:02.224Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:03.532Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:05.726Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:08.149Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:10.606Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:12.543Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:27:15.505Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:17.620Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:18.735Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:21.732Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:24.494Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:25.563Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:26.894Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:29.733Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:27:31.673Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:34.102Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:35.428Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:37.588Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:40.570Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:43.129Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:44.420Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:46.067Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:49.065Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:51.969Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:53.195Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:55.944Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:58.586Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:00.041Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:01.938Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:04.654Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:06.275Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:08.991Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:10.603Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:12.846Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:15.780Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:17.511Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:19.963Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:21.130Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:22.695Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:24.363Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:28:27.124Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:29.497Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:28:31.256Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:34.066Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:35.185Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:37.472Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:38.624Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:40.056Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:28:41.382Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:42.676Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:44.771Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:46.034Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:47.965Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:28:49.053Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:51.353Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:52.718Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:54.918Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:57.040Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:59.779Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:02.227Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:04.959Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:29:07.128Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:09.068Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:10.769Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:12.735Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:14.210Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:17.071Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:19.712Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:29:21.190Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:23.070Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:29:25.458Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:26.848Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:29:28.175Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:30.949Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:33.444Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:35.002Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:36.664Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:37.936Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:40.571Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:43.288Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:44.785Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:47.129Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:49.128Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:51.144Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:29:52.990Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:29:54.341Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:56.990Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:59.509Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:01.345Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:03.065Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:04.851Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:07.303Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:09.626Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:12.533Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:14.979Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:16.925Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:30:18.494Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:19.681Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:21.491Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:30:23.612Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:24.707Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:30:25.919Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:30:28.156Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:30.964Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:33.964Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:30:36.424Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:39.045Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:41.712Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:42.785Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:45.050Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:30:46.254Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:47.525Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:50.068Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:30:51.736Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:53.293Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:56.144Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:58.509Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:31:00.791Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:03.202Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:04.757Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:06.478Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:08.370Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:09.635Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:11.052Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:12.363Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:15.118Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:16.623Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:31:17.671Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:20.399Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:31:22.925Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:31:25.584Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:26.738Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:29.259Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:30.655Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:32.505Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:34.669Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:36.896Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:39.853Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:41.094Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:42.560Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:43.821Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:46.775Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:31:48.149Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:49.873Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:51.691Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:53.760Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:31:55.317Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:57.670Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:58.728Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:32:01.365Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:04.260Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:07.008Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:09.170Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:11.857Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:13.928Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:16.391Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:17.881Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:19.797Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:22.537Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:23.969Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:26.033Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:32:27.558Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:30.013Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:31.832Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:34.637Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:32:36.355Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:38.862Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:39.868Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:42.141Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:32:44.649Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:47.518Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:49.714Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:52.288Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:53.645Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:56.381Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:58.998Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:00.389Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:02.378Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:05.271Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:07.479Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:09.662Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:10.756Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:11.804Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:13.663Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:16.361Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:17.997Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:19.400Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:21.368Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:33:23.972Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:26.928Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:28.066Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:29.592Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:30.612Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:33.458Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:35.465Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:37.295Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:38.834Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:40.235Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:41.726Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:33:43.663Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:46.481Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:47.816Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:50.240Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:51.585Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:54.063Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:56.960Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:59.795Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:02.145Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:03.261Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:05.814Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:07.430Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:09.303Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:34:11.654Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:13.742Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:15.085Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:17.460Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:19.721Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:21.642Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:34:24.191Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:25.424Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:26.560Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:29.060Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:30.069Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:34:31.370Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:34.225Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:36.356Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:38.551Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:39.564Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:42.128Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:44.221Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:47.008Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:48.499Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:50.885Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:34:51.951Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:53.724Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:56.334Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:58.692Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:00.517Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:02.197Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:03.479Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:05.665Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:08.187Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:10.376Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:12.618Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:15.324Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:16.860Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:35:19.774Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:21.506Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:23.736Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:26.118Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:35:27.489Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:29.095Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:31.118Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:33.045Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:34.585Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:36.749Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:38.746Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:40.215Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:42.661Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:44.596Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:35:47.225Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:48.425Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:50.654Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:52.243Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:35:54.345Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:56.173Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:57.281Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:59.485Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:02.176Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:03.588Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:06.500Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:08.900Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:10.688Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:12.698Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:15.068Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:16.220Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:18.280Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:36:21.097Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:23.254Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:26.035Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:27.438Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:29.624Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:31.244Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:32.566Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:36:35.400Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:37.945Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:40.886Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:43.053Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:36:45.350Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:47.425Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:49.082Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:51.923Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:53.404Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:56.056Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:59.030Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:00.463Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:02.947Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:04.526Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:37:05.791Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:08.252Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:09.371Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:10.943Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:13.051Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:15.380Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:18.083Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:20.265Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:37:23.258Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:24.414Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:25.566Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:26.592Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:29.258Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:31.012Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:32.133Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:33.920Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:35.682Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:37.982Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:39.303Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:42.195Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:45.121Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:47.995Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:49.041Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:51.997Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:53.069Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:54.461Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:37:57.119Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:59.193Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:00.358Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:02.032Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:04.458Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:06.278Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:07.350Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:09.229Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:10.233Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:11.821Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:38:12.828Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:14.837Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:17.399Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:19.866Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:21.614Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:22.787Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:24.855Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:27.033Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:29.523Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:32.420Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:35.086Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:37.227Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:38:38.368Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:41.170Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:43.434Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:44.871Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:47.784Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:49.355Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:51.467Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:52.483Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:54.345Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:56.818Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:59.305Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:39:02.042Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:03.341Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:04.853Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:07.327Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:09.712Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:11.519Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:14.390Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:16.496Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:17.933Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:18.979Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:39:21.855Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:39:24.560Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:25.870Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:26.880Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:29.027Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:31.785Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:33.898Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:39:35.570Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:36.770Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:38.965Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:40.622Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:41.880Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:43.245Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:44.494Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:47.393Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:48.642Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:39:49.828Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:51.468Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:53.085Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:54.402Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:56.183Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:57.289Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:39:59.051Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:40:01.874Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:03.854Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:06.234Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:08.979Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:10.819Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:12.377Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:14.444Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:15.587Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:40:17.744Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:20.743Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:21.906Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:24.459Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:26.406Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:28.679Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:40:29.751Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:31.278Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:33.277Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:36.004Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:37.385Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:40.043Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:41.538Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:44.052Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:40:46.963Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:48.229Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:40:51.141Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:52.279Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:55.014Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:57.278Z level=error svc=ledger-api msg="request validation failed" field=currency status=400
+time=2026-12-01T09:40:59.020Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:00.439Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:02.957Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:05.906Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:41:07.252Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:09.604Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:41:11.970Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:13.496Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:16.360Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:19.088Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:21.632Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:41:23.233Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:24.596Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:27.056Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:29.946Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:31.849Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:34.049Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:41:35.122Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:37.253Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:38.534Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:40.825Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:42.103Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:43.228Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:44.303Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:47.071Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:48.185Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:41:50.079Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:52.347Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:55.171Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:57.589Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:00.008Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:01.475Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:03.217Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:04.471Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:06.613Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:08.516Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:10.433Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:12.920Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:42:15.645Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:18.021Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:19.990Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:21.416Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:24.317Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:26.643Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:27.762Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:28.823Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:31.049Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:33.751Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:36.295Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:37.670Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:39.570Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:41.556Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:44.377Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:46.267Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:49.027Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:50.713Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:53.021Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:42:55.091Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:57.610Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:00.276Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:01.983Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:03.003Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:43:04.600Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:05.787Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:08.616Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:09.847Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:11.067Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:13.193Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:14.890Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:17.467Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:43:18.555Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:19.946Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:21.915Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:23.755Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:26.548Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:29.377Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:32.125Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:34.121Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:35.267Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:36.920Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:39.395Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:42.303Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:44.971Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:43:47.119Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:43:48.303Z level=debug svc=ledger-api msg="cache refresh complete" keys=512
+time=2026-12-01T09:43:50.952Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:52.443Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:54.803Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:56.051Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:57.663Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:00.165Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:44:02.393Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:04.616Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:06.551Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:08.820Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:11.807Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:13.441Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:44:14.674Z level=warn svc=ledger-api msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:44:16.671Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:18.863Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:21.798Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:24.781Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:26.626Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:29.057Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:31.408Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:32.754Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:35.465Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:44:36.662Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:38.648Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:40.180Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:42.709Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:44.838Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:44:47.509Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:49.208Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:52.088Z level=info svc=ledger-api msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:54.879Z level=info svc=ledger-api msg="health check ok"
+time=2026-12-01T09:44:56.946Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:59.191Z level=info svc=ledger-api msg="request handled" route=/v1/entries status=200

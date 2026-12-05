@@ -397,9 +397,12 @@ def build(s: Scenario, seed: int) -> None:
     background(rng, files)
     s.gen(rng, files)
     out = SCEN_DIR / s.id
+    truth = (out / "truth.json").read_text() if (out / "truth.json").exists() else None  # hand-written ground truth
     if out.exists():
         shutil.rmtree(out)
     (out / "logs").mkdir(parents=True)
+    if truth:
+        (out / "truth.json").write_text(truth)
     signal_ids: list[str] = []
     for lf in files.values():
         lf.lines.sort(key=lambda ln: ln.t)  # stable: keeps multi-line stack traces together

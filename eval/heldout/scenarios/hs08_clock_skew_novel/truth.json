@@ -1,0 +1,17 @@
+{
+  "id": "hs08_clock_skew_novel",
+  "description": "Novel, no runbook: node clock jumps; auth-svc rejects tokens (nbf/iat in future). Root: chronyd/node-3.",
+  "incident": true,
+  "onset": "2026-12-01T09:23:00.000Z",
+  "root_cause_services": [
+    "chronyd",
+    "node-3"
+  ],
+  "root_cause_category": "novel",
+  "affected_services": [
+    "chronyd",
+    "auth-svc",
+    "edge-proxy"
+  ],
+  "kind": "novel failure, no runbook"
+}

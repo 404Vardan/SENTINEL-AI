@@ -1,0 +1,13 @@
+{
+  "id": "redis_eviction",
+  "incident": true,
+  "onset": "2026-11-20T14:12:00.000Z",
+  "root_cause_services": [
+    "session-svc"
+  ],
+  "root_cause_category": "redis_memory_eviction",
+  "affected_services": [
+    "session-svc"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hs11_redis_persist",
+  "description": "Redis cannot write its RDB snapshot (disk full) -> MISCONF -> writes rejected in cart-svc. Root: redis-cache.",
+  "incident": true,
+  "onset": "2026-12-01T09:22:00.000Z",
+  "root_cause_services": [
+    "redis-cache"
+  ],
+  "root_cause_category": "disk_full",
+  "affected_services": [
+    "redis-cache",
+    "cart-svc"
+  ],
+  "kind": "ambiguous (redis vs disk)"
+}

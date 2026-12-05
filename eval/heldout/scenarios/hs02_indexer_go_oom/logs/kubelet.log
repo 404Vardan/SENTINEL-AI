@@ -1,0 +1,271 @@
+I1201 09:00:00.000000       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:00:13.161692       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:00:27.973612       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:00:40.192261       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:00:50.641536       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:01:02.476723       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:01:12.890171       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:01:19.540315       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:01:31.848912       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:01:41.717735       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:01:48.591760       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:01:55.544090       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:02:04.402630       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:02:14.717488       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:02:25.893525       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:02:35.790409       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:02:47.345997       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:02:55.948505       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:03:09.736907       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:03:18.403479       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:03:32.335234       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:03:44.751834       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:03:52.938557       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:04:05.828770       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:04:18.853159       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:04:30.755933       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:04:44.070644       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:04:52.638103       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:05:03.368897       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:05:16.156083       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:05:31.041131       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:05:44.800249       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:05:52.154604       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+W1201 09:06:04.927326       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:06:18.684837       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:06:28.302835       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:06:36.551024       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:06:46.555670       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:06:58.589727       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+W1201 09:07:08.645778       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:07:21.940116       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:07:36.117683       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:07:45.142943       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:07:59.328146       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:08:11.301499       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:08:22.706425       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:08:34.188486       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:08:49.076746       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:08:59.468410       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:09:07.208492       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:09:17.556022       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:09:24.053340       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:09:30.456226       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+W1201 09:09:42.930966       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:09:55.305720       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+W1201 09:10:04.168958       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:10:12.335227       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:10:25.051361       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:10:37.041998       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:10:50.648474       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:10:57.338391       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:11:06.305114       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:11:16.460071       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:11:27.909076       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:11:38.789568       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:11:51.056304       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:12:01.178524       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:12:14.495546       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:12:25.441334       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:12:36.010336       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:12:49.372667       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:12:56.576278       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:13:07.652769       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:13:21.711261       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:13:30.109764       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:13:37.992798       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:13:46.350295       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:13:55.398450       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:14:05.023543       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:14:19.780216       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:14:32.980580       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:14:40.071759       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:14:49.337790       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:15:02.120124       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:15:15.540023       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:15:27.185671       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:15:36.733482       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:15:47.887095       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:15:54.437825       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:16:08.263517       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:16:17.772370       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:16:28.025640       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:16:39.419084       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:16:47.793994       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:16:56.306022       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:17:05.794280       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:17:16.573975       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:17:30.982331       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:17:38.314038       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:17:52.989570       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:17:59.512756       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:18:09.140542       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+W1201 09:18:23.447151       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:18:30.290225       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:18:42.510128       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:18:50.464646       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+W1201 09:19:00.675553       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:19:08.136423       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:19:17.708582       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:19:26.509405       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:19:40.840572       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:19:46.994417       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:19:57.150768       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:20:06.532494       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:20:20.131964       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:20:33.860147       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:20:46.134681       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:20:57.256990       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:21:10.719149       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:21:17.676822       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:21:26.000000       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:21:30.790612       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+E1201 09:21:37.000000       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:21:42.769903       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:21:49.687581       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:22:04.646332       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:22:18.214495       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:22:27.406492       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:22:39.469700       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:22:48.351127       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:22:59.485219       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:23:09.995161       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:23:17.952787       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:23:25.845557       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:23:35.769201       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:23:43.618792       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:23:52.371973       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:24:00.718687       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:24:14.225135       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:24:23.922909       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:24:31.302438       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+W1201 09:24:40.533225       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:24:55.284197       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:24:57.098024       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+E1201 09:25:08.098024       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:25:08.184553       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:25:23.133668       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:25:35.566999       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:25:48.312404       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:26:00.967727       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:26:09.445816       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:26:19.686812       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+W1201 09:26:31.448656       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:26:42.047239       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:26:52.507183       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:27:04.790139       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:27:11.812241       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:27:18.775611       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:27:26.380172       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:27:35.278156       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:27:48.720147       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:28:00.276180       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:28:09.718407       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:28:21.641914       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:28:24.166045       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+E1201 09:28:32.641914       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:28:35.973946       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:28:46.293352       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:29:00.695868       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:29:10.654587       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:29:17.674785       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:29:32.218585       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:29:39.132760       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:29:50.932225       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:29:57.659501       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:30:04.989414       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:30:16.646521       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:30:30.195568       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:30:38.231084       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:30:46.439831       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:30:53.647757       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:31:08.516284       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:31:20.484032       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:31:29.016590       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:31:43.499978       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:31:50.983695       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:32:02.632838       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:32:09.406252       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:32:09.953387       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+E1201 09:32:20.406252       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:32:21.519116       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:32:27.885025       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+W1201 09:32:41.812922       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:32:51.155910       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:32:59.115842       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:33:07.230855       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:33:15.212712       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+W1201 09:33:22.262374       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:33:32.137989       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:33:38.716752       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:33:50.823624       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:34:01.435278       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:34:09.409270       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:34:20.981996       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:34:28.690159       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+W1201 09:34:40.337876       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:34:51.855782       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:35:03.004668       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:35:09.721443       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:35:13.976440       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:35:17.199792       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+E1201 09:35:24.976440       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+W1201 09:35:31.696068       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:35:45.180243       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+W1201 09:35:59.413710       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:36:11.836422       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:36:24.941816       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:36:39.792114       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:36:49.217825       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:37:03.952161       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:37:11.258557       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:37:23.210964       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:37:32.574824       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+W1201 09:37:45.388940       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:37:56.545012       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:38:05.111618       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:38:18.003923       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:38:31.095782       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:38:42.532436       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:38:44.742133       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:38:54.724456       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+E1201 09:38:55.742133       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:39:04.059329       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:39:15.440575       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:39:22.674625       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:39:30.394675       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:39:43.033823       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:39:51.972498       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:39:58.381514       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:40:08.885882       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:40:20.585358       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:40:29.103982       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:40:37.890369       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:40:45.048086       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:40:55.832317       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:41:07.791521       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+W1201 09:41:20.672190       1 reflector.go:441] watch of *v1.Pod ended with: very short watch
+I1201 09:41:27.058958       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:41:35.420566       1 kuberuntime_container.go:709] Container exited: pod="search/search-indexer-55f-k2" container="indexer" exitCode=2 reason="Error"
+I1201 09:41:40.166372       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+E1201 09:41:46.420566       1 pod_workers.go:1298] Error syncing pod, skipping: failed to "StartContainer" for "indexer" with CrashLoopBackOff: "back-off 40s restarting failed container=indexer pod=search-indexer-55f-k2_search"
+I1201 09:41:46.453219       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:41:57.425937       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:42:04.266376       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:42:18.948376       1 reconciler.go:88] Successfully synced pod search-indexer-55f-k2
+I1201 09:42:29.932949       1 reconciler.go:88] Successfully synced pod auth-svc-9a1-p4
+I1201 09:42:37.114976       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:42:43.636672       1 reconciler.go:88] Successfully synced pod ledger-api-7c9d-x1
+I1201 09:42:53.031634       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:43:04.646652       1 kubelet.go:2101] SyncLoop (PLEG): event for pod ledger-api-7c9d-x1
+I1201 09:43:19.014803       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:43:29.528494       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:43:41.608049       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:43:49.774910       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:43:59.838102       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:44:07.730369       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:44:13.944128       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9
+I1201 09:44:25.357916       1 reconciler.go:88] Successfully synced pod cart-svc-6d8-z9
+I1201 09:44:34.895604       1 kubelet.go:2101] SyncLoop (PLEG): event for pod search-indexer-55f-k2
+I1201 09:44:49.091298       1 kubelet.go:2101] SyncLoop (PLEG): event for pod auth-svc-9a1-p4
+I1201 09:44:58.880035       1 kubelet.go:2101] SyncLoop (PLEG): event for pod cart-svc-6d8-z9

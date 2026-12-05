@@ -1,0 +1,14 @@
+{
+  "id": "hs03_payout_cert",
+  "description": "Partner bank certificate expired; payout-worker (Python) fails every call. Root: payout-worker.",
+  "incident": true,
+  "onset": "2026-12-01T09:18:00.000Z",
+  "root_cause_services": [
+    "payout-worker"
+  ],
+  "root_cause_category": "tls_certificate_expired",
+  "affected_services": [
+    "payout-worker"
+  ],
+  "kind": "known-type, new wording"
+}

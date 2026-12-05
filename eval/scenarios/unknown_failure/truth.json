@@ -1,0 +1,13 @@
+{
+  "id": "unknown_failure",
+  "incident": true,
+  "onset": "2026-11-20T14:09:00.000Z",
+  "root_cause_services": [
+    "reporting-svc"
+  ],
+  "root_cause_category": "novel",
+  "affected_services": [
+    "reporting-svc"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

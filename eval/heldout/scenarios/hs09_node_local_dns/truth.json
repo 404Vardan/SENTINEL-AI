@@ -1,0 +1,16 @@
+{
+  "id": "hs09_node_local_dns",
+  "description": "node-local-dns loses upstreams; profile-svc (.NET-ish ECS) cannot resolve. Root: node-local-dns.",
+  "incident": true,
+  "onset": "2026-12-01T09:20:00.000Z",
+  "root_cause_services": [
+    "node-local-dns"
+  ],
+  "root_cause_category": "dns_resolution_failure",
+  "affected_services": [
+    "node-local-dns",
+    "profile-svc",
+    "edge-proxy"
+  ],
+  "kind": "known-type, new wording"
+}

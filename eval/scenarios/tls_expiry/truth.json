@@ -1,0 +1,14 @@
+{
+  "id": "tls_expiry",
+  "incident": true,
+  "onset": "2026-11-20T14:10:00.000Z",
+  "root_cause_services": [
+    "payments-api"
+  ],
+  "root_cause_category": "tls_certificate_expired",
+  "affected_services": [
+    "payments-api",
+    "gateway"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

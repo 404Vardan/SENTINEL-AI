@@ -1,0 +1,16 @@
+{
+  "id": "hs01_ledger_slow_queries",
+  "description": "MySQL lock contention -> ledger-api pool exhaustion -> edge 503s. Root: mysql-primary.",
+  "incident": true,
+  "onset": "2026-12-01T09:24:00.000Z",
+  "root_cause_services": [
+    "mysql-primary"
+  ],
+  "root_cause_category": "db_connection_pool_exhaustion",
+  "affected_services": [
+    "mysql-primary",
+    "ledger-api",
+    "edge-proxy"
+  ],
+  "kind": "known-type, new wording"
+}

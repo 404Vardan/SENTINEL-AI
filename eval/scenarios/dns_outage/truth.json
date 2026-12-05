@@ -1,0 +1,15 @@
+{
+  "id": "dns_outage",
+  "incident": true,
+  "onset": "2026-11-20T14:14:00.000Z",
+  "root_cause_services": [
+    "coredns"
+  ],
+  "root_cause_category": "dns_resolution_failure",
+  "affected_services": [
+    "coredns",
+    "orders-api",
+    "payments-api"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

@@ -1,0 +1,1955 @@
+2026-12-01 09:00:00,000 INFO [reports.batch] job completed id=26364 in 739ms
+2026-12-01 09:00:01,946 INFO [reports.batch] job picked up id=60779
+2026-12-01 09:00:03,779 INFO [reports.batch] job picked up id=87454
+2026-12-01 09:00:04,986 INFO [reports.batch] job picked up id=98956
+2026-12-01 09:00:06,414 INFO [reports.batch] job picked up id=26630
+2026-12-01 09:00:08,322 INFO [reports.batch] job picked up id=38595
+2026-12-01 09:00:09,690 INFO [reports.batch] job picked up id=13189
+2026-12-01 09:00:10,566 INFO [reports.batch] job picked up id=50452
+2026-12-01 09:00:12,427 INFO [reports.batch] job completed id=58615 in 98ms
+2026-12-01 09:00:14,336 INFO [reports.batch] job completed id=28059 in 379ms
+2026-12-01 09:00:15,962 INFO [reports.batch] job completed id=98846 in 58ms
+2026-12-01 09:00:17,876 INFO [reports.batch] job picked up id=21626
+2026-12-01 09:00:19,472 INFO [reports.batch] job completed id=91995 in 780ms
+2026-12-01 09:00:20,387 INFO [reports.batch] job completed id=81981 in 47ms
+2026-12-01 09:00:21,849 INFO [reports.batch] job completed id=79734 in 563ms
+2026-12-01 09:00:23,833 INFO [reports.batch] job picked up id=24454
+2026-12-01 09:00:24,879 INFO [reports.batch] job picked up id=80377
+2026-12-01 09:00:26,256 INFO [reports.batch] job picked up id=33814
+2026-12-01 09:00:27,389 INFO [reports.batch] job completed id=25762 in 472ms
+2026-12-01 09:00:29,149 INFO [reports.batch] job picked up id=63435
+2026-12-01 09:00:30,486 INFO [reports.batch] job completed id=64561 in 435ms
+2026-12-01 09:00:31,338 INFO [reports.batch] job picked up id=55362
+2026-12-01 09:00:33,190 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:00:34,173 INFO [reports.batch] job completed id=24251 in 222ms
+2026-12-01 09:00:35,061 INFO [reports.batch] job completed id=33864 in 123ms
+2026-12-01 09:00:36,944 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:00:38,198 INFO [reports.batch] job picked up id=35753
+2026-12-01 09:00:39,390 INFO [reports.batch] job completed id=66859 in 687ms
+2026-12-01 09:00:40,406 INFO [reports.batch] job picked up id=28461
+2026-12-01 09:00:42,279 INFO [reports.batch] job completed id=43139 in 834ms
+2026-12-01 09:00:43,718 INFO [reports.batch] job completed id=22295 in 77ms
+2026-12-01 09:00:44,787 INFO [reports.batch] job picked up id=85918
+2026-12-01 09:00:46,044 WARNING [reports.batch] retrying job id=33809 after transient error (attempt 1)
+2026-12-01 09:00:47,365 INFO [reports.batch] job completed id=27550 in 428ms
+2026-12-01 09:00:48,340 INFO [reports.batch] job picked up id=32981
+2026-12-01 09:00:49,349 INFO [reports.batch] job picked up id=10411
+2026-12-01 09:00:50,346 INFO [reports.batch] job completed id=42749 in 296ms
+2026-12-01 09:00:52,211 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:00:53,806 INFO [reports.batch] job completed id=98530 in 34ms
+2026-12-01 09:00:55,547 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:00:57,226 INFO [reports.batch] job completed id=61340 in 157ms
+2026-12-01 09:00:58,189 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:00,104 INFO [reports.batch] job completed id=69659 in 417ms
+2026-12-01 09:01:01,017 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:02,341 INFO [reports.batch] job completed id=96191 in 118ms
+2026-12-01 09:01:03,663 INFO [reports.batch] job picked up id=57344
+2026-12-01 09:01:05,219 INFO [reports.batch] job completed id=49989 in 504ms
+2026-12-01 09:01:06,873 INFO [reports.batch] job picked up id=56914
+2026-12-01 09:01:07,736 INFO [reports.batch] job picked up id=74305
+2026-12-01 09:01:08,736 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:10,334 INFO [reports.batch] job picked up id=96722
+2026-12-01 09:01:11,642 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:12,637 INFO [reports.batch] job completed id=74027 in 744ms
+2026-12-01 09:01:14,151 INFO [reports.batch] job picked up id=68252
+2026-12-01 09:01:15,806 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:17,180 INFO [reports.batch] job picked up id=39730
+2026-12-01 09:01:18,238 INFO [reports.batch] job picked up id=58088
+2026-12-01 09:01:20,160 INFO [reports.batch] job picked up id=74506
+2026-12-01 09:01:21,855 INFO [reports.batch] job picked up id=89770
+2026-12-01 09:01:22,738 INFO [reports.batch] job completed id=51396 in 663ms
+2026-12-01 09:01:23,904 INFO [reports.batch] job picked up id=46992
+2026-12-01 09:01:25,101 INFO [reports.batch] job completed id=44281 in 263ms
+2026-12-01 09:01:27,018 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:28,470 INFO [reports.batch] job completed id=43076 in 115ms
+2026-12-01 09:01:30,431 INFO [reports.batch] job picked up id=91836
+2026-12-01 09:01:31,323 INFO [reports.batch] job completed id=19653 in 229ms
+2026-12-01 09:01:32,138 INFO [reports.batch] job picked up id=21458
+2026-12-01 09:01:33,977 INFO [reports.batch] job completed id=23588 in 536ms
+2026-12-01 09:01:35,521 INFO [reports.batch] job picked up id=82151
+2026-12-01 09:01:36,427 INFO [reports.batch] job picked up id=20069
+2026-12-01 09:01:38,325 INFO [reports.batch] job completed id=25274 in 898ms
+2026-12-01 09:01:40,001 INFO [reports.batch] job picked up id=19180
+2026-12-01 09:01:41,810 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:43,422 INFO [reports.batch] job picked up id=52756
+2026-12-01 09:01:45,254 INFO [reports.batch] job completed id=78186 in 57ms
+2026-12-01 09:01:46,813 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:48,351 INFO [reports.batch] job completed id=43493 in 534ms
+2026-12-01 09:01:50,256 INFO [reports.batch] job completed id=45847 in 174ms
+2026-12-01 09:01:51,436 INFO [reports.batch] job picked up id=13552
+2026-12-01 09:01:53,348 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:01:54,430 INFO [reports.batch] job picked up id=29660
+2026-12-01 09:01:55,985 INFO [reports.batch] job completed id=41033 in 343ms
+2026-12-01 09:01:57,080 INFO [reports.batch] job picked up id=36037
+2026-12-01 09:01:58,038 INFO [reports.batch] job picked up id=71329
+2026-12-01 09:01:59,791 INFO [reports.batch] job completed id=20147 in 536ms
+2026-12-01 09:02:00,906 INFO [reports.batch] job completed id=80722 in 787ms
+2026-12-01 09:02:01,938 INFO [reports.batch] job completed id=36451 in 394ms
+2026-12-01 09:02:03,115 INFO [reports.batch] job completed id=75774 in 745ms
+2026-12-01 09:02:04,115 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:05,242 INFO [reports.batch] job picked up id=10001
+2026-12-01 09:02:06,430 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:07,630 INFO [reports.batch] job completed id=62838 in 253ms
+2026-12-01 09:02:08,510 INFO [reports.batch] job completed id=45188 in 427ms
+2026-12-01 09:02:10,269 INFO [reports.batch] job picked up id=46484
+2026-12-01 09:02:11,984 INFO [reports.batch] job completed id=90329 in 501ms
+2026-12-01 09:02:13,218 INFO [reports.batch] job completed id=29721 in 299ms
+2026-12-01 09:02:14,705 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:15,604 INFO [reports.batch] job picked up id=23585
+2026-12-01 09:02:17,163 INFO [reports.batch] job picked up id=83821
+2026-12-01 09:02:18,476 INFO [reports.batch] job completed id=49782 in 280ms
+2026-12-01 09:02:19,840 INFO [reports.batch] job completed id=34919 in 775ms
+2026-12-01 09:02:21,300 INFO [reports.batch] job picked up id=50574
+2026-12-01 09:02:22,544 INFO [reports.batch] job completed id=35087 in 422ms
+2026-12-01 09:02:23,560 INFO [reports.batch] job picked up id=61636
+2026-12-01 09:02:24,752 INFO [reports.batch] job picked up id=51268
+2026-12-01 09:02:25,919 INFO [reports.batch] job completed id=96084 in 594ms
+2026-12-01 09:02:27,204 INFO [reports.batch] job picked up id=29741
+2026-12-01 09:02:28,227 INFO [reports.batch] job picked up id=25227
+2026-12-01 09:02:30,224 INFO [reports.batch] job picked up id=24669
+2026-12-01 09:02:31,208 INFO [reports.batch] job picked up id=70872
+2026-12-01 09:02:32,805 INFO [reports.batch] job completed id=18794 in 284ms
+2026-12-01 09:02:33,937 INFO [reports.batch] job completed id=94084 in 424ms
+2026-12-01 09:02:35,180 INFO [reports.batch] job completed id=88373 in 796ms
+2026-12-01 09:02:36,021 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:37,542 INFO [reports.batch] job picked up id=61086
+2026-12-01 09:02:39,482 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:41,210 INFO [reports.batch] job completed id=90523 in 292ms
+2026-12-01 09:02:43,117 INFO [reports.batch] job completed id=72565 in 724ms
+2026-12-01 09:02:44,177 INFO [reports.batch] job picked up id=50159
+2026-12-01 09:02:45,023 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:46,637 INFO [reports.batch] job picked up id=12498
+2026-12-01 09:02:47,553 INFO [reports.batch] job picked up id=77125
+2026-12-01 09:02:49,446 INFO [reports.batch] job completed id=36303 in 143ms
+2026-12-01 09:02:51,084 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:02:52,210 INFO [reports.batch] job picked up id=19782
+2026-12-01 09:02:53,103 INFO [reports.batch] job picked up id=93635
+2026-12-01 09:02:54,509 INFO [reports.batch] job completed id=43923 in 495ms
+2026-12-01 09:02:55,917 INFO [reports.batch] job completed id=67685 in 209ms
+2026-12-01 09:02:57,459 INFO [reports.batch] job picked up id=36148
+2026-12-01 09:02:58,608 INFO [reports.batch] job picked up id=84269
+2026-12-01 09:03:00,174 INFO [reports.batch] job picked up id=60802
+2026-12-01 09:03:01,961 INFO [reports.batch] job completed id=87261 in 382ms
+2026-12-01 09:03:03,360 INFO [reports.batch] job completed id=28993 in 837ms
+2026-12-01 09:03:04,167 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:05,790 INFO [reports.batch] job picked up id=38544
+2026-12-01 09:03:07,568 INFO [reports.batch] job completed id=71480 in 609ms
+2026-12-01 09:03:08,582 INFO [reports.batch] job picked up id=46176
+2026-12-01 09:03:10,086 INFO [reports.batch] job picked up id=34038
+2026-12-01 09:03:11,928 INFO [reports.batch] job picked up id=24686
+2026-12-01 09:03:13,118 INFO [reports.batch] job picked up id=65951
+2026-12-01 09:03:14,322 INFO [reports.batch] job picked up id=97843
+2026-12-01 09:03:15,887 INFO [reports.batch] job picked up id=89658
+2026-12-01 09:03:17,649 INFO [reports.batch] job picked up id=34672
+2026-12-01 09:03:18,880 INFO [reports.batch] job completed id=92654 in 613ms
+2026-12-01 09:03:20,068 INFO [reports.batch] job picked up id=18020
+2026-12-01 09:03:21,726 INFO [reports.batch] job completed id=72994 in 307ms
+2026-12-01 09:03:23,122 INFO [reports.batch] job completed id=48069 in 697ms
+2026-12-01 09:03:25,029 WARNING [reports.batch] retrying job id=34817 after transient error (attempt 1)
+2026-12-01 09:03:26,670 INFO [reports.batch] job completed id=78915 in 166ms
+2026-12-01 09:03:27,977 INFO [reports.batch] job picked up id=41336
+2026-12-01 09:03:29,502 INFO [reports.batch] job picked up id=96291
+2026-12-01 09:03:31,384 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:33,213 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:34,161 INFO [reports.batch] job completed id=70088 in 323ms
+2026-12-01 09:03:35,263 INFO [reports.batch] job completed id=13828 in 812ms
+2026-12-01 09:03:36,418 INFO [reports.batch] job picked up id=60687
+2026-12-01 09:03:38,311 INFO [reports.batch] job picked up id=85490
+2026-12-01 09:03:39,417 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:40,319 INFO [reports.batch] job completed id=62024 in 228ms
+2026-12-01 09:03:41,378 INFO [reports.batch] job picked up id=97384
+2026-12-01 09:03:43,132 INFO [reports.batch] job picked up id=53013
+2026-12-01 09:03:44,330 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:46,093 INFO [reports.batch] job picked up id=90520
+2026-12-01 09:03:47,250 INFO [reports.batch] job completed id=56349 in 263ms
+2026-12-01 09:03:48,391 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:03:50,190 INFO [reports.batch] job completed id=91104 in 483ms
+2026-12-01 09:03:51,747 INFO [reports.batch] job picked up id=13993
+2026-12-01 09:03:53,512 INFO [reports.batch] job picked up id=49268
+2026-12-01 09:03:55,447 INFO [reports.batch] job picked up id=69656
+2026-12-01 09:03:57,380 INFO [reports.batch] job completed id=87246 in 423ms
+2026-12-01 09:03:59,202 INFO [reports.batch] job picked up id=78871
+2026-12-01 09:04:00,840 INFO [reports.batch] job completed id=59857 in 38ms
+2026-12-01 09:04:02,431 INFO [reports.batch] job completed id=51574 in 41ms
+2026-12-01 09:04:03,734 INFO [reports.batch] job picked up id=12665
+2026-12-01 09:04:04,536 INFO [reports.batch] job picked up id=65180
+2026-12-01 09:04:05,395 INFO [reports.batch] job picked up id=49501
+2026-12-01 09:04:06,905 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:08,183 INFO [reports.batch] job picked up id=60117
+2026-12-01 09:04:09,144 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:10,542 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:11,523 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:13,510 INFO [reports.batch] job completed id=99506 in 805ms
+2026-12-01 09:04:14,357 INFO [reports.batch] job picked up id=20127
+2026-12-01 09:04:16,202 INFO [reports.batch] job picked up id=93205
+2026-12-01 09:04:17,982 INFO [reports.batch] job picked up id=77252
+2026-12-01 09:04:19,232 INFO [reports.batch] job completed id=20019 in 316ms
+2026-12-01 09:04:20,530 INFO [reports.batch] job completed id=51037 in 444ms
+2026-12-01 09:04:21,589 INFO [reports.batch] job completed id=59043 in 220ms
+2026-12-01 09:04:23,023 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:24,191 INFO [reports.batch] job completed id=38093 in 90ms
+2026-12-01 09:04:25,389 INFO [reports.batch] job picked up id=44217
+2026-12-01 09:04:27,075 WARNING [reports.batch] retrying job id=14631 after transient error (attempt 1)
+2026-12-01 09:04:28,880 WARNING [reports.batch] retrying job id=28332 after transient error (attempt 1)
+2026-12-01 09:04:30,115 INFO [reports.batch] job completed id=37575 in 309ms
+2026-12-01 09:04:31,452 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:32,274 INFO [reports.batch] job picked up id=98450
+2026-12-01 09:04:33,450 INFO [reports.batch] job completed id=39670 in 349ms
+2026-12-01 09:04:35,079 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:36,397 INFO [reports.batch] job picked up id=41823
+2026-12-01 09:04:37,236 INFO [reports.batch] job completed id=36807 in 301ms
+2026-12-01 09:04:38,492 INFO [reports.batch] job completed id=25636 in 761ms
+2026-12-01 09:04:39,556 INFO [reports.batch] job picked up id=72358
+2026-12-01 09:04:41,340 INFO [reports.batch] job completed id=88996 in 784ms
+2026-12-01 09:04:42,243 INFO [reports.batch] job completed id=24877 in 265ms
+2026-12-01 09:04:43,947 INFO [reports.batch] job picked up id=84916
+2026-12-01 09:04:44,803 INFO [reports.batch] job picked up id=79012
+2026-12-01 09:04:45,621 INFO [reports.batch] job picked up id=57607
+2026-12-01 09:04:47,093 INFO [reports.batch] job picked up id=50473
+2026-12-01 09:04:48,292 INFO [reports.batch] job picked up id=90585
+2026-12-01 09:04:49,460 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:04:51,331 INFO [reports.batch] job completed id=61748 in 798ms
+2026-12-01 09:04:52,702 INFO [reports.batch] job picked up id=19520
+2026-12-01 09:04:53,888 INFO [reports.batch] job picked up id=89750
+2026-12-01 09:04:55,234 INFO [reports.batch] job picked up id=58509
+2026-12-01 09:04:57,199 INFO [reports.batch] job picked up id=13316
+2026-12-01 09:04:58,736 INFO [reports.batch] job completed id=12314 in 120ms
+2026-12-01 09:05:00,158 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:01,410 INFO [reports.batch] job picked up id=29174
+2026-12-01 09:05:03,197 WARNING [reports.batch] retrying job id=11250 after transient error (attempt 1)
+2026-12-01 09:05:04,260 INFO [reports.batch] job completed id=20993 in 619ms
+2026-12-01 09:05:05,585 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:06,744 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:07,938 INFO [reports.batch] job picked up id=49617
+2026-12-01 09:05:09,273 INFO [reports.batch] job completed id=36442 in 514ms
+2026-12-01 09:05:10,720 INFO [reports.batch] job picked up id=51409
+2026-12-01 09:05:12,423 INFO [reports.batch] job completed id=50242 in 481ms
+2026-12-01 09:05:13,593 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:14,904 INFO [reports.batch] job completed id=92940 in 206ms
+2026-12-01 09:05:16,821 INFO [reports.batch] job completed id=35957 in 109ms
+2026-12-01 09:05:18,481 INFO [reports.batch] job completed id=63368 in 115ms
+2026-12-01 09:05:20,004 INFO [reports.batch] job completed id=70248 in 182ms
+2026-12-01 09:05:21,072 INFO [reports.batch] job picked up id=62481
+2026-12-01 09:05:22,996 INFO [reports.batch] job completed id=93521 in 287ms
+2026-12-01 09:05:24,687 INFO [reports.batch] job completed id=97317 in 341ms
+2026-12-01 09:05:26,032 INFO [reports.batch] job picked up id=57375
+2026-12-01 09:05:27,983 INFO [reports.batch] job picked up id=70541
+2026-12-01 09:05:29,717 INFO [reports.batch] job picked up id=89462
+2026-12-01 09:05:30,969 INFO [reports.batch] job picked up id=89608
+2026-12-01 09:05:31,824 INFO [reports.batch] job picked up id=87955
+2026-12-01 09:05:32,840 INFO [reports.batch] job completed id=40294 in 224ms
+2026-12-01 09:05:33,966 INFO [reports.batch] job picked up id=61497
+2026-12-01 09:05:35,273 INFO [reports.batch] job picked up id=62110
+2026-12-01 09:05:36,474 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:38,391 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:39,945 INFO [reports.batch] job completed id=40155 in 557ms
+2026-12-01 09:05:41,458 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:43,062 INFO [reports.batch] job completed id=10789 in 511ms
+2026-12-01 09:05:44,421 INFO [reports.batch] job picked up id=35389
+2026-12-01 09:05:45,451 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:05:46,398 INFO [reports.batch] job completed id=86091 in 561ms
+2026-12-01 09:05:47,831 INFO [reports.batch] job completed id=91038 in 527ms
+2026-12-01 09:05:49,019 INFO [reports.batch] job completed id=92399 in 221ms
+2026-12-01 09:05:50,055 INFO [reports.batch] job completed id=27461 in 371ms
+2026-12-01 09:05:51,613 INFO [reports.batch] job completed id=24139 in 508ms
+2026-12-01 09:05:52,996 INFO [reports.batch] job picked up id=43318
+2026-12-01 09:05:54,199 INFO [reports.batch] job completed id=18122 in 359ms
+2026-12-01 09:05:56,120 INFO [reports.batch] job picked up id=22404
+2026-12-01 09:05:58,094 INFO [reports.batch] job picked up id=73609
+2026-12-01 09:05:59,084 INFO [reports.batch] job completed id=70774 in 871ms
+2026-12-01 09:05:59,917 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:06:00,822 INFO [reports.batch] job picked up id=65896
+2026-12-01 09:06:01,849 INFO [reports.batch] job completed id=70718 in 115ms
+2026-12-01 09:06:03,797 INFO [reports.batch] job picked up id=77707
+2026-12-01 09:06:05,700 INFO [reports.batch] job picked up id=84247
+2026-12-01 09:06:07,409 INFO [reports.batch] job picked up id=25248
+2026-12-01 09:06:08,840 INFO [reports.batch] job picked up id=12686
+2026-12-01 09:06:10,184 INFO [reports.batch] job completed id=50557 in 554ms
+2026-12-01 09:06:11,581 INFO [reports.batch] job completed id=97578 in 875ms
+2026-12-01 09:06:13,296 INFO [reports.batch] job picked up id=33016
+2026-12-01 09:06:14,694 INFO [reports.batch] job picked up id=78605
+2026-12-01 09:06:16,120 INFO [reports.batch] job completed id=38322 in 879ms
+2026-12-01 09:06:17,248 INFO [reports.batch] job completed id=46927 in 257ms
+2026-12-01 09:06:18,094 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:06:19,225 INFO [reports.batch] job completed id=73009 in 490ms
+2026-12-01 09:06:20,997 INFO [reports.batch] job completed id=37951 in 601ms
+2026-12-01 09:06:22,312 INFO [reports.batch] job picked up id=36292
+2026-12-01 09:06:23,245 INFO [reports.batch] job picked up id=23479
+2026-12-01 09:06:24,902 INFO [reports.batch] job completed id=77234 in 150ms
+2026-12-01 09:06:25,815 INFO [reports.batch] job completed id=80042 in 166ms
+2026-12-01 09:06:26,791 INFO [reports.batch] job completed id=64176 in 266ms
+2026-12-01 09:06:28,558 INFO [reports.batch] job picked up id=40178
+2026-12-01 09:06:30,262 INFO [reports.batch] job completed id=40104 in 189ms
+2026-12-01 09:06:31,743 INFO [reports.batch] job picked up id=52924
+2026-12-01 09:06:32,690 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:06:34,425 INFO [reports.batch] job completed id=58315 in 817ms
+2026-12-01 09:06:35,578 WARNING [reports.batch] retrying job id=26065 after transient error (attempt 1)
+2026-12-01 09:06:37,359 INFO [reports.batch] job completed id=93712 in 877ms
+2026-12-01 09:06:39,058 INFO [reports.batch] job picked up id=96458
+2026-12-01 09:06:39,956 INFO [reports.batch] job picked up id=74347
+2026-12-01 09:06:40,963 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:06:42,451 INFO [reports.batch] job picked up id=95731
+2026-12-01 09:06:43,651 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:06:44,594 INFO [reports.batch] job picked up id=53933
+2026-12-01 09:06:45,706 INFO [reports.batch] job picked up id=83364
+2026-12-01 09:06:47,649 INFO [reports.batch] job picked up id=10738
+2026-12-01 09:06:49,124 INFO [reports.batch] job picked up id=49879
+2026-12-01 09:06:50,924 INFO [reports.batch] job picked up id=61907
+2026-12-01 09:06:52,428 INFO [reports.batch] job picked up id=11041
+2026-12-01 09:06:53,364 INFO [reports.batch] job completed id=87189 in 205ms
+2026-12-01 09:06:54,937 INFO [reports.batch] job completed id=53298 in 296ms
+2026-12-01 09:06:56,771 INFO [reports.batch] job completed id=38653 in 824ms
+2026-12-01 09:06:57,781 INFO [reports.batch] job picked up id=12855
+2026-12-01 09:06:59,657 INFO [reports.batch] job picked up id=83014
+2026-12-01 09:07:01,625 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:03,259 INFO [reports.batch] job picked up id=35603
+2026-12-01 09:07:04,411 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:06,382 WARNING [reports.batch] retrying job id=72908 after transient error (attempt 1)
+2026-12-01 09:07:07,510 INFO [reports.batch] job completed id=16283 in 570ms
+2026-12-01 09:07:08,668 INFO [reports.batch] job picked up id=50881
+2026-12-01 09:07:09,793 INFO [reports.batch] job picked up id=75008
+2026-12-01 09:07:11,586 INFO [reports.batch] job completed id=68578 in 739ms
+2026-12-01 09:07:12,697 INFO [reports.batch] job completed id=16602 in 870ms
+2026-12-01 09:07:14,523 WARNING [reports.batch] retrying job id=56234 after transient error (attempt 1)
+2026-12-01 09:07:15,587 INFO [reports.batch] job completed id=48813 in 337ms
+2026-12-01 09:07:17,474 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:19,139 INFO [reports.batch] job completed id=64064 in 814ms
+2026-12-01 09:07:20,129 INFO [reports.batch] job completed id=15238 in 377ms
+2026-12-01 09:07:21,999 INFO [reports.batch] job completed id=89864 in 883ms
+2026-12-01 09:07:23,439 INFO [reports.batch] job completed id=12681 in 234ms
+2026-12-01 09:07:24,903 INFO [reports.batch] job picked up id=80877
+2026-12-01 09:07:26,891 INFO [reports.batch] job picked up id=40075
+2026-12-01 09:07:28,837 INFO [reports.batch] job picked up id=90476
+2026-12-01 09:07:30,827 INFO [reports.batch] job completed id=38613 in 463ms
+2026-12-01 09:07:32,722 INFO [reports.batch] job picked up id=17034
+2026-12-01 09:07:34,051 INFO [reports.batch] job completed id=33366 in 638ms
+2026-12-01 09:07:35,816 INFO [reports.batch] job completed id=60428 in 811ms
+2026-12-01 09:07:37,575 INFO [reports.batch] job picked up id=83485
+2026-12-01 09:07:38,834 INFO [reports.batch] job completed id=39998 in 430ms
+2026-12-01 09:07:39,859 INFO [reports.batch] job completed id=20261 in 517ms
+2026-12-01 09:07:40,694 INFO [reports.batch] job completed id=46363 in 120ms
+2026-12-01 09:07:42,210 INFO [reports.batch] job picked up id=88046
+2026-12-01 09:07:43,026 INFO [reports.batch] job completed id=90761 in 230ms
+2026-12-01 09:07:44,608 INFO [reports.batch] job completed id=78535 in 703ms
+2026-12-01 09:07:45,684 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:47,058 INFO [reports.batch] job completed id=29555 in 178ms
+2026-12-01 09:07:49,022 WARNING [reports.batch] retrying job id=42826 after transient error (attempt 1)
+2026-12-01 09:07:50,370 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:51,240 INFO [reports.batch] job picked up id=58118
+2026-12-01 09:07:52,393 INFO [reports.batch] job completed id=67861 in 558ms
+2026-12-01 09:07:53,270 INFO [reports.batch] job completed id=14360 in 508ms
+2026-12-01 09:07:54,887 WARNING [reports.batch] retrying job id=88795 after transient error (attempt 1)
+2026-12-01 09:07:55,888 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:56,990 INFO [reports.batch] job picked up id=68628
+2026-12-01 09:07:58,395 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:07:59,506 INFO [reports.batch] job picked up id=72681
+2026-12-01 09:08:00,731 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:02,122 WARNING [reports.batch] retrying job id=42032 after transient error (attempt 1)
+2026-12-01 09:08:03,404 INFO [reports.batch] job picked up id=78459
+2026-12-01 09:08:04,801 INFO [reports.batch] job picked up id=35352
+2026-12-01 09:08:05,919 INFO [reports.batch] job picked up id=20163
+2026-12-01 09:08:07,252 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:08,653 INFO [reports.batch] job completed id=53900 in 573ms
+2026-12-01 09:08:09,503 INFO [reports.batch] job picked up id=61844
+2026-12-01 09:08:11,311 INFO [reports.batch] job completed id=98145 in 770ms
+2026-12-01 09:08:13,090 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:14,614 INFO [reports.batch] job completed id=38622 in 202ms
+2026-12-01 09:08:16,206 INFO [reports.batch] job completed id=80394 in 797ms
+2026-12-01 09:08:18,062 INFO [reports.batch] job picked up id=68531
+2026-12-01 09:08:19,482 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:20,755 INFO [reports.batch] job picked up id=44639
+2026-12-01 09:08:22,131 INFO [reports.batch] job picked up id=24957
+2026-12-01 09:08:23,465 INFO [reports.batch] job picked up id=13667
+2026-12-01 09:08:24,902 INFO [reports.batch] job completed id=38299 in 455ms
+2026-12-01 09:08:26,786 INFO [reports.batch] job completed id=83788 in 513ms
+2026-12-01 09:08:28,621 INFO [reports.batch] job picked up id=57148
+2026-12-01 09:08:29,568 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:30,941 INFO [reports.batch] job picked up id=55521
+2026-12-01 09:08:32,241 INFO [reports.batch] job completed id=56011 in 621ms
+2026-12-01 09:08:33,799 INFO [reports.batch] job completed id=11260 in 303ms
+2026-12-01 09:08:35,374 INFO [reports.batch] job picked up id=93225
+2026-12-01 09:08:36,413 INFO [reports.batch] job picked up id=32836
+2026-12-01 09:08:37,907 INFO [reports.batch] job picked up id=82235
+2026-12-01 09:08:39,575 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:41,437 INFO [reports.batch] job completed id=10391 in 87ms
+2026-12-01 09:08:42,465 INFO [reports.batch] job picked up id=41750
+2026-12-01 09:08:43,675 INFO [reports.batch] job picked up id=49315
+2026-12-01 09:08:45,150 INFO [reports.batch] job completed id=84201 in 691ms
+2026-12-01 09:08:46,630 INFO [reports.batch] job picked up id=41725
+2026-12-01 09:08:47,685 INFO [reports.batch] job completed id=61822 in 394ms
+2026-12-01 09:08:48,674 INFO [reports.batch] job completed id=26681 in 790ms
+2026-12-01 09:08:50,442 INFO [reports.batch] job completed id=61339 in 515ms
+2026-12-01 09:08:52,343 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:53,171 WARNING [reports.batch] retrying job id=20408 after transient error (attempt 1)
+2026-12-01 09:08:54,305 INFO [reports.batch] job picked up id=77183
+2026-12-01 09:08:55,938 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:08:56,845 INFO [reports.batch] job picked up id=89777
+2026-12-01 09:08:58,045 INFO [reports.batch] job completed id=32768 in 634ms
+2026-12-01 09:08:59,807 INFO [reports.batch] job picked up id=82135
+2026-12-01 09:09:01,188 INFO [reports.batch] job completed id=58145 in 118ms
+2026-12-01 09:09:03,077 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:09:04,322 INFO [reports.batch] job picked up id=91930
+2026-12-01 09:09:05,888 INFO [reports.batch] job completed id=34278 in 190ms
+2026-12-01 09:09:06,837 INFO [reports.batch] job completed id=51543 in 507ms
+2026-12-01 09:09:08,359 INFO [reports.batch] job completed id=15000 in 796ms
+2026-12-01 09:09:10,119 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:09:11,222 INFO [reports.batch] job completed id=35013 in 585ms
+2026-12-01 09:09:12,150 INFO [reports.batch] job picked up id=63990
+2026-12-01 09:09:14,129 INFO [reports.batch] job completed id=97148 in 823ms
+2026-12-01 09:09:15,438 INFO [reports.batch] job completed id=98358 in 739ms
+2026-12-01 09:09:17,322 INFO [reports.batch] job picked up id=65097
+2026-12-01 09:09:18,153 INFO [reports.batch] job completed id=53692 in 522ms
+2026-12-01 09:09:20,007 INFO [reports.batch] job completed id=81939 in 355ms
+2026-12-01 09:09:21,829 INFO [reports.batch] job completed id=31957 in 331ms
+2026-12-01 09:09:23,814 INFO [reports.batch] job completed id=14363 in 564ms
+2026-12-01 09:09:25,136 INFO [reports.batch] job completed id=90366 in 739ms
+2026-12-01 09:09:26,120 INFO [reports.batch] job completed id=13913 in 55ms
+2026-12-01 09:09:27,604 INFO [reports.batch] job picked up id=89091
+2026-12-01 09:09:29,542 INFO [reports.batch] job picked up id=97788
+2026-12-01 09:09:31,098 INFO [reports.batch] job completed id=70008 in 407ms
+2026-12-01 09:09:33,053 INFO [reports.batch] job completed id=18370 in 684ms
+2026-12-01 09:09:34,614 INFO [reports.batch] job picked up id=28102
+2026-12-01 09:09:35,809 INFO [reports.batch] job completed id=83402 in 33ms
+2026-12-01 09:09:36,704 INFO [reports.batch] job picked up id=26046
+2026-12-01 09:09:38,276 INFO [reports.batch] job completed id=19184 in 675ms
+2026-12-01 09:09:40,270 INFO [reports.batch] job completed id=59154 in 793ms
+2026-12-01 09:09:41,858 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:09:43,710 INFO [reports.batch] job completed id=16240 in 415ms
+2026-12-01 09:09:45,106 INFO [reports.batch] job completed id=96820 in 557ms
+2026-12-01 09:09:47,071 INFO [reports.batch] job picked up id=51621
+2026-12-01 09:09:48,660 INFO [reports.batch] job picked up id=23374
+2026-12-01 09:09:50,079 INFO [reports.batch] job picked up id=94932
+2026-12-01 09:09:51,288 INFO [reports.batch] job picked up id=59081
+2026-12-01 09:09:52,751 INFO [reports.batch] job completed id=39131 in 430ms
+2026-12-01 09:09:53,739 INFO [reports.batch] job picked up id=77847
+2026-12-01 09:09:55,422 INFO [reports.batch] job completed id=44839 in 300ms
+2026-12-01 09:09:56,545 INFO [reports.batch] job completed id=94832 in 433ms
+2026-12-01 09:09:57,527 INFO [reports.batch] job picked up id=51878
+2026-12-01 09:09:58,631 INFO [reports.batch] job completed id=19745 in 580ms
+2026-12-01 09:10:00,482 INFO [reports.batch] job picked up id=79003
+2026-12-01 09:10:01,833 INFO [reports.batch] job completed id=38436 in 533ms
+2026-12-01 09:10:03,201 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:04,347 INFO [reports.batch] job picked up id=10215
+2026-12-01 09:10:05,912 INFO [reports.batch] job completed id=56949 in 238ms
+2026-12-01 09:10:06,838 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:07,989 INFO [reports.batch] job picked up id=59191
+2026-12-01 09:10:09,960 INFO [reports.batch] job completed id=96748 in 516ms
+2026-12-01 09:10:10,842 INFO [reports.batch] job picked up id=24163
+2026-12-01 09:10:12,006 INFO [reports.batch] job picked up id=11491
+2026-12-01 09:10:13,195 INFO [reports.batch] job picked up id=21369
+2026-12-01 09:10:15,141 INFO [reports.batch] job picked up id=84333
+2026-12-01 09:10:16,530 INFO [reports.batch] job completed id=81230 in 722ms
+2026-12-01 09:10:18,277 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:20,200 INFO [reports.batch] job picked up id=51965
+2026-12-01 09:10:21,907 INFO [reports.batch] job picked up id=77230
+2026-12-01 09:10:23,901 INFO [reports.batch] job picked up id=74011
+2026-12-01 09:10:24,925 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:26,524 INFO [reports.batch] job completed id=18794 in 334ms
+2026-12-01 09:10:27,699 INFO [reports.batch] job picked up id=47344
+2026-12-01 09:10:29,408 INFO [reports.batch] job completed id=90520 in 416ms
+2026-12-01 09:10:30,514 INFO [reports.batch] job completed id=43819 in 811ms
+2026-12-01 09:10:32,484 INFO [reports.batch] job picked up id=28757
+2026-12-01 09:10:34,399 INFO [reports.batch] job picked up id=26589
+2026-12-01 09:10:35,966 INFO [reports.batch] job picked up id=44582
+2026-12-01 09:10:37,530 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:38,351 INFO [reports.batch] job completed id=54989 in 825ms
+2026-12-01 09:10:39,724 INFO [reports.batch] job completed id=84780 in 432ms
+2026-12-01 09:10:41,602 INFO [reports.batch] job picked up id=60635
+2026-12-01 09:10:42,446 INFO [reports.batch] job picked up id=32418
+2026-12-01 09:10:44,055 INFO [reports.batch] job picked up id=91454
+2026-12-01 09:10:45,090 INFO [reports.batch] job picked up id=13383
+2026-12-01 09:10:47,029 INFO [reports.batch] job completed id=72426 in 255ms
+2026-12-01 09:10:48,094 INFO [reports.batch] job completed id=20789 in 59ms
+2026-12-01 09:10:49,061 INFO [reports.batch] job picked up id=35832
+2026-12-01 09:10:50,599 WARNING [reports.batch] retrying job id=21134 after transient error (attempt 1)
+2026-12-01 09:10:51,536 INFO [reports.batch] job picked up id=74229
+2026-12-01 09:10:53,524 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:10:55,372 INFO [reports.batch] job picked up id=43128
+2026-12-01 09:10:56,434 INFO [reports.batch] job picked up id=68178
+2026-12-01 09:10:57,541 INFO [reports.batch] job picked up id=73439
+2026-12-01 09:10:58,592 INFO [reports.batch] job picked up id=56403
+2026-12-01 09:10:59,728 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:00,770 INFO [reports.batch] job picked up id=63014
+2026-12-01 09:11:02,031 INFO [reports.batch] job completed id=88650 in 700ms
+2026-12-01 09:11:03,886 INFO [reports.batch] job picked up id=90602
+2026-12-01 09:11:04,979 INFO [reports.batch] job completed id=54350 in 701ms
+2026-12-01 09:11:06,358 WARNING [reports.batch] retrying job id=19134 after transient error (attempt 1)
+2026-12-01 09:11:08,270 INFO [reports.batch] job completed id=27022 in 55ms
+2026-12-01 09:11:09,334 INFO [reports.batch] job completed id=48807 in 54ms
+2026-12-01 09:11:10,696 INFO [reports.batch] job picked up id=33144
+2026-12-01 09:11:12,341 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:13,443 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:14,666 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:16,357 INFO [reports.batch] job completed id=39877 in 337ms
+2026-12-01 09:11:17,208 INFO [reports.batch] job completed id=58199 in 49ms
+2026-12-01 09:11:18,724 INFO [reports.batch] job picked up id=70940
+2026-12-01 09:11:19,964 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:21,376 INFO [reports.batch] job picked up id=91910
+2026-12-01 09:11:22,521 INFO [reports.batch] job completed id=59078 in 509ms
+2026-12-01 09:11:24,254 INFO [reports.batch] job completed id=27264 in 826ms
+2026-12-01 09:11:25,454 INFO [reports.batch] job picked up id=85410
+2026-12-01 09:11:26,788 INFO [reports.batch] job picked up id=37750
+2026-12-01 09:11:28,499 INFO [reports.batch] job picked up id=86709
+2026-12-01 09:11:30,494 INFO [reports.batch] job picked up id=26283
+2026-12-01 09:11:31,529 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:32,399 INFO [reports.batch] job completed id=26024 in 487ms
+2026-12-01 09:11:33,297 INFO [reports.batch] job completed id=96210 in 445ms
+2026-12-01 09:11:34,840 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:36,785 INFO [reports.batch] job completed id=20927 in 85ms
+2026-12-01 09:11:38,305 INFO [reports.batch] job completed id=42793 in 385ms
+2026-12-01 09:11:39,703 INFO [reports.batch] job picked up id=53641
+2026-12-01 09:11:40,706 INFO [reports.batch] job completed id=42610 in 172ms
+2026-12-01 09:11:41,985 INFO [reports.batch] job completed id=16248 in 125ms
+2026-12-01 09:11:43,804 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:45,477 INFO [reports.batch] job picked up id=29316
+2026-12-01 09:11:46,463 INFO [reports.batch] job completed id=55188 in 77ms
+2026-12-01 09:11:48,401 INFO [reports.batch] job picked up id=64348
+2026-12-01 09:11:49,745 INFO [reports.batch] job completed id=20133 in 467ms
+2026-12-01 09:11:50,995 INFO [reports.batch] job picked up id=74142
+2026-12-01 09:11:52,786 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:54,535 WARNING [reports.batch] retrying job id=53029 after transient error (attempt 1)
+2026-12-01 09:11:56,382 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:11:57,852 INFO [reports.batch] job completed id=12194 in 150ms
+2026-12-01 09:11:59,330 INFO [reports.batch] job completed id=76286 in 584ms
+2026-12-01 09:12:00,921 INFO [reports.batch] job picked up id=90895
+2026-12-01 09:12:02,782 INFO [reports.batch] job picked up id=20057
+2026-12-01 09:12:04,107 INFO [reports.batch] job completed id=17605 in 48ms
+2026-12-01 09:12:05,976 INFO [reports.batch] job picked up id=99525
+2026-12-01 09:12:07,285 INFO [reports.batch] job completed id=84237 in 202ms
+2026-12-01 09:12:09,050 INFO [reports.batch] job picked up id=95262
+2026-12-01 09:12:09,955 INFO [reports.batch] job completed id=18107 in 364ms
+2026-12-01 09:12:11,019 INFO [reports.batch] job picked up id=27457
+2026-12-01 09:12:12,566 INFO [reports.batch] job picked up id=28930
+2026-12-01 09:12:14,423 INFO [reports.batch] job picked up id=36209
+2026-12-01 09:12:15,964 INFO [reports.batch] job completed id=52189 in 251ms
+2026-12-01 09:12:17,542 INFO [reports.batch] job completed id=99488 in 66ms
+2026-12-01 09:12:19,541 INFO [reports.batch] job completed id=10731 in 754ms
+2026-12-01 09:12:20,957 INFO [reports.batch] job picked up id=78778
+2026-12-01 09:12:22,622 INFO [reports.batch] job picked up id=91542
+2026-12-01 09:12:23,441 INFO [reports.batch] job completed id=28285 in 80ms
+2026-12-01 09:12:24,612 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:12:26,550 INFO [reports.batch] job picked up id=69699
+2026-12-01 09:12:28,288 INFO [reports.batch] job completed id=44465 in 694ms
+2026-12-01 09:12:29,444 INFO [reports.batch] job picked up id=62801
+2026-12-01 09:12:31,302 INFO [reports.batch] job picked up id=84509
+2026-12-01 09:12:33,220 INFO [reports.batch] job completed id=87976 in 393ms
+2026-12-01 09:12:34,197 INFO [reports.batch] job picked up id=59033
+2026-12-01 09:12:35,159 INFO [reports.batch] job picked up id=93794
+2026-12-01 09:12:36,118 INFO [reports.batch] job completed id=74090 in 469ms
+2026-12-01 09:12:37,844 INFO [reports.batch] job picked up id=52682
+2026-12-01 09:12:39,586 INFO [reports.batch] job completed id=66726 in 609ms
+2026-12-01 09:12:41,375 INFO [reports.batch] job picked up id=80018
+2026-12-01 09:12:42,748 INFO [reports.batch] job picked up id=36708
+2026-12-01 09:12:43,639 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:12:44,687 INFO [reports.batch] job completed id=17467 in 306ms
+2026-12-01 09:12:45,961 INFO [reports.batch] job completed id=86673 in 425ms
+2026-12-01 09:12:46,889 INFO [reports.batch] job picked up id=66621
+2026-12-01 09:12:47,827 INFO [reports.batch] job picked up id=24719
+2026-12-01 09:12:48,857 INFO [reports.batch] job picked up id=90514
+2026-12-01 09:12:50,652 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:12:52,350 INFO [reports.batch] job picked up id=82764
+2026-12-01 09:12:53,806 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:12:54,649 INFO [reports.batch] job picked up id=79394
+2026-12-01 09:12:55,484 INFO [reports.batch] job completed id=89011 in 697ms
+2026-12-01 09:12:57,190 INFO [reports.batch] job completed id=68051 in 524ms
+2026-12-01 09:12:58,822 INFO [reports.batch] job completed id=96011 in 763ms
+2026-12-01 09:13:00,113 INFO [reports.batch] job picked up id=61416
+2026-12-01 09:13:02,014 INFO [reports.batch] job completed id=75984 in 55ms
+2026-12-01 09:13:03,062 INFO [reports.batch] job picked up id=57024
+2026-12-01 09:13:04,570 INFO [reports.batch] job completed id=23488 in 63ms
+2026-12-01 09:13:05,408 INFO [reports.batch] job picked up id=68027
+2026-12-01 09:13:07,315 INFO [reports.batch] job picked up id=90736
+2026-12-01 09:13:08,393 INFO [reports.batch] job completed id=73679 in 704ms
+2026-12-01 09:13:10,276 INFO [reports.batch] job picked up id=19678
+2026-12-01 09:13:11,986 INFO [reports.batch] job completed id=61888 in 651ms
+2026-12-01 09:13:13,446 INFO [reports.batch] job completed id=43322 in 552ms
+2026-12-01 09:13:14,357 INFO [reports.batch] job completed id=82136 in 102ms
+2026-12-01 09:13:15,632 INFO [reports.batch] job picked up id=50144
+2026-12-01 09:13:17,153 INFO [reports.batch] job completed id=80918 in 348ms
+2026-12-01 09:13:18,727 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:13:20,027 INFO [reports.batch] job picked up id=23040
+2026-12-01 09:13:21,060 INFO [reports.batch] job completed id=68954 in 687ms
+2026-12-01 09:13:21,982 INFO [reports.batch] job completed id=13313 in 691ms
+2026-12-01 09:13:23,525 INFO [reports.batch] job completed id=15728 in 692ms
+2026-12-01 09:13:25,267 INFO [reports.batch] job picked up id=41138
+2026-12-01 09:13:26,453 INFO [reports.batch] job picked up id=81293
+2026-12-01 09:13:27,899 INFO [reports.batch] job picked up id=55514
+2026-12-01 09:13:29,368 INFO [reports.batch] job picked up id=51183
+2026-12-01 09:13:31,062 INFO [reports.batch] job completed id=53374 in 449ms
+2026-12-01 09:13:31,912 INFO [reports.batch] job completed id=70555 in 157ms
+2026-12-01 09:13:33,254 INFO [reports.batch] job picked up id=44596
+2026-12-01 09:13:34,853 INFO [reports.batch] job picked up id=48348
+2026-12-01 09:13:36,540 INFO [reports.batch] job completed id=69696 in 585ms
+2026-12-01 09:13:38,431 INFO [reports.batch] job picked up id=11807
+2026-12-01 09:13:39,706 INFO [reports.batch] job picked up id=67607
+2026-12-01 09:13:41,420 INFO [reports.batch] job completed id=36633 in 849ms
+2026-12-01 09:13:43,167 INFO [reports.batch] job picked up id=48318
+2026-12-01 09:13:45,015 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:13:46,167 INFO [reports.batch] job picked up id=14327
+2026-12-01 09:13:47,656 INFO [reports.batch] job completed id=28752 in 547ms
+2026-12-01 09:13:48,768 INFO [reports.batch] job picked up id=81671
+2026-12-01 09:13:49,901 INFO [reports.batch] job picked up id=37183
+2026-12-01 09:13:51,210 INFO [reports.batch] job picked up id=78045
+2026-12-01 09:13:52,407 INFO [reports.batch] job picked up id=30391
+2026-12-01 09:13:53,337 INFO [reports.batch] job completed id=66991 in 682ms
+2026-12-01 09:13:54,840 INFO [reports.batch] job completed id=74010 in 612ms
+2026-12-01 09:13:56,342 INFO [reports.batch] job completed id=17496 in 432ms
+2026-12-01 09:13:57,896 INFO [reports.batch] job picked up id=10115
+2026-12-01 09:13:59,635 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:01,234 INFO [reports.batch] job completed id=29452 in 48ms
+2026-12-01 09:14:02,483 INFO [reports.batch] job picked up id=48488
+2026-12-01 09:14:03,386 INFO [reports.batch] job completed id=75972 in 458ms
+2026-12-01 09:14:05,197 INFO [reports.batch] job completed id=39176 in 322ms
+2026-12-01 09:14:06,331 INFO [reports.batch] job completed id=55815 in 782ms
+2026-12-01 09:14:08,048 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:09,942 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:11,564 INFO [reports.batch] job picked up id=14344
+2026-12-01 09:14:12,953 INFO [reports.batch] job picked up id=59599
+2026-12-01 09:14:13,869 INFO [reports.batch] job picked up id=78815
+2026-12-01 09:14:15,853 INFO [reports.batch] job picked up id=34075
+2026-12-01 09:14:17,348 INFO [reports.batch] job completed id=66258 in 256ms
+2026-12-01 09:14:18,732 INFO [reports.batch] job picked up id=95561
+2026-12-01 09:14:20,120 INFO [reports.batch] job picked up id=58956
+2026-12-01 09:14:21,481 INFO [reports.batch] job completed id=10503 in 82ms
+2026-12-01 09:14:23,019 INFO [reports.batch] job picked up id=22127
+2026-12-01 09:14:24,366 WARNING [reports.batch] retrying job id=23691 after transient error (attempt 1)
+2026-12-01 09:14:25,968 INFO [reports.batch] job picked up id=93433
+2026-12-01 09:14:27,370 INFO [reports.batch] job completed id=36787 in 871ms
+2026-12-01 09:14:28,708 WARNING [reports.batch] retrying job id=11861 after transient error (attempt 1)
+2026-12-01 09:14:30,450 INFO [reports.batch] job completed id=98877 in 740ms
+2026-12-01 09:14:31,366 INFO [reports.batch] job picked up id=45707
+2026-12-01 09:14:33,217 INFO [reports.batch] job completed id=22994 in 72ms
+2026-12-01 09:14:34,212 INFO [reports.batch] job picked up id=20794
+2026-12-01 09:14:36,177 WARNING [reports.batch] retrying job id=13828 after transient error (attempt 1)
+2026-12-01 09:14:37,603 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:39,560 INFO [reports.batch] job completed id=77845 in 522ms
+2026-12-01 09:14:40,461 INFO [reports.batch] job completed id=84577 in 370ms
+2026-12-01 09:14:42,244 INFO [reports.batch] job picked up id=36324
+2026-12-01 09:14:44,071 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:46,012 INFO [reports.batch] job completed id=98437 in 644ms
+2026-12-01 09:14:47,372 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:14:49,354 INFO [reports.batch] job picked up id=35393
+2026-12-01 09:14:50,530 INFO [reports.batch] job completed id=92377 in 243ms
+2026-12-01 09:14:52,142 INFO [reports.batch] job picked up id=14869
+2026-12-01 09:14:53,415 INFO [reports.batch] job completed id=12856 in 493ms
+2026-12-01 09:14:54,452 INFO [reports.batch] job picked up id=72181
+2026-12-01 09:14:56,422 INFO [reports.batch] job completed id=62681 in 641ms
+2026-12-01 09:14:57,382 INFO [reports.batch] job completed id=21026 in 469ms
+2026-12-01 09:14:58,510 INFO [reports.batch] job picked up id=19321
+2026-12-01 09:14:59,409 INFO [reports.batch] job picked up id=19349
+2026-12-01 09:15:00,419 INFO [reports.batch] job picked up id=63781
+2026-12-01 09:15:01,450 INFO [reports.batch] job completed id=22734 in 667ms
+2026-12-01 09:15:02,470 INFO [reports.batch] job picked up id=33519
+2026-12-01 09:15:03,513 INFO [reports.batch] job picked up id=83082
+2026-12-01 09:15:04,324 INFO [reports.batch] job picked up id=40679
+2026-12-01 09:15:06,284 INFO [reports.batch] job picked up id=93169
+2026-12-01 09:15:07,736 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:08,731 INFO [reports.batch] job completed id=76088 in 567ms
+2026-12-01 09:15:10,171 INFO [reports.batch] job completed id=78519 in 227ms
+2026-12-01 09:15:11,384 INFO [reports.batch] job picked up id=98530
+2026-12-01 09:15:12,881 INFO [reports.batch] job completed id=55803 in 238ms
+2026-12-01 09:15:14,152 INFO [reports.batch] job completed id=17790 in 437ms
+2026-12-01 09:15:15,812 INFO [reports.batch] job picked up id=78301
+2026-12-01 09:15:16,890 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:18,035 INFO [reports.batch] job completed id=60564 in 35ms
+2026-12-01 09:15:19,734 INFO [reports.batch] job completed id=78361 in 541ms
+2026-12-01 09:15:20,766 INFO [reports.batch] job completed id=62724 in 727ms
+2026-12-01 09:15:22,368 INFO [reports.batch] job picked up id=32639
+2026-12-01 09:15:23,580 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:25,224 INFO [reports.batch] job picked up id=23477
+2026-12-01 09:15:26,621 INFO [reports.batch] job completed id=52955 in 419ms
+2026-12-01 09:15:27,656 INFO [reports.batch] job completed id=41487 in 476ms
+2026-12-01 09:15:29,255 INFO [reports.batch] job completed id=17363 in 663ms
+2026-12-01 09:15:31,103 INFO [reports.batch] job completed id=60531 in 665ms
+2026-12-01 09:15:32,949 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:33,771 INFO [reports.batch] job picked up id=84797
+2026-12-01 09:15:35,055 INFO [reports.batch] job completed id=45426 in 106ms
+2026-12-01 09:15:36,227 INFO [reports.batch] job completed id=83886 in 858ms
+2026-12-01 09:15:37,241 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:38,649 INFO [reports.batch] job completed id=46687 in 384ms
+2026-12-01 09:15:39,511 INFO [reports.batch] job completed id=70294 in 410ms
+2026-12-01 09:15:40,535 INFO [reports.batch] job picked up id=62224
+2026-12-01 09:15:42,085 INFO [reports.batch] job completed id=69098 in 141ms
+2026-12-01 09:15:44,056 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:45,236 INFO [reports.batch] job picked up id=19608
+2026-12-01 09:15:46,383 INFO [reports.batch] job picked up id=98796
+2026-12-01 09:15:47,323 INFO [reports.batch] job completed id=39374 in 652ms
+2026-12-01 09:15:48,350 INFO [reports.batch] job picked up id=66023
+2026-12-01 09:15:49,187 INFO [reports.batch] job completed id=96479 in 100ms
+2026-12-01 09:15:50,289 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:15:51,694 INFO [reports.batch] job picked up id=61361
+2026-12-01 09:15:52,814 INFO [reports.batch] job completed id=27689 in 644ms
+2026-12-01 09:15:53,929 INFO [reports.batch] job completed id=47412 in 865ms
+2026-12-01 09:15:55,552 INFO [reports.batch] job picked up id=46492
+2026-12-01 09:15:57,290 INFO [reports.batch] job completed id=47088 in 790ms
+2026-12-01 09:15:58,345 INFO [reports.batch] job completed id=91176 in 93ms
+2026-12-01 09:15:59,407 INFO [reports.batch] job completed id=84546 in 441ms
+2026-12-01 09:16:01,148 INFO [reports.batch] job completed id=47585 in 626ms
+2026-12-01 09:16:02,889 INFO [reports.batch] job completed id=20942 in 463ms
+2026-12-01 09:16:04,704 INFO [reports.batch] job completed id=21023 in 198ms
+2026-12-01 09:16:05,617 WARNING [reports.batch] retrying job id=47185 after transient error (attempt 1)
+2026-12-01 09:16:06,763 INFO [reports.batch] job picked up id=54983
+2026-12-01 09:16:08,423 INFO [reports.batch] job completed id=10452 in 863ms
+2026-12-01 09:16:10,090 INFO [reports.batch] job completed id=78939 in 231ms
+2026-12-01 09:16:11,312 INFO [reports.batch] job completed id=32190 in 148ms
+2026-12-01 09:16:12,337 INFO [reports.batch] job completed id=25307 in 203ms
+2026-12-01 09:16:14,096 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:16:16,090 INFO [reports.batch] job completed id=99104 in 479ms
+2026-12-01 09:16:17,522 INFO [reports.batch] job completed id=40849 in 201ms
+2026-12-01 09:16:18,522 INFO [reports.batch] job picked up id=41045
+2026-12-01 09:16:20,122 INFO [reports.batch] job picked up id=14210
+2026-12-01 09:16:21,054 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:16:22,668 INFO [reports.batch] job picked up id=26588
+2026-12-01 09:16:23,611 INFO [reports.batch] job completed id=31885 in 141ms
+2026-12-01 09:16:24,735 INFO [reports.batch] job picked up id=70525
+2026-12-01 09:16:25,627 INFO [reports.batch] job picked up id=68833
+2026-12-01 09:16:26,935 INFO [reports.batch] job picked up id=92228
+2026-12-01 09:16:28,267 INFO [reports.batch] job completed id=70514 in 466ms
+2026-12-01 09:16:29,745 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:16:30,720 INFO [reports.batch] job completed id=16549 in 421ms
+2026-12-01 09:16:32,084 INFO [reports.batch] job picked up id=90668
+2026-12-01 09:16:34,022 INFO [reports.batch] job picked up id=39208
+2026-12-01 09:16:34,891 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:16:35,796 INFO [reports.batch] job completed id=90754 in 861ms
+2026-12-01 09:16:37,255 INFO [reports.batch] job completed id=24227 in 823ms
+2026-12-01 09:16:39,217 INFO [reports.batch] job completed id=33074 in 561ms
+2026-12-01 09:16:40,773 INFO [reports.batch] job picked up id=88835
+2026-12-01 09:16:42,424 INFO [reports.batch] job picked up id=24146
+2026-12-01 09:16:43,941 INFO [reports.batch] job picked up id=27896
+2026-12-01 09:16:45,844 INFO [reports.batch] job completed id=94479 in 563ms
+2026-12-01 09:16:47,792 INFO [reports.batch] job completed id=75277 in 593ms
+2026-12-01 09:16:49,577 INFO [reports.batch] job picked up id=66624
+2026-12-01 09:16:51,060 INFO [reports.batch] job picked up id=42168
+2026-12-01 09:16:52,824 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:16:53,869 INFO [reports.batch] job completed id=26641 in 716ms
+2026-12-01 09:16:55,768 INFO [reports.batch] job picked up id=96228
+2026-12-01 09:16:57,220 INFO [reports.batch] job completed id=52358 in 277ms
+2026-12-01 09:16:58,618 INFO [reports.batch] job completed id=51508 in 438ms
+2026-12-01 09:17:00,553 INFO [reports.batch] job completed id=81725 in 284ms
+2026-12-01 09:17:01,671 INFO [reports.batch] job picked up id=47049
+2026-12-01 09:17:02,989 INFO [reports.batch] job completed id=86286 in 556ms
+2026-12-01 09:17:04,655 INFO [reports.batch] job completed id=91434 in 571ms
+2026-12-01 09:17:05,537 INFO [reports.batch] job completed id=96249 in 118ms
+2026-12-01 09:17:06,521 INFO [reports.batch] job picked up id=99273
+2026-12-01 09:17:07,838 INFO [reports.batch] job completed id=17117 in 132ms
+2026-12-01 09:17:08,702 INFO [reports.batch] job picked up id=33344
+2026-12-01 09:17:09,718 INFO [reports.batch] job completed id=76630 in 93ms
+2026-12-01 09:17:10,742 INFO [reports.batch] job picked up id=72449
+2026-12-01 09:17:12,371 INFO [reports.batch] job completed id=45798 in 255ms
+2026-12-01 09:17:14,180 INFO [reports.batch] job picked up id=71278
+2026-12-01 09:17:15,544 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:17:17,113 INFO [reports.batch] job picked up id=19167
+2026-12-01 09:17:18,462 INFO [reports.batch] job picked up id=25704
+2026-12-01 09:17:20,329 INFO [reports.batch] job completed id=41064 in 560ms
+2026-12-01 09:17:22,223 INFO [reports.batch] job picked up id=76864
+2026-12-01 09:17:23,129 INFO [reports.batch] job completed id=67701 in 283ms
+2026-12-01 09:17:24,557 INFO [reports.batch] job completed id=17930 in 69ms
+2026-12-01 09:17:26,005 INFO [reports.batch] job picked up id=39686
+2026-12-01 09:17:26,964 INFO [reports.batch] job picked up id=24639
+2026-12-01 09:17:28,875 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:17:30,040 INFO [reports.batch] job completed id=55874 in 380ms
+2026-12-01 09:17:30,967 INFO [reports.batch] job picked up id=90316
+2026-12-01 09:17:32,831 INFO [reports.batch] job completed id=20384 in 121ms
+2026-12-01 09:17:34,291 INFO [reports.batch] job picked up id=95548
+2026-12-01 09:17:35,202 INFO [reports.batch] job picked up id=70123
+2026-12-01 09:17:36,438 INFO [reports.batch] job picked up id=19214
+2026-12-01 09:17:37,418 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:17:38,426 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:17:39,629 INFO [reports.batch] job picked up id=22624
+2026-12-01 09:17:41,399 INFO [reports.batch] job completed id=50370 in 718ms
+2026-12-01 09:17:42,497 INFO [reports.batch] job completed id=73653 in 835ms
+2026-12-01 09:17:44,074 INFO [reports.batch] job completed id=52263 in 173ms
+2026-12-01 09:17:45,557 INFO [reports.batch] job completed id=39749 in 66ms
+2026-12-01 09:17:46,612 INFO [reports.batch] job completed id=87761 in 137ms
+2026-12-01 09:17:48,379 INFO [reports.batch] job completed id=45368 in 157ms
+2026-12-01 09:17:49,733 INFO [reports.batch] job completed id=52695 in 192ms
+2026-12-01 09:17:51,343 INFO [reports.batch] job picked up id=17406
+2026-12-01 09:17:52,401 INFO [reports.batch] job completed id=94397 in 476ms
+2026-12-01 09:17:54,233 INFO [reports.batch] job picked up id=55688
+2026-12-01 09:17:55,904 INFO [reports.batch] job picked up id=10436
+2026-12-01 09:17:57,722 INFO [reports.batch] job picked up id=39956
+2026-12-01 09:17:59,672 INFO [reports.batch] job completed id=25479 in 612ms
+2026-12-01 09:18:01,012 INFO [reports.batch] job picked up id=96206
+2026-12-01 09:18:02,153 INFO [reports.batch] job picked up id=37611
+2026-12-01 09:18:03,990 INFO [reports.batch] job completed id=79391 in 307ms
+2026-12-01 09:18:05,218 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:06,909 INFO [reports.batch] job picked up id=40042
+2026-12-01 09:18:08,905 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:10,616 INFO [reports.batch] job picked up id=91021
+2026-12-01 09:18:12,182 WARNING [reports.batch] retrying job id=32912 after transient error (attempt 1)
+2026-12-01 09:18:13,391 INFO [reports.batch] job completed id=65459 in 483ms
+2026-12-01 09:18:14,603 INFO [reports.batch] job completed id=10874 in 584ms
+2026-12-01 09:18:15,898 INFO [reports.batch] job picked up id=68041
+2026-12-01 09:18:17,470 INFO [reports.batch] job completed id=46434 in 302ms
+2026-12-01 09:18:18,737 INFO [reports.batch] job picked up id=60352
+2026-12-01 09:18:20,651 INFO [reports.batch] job picked up id=82937
+2026-12-01 09:18:22,638 INFO [reports.batch] job picked up id=40478
+2026-12-01 09:18:24,269 INFO [reports.batch] job completed id=13698 in 384ms
+2026-12-01 09:18:26,078 INFO [reports.batch] job completed id=93204 in 654ms
+2026-12-01 09:18:27,300 INFO [reports.batch] job completed id=90805 in 43ms
+2026-12-01 09:18:29,176 INFO [reports.batch] job completed id=40260 in 882ms
+2026-12-01 09:18:30,667 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:31,480 INFO [reports.batch] job picked up id=80089
+2026-12-01 09:18:32,679 INFO [reports.batch] job picked up id=46936
+2026-12-01 09:18:33,688 INFO [reports.batch] job completed id=32191 in 384ms
+2026-12-01 09:18:34,859 INFO [reports.batch] job completed id=79817 in 671ms
+2026-12-01 09:18:35,725 INFO [reports.batch] job picked up id=17090
+2026-12-01 09:18:37,681 INFO [reports.batch] job completed id=17961 in 820ms
+2026-12-01 09:18:38,957 INFO [reports.batch] job completed id=75641 in 411ms
+2026-12-01 09:18:40,268 INFO [reports.batch] job completed id=17151 in 214ms
+2026-12-01 09:18:42,171 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:43,549 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:45,235 INFO [reports.batch] job picked up id=19159
+2026-12-01 09:18:47,059 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:47,904 INFO [reports.batch] job completed id=94447 in 829ms
+2026-12-01 09:18:49,810 INFO [reports.batch] job completed id=48120 in 356ms
+2026-12-01 09:18:51,488 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:52,667 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:18:53,737 INFO [reports.batch] job completed id=25977 in 332ms
+2026-12-01 09:18:54,680 INFO [reports.batch] job completed id=38012 in 84ms
+2026-12-01 09:18:56,125 INFO [reports.batch] job picked up id=12784
+2026-12-01 09:18:57,706 INFO [reports.batch] job completed id=93631 in 575ms
+2026-12-01 09:18:59,504 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:01,395 INFO [reports.batch] job completed id=83314 in 262ms
+2026-12-01 09:19:02,719 INFO [reports.batch] job completed id=87175 in 634ms
+2026-12-01 09:19:04,221 INFO [reports.batch] job completed id=41090 in 203ms
+2026-12-01 09:19:05,221 INFO [reports.batch] job picked up id=47297
+2026-12-01 09:19:07,137 INFO [reports.batch] job picked up id=70946
+2026-12-01 09:19:07,956 INFO [reports.batch] job completed id=94267 in 547ms
+2026-12-01 09:19:09,201 INFO [reports.batch] job completed id=37285 in 259ms
+2026-12-01 09:19:10,383 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:12,362 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:13,294 INFO [reports.batch] job completed id=19294 in 50ms
+2026-12-01 09:19:14,395 INFO [reports.batch] job picked up id=72608
+2026-12-01 09:19:16,179 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:17,978 INFO [reports.batch] job completed id=87639 in 151ms
+2026-12-01 09:19:19,516 INFO [reports.batch] job picked up id=52695
+2026-12-01 09:19:20,323 INFO [reports.batch] job completed id=86322 in 432ms
+2026-12-01 09:19:21,309 INFO [reports.batch] job picked up id=84987
+2026-12-01 09:19:22,615 INFO [reports.batch] job completed id=48855 in 471ms
+2026-12-01 09:19:23,898 INFO [reports.batch] job completed id=77068 in 835ms
+2026-12-01 09:19:25,825 INFO [reports.batch] job completed id=87834 in 637ms
+2026-12-01 09:19:27,565 INFO [reports.batch] job completed id=96520 in 242ms
+2026-12-01 09:19:28,830 WARNING [reports.batch] retrying job id=70303 after transient error (attempt 1)
+2026-12-01 09:19:30,044 INFO [reports.batch] job picked up id=71770
+2026-12-01 09:19:31,995 INFO [reports.batch] job picked up id=47351
+2026-12-01 09:19:33,926 INFO [reports.batch] job picked up id=72161
+2026-12-01 09:19:35,296 INFO [reports.batch] job completed id=16872 in 313ms
+2026-12-01 09:19:36,915 INFO [reports.batch] job completed id=43542 in 811ms
+2026-12-01 09:19:38,131 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:39,188 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:40,636 INFO [reports.batch] job picked up id=58228
+2026-12-01 09:19:42,430 INFO [reports.batch] job completed id=92265 in 506ms
+2026-12-01 09:19:44,282 INFO [reports.batch] job picked up id=62640
+2026-12-01 09:19:45,924 INFO [reports.batch] job completed id=56294 in 486ms
+2026-12-01 09:19:47,636 INFO [reports.batch] job completed id=87739 in 699ms
+2026-12-01 09:19:48,545 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:49,469 INFO [reports.batch] job picked up id=59799
+2026-12-01 09:19:50,411 INFO [reports.batch] job picked up id=50559
+2026-12-01 09:19:52,373 INFO [reports.batch] job picked up id=70902
+2026-12-01 09:19:54,215 INFO [reports.batch] job picked up id=81048
+2026-12-01 09:19:55,694 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:57,218 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:19:59,005 INFO [reports.batch] job picked up id=93077
+2026-12-01 09:20:00,689 INFO [reports.batch] job completed id=37524 in 115ms
+2026-12-01 09:20:02,650 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:03,945 INFO [reports.batch] job completed id=45283 in 507ms
+2026-12-01 09:20:04,794 INFO [reports.batch] job picked up id=65130
+2026-12-01 09:20:06,218 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:07,811 WARNING [reports.batch] retrying job id=51810 after transient error (attempt 1)
+2026-12-01 09:20:09,492 INFO [reports.batch] job completed id=44741 in 37ms
+2026-12-01 09:20:10,972 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:12,809 INFO [reports.batch] job picked up id=89038
+2026-12-01 09:20:14,321 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:16,189 INFO [reports.batch] job picked up id=73029
+2026-12-01 09:20:17,997 INFO [reports.batch] job picked up id=84906
+2026-12-01 09:20:19,504 INFO [reports.batch] job completed id=48616 in 859ms
+2026-12-01 09:20:20,498 INFO [reports.batch] job completed id=32681 in 403ms
+2026-12-01 09:20:21,803 INFO [reports.batch] job completed id=25053 in 751ms
+2026-12-01 09:20:23,104 INFO [reports.batch] job completed id=67644 in 530ms
+2026-12-01 09:20:24,791 WARNING [reports.batch] retrying job id=50645 after transient error (attempt 1)
+2026-12-01 09:20:26,010 INFO [reports.batch] job picked up id=14744
+2026-12-01 09:20:26,835 INFO [reports.batch] job completed id=50356 in 588ms
+2026-12-01 09:20:28,772 INFO [reports.batch] job picked up id=83923
+2026-12-01 09:20:29,710 INFO [reports.batch] job picked up id=99772
+2026-12-01 09:20:31,551 INFO [reports.batch] job completed id=26940 in 75ms
+2026-12-01 09:20:32,797 INFO [reports.batch] job completed id=37340 in 804ms
+2026-12-01 09:20:33,801 INFO [reports.batch] job completed id=37598 in 760ms
+2026-12-01 09:20:35,077 INFO [reports.batch] job picked up id=85000
+2026-12-01 09:20:36,704 INFO [reports.batch] job picked up id=15834
+2026-12-01 09:20:38,536 INFO [reports.batch] job picked up id=23163
+2026-12-01 09:20:39,641 INFO [reports.batch] job completed id=86054 in 242ms
+2026-12-01 09:20:41,358 INFO [reports.batch] job completed id=79538 in 695ms
+2026-12-01 09:20:42,598 INFO [reports.batch] job completed id=30439 in 523ms
+2026-12-01 09:20:43,425 INFO [reports.batch] job completed id=93246 in 531ms
+2026-12-01 09:20:44,511 INFO [reports.batch] job completed id=49868 in 654ms
+2026-12-01 09:20:46,438 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:48,339 INFO [reports.batch] job completed id=57385 in 817ms
+2026-12-01 09:20:50,171 INFO [reports.batch] job completed id=22876 in 167ms
+2026-12-01 09:20:51,499 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:52,866 INFO [reports.batch] job completed id=48204 in 428ms
+2026-12-01 09:20:53,733 INFO [reports.batch] job picked up id=55226
+2026-12-01 09:20:55,722 INFO [reports.batch] job picked up id=69881
+2026-12-01 09:20:56,565 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:20:57,773 INFO [reports.batch] job picked up id=48684
+2026-12-01 09:20:59,615 INFO [reports.batch] job completed id=32698 in 596ms
+2026-12-01 09:21:01,584 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:21:02,645 INFO [reports.batch] job picked up id=70627
+2026-12-01 09:21:03,559 INFO [reports.batch] job completed id=78984 in 332ms
+2026-12-01 09:21:05,041 INFO [reports.batch] job completed id=92798 in 515ms
+2026-12-01 09:21:06,949 INFO [reports.batch] job completed id=22078 in 447ms
+2026-12-01 09:21:08,540 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:21:09,928 INFO [reports.batch] job picked up id=80583
+2026-12-01 09:21:11,899 INFO [reports.batch] job completed id=12683 in 854ms
+2026-12-01 09:21:12,951 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:21:14,307 INFO [reports.batch] job picked up id=81270
+2026-12-01 09:21:15,885 WARNING [reports.batch] retrying job id=28728 after transient error (attempt 1)
+2026-12-01 09:21:17,286 INFO [reports.batch] job completed id=77203 in 486ms
+2026-12-01 09:21:18,773 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:21:19,576 INFO [reports.batch] job picked up id=32461
+2026-12-01 09:21:21,237 INFO [reports.batch] job completed id=78858 in 117ms
+2026-12-01 09:21:22,170 INFO [reports.batch] job picked up id=89134
+2026-12-01 09:21:23,411 INFO [reports.batch] job completed id=59539 in 322ms
+2026-12-01 09:21:25,064 INFO [reports.batch] job picked up id=28841
+2026-12-01 09:21:26,621 INFO [reports.batch] job picked up id=42988
+2026-12-01 09:21:28,279 INFO [reports.batch] job completed id=30618 in 274ms
+2026-12-01 09:21:29,705 INFO [reports.batch] job picked up id=66179
+2026-12-01 09:21:31,469 INFO [reports.batch] job completed id=83231 in 103ms
+2026-12-01 09:21:32,881 INFO [reports.batch] job picked up id=26533
+2026-12-01 09:21:33,723 INFO [reports.batch] job picked up id=63966
+2026-12-01 09:21:35,402 INFO [reports.batch] job picked up id=22667
+2026-12-01 09:21:36,412 INFO [reports.batch] job completed id=69984 in 127ms
+2026-12-01 09:21:37,300 INFO [reports.batch] job picked up id=67275
+2026-12-01 09:21:38,725 INFO [reports.batch] job completed id=51967 in 740ms
+2026-12-01 09:21:40,017 INFO [reports.batch] job completed id=33384 in 841ms
+2026-12-01 09:21:41,709 INFO [reports.batch] job completed id=41425 in 571ms
+2026-12-01 09:21:43,609 INFO [reports.batch] job completed id=54514 in 878ms
+2026-12-01 09:21:44,866 INFO [reports.batch] job picked up id=35976
+2026-12-01 09:21:46,275 WARNING [reports.batch] retrying job id=89102 after transient error (attempt 1)
+2026-12-01 09:21:48,137 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:21:49,903 INFO [reports.batch] job completed id=51623 in 93ms
+2026-12-01 09:21:51,559 INFO [reports.batch] job picked up id=68753
+2026-12-01 09:21:53,276 INFO [reports.batch] job completed id=33064 in 398ms
+2026-12-01 09:21:54,545 INFO [reports.batch] job picked up id=80102
+2026-12-01 09:21:56,276 INFO [reports.batch] job completed id=66447 in 83ms
+2026-12-01 09:21:58,216 INFO [reports.batch] job completed id=57271 in 687ms
+2026-12-01 09:21:59,199 INFO [reports.batch] job picked up id=72397
+2026-12-01 09:22:00,850 INFO [reports.batch] job picked up id=52798
+2026-12-01 09:22:02,533 INFO [reports.batch] job picked up id=27718
+2026-12-01 09:22:04,031 INFO [reports.batch] job picked up id=99411
+2026-12-01 09:22:04,864 INFO [reports.batch] job picked up id=55099
+2026-12-01 09:22:06,262 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:22:08,137 INFO [reports.batch] job picked up id=61918
+2026-12-01 09:22:10,068 INFO [reports.batch] job completed id=76934 in 778ms
+2026-12-01 09:22:11,086 INFO [reports.batch] job completed id=13228 in 322ms
+2026-12-01 09:22:11,926 INFO [reports.batch] job completed id=25519 in 540ms
+2026-12-01 09:22:13,660 INFO [reports.batch] job completed id=22393 in 31ms
+2026-12-01 09:22:14,843 INFO [reports.batch] job picked up id=26512
+2026-12-01 09:22:15,985 INFO [reports.batch] job completed id=33013 in 769ms
+2026-12-01 09:22:17,182 INFO [reports.batch] job picked up id=49540
+2026-12-01 09:22:18,087 INFO [reports.batch] job picked up id=24010
+2026-12-01 09:22:20,036 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:22:21,119 INFO [reports.batch] job completed id=52028 in 474ms
+2026-12-01 09:22:22,173 INFO [reports.batch] job completed id=11051 in 603ms
+2026-12-01 09:22:23,942 INFO [reports.batch] job completed id=41203 in 531ms
+2026-12-01 09:22:24,926 INFO [reports.batch] job picked up id=68645
+2026-12-01 09:22:25,935 INFO [reports.batch] job picked up id=90636
+2026-12-01 09:22:27,020 INFO [reports.batch] job picked up id=63382
+2026-12-01 09:22:28,367 INFO [reports.batch] job completed id=76226 in 686ms
+2026-12-01 09:22:29,457 INFO [reports.batch] job picked up id=28422
+2026-12-01 09:22:31,437 INFO [reports.batch] job picked up id=21347
+2026-12-01 09:22:32,962 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:22:34,053 INFO [reports.batch] job completed id=42930 in 264ms
+2026-12-01 09:22:35,862 INFO [reports.batch] job completed id=54778 in 551ms
+2026-12-01 09:22:37,428 INFO [reports.batch] job completed id=59483 in 103ms
+2026-12-01 09:22:38,540 INFO [reports.batch] job picked up id=19490
+2026-12-01 09:22:39,378 INFO [reports.batch] job completed id=28820 in 826ms
+2026-12-01 09:22:40,290 INFO [reports.batch] job picked up id=55611
+2026-12-01 09:22:41,428 INFO [reports.batch] job completed id=21890 in 240ms
+2026-12-01 09:22:43,007 INFO [reports.batch] job picked up id=55587
+2026-12-01 09:22:44,732 INFO [reports.batch] job picked up id=71021
+2026-12-01 09:22:46,476 INFO [reports.batch] job picked up id=77091
+2026-12-01 09:22:47,472 INFO [reports.batch] job completed id=21258 in 312ms
+2026-12-01 09:22:48,795 INFO [reports.batch] job picked up id=77902
+2026-12-01 09:22:50,787 INFO [reports.batch] job picked up id=14584
+2026-12-01 09:22:51,699 INFO [reports.batch] job picked up id=44100
+2026-12-01 09:22:52,535 INFO [reports.batch] job completed id=88617 in 817ms
+2026-12-01 09:22:53,558 INFO [reports.batch] job completed id=61753 in 211ms
+2026-12-01 09:22:55,141 INFO [reports.batch] job picked up id=70751
+2026-12-01 09:22:56,508 INFO [reports.batch] job completed id=36432 in 218ms
+2026-12-01 09:22:57,645 INFO [reports.batch] job picked up id=22572
+2026-12-01 09:22:59,156 INFO [reports.batch] job picked up id=20886
+2026-12-01 09:23:00,266 INFO [reports.batch] job completed id=34569 in 658ms
+2026-12-01 09:23:02,127 INFO [reports.batch] job picked up id=32777
+2026-12-01 09:23:03,199 INFO [reports.batch] job completed id=97782 in 574ms
+2026-12-01 09:23:04,503 INFO [reports.batch] job picked up id=35857
+2026-12-01 09:23:05,777 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:06,778 INFO [reports.batch] job picked up id=16764
+2026-12-01 09:23:08,014 INFO [reports.batch] job picked up id=96564
+2026-12-01 09:23:09,249 INFO [reports.batch] job completed id=73580 in 660ms
+2026-12-01 09:23:11,104 INFO [reports.batch] job picked up id=23316
+2026-12-01 09:23:12,342 INFO [reports.batch] job completed id=58784 in 845ms
+2026-12-01 09:23:13,773 INFO [reports.batch] job completed id=66679 in 829ms
+2026-12-01 09:23:14,663 INFO [reports.batch] job completed id=63612 in 795ms
+2026-12-01 09:23:15,488 INFO [reports.batch] job picked up id=98262
+2026-12-01 09:23:16,611 INFO [reports.batch] job completed id=12271 in 117ms
+2026-12-01 09:23:18,318 INFO [reports.batch] job picked up id=16925
+2026-12-01 09:23:19,601 INFO [reports.batch] job picked up id=35395
+2026-12-01 09:23:20,989 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:22,471 INFO [reports.batch] job completed id=37267 in 567ms
+2026-12-01 09:23:23,439 INFO [reports.batch] job completed id=41842 in 448ms
+2026-12-01 09:23:24,947 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:26,815 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:28,363 INFO [reports.batch] job completed id=35152 in 636ms
+2026-12-01 09:23:29,925 INFO [reports.batch] job completed id=35660 in 209ms
+2026-12-01 09:23:31,702 INFO [reports.batch] job picked up id=21945
+2026-12-01 09:23:32,594 INFO [reports.batch] job picked up id=99073
+2026-12-01 09:23:34,331 INFO [reports.batch] job picked up id=66773
+2026-12-01 09:23:35,382 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:37,011 INFO [reports.batch] job picked up id=85174
+2026-12-01 09:23:38,259 INFO [reports.batch] job picked up id=19164
+2026-12-01 09:23:39,289 INFO [reports.batch] job picked up id=79575
+2026-12-01 09:23:40,765 INFO [reports.batch] job picked up id=72931
+2026-12-01 09:23:42,406 INFO [reports.batch] job picked up id=85152
+2026-12-01 09:23:44,299 INFO [reports.batch] job picked up id=70620
+2026-12-01 09:23:45,896 INFO [reports.batch] job picked up id=90522
+2026-12-01 09:23:47,377 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:48,344 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:23:50,047 INFO [reports.batch] job completed id=12849 in 543ms
+2026-12-01 09:23:51,838 INFO [reports.batch] job picked up id=35118
+2026-12-01 09:23:52,734 INFO [reports.batch] job picked up id=28397
+2026-12-01 09:23:53,598 INFO [reports.batch] job picked up id=52206
+2026-12-01 09:23:54,934 INFO [reports.batch] job picked up id=66132
+2026-12-01 09:23:56,252 INFO [reports.batch] job completed id=95015 in 714ms
+2026-12-01 09:23:57,333 WARNING [reports.batch] retrying job id=64469 after transient error (attempt 1)
+2026-12-01 09:23:59,096 INFO [reports.batch] job picked up id=60326
+2026-12-01 09:24:00,312 INFO [reports.batch] job picked up id=50863
+2026-12-01 09:24:01,579 INFO [reports.batch] job picked up id=37630
+2026-12-01 09:24:03,452 INFO [reports.batch] job completed id=30070 in 369ms
+2026-12-01 09:24:05,287 INFO [reports.batch] job completed id=62958 in 268ms
+2026-12-01 09:24:06,729 INFO [reports.batch] job picked up id=72859
+2026-12-01 09:24:08,317 INFO [reports.batch] job picked up id=36523
+2026-12-01 09:24:09,315 INFO [reports.batch] job completed id=30114 in 646ms
+2026-12-01 09:24:10,218 WARNING [reports.batch] retrying job id=27697 after transient error (attempt 1)
+2026-12-01 09:24:11,048 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:12,306 INFO [reports.batch] job completed id=76771 in 44ms
+2026-12-01 09:24:13,976 INFO [reports.batch] job picked up id=27534
+2026-12-01 09:24:15,025 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:16,116 WARNING [reports.batch] retrying job id=97146 after transient error (attempt 1)
+2026-12-01 09:24:17,627 INFO [reports.batch] job completed id=38071 in 187ms
+2026-12-01 09:24:18,702 INFO [reports.batch] job picked up id=71567
+2026-12-01 09:24:19,594 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:20,968 INFO [reports.batch] job picked up id=93702
+2026-12-01 09:24:22,665 INFO [reports.batch] job picked up id=54436
+2026-12-01 09:24:24,607 INFO [reports.batch] job picked up id=23841
+2026-12-01 09:24:26,462 INFO [reports.batch] job picked up id=37135
+2026-12-01 09:24:27,391 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:28,640 INFO [reports.batch] job completed id=53076 in 496ms
+2026-12-01 09:24:30,430 INFO [reports.batch] job picked up id=87516
+2026-12-01 09:24:31,232 INFO [reports.batch] job completed id=10373 in 685ms
+2026-12-01 09:24:32,169 INFO [reports.batch] job completed id=88457 in 792ms
+2026-12-01 09:24:33,934 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:35,844 INFO [reports.batch] job picked up id=50377
+2026-12-01 09:24:37,250 INFO [reports.batch] job completed id=84814 in 341ms
+2026-12-01 09:24:38,765 INFO [reports.batch] job picked up id=45488
+2026-12-01 09:24:40,758 INFO [reports.batch] job picked up id=57246
+2026-12-01 09:24:41,618 INFO [reports.batch] job completed id=60817 in 305ms
+2026-12-01 09:24:42,628 INFO [reports.batch] job picked up id=40423
+2026-12-01 09:24:43,566 INFO [reports.batch] job completed id=24523 in 401ms
+2026-12-01 09:24:44,969 INFO [reports.batch] job completed id=26753 in 872ms
+2026-12-01 09:24:46,594 INFO [reports.batch] job picked up id=42102
+2026-12-01 09:24:47,505 INFO [reports.batch] job completed id=44663 in 185ms
+2026-12-01 09:24:48,341 INFO [reports.batch] job picked up id=61646
+2026-12-01 09:24:49,891 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:50,874 INFO [reports.batch] job completed id=70387 in 649ms
+2026-12-01 09:24:51,819 INFO [reports.batch] job picked up id=16396
+2026-12-01 09:24:52,697 INFO [reports.batch] job completed id=57745 in 884ms
+2026-12-01 09:24:53,645 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:24:54,537 INFO [reports.batch] job completed id=94005 in 857ms
+2026-12-01 09:24:56,072 INFO [reports.batch] job completed id=47236 in 43ms
+2026-12-01 09:24:57,698 INFO [reports.batch] job completed id=87023 in 168ms
+2026-12-01 09:24:59,011 INFO [reports.batch] job picked up id=50916
+2026-12-01 09:25:00,494 INFO [reports.batch] job picked up id=38318
+2026-12-01 09:25:02,458 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:04,106 INFO [reports.batch] job picked up id=50824
+2026-12-01 09:25:05,275 INFO [reports.batch] job completed id=59540 in 108ms
+2026-12-01 09:25:06,385 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:07,197 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:08,387 INFO [reports.batch] job picked up id=48203
+2026-12-01 09:25:09,469 INFO [reports.batch] job completed id=31935 in 194ms
+2026-12-01 09:25:11,022 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:12,544 INFO [reports.batch] job picked up id=13178
+2026-12-01 09:25:14,002 INFO [reports.batch] job completed id=84624 in 375ms
+2026-12-01 09:25:15,094 INFO [reports.batch] job completed id=60024 in 30ms
+2026-12-01 09:25:16,959 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:18,675 INFO [reports.batch] job picked up id=38038
+2026-12-01 09:25:20,386 INFO [reports.batch] job completed id=61300 in 232ms
+2026-12-01 09:25:21,810 INFO [reports.batch] job picked up id=88983
+2026-12-01 09:25:23,589 INFO [reports.batch] job picked up id=97595
+2026-12-01 09:25:25,272 INFO [reports.batch] job picked up id=57662
+2026-12-01 09:25:26,538 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:27,644 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:29,014 INFO [reports.batch] job completed id=58536 in 425ms
+2026-12-01 09:25:30,050 INFO [reports.batch] job picked up id=20467
+2026-12-01 09:25:31,071 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:32,261 INFO [reports.batch] job picked up id=13931
+2026-12-01 09:25:33,303 INFO [reports.batch] job completed id=90738 in 833ms
+2026-12-01 09:25:35,055 INFO [reports.batch] job completed id=77790 in 233ms
+2026-12-01 09:25:36,408 INFO [reports.batch] job picked up id=87732
+2026-12-01 09:25:37,854 INFO [reports.batch] job completed id=44162 in 867ms
+2026-12-01 09:25:39,757 INFO [reports.batch] job completed id=18084 in 465ms
+2026-12-01 09:25:40,980 INFO [reports.batch] job picked up id=70695
+2026-12-01 09:25:42,576 INFO [reports.batch] job completed id=58104 in 699ms
+2026-12-01 09:25:44,158 INFO [reports.batch] job picked up id=26864
+2026-12-01 09:25:46,015 INFO [reports.batch] job completed id=92583 in 522ms
+2026-12-01 09:25:47,862 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:49,327 INFO [reports.batch] job picked up id=70117
+2026-12-01 09:25:51,240 INFO [reports.batch] job completed id=21270 in 659ms
+2026-12-01 09:25:52,664 INFO [reports.batch] job completed id=96570 in 223ms
+2026-12-01 09:25:54,518 INFO [reports.batch] job completed id=98521 in 336ms
+2026-12-01 09:25:55,510 INFO [reports.batch] job completed id=70905 in 167ms
+2026-12-01 09:25:57,254 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:25:59,228 INFO [reports.batch] job picked up id=13916
+2026-12-01 09:26:00,750 INFO [reports.batch] job picked up id=42112
+2026-12-01 09:26:02,548 INFO [reports.batch] job picked up id=56718
+2026-12-01 09:26:03,520 INFO [reports.batch] job picked up id=47220
+2026-12-01 09:26:04,485 INFO [reports.batch] job picked up id=53951
+2026-12-01 09:26:05,480 INFO [reports.batch] job picked up id=44114
+2026-12-01 09:26:07,083 INFO [reports.batch] job picked up id=56771
+2026-12-01 09:26:08,158 INFO [reports.batch] job picked up id=65037
+2026-12-01 09:26:09,075 INFO [reports.batch] job picked up id=63165
+2026-12-01 09:26:10,264 INFO [reports.batch] job completed id=81220 in 452ms
+2026-12-01 09:26:11,714 INFO [reports.batch] job picked up id=22765
+2026-12-01 09:26:12,560 INFO [reports.batch] job picked up id=39355
+2026-12-01 09:26:14,032 INFO [reports.batch] job completed id=33486 in 800ms
+2026-12-01 09:26:15,696 INFO [reports.batch] job completed id=45437 in 477ms
+2026-12-01 09:26:16,694 INFO [reports.batch] job completed id=58372 in 371ms
+2026-12-01 09:26:18,176 INFO [reports.batch] job picked up id=62964
+2026-12-01 09:26:19,579 INFO [reports.batch] job completed id=18950 in 874ms
+2026-12-01 09:26:20,996 INFO [reports.batch] job picked up id=25977
+2026-12-01 09:26:21,966 INFO [reports.batch] job completed id=13735 in 501ms
+2026-12-01 09:26:22,773 INFO [reports.batch] job completed id=64064 in 411ms
+2026-12-01 09:26:24,469 INFO [reports.batch] job completed id=25130 in 73ms
+2026-12-01 09:26:25,354 INFO [reports.batch] job completed id=30166 in 86ms
+2026-12-01 09:26:26,417 INFO [reports.batch] job picked up id=40686
+2026-12-01 09:26:27,845 INFO [reports.batch] job picked up id=79507
+2026-12-01 09:26:28,684 INFO [reports.batch] job picked up id=23210
+2026-12-01 09:26:30,661 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:26:32,546 INFO [reports.batch] job picked up id=49316
+2026-12-01 09:26:33,624 INFO [reports.batch] job completed id=83493 in 87ms
+2026-12-01 09:26:35,491 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:26:37,106 INFO [reports.batch] job picked up id=78596
+2026-12-01 09:26:38,436 INFO [reports.batch] job picked up id=89094
+2026-12-01 09:26:39,995 INFO [reports.batch] job completed id=30556 in 624ms
+2026-12-01 09:26:41,764 INFO [reports.batch] job picked up id=12526
+2026-12-01 09:26:43,109 INFO [reports.batch] job picked up id=86900
+2026-12-01 09:26:44,754 INFO [reports.batch] job picked up id=14302
+2026-12-01 09:26:45,573 INFO [reports.batch] job picked up id=50985
+2026-12-01 09:26:47,420 INFO [reports.batch] job completed id=25901 in 833ms
+2026-12-01 09:26:48,617 WARNING [reports.batch] retrying job id=49740 after transient error (attempt 1)
+2026-12-01 09:26:50,248 INFO [reports.batch] job completed id=10397 in 702ms
+2026-12-01 09:26:51,584 INFO [reports.batch] job picked up id=95570
+2026-12-01 09:26:52,855 INFO [reports.batch] job picked up id=24545
+2026-12-01 09:26:54,121 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:26:55,632 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:26:57,540 INFO [reports.batch] job picked up id=74998
+2026-12-01 09:26:59,158 INFO [reports.batch] job completed id=78671 in 815ms
+2026-12-01 09:27:01,062 INFO [reports.batch] job completed id=27060 in 546ms
+2026-12-01 09:27:02,865 INFO [reports.batch] job picked up id=33779
+2026-12-01 09:27:04,092 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:27:05,079 INFO [reports.batch] job completed id=55254 in 653ms
+2026-12-01 09:27:06,236 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:27:07,512 INFO [reports.batch] job completed id=53739 in 330ms
+2026-12-01 09:27:08,565 INFO [reports.batch] job picked up id=87152
+2026-12-01 09:27:10,220 WARNING [reports.batch] retrying job id=92232 after transient error (attempt 1)
+2026-12-01 09:27:11,544 INFO [reports.batch] job picked up id=99630
+2026-12-01 09:27:13,443 INFO [reports.batch] job completed id=87833 in 848ms
+2026-12-01 09:27:14,649 INFO [reports.batch] job completed id=51107 in 705ms
+2026-12-01 09:27:15,804 INFO [reports.batch] job picked up id=24627
+2026-12-01 09:27:16,783 INFO [reports.batch] job completed id=40087 in 497ms
+2026-12-01 09:27:18,262 INFO [reports.batch] job picked up id=48126
+2026-12-01 09:27:20,155 INFO [reports.batch] job completed id=25576 in 308ms
+2026-12-01 09:27:21,152 INFO [reports.batch] job completed id=35461 in 446ms
+2026-12-01 09:27:22,714 INFO [reports.batch] job completed id=56237 in 330ms
+2026-12-01 09:27:23,937 INFO [reports.batch] job completed id=13884 in 562ms
+2026-12-01 09:27:24,765 INFO [reports.batch] job picked up id=49172
+2026-12-01 09:27:25,775 INFO [reports.batch] job picked up id=88571
+2026-12-01 09:27:27,324 INFO [reports.batch] job completed id=85780 in 80ms
+2026-12-01 09:27:28,761 INFO [reports.batch] job completed id=87331 in 284ms
+2026-12-01 09:27:29,797 INFO [reports.batch] job picked up id=12544
+2026-12-01 09:27:31,017 INFO [reports.batch] job completed id=84837 in 333ms
+2026-12-01 09:27:31,855 INFO [reports.batch] job picked up id=71388
+2026-12-01 09:27:33,743 INFO [reports.batch] job picked up id=56633
+2026-12-01 09:27:35,081 INFO [reports.batch] job completed id=78836 in 153ms
+2026-12-01 09:27:37,075 INFO [reports.batch] job picked up id=42926
+2026-12-01 09:27:39,012 INFO [reports.batch] job picked up id=61727
+2026-12-01 09:27:40,576 INFO [reports.batch] job picked up id=85042
+2026-12-01 09:27:41,967 INFO [reports.batch] job completed id=81654 in 383ms
+2026-12-01 09:27:43,610 INFO [reports.batch] job completed id=82038 in 258ms
+2026-12-01 09:27:44,991 INFO [reports.batch] job picked up id=68608
+2026-12-01 09:27:46,674 INFO [reports.batch] job picked up id=43823
+2026-12-01 09:27:47,849 INFO [reports.batch] job completed id=63381 in 816ms
+2026-12-01 09:27:48,752 INFO [reports.batch] job picked up id=81348
+2026-12-01 09:27:50,430 INFO [reports.batch] job picked up id=94853
+2026-12-01 09:27:52,393 INFO [reports.batch] job completed id=31631 in 594ms
+2026-12-01 09:27:53,740 INFO [reports.batch] job completed id=24549 in 457ms
+2026-12-01 09:27:55,278 INFO [reports.batch] job completed id=97100 in 382ms
+2026-12-01 09:27:57,244 INFO [reports.batch] job completed id=72798 in 630ms
+2026-12-01 09:27:58,351 INFO [reports.batch] job picked up id=34311
+2026-12-01 09:27:59,329 INFO [reports.batch] job picked up id=83491
+2026-12-01 09:28:01,309 WARNING [reports.batch] retrying job id=71371 after transient error (attempt 1)
+2026-12-01 09:28:02,293 INFO [reports.batch] job completed id=66700 in 452ms
+2026-12-01 09:28:03,963 INFO [reports.batch] job picked up id=23266
+2026-12-01 09:28:05,623 INFO [reports.batch] job picked up id=35064
+2026-12-01 09:28:07,401 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:28:09,110 INFO [reports.batch] job completed id=44209 in 71ms
+2026-12-01 09:28:11,074 INFO [reports.batch] job picked up id=94548
+2026-12-01 09:28:12,566 INFO [reports.batch] job completed id=37418 in 423ms
+2026-12-01 09:28:13,812 INFO [reports.batch] job picked up id=50019
+2026-12-01 09:28:15,605 WARNING [reports.batch] retrying job id=81739 after transient error (attempt 1)
+2026-12-01 09:28:17,251 INFO [reports.batch] job picked up id=73627
+2026-12-01 09:28:18,555 INFO [reports.batch] job completed id=57088 in 490ms
+2026-12-01 09:28:19,419 INFO [reports.batch] job completed id=11647 in 830ms
+2026-12-01 09:28:20,600 INFO [reports.batch] job picked up id=34588
+2026-12-01 09:28:22,076 INFO [reports.batch] job picked up id=10404
+2026-12-01 09:28:23,281 INFO [reports.batch] job completed id=81802 in 636ms
+2026-12-01 09:28:24,230 INFO [reports.batch] job completed id=58955 in 695ms
+2026-12-01 09:28:25,387 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:28:27,282 INFO [reports.batch] job picked up id=68453
+2026-12-01 09:28:28,855 INFO [reports.batch] job completed id=63842 in 483ms
+2026-12-01 09:28:30,306 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:28:31,590 INFO [reports.batch] job completed id=12963 in 704ms
+2026-12-01 09:28:32,781 INFO [reports.batch] job picked up id=88628
+2026-12-01 09:28:34,195 INFO [reports.batch] job picked up id=94232
+2026-12-01 09:28:35,052 INFO [reports.batch] job completed id=21134 in 173ms
+2026-12-01 09:28:36,918 INFO [reports.batch] job completed id=35621 in 470ms
+2026-12-01 09:28:38,824 INFO [reports.batch] job picked up id=69839
+2026-12-01 09:28:40,275 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:28:41,604 INFO [reports.batch] job picked up id=91574
+2026-12-01 09:28:43,126 INFO [reports.batch] job picked up id=63574
+2026-12-01 09:28:45,121 INFO [reports.batch] job completed id=56657 in 483ms
+2026-12-01 09:28:46,691 INFO [reports.batch] job completed id=99008 in 207ms
+2026-12-01 09:28:47,683 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:28:48,638 INFO [reports.batch] job picked up id=47121
+2026-12-01 09:28:49,648 INFO [reports.batch] job picked up id=36255
+2026-12-01 09:28:51,597 INFO [reports.batch] job completed id=85716 in 172ms
+2026-12-01 09:28:53,402 INFO [reports.batch] job picked up id=28605
+2026-12-01 09:28:54,957 INFO [reports.batch] job picked up id=24289
+2026-12-01 09:28:56,591 INFO [reports.batch] job picked up id=93979
+2026-12-01 09:28:57,500 WARNING [reports.batch] retrying job id=63455 after transient error (attempt 1)
+2026-12-01 09:28:58,824 INFO [reports.batch] job completed id=66778 in 306ms
+2026-12-01 09:29:00,545 INFO [reports.batch] job picked up id=77376
+2026-12-01 09:29:01,752 INFO [reports.batch] job picked up id=95309
+2026-12-01 09:29:02,812 INFO [reports.batch] job picked up id=57742
+2026-12-01 09:29:03,642 INFO [reports.batch] job completed id=82393 in 495ms
+2026-12-01 09:29:04,980 INFO [reports.batch] job picked up id=70088
+2026-12-01 09:29:06,781 INFO [reports.batch] job completed id=18331 in 776ms
+2026-12-01 09:29:07,803 INFO [reports.batch] job picked up id=67814
+2026-12-01 09:29:09,527 INFO [reports.batch] job completed id=33284 in 452ms
+2026-12-01 09:29:11,019 INFO [reports.batch] job picked up id=85344
+2026-12-01 09:29:12,838 INFO [reports.batch] job completed id=48775 in 38ms
+2026-12-01 09:29:13,934 INFO [reports.batch] job picked up id=41727
+2026-12-01 09:29:15,251 INFO [reports.batch] job picked up id=94466
+2026-12-01 09:29:17,054 INFO [reports.batch] job picked up id=95649
+2026-12-01 09:29:18,018 INFO [reports.batch] job completed id=84052 in 97ms
+2026-12-01 09:29:19,853 INFO [reports.batch] job picked up id=54511
+2026-12-01 09:29:21,605 INFO [reports.batch] job completed id=73654 in 130ms
+2026-12-01 09:29:22,746 INFO [reports.batch] job completed id=97739 in 357ms
+2026-12-01 09:29:23,646 INFO [reports.batch] job picked up id=65078
+2026-12-01 09:29:24,801 INFO [reports.batch] job picked up id=91317
+2026-12-01 09:29:26,749 INFO [reports.batch] job picked up id=56453
+2026-12-01 09:29:28,378 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:29:29,251 INFO [reports.batch] job picked up id=85724
+2026-12-01 09:29:30,425 INFO [reports.batch] job completed id=10695 in 41ms
+2026-12-01 09:29:32,244 INFO [reports.batch] job picked up id=63643
+2026-12-01 09:29:33,454 INFO [reports.batch] job completed id=22728 in 92ms
+2026-12-01 09:29:35,039 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:29:36,368 INFO [reports.batch] job completed id=25505 in 747ms
+2026-12-01 09:29:37,756 INFO [reports.batch] job completed id=89073 in 92ms
+2026-12-01 09:29:39,270 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:29:40,898 INFO [reports.batch] job completed id=15041 in 428ms
+2026-12-01 09:29:42,760 INFO [reports.batch] job picked up id=52323
+2026-12-01 09:29:44,473 INFO [reports.batch] job completed id=90790 in 203ms
+2026-12-01 09:29:45,834 INFO [reports.batch] job picked up id=65824
+2026-12-01 09:29:47,469 INFO [reports.batch] job completed id=87171 in 461ms
+2026-12-01 09:29:49,047 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:29:50,095 INFO [reports.batch] job picked up id=69157
+2026-12-01 09:29:51,909 INFO [reports.batch] job completed id=90165 in 680ms
+2026-12-01 09:29:52,787 INFO [reports.batch] job picked up id=61112
+2026-12-01 09:29:54,295 INFO [reports.batch] job completed id=79766 in 835ms
+2026-12-01 09:29:56,093 INFO [reports.batch] job completed id=56552 in 167ms
+2026-12-01 09:29:57,520 INFO [reports.batch] job picked up id=33227
+2026-12-01 09:29:59,448 INFO [reports.batch] job picked up id=12688
+2026-12-01 09:30:00,000 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:30:00,344 INFO [reports.batch] job completed id=10482 in 744ms
+2026-12-01 09:30:01,351 INFO [reports.batch] job picked up id=17934
+2026-12-01 09:30:02,100 INFO [reports.batch] retry succeeded
+2026-12-01 09:30:02,360 INFO [reports.batch] job picked up id=58678
+2026-12-01 09:30:03,604 INFO [reports.batch] job completed id=79143 in 499ms
+2026-12-01 09:30:05,446 INFO [reports.batch] job picked up id=87908
+2026-12-01 09:30:06,869 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:07,946 INFO [reports.batch] job completed id=32525 in 612ms
+2026-12-01 09:30:08,902 INFO [reports.batch] job picked up id=58149
+2026-12-01 09:30:09,915 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:11,290 INFO [reports.batch] job completed id=76041 in 826ms
+2026-12-01 09:30:12,131 INFO [reports.batch] job completed id=25365 in 471ms
+2026-12-01 09:30:13,597 INFO [reports.batch] job completed id=95156 in 630ms
+2026-12-01 09:30:15,202 INFO [reports.batch] job picked up id=54009
+2026-12-01 09:30:16,111 INFO [reports.batch] job picked up id=27689
+2026-12-01 09:30:17,062 INFO [reports.batch] job picked up id=93459
+2026-12-01 09:30:18,719 INFO [reports.batch] job picked up id=93005
+2026-12-01 09:30:20,379 INFO [reports.batch] job completed id=83293 in 316ms
+2026-12-01 09:30:21,162 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:30:21,682 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:23,262 INFO [reports.batch] retry succeeded
+2026-12-01 09:30:23,341 INFO [reports.batch] job completed id=26443 in 331ms
+2026-12-01 09:30:25,061 INFO [reports.batch] job completed id=45718 in 436ms
+2026-12-01 09:30:25,964 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:26,883 INFO [reports.batch] job picked up id=48820
+2026-12-01 09:30:28,343 INFO [reports.batch] job picked up id=67466
+2026-12-01 09:30:29,292 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:30,246 INFO [reports.batch] job completed id=28996 in 506ms
+2026-12-01 09:30:31,111 INFO [reports.batch] job completed id=62695 in 98ms
+2026-12-01 09:30:32,954 INFO [reports.batch] job completed id=62207 in 356ms
+2026-12-01 09:30:33,072 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:30:34,630 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:35,172 INFO [reports.batch] retry succeeded
+2026-12-01 09:30:36,025 INFO [reports.batch] job picked up id=45853
+2026-12-01 09:30:37,605 INFO [reports.batch] job completed id=45929 in 449ms
+2026-12-01 09:30:39,040 INFO [reports.batch] job picked up id=48719
+2026-12-01 09:30:40,851 INFO [reports.batch] job picked up id=97911
+2026-12-01 09:30:42,155 INFO [reports.batch] job picked up id=70952
+2026-12-01 09:30:43,624 INFO [reports.batch] job completed id=87493 in 680ms
+2026-12-01 09:30:44,717 INFO [reports.batch] job picked up id=37662
+2026-12-01 09:30:46,404 INFO [reports.batch] job picked up id=15415
+2026-12-01 09:30:47,490 INFO [reports.batch] job picked up id=64813
+2026-12-01 09:30:48,758 INFO [reports.batch] job completed id=33399 in 432ms
+2026-12-01 09:30:50,447 INFO [reports.batch] job completed id=24227 in 390ms
+2026-12-01 09:30:51,735 INFO [reports.batch] job completed id=86277 in 217ms
+2026-12-01 09:30:52,629 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:30:53,482 INFO [reports.batch] job completed id=79562 in 477ms
+2026-12-01 09:30:54,729 INFO [reports.batch] retry succeeded
+2026-12-01 09:30:54,778 INFO [reports.batch] job completed id=78586 in 423ms
+2026-12-01 09:30:56,460 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:30:58,336 INFO [reports.batch] job completed id=23939 in 363ms
+2026-12-01 09:31:00,154 INFO [reports.batch] job completed id=46181 in 70ms
+2026-12-01 09:31:01,250 INFO [reports.batch] job completed id=30893 in 835ms
+2026-12-01 09:31:02,147 INFO [reports.batch] job completed id=85237 in 449ms
+2026-12-01 09:31:02,976 INFO [reports.batch] job completed id=57808 in 567ms
+2026-12-01 09:31:04,551 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:31:05,400 INFO [reports.batch] job picked up id=54762
+2026-12-01 09:31:06,739 INFO [reports.batch] job completed id=59424 in 805ms
+2026-12-01 09:31:08,421 INFO [reports.batch] job completed id=27222 in 591ms
+2026-12-01 09:31:09,631 INFO [reports.batch] job picked up id=46140
+2026-12-01 09:31:11,513 WARNING [reports.batch] retrying job id=96662 after transient error (attempt 1)
+2026-12-01 09:31:12,426 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:31:14,369 INFO [reports.batch] job picked up id=42868
+2026-12-01 09:31:14,437 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:31:15,447 INFO [reports.batch] job completed id=95414 in 725ms
+2026-12-01 09:31:16,346 INFO [reports.batch] job picked up id=24650
+2026-12-01 09:31:16,537 INFO [reports.batch] retry succeeded
+2026-12-01 09:31:18,180 INFO [reports.batch] job picked up id=44449
+2026-12-01 09:31:19,358 INFO [reports.batch] job picked up id=26010
+2026-12-01 09:31:20,442 WARNING [reports.batch] retrying job id=99278 after transient error (attempt 1)
+2026-12-01 09:31:21,767 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:31:22,600 INFO [reports.batch] job completed id=36401 in 734ms
+2026-12-01 09:31:24,535 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:31:25,671 INFO [reports.batch] job picked up id=92540
+2026-12-01 09:31:26,359 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:31:26,663 INFO [reports.batch] job picked up id=14084
+2026-12-01 09:31:27,747 INFO [reports.batch] job picked up id=66805
+2026-12-01 09:31:28,459 INFO [reports.batch] retry succeeded
+2026-12-01 09:31:29,204 INFO [reports.batch] job completed id=26525 in 599ms
+2026-12-01 09:31:31,089 INFO [reports.batch] job completed id=32787 in 52ms
+2026-12-01 09:31:32,052 INFO [reports.batch] job completed id=23244 in 50ms
+2026-12-01 09:31:33,932 INFO [reports.batch] job completed id=32505 in 818ms
+2026-12-01 09:31:35,220 INFO [reports.batch] job completed id=58795 in 641ms
+2026-12-01 09:31:36,111 INFO [reports.batch] job completed id=79678 in 311ms
+2026-12-01 09:31:37,579 INFO [reports.batch] job completed id=21007 in 790ms
+2026-12-01 09:31:39,450 INFO [reports.batch] job picked up id=30971
+2026-12-01 09:31:41,057 INFO [reports.batch] job completed id=30190 in 541ms
+2026-12-01 09:31:42,492 INFO [reports.batch] job completed id=93448 in 131ms
+2026-12-01 09:31:44,274 INFO [reports.batch] job picked up id=90471
+2026-12-01 09:31:45,766 INFO [reports.batch] job picked up id=50976
+2026-12-01 09:31:47,399 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:31:47,422 INFO [reports.batch] job picked up id=82830
+2026-12-01 09:31:49,105 INFO [reports.batch] job picked up id=34758
+2026-12-01 09:31:49,499 INFO [reports.batch] retry succeeded
+2026-12-01 09:31:51,008 INFO [reports.batch] job completed id=59980 in 174ms
+2026-12-01 09:31:52,211 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:31:53,934 INFO [reports.batch] job picked up id=43863
+2026-12-01 09:31:54,960 INFO [reports.batch] job picked up id=98725
+2026-12-01 09:31:56,763 INFO [reports.batch] job completed id=62862 in 762ms
+2026-12-01 09:31:58,218 INFO [reports.batch] job picked up id=61184
+2026-12-01 09:32:00,119 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:32:01,410 INFO [reports.batch] job picked up id=58734
+2026-12-01 09:32:02,808 INFO [reports.batch] job picked up id=50495
+2026-12-01 09:32:04,428 INFO [reports.batch] job picked up id=39894
+2026-12-01 09:32:05,492 INFO [reports.batch] job picked up id=21047
+2026-12-01 09:32:06,390 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:32:07,217 INFO [reports.batch] job picked up id=97374
+2026-12-01 09:32:08,679 WARNING [reports.batch] retrying job id=47757 after transient error (attempt 1)
+2026-12-01 09:32:10,608 INFO [reports.batch] job completed id=97921 in 674ms
+2026-12-01 09:32:10,654 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:32:11,881 INFO [reports.batch] job completed id=96513 in 835ms
+2026-12-01 09:32:12,754 INFO [reports.batch] retry succeeded
+2026-12-01 09:32:13,702 INFO [reports.batch] job completed id=83067 in 706ms
+2026-12-01 09:32:15,395 INFO [reports.batch] job picked up id=82517
+2026-12-01 09:32:16,913 INFO [reports.batch] job completed id=27069 in 378ms
+2026-12-01 09:32:18,232 INFO [reports.batch] job completed id=18452 in 458ms
+2026-12-01 09:32:19,944 INFO [reports.batch] job completed id=12602 in 217ms
+2026-12-01 09:32:21,697 INFO [reports.batch] job completed id=83704 in 134ms
+2026-12-01 09:32:23,230 INFO [reports.batch] job picked up id=30677
+2026-12-01 09:32:24,687 INFO [reports.batch] job picked up id=41272
+2026-12-01 09:32:26,560 INFO [reports.batch] job completed id=36517 in 692ms
+2026-12-01 09:32:28,134 INFO [reports.batch] job completed id=14568 in 86ms
+2026-12-01 09:32:29,880 INFO [reports.batch] job picked up id=78127
+2026-12-01 09:32:31,453 INFO [reports.batch] job completed id=28409 in 226ms
+2026-12-01 09:32:31,704 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:32:32,957 INFO [reports.batch] job completed id=74849 in 61ms
+2026-12-01 09:32:33,804 INFO [reports.batch] retry succeeded
+2026-12-01 09:32:34,425 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:32:36,359 INFO [reports.batch] job completed id=80491 in 619ms
+2026-12-01 09:32:38,119 INFO [reports.batch] job completed id=51739 in 347ms
+2026-12-01 09:32:40,074 INFO [reports.batch] job picked up id=67722
+2026-12-01 09:32:40,895 INFO [reports.batch] job picked up id=37890
+2026-12-01 09:32:42,482 INFO [reports.batch] job completed id=11457 in 721ms
+2026-12-01 09:32:43,642 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:32:44,391 WARNING [reports.batch] retrying job id=17425 after transient error (attempt 1)
+2026-12-01 09:32:45,545 INFO [reports.batch] job picked up id=33251
+2026-12-01 09:32:45,742 INFO [reports.batch] retry succeeded
+2026-12-01 09:32:46,548 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:32:48,207 INFO [reports.batch] job picked up id=45949
+2026-12-01 09:32:49,427 INFO [reports.batch] job picked up id=88680
+2026-12-01 09:32:50,573 INFO [reports.batch] job completed id=70068 in 862ms
+2026-12-01 09:32:52,299 WARNING [reports.batch] retrying job id=48675 after transient error (attempt 1)
+2026-12-01 09:32:54,116 INFO [reports.batch] job picked up id=81719
+2026-12-01 09:32:55,900 INFO [reports.batch] job picked up id=38959
+2026-12-01 09:32:57,114 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:32:57,737 INFO [reports.batch] job picked up id=19231
+2026-12-01 09:32:58,594 INFO [reports.batch] job completed id=59429 in 447ms
+2026-12-01 09:32:59,214 INFO [reports.batch] retry succeeded
+2026-12-01 09:33:00,224 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:33:02,192 INFO [reports.batch] job picked up id=75692
+2026-12-01 09:33:04,176 INFO [reports.batch] job picked up id=11024
+2026-12-01 09:33:05,979 INFO [reports.batch] job picked up id=33043
+2026-12-01 09:33:07,725 INFO [reports.batch] job completed id=49406 in 391ms
+2026-12-01 09:33:08,580 INFO [reports.batch] job completed id=90313 in 600ms
+2026-12-01 09:33:09,755 INFO [reports.batch] job picked up id=40718
+2026-12-01 09:33:11,036 INFO [reports.batch] job picked up id=12188
+2026-12-01 09:33:12,889 INFO [reports.batch] job picked up id=93606
+2026-12-01 09:33:14,218 WARNING [reports.batch] retrying job id=50124 after transient error (attempt 1)
+2026-12-01 09:33:15,558 INFO [reports.batch] job completed id=76490 in 219ms
+2026-12-01 09:33:16,646 INFO [reports.batch] job picked up id=17167
+2026-12-01 09:33:17,887 INFO [reports.batch] job picked up id=24161
+2026-12-01 09:33:18,260 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:33:18,752 INFO [reports.batch] job picked up id=72900
+2026-12-01 09:33:20,168 INFO [reports.batch] job completed id=34826 in 573ms
+2026-12-01 09:33:20,360 INFO [reports.batch] retry succeeded
+2026-12-01 09:33:21,037 INFO [reports.batch] job picked up id=57797
+2026-12-01 09:33:22,505 INFO [reports.batch] job picked up id=35440
+2026-12-01 09:33:24,383 INFO [reports.batch] job picked up id=91625
+2026-12-01 09:33:25,756 INFO [reports.batch] job completed id=33004 in 691ms
+2026-12-01 09:33:27,726 INFO [reports.batch] job picked up id=44135
+2026-12-01 09:33:29,491 INFO [reports.batch] job completed id=13815 in 56ms
+2026-12-01 09:33:30,970 INFO [reports.batch] job completed id=16583 in 397ms
+2026-12-01 09:33:32,654 INFO [reports.batch] job completed id=51192 in 474ms
+2026-12-01 09:33:34,094 INFO [reports.batch] job completed id=98126 in 621ms
+2026-12-01 09:33:35,374 INFO [reports.batch] job picked up id=60972
+2026-12-01 09:33:37,234 INFO [reports.batch] job completed id=23733 in 80ms
+2026-12-01 09:33:38,156 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:33:38,303 INFO [reports.batch] job picked up id=36482
+2026-12-01 09:33:39,433 INFO [reports.batch] job completed id=88565 in 869ms
+2026-12-01 09:33:40,256 INFO [reports.batch] retry succeeded
+2026-12-01 09:33:41,196 INFO [reports.batch] job completed id=81789 in 158ms
+2026-12-01 09:33:42,949 WARNING [reports.batch] retrying job id=88874 after transient error (attempt 1)
+2026-12-01 09:33:44,194 INFO [reports.batch] job completed id=78362 in 467ms
+2026-12-01 09:33:45,744 INFO [reports.batch] job picked up id=17731
+2026-12-01 09:33:46,620 INFO [reports.batch] job picked up id=97118
+2026-12-01 09:33:48,445 INFO [reports.batch] job completed id=85267 in 785ms
+2026-12-01 09:33:49,305 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:33:50,551 INFO [reports.batch] job completed id=25638 in 164ms
+2026-12-01 09:33:51,823 INFO [reports.batch] job completed id=62887 in 108ms
+2026-12-01 09:33:53,481 INFO [reports.batch] job picked up id=58886
+2026-12-01 09:33:54,286 WARNING [reports.batch] upstream returned 502, retrying in 2s (attempt 1 of 3)
+2026-12-01 09:33:54,293 INFO [reports.batch] job completed id=16793 in 187ms
+2026-12-01 09:33:55,906 INFO [reports.batch] job completed id=92882 in 887ms
+2026-12-01 09:33:56,386 INFO [reports.batch] retry succeeded
+2026-12-01 09:33:57,377 INFO [reports.batch] job completed id=31133 in 100ms
+2026-12-01 09:33:58,718 INFO [reports.batch] job picked up id=18360
+2026-12-01 09:34:00,445 WARNING [reports.batch] retrying job id=48720 after transient error (attempt 1)
+2026-12-01 09:34:01,386 INFO [reports.batch] job picked up id=32557
+2026-12-01 09:34:02,906 INFO [reports.batch] job picked up id=88866
+2026-12-01 09:34:03,799 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:05,435 INFO [reports.batch] job picked up id=40428
+2026-12-01 09:34:06,807 INFO [reports.batch] job picked up id=76572
+2026-12-01 09:34:07,689 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:09,606 INFO [reports.batch] job completed id=15159 in 666ms
+2026-12-01 09:34:11,370 WARNING [reports.batch] retrying job id=68608 after transient error (attempt 1)
+2026-12-01 09:34:12,936 INFO [reports.batch] job picked up id=11882
+2026-12-01 09:34:14,432 INFO [reports.batch] job picked up id=13813
+2026-12-01 09:34:16,114 INFO [reports.batch] job completed id=83991 in 329ms
+2026-12-01 09:34:16,993 INFO [reports.batch] job picked up id=87745
+2026-12-01 09:34:18,857 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:20,574 INFO [reports.batch] job picked up id=97696
+2026-12-01 09:34:22,151 INFO [reports.batch] job completed id=88417 in 628ms
+2026-12-01 09:34:23,941 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:25,492 INFO [reports.batch] job completed id=27667 in 403ms
+2026-12-01 09:34:26,349 INFO [reports.batch] job picked up id=80375
+2026-12-01 09:34:27,898 INFO [reports.batch] job picked up id=92417
+2026-12-01 09:34:29,257 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:30,734 INFO [reports.batch] job completed id=95912 in 271ms
+2026-12-01 09:34:31,845 INFO [reports.batch] job picked up id=32111
+2026-12-01 09:34:33,018 INFO [reports.batch] job completed id=52585 in 886ms
+2026-12-01 09:34:34,437 INFO [reports.batch] job completed id=18205 in 356ms
+2026-12-01 09:34:35,313 INFO [reports.batch] job completed id=97535 in 308ms
+2026-12-01 09:34:36,622 INFO [reports.batch] job picked up id=96636
+2026-12-01 09:34:38,440 INFO [reports.batch] job completed id=91475 in 54ms
+2026-12-01 09:34:40,233 INFO [reports.batch] job picked up id=53782
+2026-12-01 09:34:41,164 INFO [reports.batch] job picked up id=27609
+2026-12-01 09:34:42,196 INFO [reports.batch] job completed id=22435 in 193ms
+2026-12-01 09:34:43,010 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:44,657 INFO [reports.batch] job completed id=22028 in 552ms
+2026-12-01 09:34:46,482 INFO [reports.batch] job picked up id=52384
+2026-12-01 09:34:48,199 INFO [reports.batch] job completed id=68507 in 432ms
+2026-12-01 09:34:49,333 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:51,327 INFO [reports.batch] job picked up id=21369
+2026-12-01 09:34:52,565 INFO [reports.batch] job picked up id=68745
+2026-12-01 09:34:54,056 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:34:55,506 INFO [reports.batch] job picked up id=32196
+2026-12-01 09:34:57,306 INFO [reports.batch] job completed id=77737 in 681ms
+2026-12-01 09:34:59,266 INFO [reports.batch] job completed id=90937 in 546ms
+2026-12-01 09:35:00,841 INFO [reports.batch] job picked up id=27352
+2026-12-01 09:35:01,867 INFO [reports.batch] job picked up id=60115
+2026-12-01 09:35:03,283 INFO [reports.batch] job completed id=13229 in 93ms
+2026-12-01 09:35:04,544 INFO [reports.batch] job picked up id=63534
+2026-12-01 09:35:05,828 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:07,147 INFO [reports.batch] job picked up id=72279
+2026-12-01 09:35:09,039 INFO [reports.batch] job picked up id=54535
+2026-12-01 09:35:10,360 INFO [reports.batch] job picked up id=46232
+2026-12-01 09:35:11,867 INFO [reports.batch] job completed id=16231 in 578ms
+2026-12-01 09:35:13,486 INFO [reports.batch] job picked up id=49664
+2026-12-01 09:35:14,821 INFO [reports.batch] job picked up id=74423
+2026-12-01 09:35:16,527 INFO [reports.batch] job completed id=96215 in 767ms
+2026-12-01 09:35:17,585 INFO [reports.batch] job completed id=44220 in 638ms
+2026-12-01 09:35:18,552 INFO [reports.batch] job picked up id=89578
+2026-12-01 09:35:20,386 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:21,433 INFO [reports.batch] job picked up id=88527
+2026-12-01 09:35:22,566 INFO [reports.batch] job picked up id=77976
+2026-12-01 09:35:24,256 INFO [reports.batch] job completed id=26891 in 764ms
+2026-12-01 09:35:25,444 INFO [reports.batch] job completed id=41930 in 151ms
+2026-12-01 09:35:26,427 INFO [reports.batch] job picked up id=86749
+2026-12-01 09:35:27,545 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:29,162 INFO [reports.batch] job completed id=65534 in 661ms
+2026-12-01 09:35:31,156 INFO [reports.batch] job completed id=25420 in 257ms
+2026-12-01 09:35:32,614 INFO [reports.batch] job completed id=49002 in 426ms
+2026-12-01 09:35:34,081 INFO [reports.batch] job completed id=30626 in 761ms
+2026-12-01 09:35:36,036 INFO [reports.batch] job picked up id=98191
+2026-12-01 09:35:37,508 INFO [reports.batch] job completed id=89553 in 886ms
+2026-12-01 09:35:39,268 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:41,244 INFO [reports.batch] job picked up id=98562
+2026-12-01 09:35:42,639 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:44,086 INFO [reports.batch] job completed id=31734 in 282ms
+2026-12-01 09:35:46,042 INFO [reports.batch] job picked up id=74382
+2026-12-01 09:35:48,031 INFO [reports.batch] job completed id=58416 in 869ms
+2026-12-01 09:35:49,615 INFO [reports.batch] job completed id=28442 in 871ms
+2026-12-01 09:35:51,209 INFO [reports.batch] job completed id=78847 in 423ms
+2026-12-01 09:35:53,056 INFO [reports.batch] job completed id=45714 in 591ms
+2026-12-01 09:35:54,686 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:35:56,506 INFO [reports.batch] job picked up id=61527
+2026-12-01 09:35:58,238 INFO [reports.batch] job completed id=95036 in 468ms
+2026-12-01 09:35:59,406 INFO [reports.batch] job completed id=86048 in 105ms
+2026-12-01 09:36:01,149 INFO [reports.batch] job completed id=72930 in 776ms
+2026-12-01 09:36:02,284 INFO [reports.batch] job picked up id=32299
+2026-12-01 09:36:03,591 INFO [reports.batch] job picked up id=97576
+2026-12-01 09:36:04,627 INFO [reports.batch] job picked up id=45811
+2026-12-01 09:36:06,488 INFO [reports.batch] job completed id=12588 in 668ms
+2026-12-01 09:36:07,945 WARNING [reports.batch] retrying job id=40859 after transient error (attempt 1)
+2026-12-01 09:36:08,841 INFO [reports.batch] job picked up id=89922
+2026-12-01 09:36:10,201 INFO [reports.batch] job completed id=94638 in 690ms
+2026-12-01 09:36:11,038 INFO [reports.batch] job completed id=26975 in 389ms
+2026-12-01 09:36:12,010 INFO [reports.batch] job completed id=15519 in 81ms
+2026-12-01 09:36:12,938 INFO [reports.batch] job picked up id=47472
+2026-12-01 09:36:14,645 INFO [reports.batch] job picked up id=13640
+2026-12-01 09:36:15,925 INFO [reports.batch] job picked up id=82530
+2026-12-01 09:36:17,206 INFO [reports.batch] job picked up id=50275
+2026-12-01 09:36:19,143 INFO [reports.batch] job picked up id=35769
+2026-12-01 09:36:20,009 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:20,816 INFO [reports.batch] job picked up id=86715
+2026-12-01 09:36:22,635 INFO [reports.batch] job picked up id=79379
+2026-12-01 09:36:23,769 INFO [reports.batch] job picked up id=36225
+2026-12-01 09:36:24,613 INFO [reports.batch] job picked up id=62300
+2026-12-01 09:36:26,319 INFO [reports.batch] job completed id=76694 in 106ms
+2026-12-01 09:36:27,811 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:29,041 INFO [reports.batch] job picked up id=52158
+2026-12-01 09:36:30,725 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:32,445 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:33,574 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:34,561 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:35,725 INFO [reports.batch] job picked up id=20649
+2026-12-01 09:36:37,033 INFO [reports.batch] job picked up id=39711
+2026-12-01 09:36:38,976 INFO [reports.batch] job completed id=43832 in 296ms
+2026-12-01 09:36:40,599 INFO [reports.batch] job completed id=93259 in 365ms
+2026-12-01 09:36:42,190 INFO [reports.batch] job completed id=99517 in 379ms
+2026-12-01 09:36:44,168 INFO [reports.batch] job completed id=94977 in 103ms
+2026-12-01 09:36:45,454 INFO [reports.batch] job picked up id=20814
+2026-12-01 09:36:46,680 INFO [reports.batch] job completed id=84298 in 491ms
+2026-12-01 09:36:48,542 INFO [reports.batch] job completed id=24791 in 690ms
+2026-12-01 09:36:49,663 INFO [reports.batch] job picked up id=77565
+2026-12-01 09:36:51,455 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:53,105 INFO [reports.batch] job completed id=68099 in 411ms
+2026-12-01 09:36:54,392 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:36:55,386 INFO [reports.batch] job completed id=40412 in 797ms
+2026-12-01 09:36:57,344 INFO [reports.batch] job completed id=11769 in 103ms
+2026-12-01 09:36:58,758 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:37:00,450 INFO [reports.batch] job picked up id=41565
+2026-12-01 09:37:01,284 INFO [reports.batch] job picked up id=31405
+2026-12-01 09:37:02,312 INFO [reports.batch] job picked up id=58750
+2026-12-01 09:37:03,299 INFO [reports.batch] job picked up id=89592
+2026-12-01 09:37:04,556 INFO [reports.batch] job picked up id=99916
+2026-12-01 09:37:06,470 INFO [reports.batch] job completed id=16319 in 791ms
+2026-12-01 09:37:08,379 INFO [reports.batch] job completed id=29693 in 427ms
+2026-12-01 09:37:09,901 INFO [reports.batch] job picked up id=87707
+2026-12-01 09:37:11,624 INFO [reports.batch] job picked up id=28084
+2026-12-01 09:37:13,493 INFO [reports.batch] job completed id=87156 in 260ms
+2026-12-01 09:37:14,530 INFO [reports.batch] job picked up id=77622
+2026-12-01 09:37:15,810 INFO [reports.batch] job completed id=96473 in 580ms
+2026-12-01 09:37:16,982 INFO [reports.batch] job picked up id=83411
+2026-12-01 09:37:18,849 INFO [reports.batch] job completed id=79165 in 515ms
+2026-12-01 09:37:20,101 INFO [reports.batch] job picked up id=70429
+2026-12-01 09:37:21,963 INFO [reports.batch] job completed id=36933 in 60ms
+2026-12-01 09:37:23,515 INFO [reports.batch] job picked up id=67370
+2026-12-01 09:37:25,180 WARNING [reports.batch] retrying job id=75593 after transient error (attempt 1)
+2026-12-01 09:37:26,808 INFO [reports.batch] job picked up id=47646
+2026-12-01 09:37:28,710 INFO [reports.batch] job picked up id=49663
+2026-12-01 09:37:30,136 INFO [reports.batch] job picked up id=67383
+2026-12-01 09:37:31,290 INFO [reports.batch] job completed id=54986 in 411ms
+2026-12-01 09:37:32,255 INFO [reports.batch] job picked up id=75498
+2026-12-01 09:37:33,588 INFO [reports.batch] job completed id=26303 in 53ms
+2026-12-01 09:37:34,534 INFO [reports.batch] job picked up id=71335
+2026-12-01 09:37:36,293 INFO [reports.batch] job completed id=62235 in 343ms
+2026-12-01 09:37:37,093 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:37:38,877 INFO [reports.batch] job picked up id=47777
+2026-12-01 09:37:40,389 INFO [reports.batch] job completed id=38480 in 620ms
+2026-12-01 09:37:41,392 INFO [reports.batch] job picked up id=69050
+2026-12-01 09:37:43,081 INFO [reports.batch] job picked up id=14369
+2026-12-01 09:37:44,310 INFO [reports.batch] job completed id=61313 in 364ms
+2026-12-01 09:37:45,776 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:37:47,661 INFO [reports.batch] job completed id=26125 in 550ms
+2026-12-01 09:37:48,923 INFO [reports.batch] job picked up id=31728
+2026-12-01 09:37:49,863 INFO [reports.batch] job completed id=56163 in 621ms
+2026-12-01 09:37:51,574 INFO [reports.batch] job completed id=18860 in 218ms
+2026-12-01 09:37:52,626 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:37:54,332 INFO [reports.batch] job picked up id=44570
+2026-12-01 09:37:55,388 INFO [reports.batch] job picked up id=24510
+2026-12-01 09:37:56,812 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:37:58,313 INFO [reports.batch] job completed id=53529 in 579ms
+2026-12-01 09:38:00,260 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:01,286 INFO [reports.batch] job completed id=58462 in 608ms
+2026-12-01 09:38:02,775 WARNING [reports.batch] retrying job id=25321 after transient error (attempt 1)
+2026-12-01 09:38:03,922 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:05,714 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:07,413 INFO [reports.batch] job picked up id=25352
+2026-12-01 09:38:09,034 INFO [reports.batch] job completed id=80084 in 431ms
+2026-12-01 09:38:10,353 INFO [reports.batch] job completed id=15140 in 744ms
+2026-12-01 09:38:11,680 INFO [reports.batch] job completed id=63559 in 881ms
+2026-12-01 09:38:12,646 INFO [reports.batch] job picked up id=22430
+2026-12-01 09:38:14,211 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:15,064 INFO [reports.batch] job picked up id=73311
+2026-12-01 09:38:16,105 INFO [reports.batch] job completed id=45680 in 194ms
+2026-12-01 09:38:17,243 INFO [reports.batch] job completed id=33017 in 481ms
+2026-12-01 09:38:18,776 WARNING [reports.batch] retrying job id=34916 after transient error (attempt 1)
+2026-12-01 09:38:20,011 INFO [reports.batch] job completed id=12855 in 461ms
+2026-12-01 09:38:21,899 INFO [reports.batch] job picked up id=13146
+2026-12-01 09:38:23,764 INFO [reports.batch] job completed id=44488 in 433ms
+2026-12-01 09:38:25,442 INFO [reports.batch] job completed id=29596 in 292ms
+2026-12-01 09:38:26,782 INFO [reports.batch] job completed id=56225 in 48ms
+2026-12-01 09:38:27,796 INFO [reports.batch] job picked up id=24055
+2026-12-01 09:38:29,032 INFO [reports.batch] job completed id=25754 in 862ms
+2026-12-01 09:38:30,462 INFO [reports.batch] job picked up id=82179
+2026-12-01 09:38:32,303 INFO [reports.batch] job completed id=65211 in 363ms
+2026-12-01 09:38:33,873 INFO [reports.batch] job picked up id=93700
+2026-12-01 09:38:35,137 INFO [reports.batch] job picked up id=76503
+2026-12-01 09:38:36,649 INFO [reports.batch] job picked up id=69503
+2026-12-01 09:38:38,578 INFO [reports.batch] job completed id=64079 in 344ms
+2026-12-01 09:38:40,536 INFO [reports.batch] job picked up id=11761
+2026-12-01 09:38:41,643 INFO [reports.batch] job picked up id=99245
+2026-12-01 09:38:43,436 INFO [reports.batch] job completed id=92223 in 206ms
+2026-12-01 09:38:44,459 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:46,013 INFO [reports.batch] job completed id=32658 in 725ms
+2026-12-01 09:38:46,918 INFO [reports.batch] job completed id=72308 in 664ms
+2026-12-01 09:38:48,342 INFO [reports.batch] job completed id=78143 in 693ms
+2026-12-01 09:38:49,671 INFO [reports.batch] job completed id=50701 in 731ms
+2026-12-01 09:38:50,843 INFO [reports.batch] job picked up id=18072
+2026-12-01 09:38:52,331 INFO [reports.batch] job picked up id=84892
+2026-12-01 09:38:54,153 INFO [reports.batch] job picked up id=47920
+2026-12-01 09:38:56,044 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:38:57,464 INFO [reports.batch] job completed id=83934 in 529ms
+2026-12-01 09:38:58,336 INFO [reports.batch] job picked up id=78416
+2026-12-01 09:38:59,319 INFO [reports.batch] job completed id=96633 in 304ms
+2026-12-01 09:39:01,206 INFO [reports.batch] job picked up id=39018
+2026-12-01 09:39:02,959 INFO [reports.batch] job completed id=78321 in 727ms
+2026-12-01 09:39:04,061 INFO [reports.batch] job completed id=86546 in 38ms
+2026-12-01 09:39:05,694 INFO [reports.batch] job completed id=18391 in 439ms
+2026-12-01 09:39:07,307 INFO [reports.batch] job completed id=92507 in 387ms
+2026-12-01 09:39:08,860 INFO [reports.batch] job picked up id=48424
+2026-12-01 09:39:10,317 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:39:12,284 INFO [reports.batch] job picked up id=25690
+2026-12-01 09:39:14,029 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:39:15,883 INFO [reports.batch] job completed id=74396 in 609ms
+2026-12-01 09:39:16,708 INFO [reports.batch] job completed id=27275 in 408ms
+2026-12-01 09:39:17,902 INFO [reports.batch] job completed id=27521 in 291ms
+2026-12-01 09:39:18,796 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:39:20,160 INFO [reports.batch] job completed id=86289 in 764ms
+2026-12-01 09:39:21,068 INFO [reports.batch] job completed id=91276 in 370ms
+2026-12-01 09:39:22,090 INFO [reports.batch] job picked up id=75439
+2026-12-01 09:39:23,792 INFO [reports.batch] job completed id=55003 in 498ms
+2026-12-01 09:39:25,555 INFO [reports.batch] job completed id=82958 in 62ms
+2026-12-01 09:39:26,996 INFO [reports.batch] job completed id=52671 in 163ms
+2026-12-01 09:39:28,290 INFO [reports.batch] job picked up id=76902
+2026-12-01 09:39:29,789 INFO [reports.batch] job completed id=12407 in 638ms
+2026-12-01 09:39:31,258 INFO [reports.batch] job picked up id=34119
+2026-12-01 09:39:32,637 INFO [reports.batch] job completed id=65051 in 240ms
+2026-12-01 09:39:34,496 INFO [reports.batch] job picked up id=60113
+2026-12-01 09:39:35,302 INFO [reports.batch] job picked up id=82659
+2026-12-01 09:39:36,375 INFO [reports.batch] job completed id=97304 in 754ms
+2026-12-01 09:39:37,972 INFO [reports.batch] job picked up id=87239
+2026-12-01 09:39:39,900 INFO [reports.batch] job picked up id=55493
+2026-12-01 09:39:41,156 INFO [reports.batch] job picked up id=70001
+2026-12-01 09:39:42,797 INFO [reports.batch] job completed id=89178 in 706ms
+2026-12-01 09:39:44,128 INFO [reports.batch] job completed id=39581 in 187ms
+2026-12-01 09:39:45,138 INFO [reports.batch] job completed id=40892 in 163ms
+2026-12-01 09:39:47,129 INFO [reports.batch] job completed id=25037 in 220ms
+2026-12-01 09:39:48,805 INFO [reports.batch] job completed id=36885 in 842ms
+2026-12-01 09:39:50,176 INFO [reports.batch] job completed id=95838 in 607ms
+2026-12-01 09:39:52,073 INFO [reports.batch] job picked up id=70590
+2026-12-01 09:39:53,277 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:39:54,328 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:39:55,233 INFO [reports.batch] job picked up id=85442
+2026-12-01 09:39:56,342 INFO [reports.batch] job picked up id=90463
+2026-12-01 09:39:58,063 INFO [reports.batch] job picked up id=82210
+2026-12-01 09:39:59,184 INFO [reports.batch] job completed id=86282 in 565ms
+2026-12-01 09:40:00,046 INFO [reports.batch] job completed id=23249 in 854ms
+2026-12-01 09:40:01,270 INFO [reports.batch] job picked up id=41519
+2026-12-01 09:40:02,937 INFO [reports.batch] job picked up id=45287
+2026-12-01 09:40:04,126 INFO [reports.batch] job completed id=12895 in 443ms
+2026-12-01 09:40:05,409 INFO [reports.batch] job completed id=15636 in 304ms
+2026-12-01 09:40:06,990 INFO [reports.batch] job completed id=16641 in 661ms
+2026-12-01 09:40:08,683 INFO [reports.batch] job picked up id=17091
+2026-12-01 09:40:09,975 INFO [reports.batch] job picked up id=52323
+2026-12-01 09:40:11,188 INFO [reports.batch] job completed id=89504 in 90ms
+2026-12-01 09:40:13,145 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:14,582 INFO [reports.batch] job completed id=53800 in 389ms
+2026-12-01 09:40:15,832 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:17,108 INFO [reports.batch] job completed id=94097 in 510ms
+2026-12-01 09:40:18,590 INFO [reports.batch] job completed id=12040 in 441ms
+2026-12-01 09:40:19,852 INFO [reports.batch] job picked up id=24390
+2026-12-01 09:40:21,440 INFO [reports.batch] job picked up id=31053
+2026-12-01 09:40:22,858 INFO [reports.batch] job picked up id=96107
+2026-12-01 09:40:24,076 INFO [reports.batch] job picked up id=43983
+2026-12-01 09:40:24,946 INFO [reports.batch] job picked up id=79197
+2026-12-01 09:40:26,593 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:27,795 INFO [reports.batch] job completed id=77941 in 474ms
+2026-12-01 09:40:28,661 INFO [reports.batch] job picked up id=57855
+2026-12-01 09:40:30,038 INFO [reports.batch] job completed id=41965 in 51ms
+2026-12-01 09:40:31,850 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:32,868 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:34,073 INFO [reports.batch] job completed id=77512 in 630ms
+2026-12-01 09:40:35,792 INFO [reports.batch] job picked up id=91125
+2026-12-01 09:40:36,667 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:37,777 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:39,392 INFO [reports.batch] job picked up id=70688
+2026-12-01 09:40:40,216 INFO [reports.batch] job picked up id=12055
+2026-12-01 09:40:42,165 INFO [reports.batch] job picked up id=86052
+2026-12-01 09:40:43,876 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:45,695 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:46,833 INFO [reports.batch] job completed id=86625 in 744ms
+2026-12-01 09:40:48,547 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:40:50,202 INFO [reports.batch] job picked up id=90731
+2026-12-01 09:40:51,154 INFO [reports.batch] job picked up id=27511
+2026-12-01 09:40:53,081 INFO [reports.batch] job picked up id=43423
+2026-12-01 09:40:54,848 INFO [reports.batch] job completed id=93696 in 581ms
+2026-12-01 09:40:56,456 INFO [reports.batch] job picked up id=89376
+2026-12-01 09:40:57,519 INFO [reports.batch] job completed id=62071 in 565ms
+2026-12-01 09:40:58,334 INFO [reports.batch] job picked up id=35912
+2026-12-01 09:41:00,285 INFO [reports.batch] job picked up id=70813
+2026-12-01 09:41:01,290 INFO [reports.batch] job picked up id=33039
+2026-12-01 09:41:02,284 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:03,446 INFO [reports.batch] job picked up id=34303
+2026-12-01 09:41:05,127 INFO [reports.batch] job completed id=87061 in 287ms
+2026-12-01 09:41:05,980 INFO [reports.batch] job picked up id=53806
+2026-12-01 09:41:07,161 INFO [reports.batch] job picked up id=87539
+2026-12-01 09:41:09,003 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:10,348 INFO [reports.batch] job picked up id=49199
+2026-12-01 09:41:11,241 INFO [reports.batch] job completed id=79505 in 297ms
+2026-12-01 09:41:12,223 INFO [reports.batch] job completed id=66764 in 861ms
+2026-12-01 09:41:13,091 INFO [reports.batch] job picked up id=73999
+2026-12-01 09:41:14,888 INFO [reports.batch] job picked up id=55763
+2026-12-01 09:41:16,450 INFO [reports.batch] job picked up id=82348
+2026-12-01 09:41:17,400 INFO [reports.batch] job completed id=45499 in 680ms
+2026-12-01 09:41:19,216 INFO [reports.batch] job completed id=95000 in 830ms
+2026-12-01 09:41:20,239 INFO [reports.batch] job picked up id=37004
+2026-12-01 09:41:21,106 INFO [reports.batch] job completed id=88554 in 664ms
+2026-12-01 09:41:22,668 INFO [reports.batch] job completed id=67251 in 838ms
+2026-12-01 09:41:24,301 INFO [reports.batch] job picked up id=97742
+2026-12-01 09:41:25,562 INFO [reports.batch] job completed id=26447 in 660ms
+2026-12-01 09:41:27,023 INFO [reports.batch] job completed id=77333 in 735ms
+2026-12-01 09:41:28,029 WARNING [reports.batch] retrying job id=34935 after transient error (attempt 1)
+2026-12-01 09:41:29,941 INFO [reports.batch] job picked up id=33282
+2026-12-01 09:41:30,835 INFO [reports.batch] job completed id=66411 in 463ms
+2026-12-01 09:41:31,892 INFO [reports.batch] job picked up id=99350
+2026-12-01 09:41:33,070 INFO [reports.batch] job completed id=85482 in 144ms
+2026-12-01 09:41:34,152 INFO [reports.batch] job completed id=38442 in 439ms
+2026-12-01 09:41:35,788 INFO [reports.batch] job picked up id=98443
+2026-12-01 09:41:36,652 INFO [reports.batch] job picked up id=41570
+2026-12-01 09:41:37,933 INFO [reports.batch] job completed id=12727 in 102ms
+2026-12-01 09:41:39,133 INFO [reports.batch] job picked up id=71389
+2026-12-01 09:41:40,263 INFO [reports.batch] job picked up id=97125
+2026-12-01 09:41:41,319 INFO [reports.batch] job picked up id=50611
+2026-12-01 09:41:43,154 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:43,977 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:45,374 INFO [reports.batch] job completed id=48517 in 563ms
+2026-12-01 09:41:47,363 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:48,349 INFO [reports.batch] job completed id=85082 in 510ms
+2026-12-01 09:41:49,219 INFO [reports.batch] job completed id=19621 in 579ms
+2026-12-01 09:41:50,521 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:51,864 INFO [reports.batch] job completed id=98304 in 758ms
+2026-12-01 09:41:53,165 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:55,127 INFO [reports.batch] job completed id=59947 in 690ms
+2026-12-01 09:41:56,082 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:41:57,394 INFO [reports.batch] job picked up id=67692
+2026-12-01 09:41:58,586 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:00,357 WARNING [reports.batch] retrying job id=47967 after transient error (attempt 1)
+2026-12-01 09:42:01,344 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:02,159 INFO [reports.batch] job picked up id=81302
+2026-12-01 09:42:03,746 INFO [reports.batch] job picked up id=98815
+2026-12-01 09:42:05,509 INFO [reports.batch] job completed id=40089 in 743ms
+2026-12-01 09:42:06,450 INFO [reports.batch] job picked up id=47143
+2026-12-01 09:42:07,805 INFO [reports.batch] job picked up id=54685
+2026-12-01 09:42:08,847 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:10,690 INFO [reports.batch] job completed id=41067 in 869ms
+2026-12-01 09:42:12,041 INFO [reports.batch] job picked up id=91140
+2026-12-01 09:42:13,869 INFO [reports.batch] job picked up id=42822
+2026-12-01 09:42:15,201 INFO [reports.batch] job picked up id=66439
+2026-12-01 09:42:16,186 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:18,128 INFO [reports.batch] job completed id=55913 in 778ms
+2026-12-01 09:42:19,282 INFO [reports.batch] job picked up id=45532
+2026-12-01 09:42:20,488 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:21,325 INFO [reports.batch] job completed id=94224 in 405ms
+2026-12-01 09:42:22,994 INFO [reports.batch] job picked up id=13918
+2026-12-01 09:42:24,589 INFO [reports.batch] job completed id=41894 in 598ms
+2026-12-01 09:42:25,497 INFO [reports.batch] job picked up id=74057
+2026-12-01 09:42:26,601 INFO [reports.batch] job completed id=41472 in 753ms
+2026-12-01 09:42:27,641 INFO [reports.batch] job picked up id=26675
+2026-12-01 09:42:29,034 INFO [reports.batch] job picked up id=42433
+2026-12-01 09:42:30,792 INFO [reports.batch] job completed id=83908 in 430ms
+2026-12-01 09:42:32,060 INFO [reports.batch] job completed id=61473 in 770ms
+2026-12-01 09:42:33,000 WARNING [reports.batch] retrying job id=60961 after transient error (attempt 1)
+2026-12-01 09:42:34,287 INFO [reports.batch] job completed id=54109 in 154ms
+2026-12-01 09:42:35,226 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:36,404 INFO [reports.batch] job completed id=81710 in 891ms
+2026-12-01 09:42:37,424 INFO [reports.batch] job picked up id=98400
+2026-12-01 09:42:38,575 INFO [reports.batch] job picked up id=35159
+2026-12-01 09:42:40,351 INFO [reports.batch] job completed id=57754 in 883ms
+2026-12-01 09:42:41,457 INFO [reports.batch] job picked up id=64925
+2026-12-01 09:42:43,116 INFO [reports.batch] job completed id=21908 in 506ms
+2026-12-01 09:42:44,018 INFO [reports.batch] job picked up id=38787
+2026-12-01 09:42:44,944 INFO [reports.batch] job completed id=22931 in 164ms
+2026-12-01 09:42:46,556 INFO [reports.batch] job completed id=64786 in 718ms
+2026-12-01 09:42:47,980 INFO [reports.batch] job completed id=40676 in 311ms
+2026-12-01 09:42:49,079 INFO [reports.batch] job picked up id=99654
+2026-12-01 09:42:50,884 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:42:51,970 INFO [reports.batch] job picked up id=69524
+2026-12-01 09:42:53,963 INFO [reports.batch] job picked up id=72040
+2026-12-01 09:42:54,828 INFO [reports.batch] job picked up id=49445
+2026-12-01 09:42:56,754 INFO [reports.batch] job picked up id=73118
+2026-12-01 09:42:57,934 INFO [reports.batch] job picked up id=50292
+2026-12-01 09:42:59,382 WARNING [reports.batch] retrying job id=71019 after transient error (attempt 1)
+2026-12-01 09:43:00,657 INFO [reports.batch] job picked up id=12741
+2026-12-01 09:43:01,499 INFO [reports.batch] job picked up id=30614
+2026-12-01 09:43:03,415 INFO [reports.batch] job completed id=10976 in 892ms
+2026-12-01 09:43:05,026 INFO [reports.batch] job completed id=48831 in 717ms
+2026-12-01 09:43:05,999 INFO [reports.batch] job picked up id=19348
+2026-12-01 09:43:07,258 INFO [reports.batch] job completed id=10928 in 561ms
+2026-12-01 09:43:08,756 INFO [reports.batch] job completed id=74963 in 660ms
+2026-12-01 09:43:09,684 INFO [reports.batch] job picked up id=54557
+2026-12-01 09:43:11,557 INFO [reports.batch] job picked up id=24625
+2026-12-01 09:43:12,568 INFO [reports.batch] job completed id=48782 in 160ms
+2026-12-01 09:43:14,158 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:43:16,020 INFO [reports.batch] job completed id=11439 in 431ms
+2026-12-01 09:43:16,927 INFO [reports.batch] job completed id=64110 in 327ms
+2026-12-01 09:43:18,576 INFO [reports.batch] job completed id=39448 in 886ms
+2026-12-01 09:43:20,179 INFO [reports.batch] job picked up id=46969
+2026-12-01 09:43:21,237 INFO [reports.batch] job picked up id=28148
+2026-12-01 09:43:22,335 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:43:23,885 WARNING [reports.batch] retrying job id=51487 after transient error (attempt 1)
+2026-12-01 09:43:25,635 INFO [reports.batch] job completed id=75264 in 834ms
+2026-12-01 09:43:27,108 INFO [reports.batch] job picked up id=53548
+2026-12-01 09:43:28,904 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:43:30,413 INFO [reports.batch] job completed id=62107 in 570ms
+2026-12-01 09:43:32,216 INFO [reports.batch] job picked up id=68170
+2026-12-01 09:43:33,062 INFO [reports.batch] job completed id=50716 in 864ms
+2026-12-01 09:43:34,235 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:43:35,387 INFO [reports.batch] job completed id=95629 in 44ms
+2026-12-01 09:43:37,349 INFO [reports.batch] job completed id=72635 in 192ms
+2026-12-01 09:43:38,434 INFO [reports.batch] job completed id=35654 in 297ms
+2026-12-01 09:43:39,236 INFO [reports.batch] job picked up id=76829
+2026-12-01 09:43:40,643 INFO [reports.batch] job completed id=54849 in 488ms
+2026-12-01 09:43:41,618 INFO [reports.batch] job completed id=51914 in 536ms
+2026-12-01 09:43:42,976 INFO [reports.batch] job picked up id=40633
+2026-12-01 09:43:44,493 INFO [reports.batch] job picked up id=31350
+2026-12-01 09:43:45,646 INFO [reports.batch] job completed id=31782 in 62ms
+2026-12-01 09:43:46,845 INFO [reports.batch] job completed id=44229 in 339ms
+2026-12-01 09:43:48,168 INFO [reports.batch] job completed id=13517 in 473ms
+2026-12-01 09:43:50,135 INFO [reports.batch] job completed id=34627 in 719ms
+2026-12-01 09:43:51,730 INFO [reports.batch] job completed id=91031 in 821ms
+2026-12-01 09:43:52,548 INFO [reports.batch] job completed id=63911 in 706ms
+2026-12-01 09:43:54,200 INFO [reports.batch] job completed id=87846 in 604ms
+2026-12-01 09:43:55,679 INFO [reports.batch] job picked up id=30791
+2026-12-01 09:43:57,374 INFO [reports.batch] job picked up id=25046
+2026-12-01 09:43:58,835 INFO [reports.batch] job picked up id=74219
+2026-12-01 09:44:00,636 INFO [reports.batch] job picked up id=45084
+2026-12-01 09:44:01,707 INFO [reports.batch] job picked up id=63745
+2026-12-01 09:44:03,535 INFO [reports.batch] job picked up id=77777
+2026-12-01 09:44:04,585 WARNING [reports.batch] retrying job id=80396 after transient error (attempt 1)
+2026-12-01 09:44:05,493 INFO [reports.batch] job completed id=50733 in 783ms
+2026-12-01 09:44:06,528 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:08,221 INFO [reports.batch] job completed id=85174 in 55ms
+2026-12-01 09:44:09,147 INFO [reports.batch] job completed id=24850 in 105ms
+2026-12-01 09:44:10,008 INFO [reports.batch] job completed id=76959 in 376ms
+2026-12-01 09:44:11,144 INFO [reports.batch] job picked up id=66408
+2026-12-01 09:44:13,107 INFO [reports.batch] job completed id=77686 in 205ms
+2026-12-01 09:44:14,282 INFO [reports.batch] job completed id=59702 in 386ms
+2026-12-01 09:44:15,898 INFO [reports.batch] job picked up id=44279
+2026-12-01 09:44:16,992 INFO [reports.batch] job completed id=99320 in 334ms
+2026-12-01 09:44:18,101 INFO [reports.batch] job picked up id=64735
+2026-12-01 09:44:20,010 INFO [reports.batch] job completed id=72371 in 319ms
+2026-12-01 09:44:21,121 INFO [reports.batch] job completed id=76176 in 221ms
+2026-12-01 09:44:22,747 INFO [reports.batch] job completed id=12866 in 678ms
+2026-12-01 09:44:24,381 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:25,576 INFO [reports.batch] job picked up id=93680
+2026-12-01 09:44:26,699 INFO [reports.batch] job picked up id=19537
+2026-12-01 09:44:27,553 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:29,337 INFO [reports.batch] job picked up id=82271
+2026-12-01 09:44:31,035 INFO [reports.batch] job completed id=62684 in 643ms
+2026-12-01 09:44:32,669 INFO [reports.batch] job picked up id=99421
+2026-12-01 09:44:34,427 INFO [reports.batch] job completed id=87480 in 736ms
+2026-12-01 09:44:35,422 INFO [reports.batch] job completed id=54820 in 686ms
+2026-12-01 09:44:37,027 INFO [reports.batch] job completed id=88637 in 341ms
+2026-12-01 09:44:38,336 INFO [reports.batch] job picked up id=28768
+2026-12-01 09:44:39,157 INFO [reports.batch] job picked up id=43803
+2026-12-01 09:44:40,787 INFO [reports.batch] job completed id=44431 in 475ms
+2026-12-01 09:44:41,705 INFO [reports.batch] job picked up id=29809
+2026-12-01 09:44:43,208 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:44,376 INFO [reports.batch] job completed id=22054 in 409ms
+2026-12-01 09:44:45,859 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:47,533 INFO [reports.batch] job picked up id=28720
+2026-12-01 09:44:49,269 DEBUG [reports.batch] heartbeat ok
+2026-12-01 09:44:50,104 INFO [reports.batch] job picked up id=21694
+2026-12-01 09:44:51,146 INFO [reports.batch] job picked up id=85898
+2026-12-01 09:44:52,141 WARNING [reports.batch] retrying job id=72139 after transient error (attempt 1)
+2026-12-01 09:44:53,884 INFO [reports.batch] job picked up id=86477
+2026-12-01 09:44:55,170 INFO [reports.batch] job completed id=19605 in 341ms
+2026-12-01 09:44:56,551 INFO [reports.batch] job picked up id=14953
+2026-12-01 09:44:57,769 INFO [reports.batch] job picked up id=69558
+2026-12-01 09:44:59,030 DEBUG [reports.batch] heartbeat ok

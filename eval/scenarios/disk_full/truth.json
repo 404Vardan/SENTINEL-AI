@@ -1,0 +1,16 @@
+{
+  "id": "disk_full",
+  "incident": true,
+  "onset": "2026-11-20T14:09:00.000Z",
+  "root_cause_services": [
+    "postgres",
+    "worker-3"
+  ],
+  "root_cause_category": "disk_full",
+  "affected_services": [
+    "postgres",
+    "orders-api",
+    "gateway"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

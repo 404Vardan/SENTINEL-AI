@@ -1,0 +1,318 @@
+time=2026-12-01T09:00:00.000Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:05.607Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:12.456Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:19.998Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:28.524Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:35.388Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:00:43.028Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:53.350Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:05.141Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:14.241Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:22.524Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:01:33.203Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:40.338Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:45.918Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:54.371Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:01.686Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:09.397Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:17.776Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:28.208Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:33.729Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:02:39.999Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:49.485Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:58.267Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:06.445Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:17.992Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:03:26.503Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:36.271Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:42.468Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:53.524Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:05.503Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:14.080Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:19.755Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:25.205Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:34.708Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:43.222Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:50.817Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:04:56.152Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:05:02.513Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:11.449Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:05:22.544Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:29.910Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:37.157Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:05:43.359Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:53.519Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:04.135Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:06:09.788Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:21.519Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:33.340Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:45.047Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:06:56.902Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:03.840Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:08.938Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:20.731Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:30.217Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:42.004Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:49.454Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:57.931Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:06.409Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:17.685Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:23.364Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:32.046Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:39.321Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:48.945Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:55.130Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:02.170Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:12.049Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:22.812Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:33.038Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:44.526Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:50.458Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:55.633Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:05.368Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:13.600Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:18.771Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:29.670Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:10:39.831Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:48.619Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:57.885Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:04.452Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:14.752Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:22.353Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:31.487Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:39.511Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:11:46.843Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:53.429Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:01.151Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:06.993Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:18.037Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:28.961Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:39.144Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:49.222Z level=error svc=config-service msg="request validation failed" field=currency status=400
+time=2026-12-01T09:12:55.605Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:04.406Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:14.249Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:19.904Z level=error svc=config-service msg="request validation failed" field=currency status=400
+time=2026-12-01T09:13:27.184Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:13:39.139Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:13:46.875Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:56.804Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:08.773Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:16.750Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:23.683Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:28.868Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:36.632Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:46.483Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:55.600Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:06.148Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:15:13.362Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:25.311Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:34.286Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:40.621Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:15:45.975Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:57.420Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:06.483Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:16.931Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:27.209Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:34.721Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:40.168Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:50.111Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:55.408Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:04.886Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:12.083Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:21.152Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:30.355Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:41.919Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:51.516Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:01.518Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:10.434Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:21.761Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:28.549Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:33.566Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:43.084Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:52.378Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:03.646Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:14.225Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:24.735Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:35.310Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:19:45.657Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:54.508Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:04.342Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:14.575Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:21.989Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:27.134Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:20:33.757Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:20:40.601Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:50.631Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:57.294Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:07.791Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:17.563Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:23.958Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:31.118Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:38.955Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:48.768Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:58.463Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:00.000Z level=info svc=config-service msg="published config revision" revision=4182 author=ci-bot keys_changed=upstream.timeout_ms
+time=2026-12-01T09:22:06.619Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:13.005Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:22.732Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:29.215Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:40.991Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:46.757Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:57.771Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:05.871Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:14.926Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:24.721Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:23:31.491Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:40.767Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:47.130Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:23:56.140Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:05.914Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:13.340Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:24:21.268Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:29.102Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:40.290Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:50.343Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:56.946Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:07.844Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:18.598Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:30.484Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:38.588Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:48.221Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:55.432Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:03.878Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:09.467Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:20.571Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:28.460Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:40.335Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:48.568Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:53.571Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:03.867Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:27:09.130Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:15.665Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:22.206Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:30.851Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:38.574Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:48.377Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:27:53.856Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:59.846Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:28:08.396Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:14.115Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:24.985Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:30.083Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:38.702Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:49.541Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:54.851Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:03.472Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:09.316Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:17.914Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:28.145Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:29:39.784Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:29:51.603Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:59.535Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:06.809Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:14.583Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:26.318Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:35.734Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:41.535Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:47.327Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:56.185Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:31:01.386Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:11.797Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:16.954Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:27.997Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:31:33.706Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:38.894Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:31:44.660Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:56.599Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:32:01.625Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:08.185Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:19.367Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:26.004Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:33.898Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:39.440Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:47.595Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:57.505Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:07.023Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:19.016Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:24.104Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:34.856Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:40.732Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:48.325Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:59.737Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:04.915Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:12.047Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:22.866Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:32.391Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:39.381Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:48.860Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:58.818Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:35:08.669Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:17.636Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:22.746Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:33.392Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:43.916Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:55.145Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:01.112Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:36:06.949Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:13.957Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:22.138Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:34.000Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:42.083Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:53.048Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:02.974Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:08.730Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:20.523Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:30.964Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:37.672Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:49.565Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:55.549Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:05.817Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:15.105Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:23.060Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:33.678Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:41.841Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:51.585Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:01.866Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:07.910Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:18.562Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:24.983Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:32.763Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:40.923Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:51.297Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:39:58.247Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:08.133Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:40:17.313Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:28.529Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:37.796Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:45.868Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:51.895Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:41:02.741Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:12.711Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:24.574Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:34.598Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:42.295Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:52.090Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:58.399Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:04.757Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:12.589Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:19.584Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:30.883Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:40.506Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:47.216Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:42:52.835Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:58.893Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:05.235Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:14.328Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:24.435Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:32.094Z level=info svc=config-service msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:38.755Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:43:49.273Z level=debug svc=config-service msg="cache refresh complete" keys=512
+time=2026-12-01T09:43:54.641Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:02.089Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:11.250Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:44:19.632Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:44:29.397Z level=info svc=config-service msg="health check ok"
+time=2026-12-01T09:44:40.530Z level=info svc=config-service msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:46.571Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:44:54.826Z level=warn svc=config-service msg="slow request" route=/v1/report elapsed_ms=1300

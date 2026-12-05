@@ -1,0 +1,16 @@
+{
+  "id": "hs07_kafka_broker_disk",
+  "description": "Ambiguous: kafka-2 log dir fills; producers in orders-svc fail; consumer lag grows. Root: kafka-2.",
+  "incident": true,
+  "onset": "2026-12-01T09:19:00.000Z",
+  "root_cause_services": [
+    "kafka-2"
+  ],
+  "root_cause_category": "disk_full",
+  "affected_services": [
+    "kafka-2",
+    "orders-svc",
+    "shipment-consumer"
+  ],
+  "kind": "ambiguous (disk vs kafka lag)"
+}

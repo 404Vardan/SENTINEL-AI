@@ -1,0 +1,1502 @@
+{"level":"info","ts":1796115600.0,"caller":"pricing/handler.go:293","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115602.457,"caller":"pricing/handler.go:185","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115604.67,"caller":"pricing/handler.go:168","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115606.732,"caller":"pricing/handler.go:71","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115609.16,"caller":"pricing/handler.go:158","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115611.517,"caller":"pricing/handler.go:94","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115613.33,"caller":"pricing/handler.go:218","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115614.503,"caller":"pricing/handler.go:169","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796115616.629,"caller":"pricing/handler.go:90","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796115618.56,"caller":"pricing/handler.go:251","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115620.349,"caller":"pricing/handler.go:200","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115621.918,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115624.739,"caller":"pricing/handler.go:145","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115626.0,"caller":"pricing/handler.go:183","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115627.501,"caller":"pricing/handler.go:140","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115630.09,"caller":"pricing/handler.go:267","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115632.836,"caller":"pricing/handler.go:186","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115634.237,"caller":"pricing/handler.go:261","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115637.115,"caller":"pricing/handler.go:71","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115639.61,"caller":"pricing/handler.go:138","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115641.97,"caller":"pricing/handler.go:134","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115643.191,"caller":"pricing/handler.go:243","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115645.414,"caller":"pricing/handler.go:91","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115646.728,"caller":"pricing/handler.go:253","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115649.723,"caller":"pricing/handler.go:55","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115652.058,"caller":"pricing/handler.go:170","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115653.247,"caller":"pricing/handler.go:148","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115656.228,"caller":"pricing/handler.go:94","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115658.113,"caller":"pricing/handler.go:287","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115661.073,"caller":"pricing/handler.go:200","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115662.353,"caller":"pricing/handler.go:248","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115664.734,"caller":"pricing/handler.go:76","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115666.27,"caller":"pricing/handler.go:92","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115668.783,"caller":"pricing/handler.go:160","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115671.59,"caller":"pricing/handler.go:198","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115672.832,"caller":"pricing/handler.go:233","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115674.152,"caller":"pricing/handler.go:92","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115675.71,"caller":"pricing/handler.go:298","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115678.192,"caller":"pricing/handler.go:254","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115680.682,"caller":"pricing/handler.go:191","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115683.449,"caller":"pricing/handler.go:74","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115684.853,"caller":"pricing/handler.go:182","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115685.956,"caller":"pricing/handler.go:95","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115687.129,"caller":"pricing/handler.go:123","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115688.258,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115690.992,"caller":"pricing/handler.go:111","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115693.608,"caller":"pricing/handler.go:160","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115696.442,"caller":"pricing/handler.go:166","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115699.37,"caller":"pricing/handler.go:142","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115700.416,"caller":"pricing/handler.go:104","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115702.372,"caller":"pricing/handler.go:54","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115704.35,"caller":"pricing/handler.go:44","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115705.885,"caller":"pricing/handler.go:242","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115707.852,"caller":"pricing/handler.go:213","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115709.59,"caller":"pricing/handler.go:113","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115710.724,"caller":"pricing/handler.go:290","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115711.798,"caller":"pricing/handler.go:190","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115713.398,"caller":"pricing/handler.go:50","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115714.975,"caller":"pricing/handler.go:259","msg":"served query","took_ms":14}
+{"level":"error","ts":1796115717.318,"caller":"pricing/handler.go:208","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796115719.793,"caller":"pricing/handler.go:244","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115722.062,"caller":"pricing/handler.go:164","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115724.254,"caller":"pricing/handler.go:153","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115726.865,"caller":"pricing/handler.go:290","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115728.158,"caller":"pricing/handler.go:147","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115729.621,"caller":"pricing/handler.go:43","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115731.343,"caller":"pricing/handler.go:216","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115733.796,"caller":"pricing/handler.go:137","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115735.66,"caller":"pricing/handler.go:213","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115736.95,"caller":"pricing/handler.go:254","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115739.543,"caller":"pricing/handler.go:212","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115741.687,"caller":"pricing/handler.go:246","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115743.453,"caller":"pricing/handler.go:280","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115745.22,"caller":"pricing/handler.go:255","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115747.2,"caller":"pricing/handler.go:228","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796115749.792,"caller":"pricing/handler.go:237","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115751.503,"caller":"pricing/handler.go:252","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115754.315,"caller":"pricing/handler.go:160","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115756.597,"caller":"pricing/handler.go:217","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115758.213,"caller":"pricing/handler.go:230","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115760.248,"caller":"pricing/handler.go:278","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115762.269,"caller":"pricing/handler.go:229","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115763.276,"caller":"pricing/handler.go:105","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115766.202,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115767.463,"caller":"pricing/handler.go:164","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115769.359,"caller":"pricing/handler.go:132","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115771.213,"caller":"pricing/handler.go:126","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115772.628,"caller":"pricing/handler.go:216","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115774.509,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115777.121,"caller":"pricing/handler.go:83","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115778.949,"caller":"pricing/handler.go:256","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115780.45,"caller":"pricing/handler.go:275","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115782.099,"caller":"pricing/handler.go:145","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115783.875,"caller":"pricing/handler.go:136","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115786.19,"caller":"pricing/handler.go:120","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115789.161,"caller":"pricing/handler.go:133","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115790.249,"caller":"pricing/handler.go:141","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796115791.74,"caller":"pricing/handler.go:236","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115792.75,"caller":"pricing/handler.go:75","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115794.861,"caller":"pricing/handler.go:172","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115796.76,"caller":"pricing/handler.go:259","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115799.097,"caller":"pricing/handler.go:140","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115801.692,"caller":"pricing/handler.go:73","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115804.661,"caller":"pricing/handler.go:191","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115807.488,"caller":"pricing/handler.go:277","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115810.062,"caller":"pricing/handler.go:215","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115812.042,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115814.201,"caller":"pricing/handler.go:220","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115815.586,"caller":"pricing/handler.go:292","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115817.043,"caller":"pricing/handler.go:156","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115819.901,"caller":"pricing/handler.go:133","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115822.132,"caller":"pricing/handler.go:300","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115824.873,"caller":"pricing/handler.go:185","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115827.14,"caller":"pricing/handler.go:107","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115829.711,"caller":"pricing/handler.go:188","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115831.103,"caller":"pricing/handler.go:193","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115833.271,"caller":"pricing/handler.go:222","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115836.219,"caller":"pricing/handler.go:253","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115838.642,"caller":"pricing/handler.go:220","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115840.82,"caller":"pricing/handler.go:140","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796115843.526,"caller":"pricing/handler.go:56","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115845.319,"caller":"pricing/handler.go:130","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115846.646,"caller":"pricing/handler.go:181","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796115847.936,"caller":"pricing/handler.go:235","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115849.241,"caller":"pricing/handler.go:44","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115850.913,"caller":"pricing/handler.go:264","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115852.172,"caller":"pricing/handler.go:295","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115854.993,"caller":"pricing/handler.go:72","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115856.216,"caller":"pricing/handler.go:146","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115857.951,"caller":"pricing/handler.go:185","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115859.865,"caller":"pricing/handler.go:230","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115862.521,"caller":"pricing/handler.go:114","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115864.063,"caller":"pricing/handler.go:62","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115866.674,"caller":"pricing/handler.go:234","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115868.624,"caller":"pricing/handler.go:180","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115871.32,"caller":"pricing/handler.go:87","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115873.347,"caller":"pricing/handler.go:295","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115875.61,"caller":"pricing/handler.go:224","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115877.407,"caller":"pricing/handler.go:80","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115879.021,"caller":"pricing/handler.go:44","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115880.874,"caller":"pricing/handler.go:164","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115883.395,"caller":"pricing/handler.go:183","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115885.413,"caller":"pricing/handler.go:184","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115888.126,"caller":"pricing/handler.go:139","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115890.502,"caller":"pricing/handler.go:117","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115893.189,"caller":"pricing/handler.go:280","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115895.614,"caller":"pricing/handler.go:45","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115897.809,"caller":"pricing/handler.go:171","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115900.489,"caller":"pricing/handler.go:54","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115902.065,"caller":"pricing/handler.go:131","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115903.36,"caller":"pricing/handler.go:75","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115904.881,"caller":"pricing/handler.go:237","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115906.901,"caller":"pricing/handler.go:58","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115908.468,"caller":"pricing/handler.go:239","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115911.003,"caller":"pricing/handler.go:279","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115913.312,"caller":"pricing/handler.go:227","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796115915.66,"caller":"pricing/handler.go:217","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115916.83,"caller":"pricing/handler.go:168","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115917.832,"caller":"pricing/handler.go:162","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115919.082,"caller":"pricing/handler.go:196","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115920.827,"caller":"pricing/handler.go:214","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115921.863,"caller":"pricing/handler.go:188","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796115923.17,"caller":"pricing/handler.go:180","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796115924.542,"caller":"pricing/handler.go:265","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115926.395,"caller":"pricing/handler.go:70","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115928.129,"caller":"pricing/handler.go:241","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115930.867,"caller":"pricing/handler.go:114","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115933.723,"caller":"pricing/handler.go:128","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796115935.805,"caller":"pricing/handler.go:145","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"debug","ts":1796115938.449,"caller":"pricing/handler.go:222","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796115939.465,"caller":"pricing/handler.go:128","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115941.405,"caller":"pricing/handler.go:228","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115943.528,"caller":"pricing/handler.go:238","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115945.077,"caller":"pricing/handler.go:219","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115947.042,"caller":"pricing/handler.go:262","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115948.424,"caller":"pricing/handler.go:124","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115949.567,"caller":"pricing/handler.go:141","msg":"served query","took_ms":14}
+{"level":"error","ts":1796115952.182,"caller":"pricing/handler.go:152","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796115954.235,"caller":"pricing/handler.go:209","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115956.954,"caller":"pricing/handler.go:89","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115959.536,"caller":"pricing/handler.go:287","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115961.511,"caller":"pricing/handler.go:48","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115963.71,"caller":"pricing/handler.go:167","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115964.964,"caller":"pricing/handler.go:165","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115967.653,"caller":"pricing/handler.go:256","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115970.083,"caller":"pricing/handler.go:220","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115972.85,"caller":"pricing/handler.go:79","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115975.228,"caller":"pricing/handler.go:224","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115977.969,"caller":"pricing/handler.go:91","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115979.198,"caller":"pricing/handler.go:70","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115980.235,"caller":"pricing/handler.go:154","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115982.221,"caller":"pricing/handler.go:212","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796115984.975,"caller":"pricing/handler.go:183","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115987.495,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115988.917,"caller":"pricing/handler.go:53","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796115990.147,"caller":"pricing/handler.go:80","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796115991.441,"caller":"pricing/handler.go:178","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115994.204,"caller":"pricing/handler.go:214","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115995.232,"caller":"pricing/handler.go:48","msg":"served query","took_ms":14}
+{"level":"info","ts":1796115996.832,"caller":"pricing/handler.go:188","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796115997.951,"caller":"pricing/handler.go:247","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116000.39,"caller":"pricing/handler.go:76","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116001.736,"caller":"pricing/handler.go:125","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"debug","ts":1796116004.682,"caller":"pricing/handler.go:56","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116006.483,"caller":"pricing/handler.go:266","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116009.456,"caller":"pricing/handler.go:143","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116010.848,"caller":"pricing/handler.go:273","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116013.051,"caller":"pricing/handler.go:113","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116015.771,"caller":"pricing/handler.go:68","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116018.131,"caller":"pricing/handler.go:76","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116019.25,"caller":"pricing/handler.go:183","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116020.648,"caller":"pricing/handler.go:157","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116022.24,"caller":"pricing/handler.go:156","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116024.687,"caller":"pricing/handler.go:209","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116027.511,"caller":"pricing/handler.go:48","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116030.213,"caller":"pricing/handler.go:244","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116031.608,"caller":"pricing/handler.go:47","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116032.88,"caller":"pricing/handler.go:97","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116034.109,"caller":"pricing/handler.go:263","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116036.389,"caller":"pricing/handler.go:137","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116038.474,"caller":"pricing/handler.go:44","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116040.593,"caller":"pricing/handler.go:192","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116042.306,"caller":"pricing/handler.go:120","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116045.194,"caller":"pricing/handler.go:180","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116047.083,"caller":"pricing/handler.go:256","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116049.997,"caller":"pricing/handler.go:157","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116052.886,"caller":"pricing/handler.go:299","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116055.542,"caller":"pricing/handler.go:126","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116056.881,"caller":"pricing/handler.go:105","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116058.494,"caller":"pricing/handler.go:104","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116060.083,"caller":"pricing/handler.go:150","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116062.912,"caller":"pricing/handler.go:53","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116065.688,"caller":"pricing/handler.go:271","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116067.642,"caller":"pricing/handler.go:115","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116069.522,"caller":"pricing/handler.go:119","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116071.908,"caller":"pricing/handler.go:244","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116073.258,"caller":"pricing/handler.go:102","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116075.453,"caller":"pricing/handler.go:123","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116077.985,"caller":"pricing/handler.go:291","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116079.44,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116081.555,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116083.951,"caller":"pricing/handler.go:206","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116086.128,"caller":"pricing/handler.go:216","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116088.892,"caller":"pricing/handler.go:69","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116090.355,"caller":"pricing/handler.go:73","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116091.37,"caller":"pricing/handler.go:227","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116093.638,"caller":"pricing/handler.go:185","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116096.295,"caller":"pricing/handler.go:40","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116098.298,"caller":"pricing/handler.go:116","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796116100.727,"caller":"pricing/handler.go:295","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116102.82,"caller":"pricing/handler.go:290","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116104.257,"caller":"pricing/handler.go:215","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116106.94,"caller":"pricing/handler.go:43","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116109.354,"caller":"pricing/handler.go:185","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116111.444,"caller":"pricing/handler.go:60","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116113.667,"caller":"pricing/handler.go:80","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116116.598,"caller":"pricing/handler.go:156","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116119.005,"caller":"pricing/handler.go:284","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116120.722,"caller":"pricing/handler.go:299","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116122.526,"caller":"pricing/handler.go:255","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116125.26,"caller":"pricing/handler.go:107","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116127.865,"caller":"pricing/handler.go:243","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116129.583,"caller":"pricing/handler.go:106","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116132.502,"caller":"pricing/handler.go:146","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796116134.529,"caller":"pricing/handler.go:104","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116136.114,"caller":"pricing/handler.go:224","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116137.216,"caller":"pricing/handler.go:235","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116139.226,"caller":"pricing/handler.go:89","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116141.121,"caller":"pricing/handler.go:71","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116143.882,"caller":"pricing/handler.go:42","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116145.15,"caller":"pricing/handler.go:204","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116146.8,"caller":"pricing/handler.go:219","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116148.996,"caller":"pricing/handler.go:299","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116151.876,"caller":"pricing/handler.go:280","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116152.907,"caller":"pricing/handler.go:281","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116155.434,"caller":"pricing/handler.go:42","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116157.031,"caller":"pricing/handler.go:130","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116158.639,"caller":"pricing/handler.go:203","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116160.199,"caller":"pricing/handler.go:294","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116162.907,"caller":"pricing/handler.go:138","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116165.073,"caller":"pricing/handler.go:175","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116166.904,"caller":"pricing/handler.go:245","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116168.944,"caller":"pricing/handler.go:267","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116170.625,"caller":"pricing/handler.go:282","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116173.452,"caller":"pricing/handler.go:65","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116176.146,"caller":"pricing/handler.go:264","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116178.362,"caller":"pricing/handler.go:79","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116180.304,"caller":"pricing/handler.go:183","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116181.616,"caller":"pricing/handler.go:103","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116183.933,"caller":"pricing/handler.go:145","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116186.48,"caller":"pricing/handler.go:79","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116187.883,"caller":"pricing/handler.go:210","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116190.441,"caller":"pricing/handler.go:277","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116191.944,"caller":"pricing/handler.go:267","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116193.094,"caller":"pricing/handler.go:249","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116194.292,"caller":"pricing/handler.go:206","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116195.791,"caller":"pricing/handler.go:169","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116197.309,"caller":"pricing/handler.go:164","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116198.953,"caller":"pricing/handler.go:124","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116200.153,"caller":"pricing/handler.go:52","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116202.231,"caller":"pricing/handler.go:293","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116204.082,"caller":"pricing/handler.go:86","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116205.931,"caller":"pricing/handler.go:55","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116207.818,"caller":"pricing/handler.go:185","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116209.973,"caller":"pricing/handler.go:199","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116211.94,"caller":"pricing/handler.go:232","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116214.516,"caller":"pricing/handler.go:114","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116215.658,"caller":"pricing/handler.go:81","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116218.018,"caller":"pricing/handler.go:216","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116219.588,"caller":"pricing/handler.go:100","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116221.823,"caller":"pricing/handler.go:300","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116223.396,"caller":"pricing/handler.go:102","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116224.694,"caller":"pricing/handler.go:199","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116226.485,"caller":"pricing/handler.go:206","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116228.87,"caller":"pricing/handler.go:152","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116230.195,"caller":"pricing/handler.go:278","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116232.631,"caller":"pricing/handler.go:243","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116233.683,"caller":"pricing/handler.go:242","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116235.665,"caller":"pricing/handler.go:116","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116236.868,"caller":"pricing/handler.go:294","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116238.706,"caller":"pricing/handler.go:269","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116240.491,"caller":"pricing/handler.go:166","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116243.246,"caller":"pricing/handler.go:252","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116244.657,"caller":"pricing/handler.go:267","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116246.408,"caller":"pricing/handler.go:89","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116249.367,"caller":"pricing/handler.go:162","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116251.056,"caller":"pricing/handler.go:232","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116252.864,"caller":"pricing/handler.go:248","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116255.635,"caller":"pricing/handler.go:174","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116257.117,"caller":"pricing/handler.go:221","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116259.724,"caller":"pricing/handler.go:43","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116261.94,"caller":"pricing/handler.go:200","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116264.789,"caller":"pricing/handler.go:44","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116266.312,"caller":"pricing/handler.go:296","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116267.655,"caller":"pricing/handler.go:161","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116269.179,"caller":"pricing/handler.go:258","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116270.261,"caller":"pricing/handler.go:186","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116272.762,"caller":"pricing/handler.go:279","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116274.81,"caller":"pricing/handler.go:195","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116277.145,"caller":"pricing/handler.go:220","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116278.287,"caller":"pricing/handler.go:194","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116280.148,"caller":"pricing/handler.go:294","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116281.468,"caller":"pricing/handler.go:106","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116283.023,"caller":"pricing/handler.go:119","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116284.504,"caller":"pricing/handler.go:296","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116286.801,"caller":"pricing/handler.go:250","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116288.462,"caller":"pricing/handler.go:81","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116290.337,"caller":"pricing/handler.go:129","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116292.019,"caller":"pricing/handler.go:167","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116294.378,"caller":"pricing/handler.go:114","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116296.222,"caller":"pricing/handler.go:166","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116298.808,"caller":"pricing/handler.go:94","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116301.524,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116303.412,"caller":"pricing/handler.go:205","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116304.506,"caller":"pricing/handler.go:166","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116307.141,"caller":"pricing/handler.go:243","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116308.902,"caller":"pricing/handler.go:128","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116311.693,"caller":"pricing/handler.go:234","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116313.901,"caller":"pricing/handler.go:235","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116316.608,"caller":"pricing/handler.go:290","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116318.177,"caller":"pricing/handler.go:124","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116320.014,"caller":"pricing/handler.go:299","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116321.951,"caller":"pricing/handler.go:251","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116324.546,"caller":"pricing/handler.go:74","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116325.711,"caller":"pricing/handler.go:202","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116327.363,"caller":"pricing/handler.go:134","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116330.122,"caller":"pricing/handler.go:162","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116331.472,"caller":"pricing/handler.go:139","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116333.749,"caller":"pricing/handler.go:42","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116335.529,"caller":"pricing/handler.go:245","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116338.419,"caller":"pricing/handler.go:212","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116341.313,"caller":"pricing/handler.go:98","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116342.57,"caller":"pricing/handler.go:215","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116343.595,"caller":"pricing/handler.go:52","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116345.254,"caller":"pricing/handler.go:204","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116347.197,"caller":"pricing/handler.go:56","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116349.769,"caller":"pricing/handler.go:147","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116351.562,"caller":"pricing/handler.go:297","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116353.17,"caller":"pricing/handler.go:131","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116356.088,"caller":"pricing/handler.go:187","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116357.37,"caller":"pricing/handler.go:293","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116358.79,"caller":"pricing/handler.go:110","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116360.311,"caller":"pricing/handler.go:236","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116361.669,"caller":"pricing/handler.go:188","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116364.586,"caller":"pricing/handler.go:158","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116367.201,"caller":"pricing/handler.go:75","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116368.267,"caller":"pricing/handler.go:99","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116369.833,"caller":"pricing/handler.go:95","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116371.177,"caller":"pricing/handler.go:48","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116372.736,"caller":"pricing/handler.go:168","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116374.149,"caller":"pricing/handler.go:123","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116377.143,"caller":"pricing/handler.go:177","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116379.308,"caller":"pricing/handler.go:165","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116381.694,"caller":"pricing/handler.go:269","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116383.888,"caller":"pricing/handler.go:250","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116385.912,"caller":"pricing/handler.go:257","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116388.477,"caller":"pricing/handler.go:206","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796116390.379,"caller":"pricing/handler.go:260","msg":"client canceled request","code":"context canceled"}
+{"level":"debug","ts":1796116392.297,"caller":"pricing/handler.go:100","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116394.278,"caller":"pricing/handler.go:180","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116396.582,"caller":"pricing/handler.go:189","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116397.766,"caller":"pricing/handler.go:42","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116400.59,"caller":"pricing/handler.go:189","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116402.594,"caller":"pricing/handler.go:155","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116404.94,"caller":"pricing/handler.go:91","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116406.003,"caller":"pricing/handler.go:293","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116408.451,"caller":"pricing/handler.go:246","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116411.432,"caller":"pricing/handler.go:226","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116413.553,"caller":"pricing/handler.go:231","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116416.27,"caller":"pricing/handler.go:247","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116417.714,"caller":"pricing/handler.go:150","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116420.422,"caller":"pricing/handler.go:137","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796116423.109,"caller":"pricing/handler.go:164","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116425.135,"caller":"pricing/handler.go:157","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116427.614,"caller":"pricing/handler.go:120","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116429.894,"caller":"pricing/handler.go:224","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116431.605,"caller":"pricing/handler.go:206","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116434.253,"caller":"pricing/handler.go:203","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116435.67,"caller":"pricing/handler.go:50","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116436.908,"caller":"pricing/handler.go:225","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116438.642,"caller":"pricing/handler.go:217","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116440.713,"caller":"pricing/handler.go:267","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116441.944,"caller":"pricing/handler.go:145","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116443.055,"caller":"pricing/handler.go:174","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116445.576,"caller":"pricing/handler.go:160","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116448.414,"caller":"pricing/handler.go:62","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116450.961,"caller":"pricing/handler.go:219","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116452.532,"caller":"pricing/handler.go:280","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116453.764,"caller":"pricing/handler.go:105","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116456.699,"caller":"pricing/handler.go:253","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116459.022,"caller":"pricing/handler.go:285","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116461.12,"caller":"pricing/handler.go:188","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116464.079,"caller":"pricing/handler.go:168","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116467.055,"caller":"pricing/handler.go:84","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116469.438,"caller":"pricing/handler.go:128","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116472.053,"caller":"pricing/handler.go:123","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116474.548,"caller":"pricing/handler.go:250","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116477.104,"caller":"pricing/handler.go:45","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116478.519,"caller":"pricing/handler.go:146","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116480.682,"caller":"pricing/handler.go:300","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116483.195,"caller":"pricing/handler.go:260","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116485.944,"caller":"pricing/handler.go:117","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116488.74,"caller":"pricing/handler.go:47","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116489.865,"caller":"pricing/handler.go:129","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116490.899,"caller":"pricing/handler.go:209","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796116492.505,"caller":"pricing/handler.go:113","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116493.542,"caller":"pricing/handler.go:134","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"debug","ts":1796116495.954,"caller":"pricing/handler.go:105","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116498.496,"caller":"pricing/handler.go:167","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116501.307,"caller":"pricing/handler.go:224","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116502.965,"caller":"pricing/handler.go:216","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116505.887,"caller":"pricing/handler.go:290","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116506.971,"caller":"pricing/handler.go:106","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116508.48,"caller":"pricing/handler.go:222","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116509.863,"caller":"pricing/handler.go:123","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116511.814,"caller":"pricing/handler.go:210","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116513.826,"caller":"pricing/handler.go:296","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116516.524,"caller":"pricing/handler.go:175","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116517.639,"caller":"pricing/handler.go:57","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116520.09,"caller":"pricing/handler.go:235","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116521.535,"caller":"pricing/handler.go:152","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116524.345,"caller":"pricing/handler.go:66","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116527.246,"caller":"pricing/handler.go:284","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116529.456,"caller":"pricing/handler.go:260","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116531.191,"caller":"pricing/handler.go:211","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116533.187,"caller":"pricing/handler.go:177","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116536.077,"caller":"pricing/handler.go:150","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116538.584,"caller":"pricing/handler.go:282","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116540.39,"caller":"pricing/handler.go:198","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116542.013,"caller":"pricing/handler.go:286","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116543.835,"caller":"pricing/handler.go:292","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116546.25,"caller":"pricing/handler.go:282","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116548.665,"caller":"pricing/handler.go:245","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116550.741,"caller":"pricing/handler.go:271","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116551.864,"caller":"pricing/handler.go:180","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116553.674,"caller":"pricing/handler.go:78","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116555.511,"caller":"pricing/handler.go:44","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796116557.281,"caller":"pricing/handler.go:72","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116558.313,"caller":"pricing/handler.go:229","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116560.919,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116563.01,"caller":"pricing/handler.go:118","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116564.471,"caller":"pricing/handler.go:61","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116566.42,"caller":"pricing/handler.go:53","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116569.162,"caller":"pricing/handler.go:54","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116572.043,"caller":"pricing/handler.go:56","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116574.85,"caller":"pricing/handler.go:100","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116577.762,"caller":"pricing/handler.go:261","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116579.539,"caller":"pricing/handler.go:129","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116581.096,"caller":"pricing/handler.go:266","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116582.907,"caller":"pricing/handler.go:231","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116583.945,"caller":"pricing/handler.go:60","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116585.822,"caller":"pricing/handler.go:165","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116587.055,"caller":"pricing/handler.go:80","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116589.7,"caller":"pricing/handler.go:212","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116590.892,"caller":"pricing/handler.go:51","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796116593.59,"caller":"pricing/handler.go:40","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116596.056,"caller":"pricing/handler.go:76","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116598.602,"caller":"pricing/handler.go:91","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116600.838,"caller":"pricing/handler.go:123","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116602.431,"caller":"pricing/handler.go:293","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116604.736,"caller":"pricing/handler.go:176","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116607.723,"caller":"pricing/handler.go:192","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116609.198,"caller":"pricing/handler.go:248","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116610.3,"caller":"pricing/handler.go:148","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116613.275,"caller":"pricing/handler.go:174","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116615.949,"caller":"pricing/handler.go:127","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116617.976,"caller":"pricing/handler.go:204","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116620.95,"caller":"pricing/handler.go:189","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796116623.733,"caller":"pricing/handler.go:283","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116625.991,"caller":"pricing/handler.go:192","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116627.772,"caller":"pricing/handler.go:57","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116630.337,"caller":"pricing/handler.go:173","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116632.124,"caller":"pricing/handler.go:171","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116633.262,"caller":"pricing/handler.go:264","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116634.968,"caller":"pricing/handler.go:90","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116636.629,"caller":"pricing/handler.go:166","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116638.445,"caller":"pricing/handler.go:148","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116640.335,"caller":"pricing/handler.go:244","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116641.998,"caller":"pricing/handler.go:235","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116644.834,"caller":"pricing/handler.go:170","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116647.196,"caller":"pricing/handler.go:96","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116649.298,"caller":"pricing/handler.go:159","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116651.732,"caller":"pricing/handler.go:68","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116653.768,"caller":"pricing/handler.go:93","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116654.979,"caller":"pricing/handler.go:266","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116657.07,"caller":"pricing/handler.go:77","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116658.295,"caller":"pricing/handler.go:96","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116660.203,"caller":"pricing/handler.go:247","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116662.536,"caller":"pricing/handler.go:180","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116664.152,"caller":"pricing/handler.go:249","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116665.931,"caller":"pricing/handler.go:210","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116668.057,"caller":"pricing/handler.go:260","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116671.04,"caller":"pricing/handler.go:226","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116672.197,"caller":"pricing/handler.go:119","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116675.01,"caller":"pricing/handler.go:135","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116676.532,"caller":"pricing/handler.go:228","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116678.849,"caller":"pricing/handler.go:181","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116679.876,"caller":"pricing/handler.go:99","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116682.217,"caller":"pricing/handler.go:85","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116684.24,"caller":"pricing/handler.go:299","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116685.476,"caller":"pricing/handler.go:157","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116688.173,"caller":"pricing/handler.go:287","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116689.465,"caller":"pricing/handler.go:109","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116691.569,"caller":"pricing/handler.go:260","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116694.45,"caller":"pricing/handler.go:40","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116695.857,"caller":"pricing/handler.go:61","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116698.262,"caller":"pricing/handler.go:46","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116701.096,"caller":"pricing/handler.go:300","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116703.834,"caller":"pricing/handler.go:178","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116705.656,"caller":"pricing/handler.go:205","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116708.07,"caller":"pricing/handler.go:209","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116709.755,"caller":"pricing/handler.go:201","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116712.232,"caller":"pricing/handler.go:54","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116713.925,"caller":"pricing/handler.go:251","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116716.323,"caller":"pricing/handler.go:238","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116718.637,"caller":"pricing/handler.go:136","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116720.836,"caller":"pricing/handler.go:132","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116723.199,"caller":"pricing/handler.go:128","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116724.272,"caller":"pricing/handler.go:132","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116726.238,"caller":"pricing/handler.go:283","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116727.277,"caller":"pricing/handler.go:212","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116729.659,"caller":"pricing/handler.go:95","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116732.485,"caller":"pricing/handler.go:229","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116734.058,"caller":"pricing/handler.go:93","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116735.349,"caller":"pricing/handler.go:149","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116737.401,"caller":"pricing/handler.go:248","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116739.595,"caller":"pricing/handler.go:71","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116742.008,"caller":"pricing/handler.go:171","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116743.424,"caller":"pricing/handler.go:200","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116745.251,"caller":"pricing/handler.go:85","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116746.594,"caller":"pricing/handler.go:172","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116748.552,"caller":"pricing/handler.go:216","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116750.071,"caller":"pricing/handler.go:300","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116752.42,"caller":"pricing/handler.go:190","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116754.516,"caller":"pricing/handler.go:93","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116756.198,"caller":"pricing/handler.go:266","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116758.972,"caller":"pricing/handler.go:110","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116760.737,"caller":"pricing/handler.go:202","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116762.74,"caller":"pricing/handler.go:57","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116765.481,"caller":"pricing/handler.go:121","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116767.816,"caller":"pricing/handler.go:150","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116769.361,"caller":"pricing/handler.go:54","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116771.582,"caller":"pricing/handler.go:52","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116772.69,"caller":"pricing/handler.go:141","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116774.488,"caller":"pricing/handler.go:239","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116777.447,"caller":"pricing/handler.go:219","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116779.193,"caller":"pricing/handler.go:107","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116780.615,"caller":"pricing/handler.go:63","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116782.149,"caller":"pricing/handler.go:198","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116784.456,"caller":"pricing/handler.go:75","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116786.839,"caller":"pricing/handler.go:68","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116788.374,"caller":"pricing/handler.go:172","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116790.049,"caller":"pricing/handler.go:194","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116791.769,"caller":"pricing/handler.go:142","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796116794.724,"caller":"pricing/handler.go:268","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116797.556,"caller":"pricing/handler.go:74","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116799.859,"caller":"pricing/handler.go:94","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116802.174,"caller":"pricing/handler.go:281","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116804.702,"caller":"pricing/handler.go:139","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116806.199,"caller":"pricing/handler.go:78","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116808.95,"caller":"pricing/handler.go:111","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116810.078,"caller":"pricing/handler.go:240","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116812.31,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116815.012,"caller":"pricing/handler.go:121","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116817.79,"caller":"pricing/handler.go:163","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116819.043,"caller":"pricing/handler.go:149","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116822.002,"caller":"pricing/handler.go:78","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116824.507,"caller":"pricing/handler.go:221","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116827.052,"caller":"pricing/handler.go:42","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116830.024,"caller":"pricing/handler.go:274","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116831.88,"caller":"pricing/handler.go:271","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116833.928,"caller":"pricing/handler.go:107","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116836.891,"caller":"pricing/handler.go:45","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116838.627,"caller":"pricing/handler.go:240","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116840.984,"caller":"pricing/handler.go:164","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116843.264,"caller":"pricing/handler.go:59","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116844.974,"caller":"pricing/handler.go:108","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116846.79,"caller":"pricing/handler.go:178","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116848.639,"caller":"pricing/handler.go:197","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116849.66,"caller":"pricing/handler.go:217","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116851.727,"caller":"pricing/handler.go:43","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116853.527,"caller":"pricing/handler.go:214","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116855.392,"caller":"pricing/handler.go:84","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116856.72,"caller":"pricing/handler.go:164","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116859.524,"caller":"pricing/handler.go:222","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116861.808,"caller":"pricing/handler.go:237","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116864.42,"caller":"pricing/handler.go:245","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116866.695,"caller":"pricing/handler.go:276","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116868.462,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116871.369,"caller":"pricing/handler.go:224","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116873.756,"caller":"pricing/handler.go:88","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116876.405,"caller":"pricing/handler.go:255","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116878.541,"caller":"pricing/handler.go:78","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116880.623,"caller":"pricing/handler.go:140","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116882.697,"caller":"pricing/handler.go:95","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116884.319,"caller":"pricing/handler.go:178","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116886.907,"caller":"pricing/handler.go:252","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116889.189,"caller":"pricing/handler.go:60","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116890.511,"caller":"pricing/handler.go:161","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116892.537,"caller":"pricing/handler.go:118","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116894.367,"caller":"pricing/handler.go:84","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116896.118,"caller":"pricing/handler.go:73","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116897.318,"caller":"pricing/handler.go:112","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116898.538,"caller":"pricing/handler.go:174","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116899.685,"caller":"pricing/handler.go:45","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796116901.47,"caller":"pricing/handler.go:125","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116903.092,"caller":"pricing/handler.go:264","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116904.102,"caller":"pricing/handler.go:98","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116906.78,"caller":"pricing/handler.go:122","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116909.71,"caller":"pricing/handler.go:64","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116911.691,"caller":"pricing/handler.go:277","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116914.527,"caller":"pricing/handler.go:97","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116917.448,"caller":"pricing/handler.go:242","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116918.714,"caller":"pricing/handler.go:280","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116921.454,"caller":"pricing/handler.go:110","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116922.66,"caller":"pricing/handler.go:61","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796116924.018,"caller":"pricing/handler.go:203","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116926.816,"caller":"pricing/handler.go:260","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116929.254,"caller":"pricing/handler.go:226","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796116931.829,"caller":"pricing/handler.go:197","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116932.0,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116933.948,"caller":"pricing/handler.go:40","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116935.616,"caller":"pricing/handler.go:77","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116938.132,"caller":"pricing/handler.go:189","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116941.045,"caller":"pricing/handler.go:102","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116942.501,"caller":"pricing/handler.go:97","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116943.162,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116943.784,"caller":"pricing/handler.go:203","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116945.213,"caller":"pricing/handler.go:275","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116947.587,"caller":"pricing/handler.go:117","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116949.039,"caller":"pricing/handler.go:51","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116950.685,"caller":"pricing/handler.go:166","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116952.501,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116952.873,"caller":"pricing/handler.go:127","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116955.387,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116956.563,"caller":"pricing/handler.go:112","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116958.149,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116959.423,"caller":"pricing/handler.go:257","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116961.521,"caller":"pricing/handler.go:83","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116964.496,"caller":"pricing/handler.go:280","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116965.053,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116966.47,"caller":"pricing/handler.go:260","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796116968.829,"caller":"pricing/handler.go:159","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116970.121,"caller":"pricing/handler.go:89","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116973.009,"caller":"pricing/handler.go:201","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116974.671,"caller":"pricing/handler.go:105","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116976.816,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116977.178,"caller":"pricing/handler.go:219","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796116980.074,"caller":"pricing/handler.go:204","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116982.453,"caller":"pricing/handler.go:90","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796116983.817,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796116985.31,"caller":"pricing/handler.go:176","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796116987.001,"caller":"pricing/handler.go:251","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796116989.038,"caller":"pricing/handler.go:43","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116990.923,"caller":"pricing/handler.go:90","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116992.371,"caller":"pricing/handler.go:124","msg":"served query","took_ms":14}
+{"level":"error","ts":1796116993.687,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796116994.681,"caller":"pricing/handler.go:270","msg":"served query","took_ms":14}
+{"level":"info","ts":1796116996.252,"caller":"pricing/handler.go:248","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796116999.208,"caller":"pricing/handler.go:284","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117000.798,"caller":"pricing/handler.go:47","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117001.819,"caller":"pricing/handler.go:143","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117003.058,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117004.366,"caller":"pricing/handler.go:51","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117005.716,"caller":"pricing/handler.go:158","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117006.747,"caller":"pricing/handler.go:60","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117008.104,"caller":"pricing/handler.go:69","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117009.291,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117011.011,"caller":"pricing/handler.go:87","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117013.799,"caller":"pricing/handler.go:75","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117015.663,"caller":"pricing/handler.go:272","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117017.374,"caller":"pricing/handler.go:54","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117018.827,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117019.86,"caller":"pricing/handler.go:222","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117021.335,"caller":"pricing/handler.go:173","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117023.776,"caller":"pricing/handler.go:94","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117025.979,"caller":"pricing/handler.go:207","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117027.042,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117027.714,"caller":"pricing/handler.go:43","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117029.106,"caller":"pricing/handler.go:288","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117031.345,"caller":"pricing/handler.go:249","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117033.105,"caller":"pricing/handler.go:152","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117035.169,"caller":"pricing/handler.go:124","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117036.428,"caller":"pricing/handler.go:81","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117037.63,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"error","ts":1796117038.929,"caller":"pricing/handler.go:145","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796117040.754,"caller":"pricing/handler.go:284","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117043.092,"caller":"pricing/handler.go:154","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117045.688,"caller":"pricing/handler.go:184","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117047.236,"caller":"pricing/handler.go:105","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796117049.129,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117049.786,"caller":"pricing/handler.go:215","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117052.509,"caller":"pricing/handler.go:194","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117055.053,"caller":"pricing/handler.go:248","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117057.786,"caller":"pricing/handler.go:246","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117058.878,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117060.257,"caller":"pricing/handler.go:66","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117062.906,"caller":"pricing/handler.go:265","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117064.324,"caller":"pricing/handler.go:189","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117065.507,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117066.775,"caller":"pricing/handler.go:256","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117068.818,"caller":"pricing/handler.go:92","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117070.417,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117070.502,"caller":"pricing/handler.go:61","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117072.855,"caller":"pricing/handler.go:157","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117074.865,"caller":"pricing/handler.go:57","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117076.115,"caller":"pricing/handler.go:110","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117077.275,"caller":"pricing/handler.go:220","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117079.582,"caller":"pricing/handler.go:166","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117082.312,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796117082.345,"caller":"pricing/handler.go:116","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117084.819,"caller":"pricing/handler.go:68","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117087.818,"caller":"pricing/handler.go:179","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117088.805,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117090.049,"caller":"pricing/handler.go:294","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117091.108,"caller":"pricing/handler.go:268","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796117093.504,"caller":"pricing/handler.go:75","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117094.514,"caller":"pricing/handler.go:109","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117096.07,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117096.08,"caller":"pricing/handler.go:126","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117097.721,"caller":"pricing/handler.go:74","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117099.007,"caller":"pricing/handler.go:81","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117101.305,"caller":"pricing/handler.go:110","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117102.659,"caller":"pricing/handler.go:46","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117104.009,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796117104.491,"caller":"pricing/handler.go:171","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"debug","ts":1796117106.625,"caller":"pricing/handler.go:45","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117109.584,"caller":"pricing/handler.go:82","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117110.645,"caller":"pricing/handler.go:215","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117111.104,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117113.164,"caller":"pricing/handler.go:290","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117114.816,"caller":"pricing/handler.go:149","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117117.781,"caller":"pricing/handler.go:111","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117120.572,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117120.662,"caller":"pricing/handler.go:294","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117122.179,"caller":"pricing/handler.go:43","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117124.074,"caller":"pricing/handler.go:273","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117126.615,"caller":"pricing/handler.go:178","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117128.536,"caller":"pricing/handler.go:244","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117129.021,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117129.982,"caller":"pricing/handler.go:286","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117131.318,"caller":"pricing/handler.go:93","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117132.723,"caller":"pricing/handler.go:145","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117133.724,"caller":"pricing/handler.go:271","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117136.177,"caller":"pricing/handler.go:56","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117137.454,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117139.035,"caller":"pricing/handler.go:192","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117140.332,"caller":"pricing/handler.go:262","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117142.219,"caller":"pricing/handler.go:83","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117143.803,"caller":"pricing/handler.go:158","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117146.561,"caller":"pricing/handler.go:80","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117148.047,"caller":"pricing/handler.go:127","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117148.734,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117149.725,"caller":"pricing/handler.go:294","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117150.862,"caller":"pricing/handler.go:41","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117152.054,"caller":"pricing/handler.go:89","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117153.933,"caller":"pricing/handler.go:61","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117156.372,"caller":"pricing/handler.go:241","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117158.357,"caller":"pricing/handler.go:188","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117159.391,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117159.64,"caller":"pricing/handler.go:256","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117160.685,"caller":"pricing/handler.go:213","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117161.896,"caller":"pricing/handler.go:140","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117163.893,"caller":"pricing/handler.go:288","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117166.128,"caller":"pricing/handler.go:66","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117167.199,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117168.897,"caller":"pricing/handler.go:213","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117171.736,"caller":"pricing/handler.go:276","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117172.759,"caller":"pricing/handler.go:156","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117173.97,"caller":"pricing/handler.go:40","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117175.383,"caller":"pricing/handler.go:267","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117176.395,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117176.581,"caller":"pricing/handler.go:136","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117179.114,"caller":"pricing/handler.go:40","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117181.926,"caller":"pricing/handler.go:158","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117184.538,"caller":"pricing/handler.go:92","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117185.553,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117186.591,"caller":"pricing/handler.go:300","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117187.635,"caller":"pricing/handler.go:274","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117188.914,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117191.004,"caller":"pricing/handler.go:299","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117193.945,"caller":"pricing/handler.go:274","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117195.884,"caller":"pricing/handler.go:72","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117196.368,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117198.027,"caller":"pricing/handler.go:112","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117200.035,"caller":"pricing/handler.go:238","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117201.622,"caller":"pricing/handler.go:64","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117203.976,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117204.583,"caller":"pricing/handler.go:207","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117206.636,"caller":"pricing/handler.go:48","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117207.806,"caller":"pricing/handler.go:275","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117209.359,"caller":"pricing/handler.go:212","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117212.245,"caller":"pricing/handler.go:223","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796117213.579,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117213.69,"caller":"pricing/handler.go:236","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117216.007,"caller":"pricing/handler.go:92","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117217.33,"caller":"pricing/handler.go:159","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117219.281,"caller":"pricing/handler.go:296","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117220.642,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117221.581,"caller":"pricing/handler.go:50","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117222.854,"caller":"pricing/handler.go:94","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117223.891,"caller":"pricing/handler.go:202","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117225.216,"caller":"pricing/handler.go:214","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117227.401,"caller":"pricing/handler.go:183","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117227.739,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117229.303,"caller":"pricing/handler.go:88","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117231.343,"caller":"pricing/handler.go:277","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117232.404,"caller":"pricing/handler.go:102","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117234.17,"caller":"pricing/handler.go:100","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117235.626,"caller":"pricing/handler.go:62","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117237.157,"caller":"pricing/handler.go:211","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117237.223,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117239.908,"caller":"pricing/handler.go:67","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117241.818,"caller":"pricing/handler.go:140","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117243.621,"caller":"pricing/handler.go:274","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117245.788,"caller":"pricing/handler.go:284","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117247.385,"caller":"pricing/handler.go:107","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117248.038,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117249.125,"caller":"pricing/handler.go:85","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117251.129,"caller":"pricing/handler.go:165","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117253.71,"caller":"pricing/handler.go:41","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117254.742,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117255.058,"caller":"pricing/handler.go:148","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117256.132,"caller":"pricing/handler.go:46","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117257.759,"caller":"pricing/handler.go:149","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117260.142,"caller":"pricing/handler.go:142","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117261.871,"caller":"pricing/handler.go:227","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117263.251,"caller":"pricing/handler.go:130","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117264.201,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117264.767,"caller":"pricing/handler.go:284","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117266.792,"caller":"pricing/handler.go:148","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117269.69,"caller":"pricing/handler.go:203","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117272.021,"caller":"pricing/handler.go:187","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796117273.125,"caller":"pricing/handler.go:212","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796117274.391,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117275.244,"caller":"pricing/handler.go:272","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117277.284,"caller":"pricing/handler.go:294","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117278.951,"caller":"pricing/handler.go:185","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117280.893,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117281.269,"caller":"pricing/handler.go:195","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796117283.143,"caller":"pricing/handler.go:154","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117284.89,"caller":"pricing/handler.go:118","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117286.521,"caller":"pricing/handler.go:58","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117288.03,"caller":"pricing/handler.go:70","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117289.541,"caller":"pricing/handler.go:70","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117289.866,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117291.072,"caller":"pricing/handler.go:86","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117292.384,"caller":"pricing/handler.go:93","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117294.711,"caller":"pricing/handler.go:171","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117297.651,"caller":"pricing/handler.go:244","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117297.698,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117298.974,"caller":"pricing/handler.go:223","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117301.899,"caller":"pricing/handler.go:169","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117303.137,"caller":"pricing/handler.go:218","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117304.855,"caller":"pricing/handler.go:88","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117306.493,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796117307.808,"caller":"pricing/handler.go:299","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117309.658,"caller":"pricing/handler.go:206","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117311.852,"caller":"pricing/handler.go:76","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117312.91,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117313.005,"caller":"pricing/handler.go:138","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117315.232,"caller":"pricing/handler.go:149","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117316.945,"caller":"pricing/handler.go:198","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117319.073,"caller":"pricing/handler.go:56","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117321.81,"caller":"pricing/handler.go:101","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117323.736,"caller":"pricing/handler.go:46","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117324.576,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117326.554,"caller":"pricing/handler.go:179","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117328.041,"caller":"pricing/handler.go:117","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117329.696,"caller":"pricing/handler.go:153","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117329.705,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117331.661,"caller":"pricing/handler.go:134","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117332.746,"caller":"pricing/handler.go:230","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117335.563,"caller":"pricing/handler.go:197","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117336.893,"caller":"pricing/handler.go:99","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117339.084,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117339.435,"caller":"pricing/handler.go:221","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117341.245,"caller":"pricing/handler.go:276","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117343.199,"caller":"pricing/handler.go:102","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117346.013,"caller":"pricing/handler.go:138","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117348.904,"caller":"pricing/handler.go:184","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117350.928,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117351.34,"caller":"pricing/handler.go:203","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117354.292,"caller":"pricing/handler.go:172","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117355.494,"caller":"pricing/handler.go:226","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796117357.176,"caller":"pricing/handler.go:59","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117359.948,"caller":"pricing/handler.go:182","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117360.134,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117361.585,"caller":"pricing/handler.go:212","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117362.867,"caller":"pricing/handler.go:109","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117365.095,"caller":"pricing/handler.go:166","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117365.861,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117367.632,"caller":"pricing/handler.go:226","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117369.789,"caller":"pricing/handler.go:77","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117372.682,"caller":"pricing/handler.go:166","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117374.25,"caller":"pricing/handler.go:175","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117375.828,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117376.51,"caller":"pricing/handler.go:79","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117379.219,"caller":"pricing/handler.go:167","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117380.261,"caller":"pricing/handler.go:228","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117382.968,"caller":"pricing/handler.go:233","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117385.498,"caller":"pricing/handler.go:252","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117385.951,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117388.433,"caller":"pricing/handler.go:219","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117390.006,"caller":"pricing/handler.go:179","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117392.717,"caller":"pricing/handler.go:163","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117394.862,"caller":"pricing/handler.go:151","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117396.031,"caller":"pricing/handler.go:46","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117396.652,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117398.858,"caller":"pricing/handler.go:196","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117400.668,"caller":"pricing/handler.go:259","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117403.168,"caller":"pricing/handler.go:214","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117404.532,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117404.573,"caller":"pricing/handler.go:114","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117407.132,"caller":"pricing/handler.go:261","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117408.35,"caller":"pricing/handler.go:257","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117409.544,"caller":"pricing/handler.go:263","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117412.375,"caller":"pricing/handler.go:189","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117414.348,"caller":"pricing/handler.go:172","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117415.768,"caller":"pricing/handler.go:280","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117416.479,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117417.251,"caller":"pricing/handler.go:258","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117418.509,"caller":"pricing/handler.go:294","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117420.566,"caller":"pricing/handler.go:174","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117422.721,"caller":"pricing/handler.go:148","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117424.541,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117425.7,"caller":"pricing/handler.go:272","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117428.598,"caller":"pricing/handler.go:166","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117430.133,"caller":"pricing/handler.go:149","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117430.708,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117431.761,"caller":"pricing/handler.go:288","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117434.409,"caller":"pricing/handler.go:210","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117436.653,"caller":"pricing/handler.go:73","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117438.163,"caller":"pricing/handler.go:273","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117440.977,"caller":"pricing/handler.go:241","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117441.694,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117442.769,"caller":"pricing/handler.go:65","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117445.393,"caller":"pricing/handler.go:272","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117447.414,"caller":"pricing/handler.go:140","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117448.629,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117450.326,"caller":"pricing/handler.go:67","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117453.115,"caller":"pricing/handler.go:250","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117454.849,"caller":"pricing/handler.go:156","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117456.914,"caller":"pricing/handler.go:60","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117458.894,"caller":"pricing/handler.go:263","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117459.858,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117461.123,"caller":"pricing/handler.go:267","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117462.906,"caller":"pricing/handler.go:290","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117465.279,"caller":"pricing/handler.go:97","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117467.608,"caller":"pricing/handler.go:121","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117468.855,"caller":"pricing/handler.go:59","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117470.577,"caller":"pricing/handler.go:220","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117470.861,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117473.529,"caller":"pricing/handler.go:61","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117475.135,"caller":"pricing/handler.go:224","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117477.824,"caller":"pricing/handler.go:183","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117479.056,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117479.7,"caller":"pricing/handler.go:122","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117481.314,"caller":"pricing/handler.go:48","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117482.685,"caller":"pricing/handler.go:209","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117485.235,"caller":"pricing/handler.go:116","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117487.671,"caller":"pricing/handler.go:291","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117489.803,"caller":"pricing/handler.go:289","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117490.842,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117491.746,"caller":"pricing/handler.go:239","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117493.83,"caller":"pricing/handler.go:153","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117496.155,"caller":"pricing/handler.go:172","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117497.916,"caller":"pricing/handler.go:95","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117500.223,"caller":"pricing/handler.go:201","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117501.073,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117502.62,"caller":"pricing/handler.go:65","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117504.946,"caller":"pricing/handler.go:129","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117507.073,"caller":"pricing/handler.go:51","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117509.484,"caller":"pricing/handler.go:291","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117512.464,"caller":"pricing/handler.go:208","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117512.878,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117513.673,"caller":"pricing/handler.go:61","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117515.779,"caller":"pricing/handler.go:168","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117517.104,"caller":"pricing/handler.go:120","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117518.393,"caller":"pricing/handler.go:270","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117519.958,"caller":"pricing/handler.go:106","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117520.682,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117521.793,"caller":"pricing/handler.go:290","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117523.12,"caller":"pricing/handler.go:98","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117524.975,"caller":"pricing/handler.go:117","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117526.379,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117526.779,"caller":"pricing/handler.go:295","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117527.935,"caller":"pricing/handler.go:224","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117528.975,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117531.621,"caller":"pricing/handler.go:125","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796117532.512,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117533.483,"caller":"pricing/handler.go:74","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117536.073,"caller":"pricing/handler.go:236","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117538.884,"caller":"pricing/handler.go:163","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117539.892,"caller":"pricing/handler.go:40","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117541.052,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117542.324,"caller":"pricing/handler.go:272","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117544.296,"caller":"pricing/handler.go:70","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117547.065,"caller":"pricing/handler.go:235","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117549.849,"caller":"pricing/handler.go:253","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117550.606,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117551.295,"caller":"pricing/handler.go:255","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117553.248,"caller":"pricing/handler.go:204","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117555.331,"caller":"pricing/handler.go:85","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117557.647,"caller":"pricing/handler.go:58","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117558.886,"caller":"pricing/handler.go:221","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117559.909,"caller":"pricing/handler.go:205","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117562.114,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117562.149,"caller":"pricing/handler.go:42","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117563.382,"caller":"pricing/handler.go:133","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117565.684,"caller":"pricing/handler.go:47","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117568.421,"caller":"pricing/handler.go:163","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117569.755,"caller":"pricing/handler.go:41","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117570.884,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117571.355,"caller":"pricing/handler.go:188","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117572.854,"caller":"pricing/handler.go:229","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117574.515,"caller":"pricing/handler.go:120","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117575.948,"caller":"pricing/handler.go:167","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117578.131,"caller":"pricing/handler.go:300","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117581.068,"caller":"pricing/handler.go:219","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117582.139,"caller":"pricing/handler.go:216","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117582.811,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117584.655,"caller":"pricing/handler.go:75","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117586.644,"caller":"pricing/handler.go:297","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117587.967,"caller":"pricing/handler.go:88","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117589.087,"caller":"pricing/handler.go:187","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117590.172,"caller":"pricing/handler.go:131","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117591.369,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117591.447,"caller":"pricing/handler.go:188","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117592.588,"caller":"pricing/handler.go:254","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117594.135,"caller":"pricing/handler.go:261","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117595.737,"caller":"pricing/handler.go:242","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117597.677,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117598.568,"caller":"pricing/handler.go:246","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117600.176,"caller":"pricing/handler.go:122","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117601.811,"caller":"pricing/handler.go:161","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117603.54,"caller":"pricing/handler.go:255","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117606.537,"caller":"pricing/handler.go:147","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117607.174,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117609.393,"caller":"pricing/handler.go:253","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117611.86,"caller":"pricing/handler.go:115","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117614.229,"caller":"pricing/handler.go:287","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117614.591,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117616.169,"caller":"pricing/handler.go:206","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117618.498,"caller":"pricing/handler.go:40","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117620.759,"caller":"pricing/handler.go:261","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117623.448,"caller":"pricing/handler.go:202","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117625.406,"caller":"pricing/handler.go:41","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117625.454,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117628.298,"caller":"pricing/handler.go:262","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117630.915,"caller":"pricing/handler.go:264","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117633.479,"caller":"pricing/handler.go:224","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117635.015,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117635.962,"caller":"pricing/handler.go:288","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117638.685,"caller":"pricing/handler.go:202","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117640.262,"caller":"pricing/handler.go:59","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117641.69,"caller":"pricing/handler.go:193","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117643.169,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117643.409,"caller":"pricing/handler.go:47","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117645.388,"caller":"pricing/handler.go:250","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117647.14,"caller":"pricing/handler.go:212","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117648.242,"caller":"pricing/handler.go:97","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117649.319,"caller":"pricing/handler.go:130","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117651.667,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117651.686,"caller":"pricing/handler.go:152","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117654.142,"caller":"pricing/handler.go:287","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117656.573,"caller":"pricing/handler.go:156","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117657.906,"caller":"pricing/handler.go:106","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796117660.006,"caller":"pricing/handler.go:218","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117660.503,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117662.922,"caller":"pricing/handler.go:88","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117664.811,"caller":"pricing/handler.go:166","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117665.591,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117666.508,"caller":"pricing/handler.go:42","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117669.322,"caller":"pricing/handler.go:241","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117670.788,"caller":"pricing/handler.go:96","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117672.778,"caller":"pricing/handler.go:54","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117674.212,"caller":"pricing/handler.go:278","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117676.088,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117677.06,"caller":"pricing/handler.go:268","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117678.256,"caller":"pricing/handler.go:230","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117680.534,"caller":"pricing/handler.go:57","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117682.68,"caller":"pricing/handler.go:99","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117684.239,"caller":"pricing/handler.go:159","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117686.02,"caller":"pricing/handler.go:296","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117687.392,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117687.952,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117689.564,"caller":"pricing/handler.go:233","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117692.108,"caller":"pricing/handler.go:64","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117694.236,"caller":"pricing/handler.go:76","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117696.23,"caller":"pricing/handler.go:282","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117698.527,"caller":"pricing/handler.go:84","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117699.64,"caller":"pricing/handler.go:272","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117699.822,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117701.462,"caller":"pricing/handler.go:237","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117703.404,"caller":"pricing/handler.go:203","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117704.687,"caller":"pricing/handler.go:262","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117705.743,"caller":"pricing/handler.go:131","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117707.713,"caller":"pricing/handler.go:52","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117709.582,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117710.427,"caller":"pricing/handler.go:250","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117712.222,"caller":"pricing/handler.go:260","msg":"served query","took_ms":14}
+{"level":"warn","ts":1796117714.545,"caller":"pricing/handler.go:90","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117717.097,"caller":"pricing/handler.go:221","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117718.902,"caller":"pricing/handler.go:167","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117720.363,"caller":"pricing/handler.go:194","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117721.054,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117721.441,"caller":"pricing/handler.go:85","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117723.368,"caller":"pricing/handler.go:236","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117725.536,"caller":"pricing/handler.go:173","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117726.642,"caller":"pricing/handler.go:177","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117727.773,"caller":"pricing/handler.go:285","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117730.21,"caller":"pricing/handler.go:223","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117731.069,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117731.388,"caller":"pricing/handler.go:268","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117732.756,"caller":"pricing/handler.go:74","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117734.971,"caller":"pricing/handler.go:46","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117737.305,"caller":"pricing/handler.go:204","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117738.286,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117739.319,"caller":"pricing/handler.go:236","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117740.54,"caller":"pricing/handler.go:120","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117741.913,"caller":"pricing/handler.go:184","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117743.239,"caller":"pricing/handler.go:70","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117745.334,"caller":"pricing/handler.go:53","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117747.885,"caller":"pricing/handler.go:121","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117749.803,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117750.701,"caller":"pricing/handler.go:89","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117751.732,"caller":"pricing/handler.go:251","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117754.422,"caller":"pricing/handler.go:164","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117757.237,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117757.274,"caller":"pricing/handler.go:255","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117758.897,"caller":"pricing/handler.go:87","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117760.762,"caller":"pricing/handler.go:152","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117763.105,"caller":"pricing/handler.go:206","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117765.737,"caller":"pricing/handler.go:110","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117768.345,"caller":"pricing/handler.go:84","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117769.237,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117770.068,"caller":"pricing/handler.go:224","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117772.637,"caller":"pricing/handler.go:127","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117775.006,"caller":"pricing/handler.go:103","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117776.148,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117777.481,"caller":"pricing/handler.go:71","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117778.683,"caller":"pricing/handler.go:94","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117780.736,"caller":"pricing/handler.go:110","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117782.257,"caller":"pricing/handler.go:51","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117784.241,"caller":"pricing/handler.go:288","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117785.761,"caller":"pricing/handler.go:94","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117787.087,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117788.436,"caller":"pricing/handler.go:150","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117790.436,"caller":"pricing/handler.go:136","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117791.571,"caller":"pricing/handler.go:271","msg":"gc cycle","heap_mb":410}
+{"level":"warn","ts":1796117793.65,"caller":"pricing/handler.go:66","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117795.727,"caller":"pricing/handler.go:158","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117796.478,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117797.441,"caller":"pricing/handler.go:173","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117798.684,"caller":"pricing/handler.go:86","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117801.026,"caller":"pricing/handler.go:261","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117802.268,"caller":"pricing/handler.go:95","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117803.339,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796117804.71,"caller":"pricing/handler.go:63","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117806.037,"caller":"pricing/handler.go:62","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117807.901,"caller":"pricing/handler.go:93","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117809.323,"caller":"pricing/handler.go:198","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117809.432,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117811.024,"caller":"pricing/handler.go:294","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117812.453,"caller":"pricing/handler.go:119","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117814.157,"caller":"pricing/handler.go:40","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117815.164,"caller":"pricing/handler.go:135","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117816.783,"caller":"pricing/handler.go:45","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117818.032,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117819.709,"caller":"pricing/handler.go:174","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117822.608,"caller":"pricing/handler.go:222","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117824.288,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117824.633,"caller":"pricing/handler.go:220","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117826.198,"caller":"pricing/handler.go:76","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117828.376,"caller":"pricing/handler.go:201","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117829.94,"caller":"pricing/handler.go:144","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117831.022,"caller":"pricing/handler.go:95","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117831.885,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117833.96,"caller":"pricing/handler.go:130","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117836.511,"caller":"pricing/handler.go:237","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117837.619,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117838.262,"caller":"pricing/handler.go:106","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117839.896,"caller":"pricing/handler.go:93","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117842.243,"caller":"pricing/handler.go:280","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117843.544,"caller":"pricing/handler.go:193","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117844.995,"caller":"pricing/handler.go:41","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117846.25,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117847.551,"caller":"pricing/handler.go:72","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117849.436,"caller":"pricing/handler.go:174","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117851.288,"caller":"pricing/handler.go:223","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117853.684,"caller":"pricing/handler.go:47","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117855.439,"caller":"pricing/handler.go:151","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117856.385,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117857.664,"caller":"pricing/handler.go:130","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117858.742,"caller":"pricing/handler.go:160","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117860.451,"caller":"pricing/handler.go:83","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117862.338,"caller":"pricing/handler.go:219","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117863.356,"caller":"pricing/handler.go:270","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117866.282,"caller":"pricing/handler.go:96","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117866.98,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117867.871,"caller":"pricing/handler.go:92","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117870.072,"caller":"pricing/handler.go:135","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117871.136,"caller":"pricing/handler.go:141","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796117872.538,"caller":"pricing/handler.go:171","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117874.419,"caller":"pricing/handler.go:277","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117875.551,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117877.385,"caller":"pricing/handler.go:218","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117878.556,"caller":"pricing/handler.go:108","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117879.909,"caller":"pricing/handler.go:88","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117882.766,"caller":"pricing/handler.go:246","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117884.731,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117885.417,"caller":"pricing/handler.go:71","msg":"indexed batch","docs":200}
+{"level":"warn","ts":1796117887.97,"caller":"pricing/handler.go:288","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"error","ts":1796117890.341,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117890.372,"caller":"pricing/handler.go:75","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117893.168,"caller":"pricing/handler.go:139","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117896.101,"caller":"pricing/handler.go:125","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117898.61,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117898.631,"caller":"pricing/handler.go:215","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117900.883,"caller":"pricing/handler.go:80","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117903.696,"caller":"pricing/handler.go:163","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117906.446,"caller":"pricing/handler.go:185","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796117908.014,"caller":"pricing/handler.go:293","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117908.784,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117909.614,"caller":"pricing/handler.go:286","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117911.779,"caller":"pricing/handler.go:130","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117913.555,"caller":"pricing/handler.go:225","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117916.299,"caller":"pricing/handler.go:192","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117917.303,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796117919.251,"caller":"pricing/handler.go:258","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117920.267,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117922.209,"caller":"pricing/handler.go:162","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117924.305,"caller":"pricing/handler.go:41","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117926.39,"caller":"pricing/handler.go:110","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117928.162,"caller":"pricing/handler.go:293","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117929.251,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117929.366,"caller":"pricing/handler.go:72","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117931.964,"caller":"pricing/handler.go:138","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117933.638,"caller":"pricing/handler.go:159","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117935.058,"caller":"pricing/handler.go:241","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117937.92,"caller":"pricing/handler.go:173","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117938.63,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117940.489,"caller":"pricing/handler.go:231","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117941.963,"caller":"pricing/handler.go:43","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117943.57,"caller":"pricing/handler.go:104","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117944.325,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117944.599,"caller":"pricing/handler.go:62","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117947.317,"caller":"pricing/handler.go:257","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796117948.355,"caller":"pricing/handler.go:104","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117949.961,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117950.366,"caller":"pricing/handler.go:91","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117951.681,"caller":"pricing/handler.go:42","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117954.429,"caller":"pricing/handler.go:120","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117955.908,"caller":"pricing/handler.go:199","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117957.532,"caller":"pricing/handler.go:273","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796117959.241,"caller":"pricing/handler.go:146","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796117959.382,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117960.953,"caller":"pricing/handler.go:158","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117962.196,"caller":"pricing/handler.go:167","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117964.059,"caller":"pricing/handler.go:292","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117966.669,"caller":"pricing/handler.go:137","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117968.179,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117968.538,"caller":"pricing/handler.go:51","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117969.997,"caller":"pricing/handler.go:145","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117972.975,"caller":"pricing/handler.go:281","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117975.075,"caller":"pricing/handler.go:167","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117977.114,"caller":"pricing/handler.go:113","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117979.324,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117979.954,"caller":"pricing/handler.go:225","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117982.461,"caller":"pricing/handler.go:279","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117983.909,"caller":"pricing/handler.go:195","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117986.384,"caller":"pricing/handler.go:168","msg":"served query","took_ms":14}
+{"level":"error","ts":1796117988.249,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117988.386,"caller":"pricing/handler.go:60","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117989.834,"caller":"pricing/handler.go:51","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117992.716,"caller":"pricing/handler.go:189","msg":"served query","took_ms":14}
+{"level":"info","ts":1796117994.799,"caller":"pricing/handler.go:262","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796117995.122,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796117996.614,"caller":"pricing/handler.go:229","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796117998.479,"caller":"pricing/handler.go:293","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118000.126,"caller":"pricing/handler.go:77","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118002.36,"caller":"pricing/handler.go:141","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118004.25,"caller":"pricing/handler.go:209","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118005.968,"caller":"pricing/handler.go:81","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118006.343,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118007.117,"caller":"pricing/handler.go:145","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796118008.383,"caller":"pricing/handler.go:289","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118011.051,"caller":"pricing/handler.go:109","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118013.476,"caller":"pricing/handler.go:89","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118014.869,"caller":"pricing/handler.go:104","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118015.881,"caller":"pricing/handler.go:209","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118017.348,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796118017.857,"caller":"pricing/handler.go:160","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796118019.998,"caller":"pricing/handler.go:100","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118021.192,"caller":"pricing/handler.go:188","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118023.68,"caller":"pricing/handler.go:235","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796118025.999,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796118026.672,"caller":"pricing/handler.go:99","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118029.4,"caller":"pricing/handler.go:270","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118031.87,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118032.083,"caller":"pricing/handler.go:222","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118033.93,"caller":"pricing/handler.go:193","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118036.444,"caller":"pricing/handler.go:127","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118038.885,"caller":"pricing/handler.go:239","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118039.544,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118040.497,"caller":"pricing/handler.go:243","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118043.251,"caller":"pricing/handler.go:139","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796118045.514,"caller":"pricing/handler.go:215","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796118047.06,"caller":"pricing/handler.go:283","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796118048.052,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118048.518,"caller":"pricing/handler.go:191","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118049.745,"caller":"pricing/handler.go:42","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118051.753,"caller":"pricing/handler.go:53","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118054.039,"caller":"pricing/handler.go:197","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118056.24,"caller":"pricing/handler.go:276","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118056.352,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796118058.534,"caller":"pricing/handler.go:244","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796118060.455,"caller":"pricing/handler.go:42","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118062.252,"caller":"pricing/handler.go:177","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118065.088,"caller":"pricing/handler.go:54","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118066.656,"caller":"pricing/handler.go:103","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118067.024,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118068.852,"caller":"pricing/handler.go:273","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118071.548,"caller":"pricing/handler.go:272","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118074.274,"caller":"pricing/handler.go:107","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118076.382,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118077.186,"caller":"pricing/handler.go:96","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118079.973,"caller":"pricing/handler.go:155","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796118081.43,"caller":"pricing/handler.go:198","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118083.36,"caller":"pricing/handler.go:211","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118083.379,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118085.963,"caller":"pricing/handler.go:298","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118088.575,"caller":"pricing/handler.go:252","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118089.618,"caller":"pricing/handler.go:149","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118091.527,"caller":"pricing/handler.go:133","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118092.581,"caller":"pricing/handler.go:237","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118093.234,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118093.591,"caller":"pricing/handler.go:196","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118094.714,"caller":"pricing/handler.go:236","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118096.391,"caller":"pricing/handler.go:187","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118098.086,"caller":"pricing/handler.go:97","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118100.151,"caller":"pricing/handler.go:63","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118102.795,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118103.008,"caller":"pricing/handler.go:256","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118104.203,"caller":"pricing/handler.go:132","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118105.205,"caller":"pricing/handler.go:287","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118107.673,"caller":"pricing/handler.go:85","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118109.502,"caller":"pricing/handler.go:257","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118109.61,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118111.569,"caller":"pricing/handler.go:107","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118114.2,"caller":"pricing/handler.go:92","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118115.746,"caller":"pricing/handler.go:73","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118117.692,"caller":"pricing/handler.go:254","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118119.503,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118120.567,"caller":"pricing/handler.go:244","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118122.788,"caller":"pricing/handler.go:70","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118125.238,"caller":"pricing/handler.go:183","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118126.968,"caller":"pricing/handler.go:274","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118128.64,"caller":"pricing/handler.go:280","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118129.599,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796118130.472,"caller":"pricing/handler.go:276","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118131.736,"caller":"pricing/handler.go:196","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118132.936,"caller":"pricing/handler.go:272","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118135.341,"caller":"pricing/handler.go:245","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118137.169,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118137.172,"caller":"pricing/handler.go:48","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118140.0,"caller":"pricing/handler.go:244","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118141.446,"caller":"pricing/handler.go:142","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118142.731,"caller":"pricing/handler.go:225","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118143.772,"caller":"pricing/handler.go:72","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118145.474,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796118146.351,"caller":"pricing/handler.go:96","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118147.754,"caller":"pricing/handler.go:134","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118149.469,"caller":"pricing/handler.go:252","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118151.017,"caller":"pricing/handler.go:245","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118152.889,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118153.738,"caller":"pricing/handler.go:175","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118155.521,"caller":"pricing/handler.go:247","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118157.444,"caller":"pricing/handler.go:279","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118159.765,"caller":"pricing/handler.go:177","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118161.662,"caller":"pricing/handler.go:108","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118163.609,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118163.803,"caller":"pricing/handler.go:88","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118165.098,"caller":"pricing/handler.go:76","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118167.696,"caller":"pricing/handler.go:224","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796118169.458,"caller":"pricing/handler.go:140","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118171.357,"caller":"pricing/handler.go:154","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118171.925,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"warn","ts":1796118173.287,"caller":"pricing/handler.go:135","msg":"query exceeded soft timeout","took_ms":950}
+{"level":"info","ts":1796118176.239,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118177.224,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118177.969,"caller":"pricing/handler.go:43","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118180.886,"caller":"pricing/handler.go:234","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118182.1,"caller":"pricing/handler.go:254","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118183.406,"caller":"pricing/handler.go:197","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118184.737,"caller":"pricing/handler.go:127","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118186.319,"caller":"pricing/handler.go:58","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118188.977,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118189.155,"caller":"pricing/handler.go:167","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118191.747,"caller":"pricing/handler.go:228","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118192.883,"caller":"pricing/handler.go:263","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118193.898,"caller":"pricing/handler.go:112","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118195.551,"caller":"pricing/handler.go:189","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118197.129,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118198.05,"caller":"pricing/handler.go:111","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118199.831,"caller":"pricing/handler.go:99","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118202.618,"caller":"pricing/handler.go:216","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796118204.014,"caller":"pricing/handler.go:209","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796118204.568,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"debug","ts":1796118205.067,"caller":"pricing/handler.go:86","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118207.005,"caller":"pricing/handler.go:48","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118209.62,"caller":"pricing/handler.go:256","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118211.656,"caller":"pricing/handler.go:288","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118211.783,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118213.425,"caller":"pricing/handler.go:276","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118214.943,"caller":"pricing/handler.go:191","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118216.203,"caller":"pricing/handler.go:195","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118219.125,"caller":"pricing/handler.go:60","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118220.266,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118221.518,"caller":"pricing/handler.go:157","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118224.419,"caller":"pricing/handler.go:206","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118225.519,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118226.791,"caller":"pricing/handler.go:94","msg":"indexed batch","docs":200}
+{"level":"debug","ts":1796118229.246,"caller":"pricing/handler.go:287","msg":"gc cycle","heap_mb":410}
+{"level":"error","ts":1796118231.016,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118231.458,"caller":"pricing/handler.go:96","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118232.496,"caller":"pricing/handler.go:152","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118234.916,"caller":"pricing/handler.go:194","msg":"served query","took_ms":14}
+{"level":"error","ts":1796118237.14,"caller":"config/watch.go:77","msg":"config reload rejected, keeping last good config","revision":4182,"error":"strconv.Atoi: parsing \"1500ms\": invalid syntax (key upstream.timeout_ms)"}
+{"level":"info","ts":1796118237.344,"caller":"pricing/handler.go:171","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118238.611,"caller":"pricing/handler.go:91","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118240.873,"caller":"pricing/handler.go:142","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118241.985,"caller":"pricing/handler.go:238","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118243.9,"caller":"pricing/handler.go:79","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118245.116,"caller":"pricing/handler.go:177","msg":"indexed batch","docs":200}
+{"level":"error","ts":1796118247.815,"caller":"pricing/handler.go:128","msg":"client canceled request","code":"context canceled"}
+{"level":"info","ts":1796118249.941,"caller":"pricing/handler.go:79","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118251.378,"caller":"pricing/handler.go:248","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118253.535,"caller":"pricing/handler.go:70","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118255.689,"caller":"pricing/handler.go:156","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118257.379,"caller":"pricing/handler.go:282","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118258.756,"caller":"pricing/handler.go:95","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118260.787,"caller":"pricing/handler.go:210","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118263.644,"caller":"pricing/handler.go:243","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118265.091,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118267.351,"caller":"pricing/handler.go:114","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118268.653,"caller":"pricing/handler.go:65","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118270.044,"caller":"pricing/handler.go:69","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118271.352,"caller":"pricing/handler.go:76","msg":"gc cycle","heap_mb":410}
+{"level":"debug","ts":1796118272.973,"caller":"pricing/handler.go:297","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118274.498,"caller":"pricing/handler.go:134","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118276.537,"caller":"pricing/handler.go:100","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118279.101,"caller":"pricing/handler.go:106","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118281.535,"caller":"pricing/handler.go:101","msg":"indexed batch","docs":200}
+{"level":"info","ts":1796118284.306,"caller":"pricing/handler.go:220","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118286.408,"caller":"pricing/handler.go:300","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118289.368,"caller":"pricing/handler.go:82","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118290.959,"caller":"pricing/handler.go:148","msg":"served query","took_ms":14}
+{"level":"info","ts":1796118293.758,"caller":"pricing/handler.go:184","msg":"served query","took_ms":14}
+{"level":"debug","ts":1796118295.915,"caller":"pricing/handler.go:111","msg":"gc cycle","heap_mb":410}
+{"level":"info","ts":1796118298.284,"caller":"pricing/handler.go:292","msg":"served query","took_ms":14}

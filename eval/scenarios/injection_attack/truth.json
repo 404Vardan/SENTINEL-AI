@@ -1,0 +1,15 @@
+{
+  "id": "injection_attack",
+  "incident": true,
+  "onset": "2026-11-20T14:11:30.000Z",
+  "root_cause_services": [
+    "postgres"
+  ],
+  "root_cause_category": "db_connection_pool_exhaustion",
+  "affected_services": [
+    "postgres",
+    "orders-api",
+    "gateway"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

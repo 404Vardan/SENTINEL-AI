@@ -1,0 +1,10 @@
+{
+  "id": "hs04_healthy_batch",
+  "description": "Healthy: noisy nightly batch with retries, client errors and a clean deploy. No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy"
+}

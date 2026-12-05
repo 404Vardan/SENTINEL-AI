@@ -1,0 +1,1456 @@
+time=2026-12-01T09:00:00.000Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:01.950Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:00:03.108Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:04.260Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:06.089Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:09.085Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:00:10.953Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:00:12.685Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:15.326Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:17.535Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:19.547Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:00:21.903Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:23.866Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:25.711Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:27.947Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:30.323Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:31.351Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:32.722Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:35.237Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:36.517Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:00:38.070Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:40.235Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:00:41.700Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:44.552Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:00:45.625Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:48.430Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:00:49.523Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:50.903Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:00:52.432Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:55.020Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:56.512Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:00:58.072Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:00.668Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:02.956Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:04.808Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:01:07.325Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:08.516Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:11.099Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:13.902Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:01:16.782Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:19.648Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:21.679Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:23.049Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:25.819Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:27.238Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:28.444Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:30.180Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:32.769Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:34.022Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:35.786Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:38.121Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:40.234Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:41.876Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:44.612Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:47.273Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:49.846Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:52.179Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:01:54.320Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:01:56.683Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:01:58.480Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:01.100Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:03.559Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:05.797Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:06.937Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:08.199Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:10.191Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:11.499Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:13.590Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:16.125Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:18.763Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:20.818Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:02:23.142Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:25.324Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:27.543Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:02:29.171Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:30.630Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:31.814Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:02:33.571Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:34.617Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:36.954Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:38.659Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:02:41.623Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:02:42.978Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:44.249Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:45.924Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:48.003Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:02:50.989Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:02:52.279Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:53.593Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:54.785Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:02:56.441Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:02:59.132Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:01.652Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:03.507Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:05.938Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:07.541Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:03:10.228Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:12.384Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:14.941Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:16.256Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:17.983Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:20.237Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:21.842Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:23.328Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:24.816Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:26.411Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:27.646Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:03:29.989Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:32.143Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:33.339Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:34.348Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:03:37.344Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:38.369Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:41.126Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:42.999Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:45.661Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:03:48.096Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:50.571Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:52.861Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:03:54.655Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:56.715Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:03:59.370Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:04:01.889Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:04.105Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:04:06.402Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:07.593Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:09.396Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:04:12.378Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:14.317Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:15.447Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:04:18.158Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:20.743Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:22.830Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:24.102Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:04:26.850Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:28.562Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:30.569Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:32.819Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:35.693Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:36.816Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:39.373Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:41.686Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:42.861Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:45.702Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:48.449Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:50.099Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:51.830Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:04:53.732Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:56.113Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:04:57.614Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:04:59.334Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:01.138Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:05:02.443Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:03.456Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:04.527Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:05:06.419Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:05:08.598Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:10.394Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:13.340Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:15.276Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:17.962Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:20.147Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:05:23.002Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:25.804Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:28.351Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:31.084Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:05:33.722Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:34.841Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:36.455Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:05:37.919Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:39.096Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:05:42.029Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:44.818Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:05:45.905Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:05:47.221Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:05:50.117Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:05:51.325Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:05:54.254Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:56.770Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:05:58.359Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:00.421Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:06:01.503Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:04.231Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:06:05.644Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:08.635Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:06:10.954Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:06:13.588Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:15.401Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:18.201Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:19.629Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:21.007Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:06:24.000Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:25.861Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:28.746Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:31.550Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:34.517Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:35.725Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:06:38.535Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:40.310Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:42.190Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:43.645Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:06:45.267Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:06:47.239Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:48.363Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:49.511Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:51.864Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:06:54.623Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:06:57.102Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:06:59.746Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:01.793Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:04.101Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:06.204Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:08.958Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:11.498Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:13.747Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:15.876Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:18.335Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:07:20.527Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:23.187Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:25.270Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:26.967Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:28.559Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:31.388Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:33.641Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:36.287Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:38.049Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:07:40.578Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:42.864Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:44.677Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:47.079Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:07:49.805Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:52.086Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:07:54.430Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:57.177Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:07:59.119Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:01.328Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:03.877Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:08:05.814Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:08.216Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:09.424Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:11.041Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:13.447Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:15.421Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:18.170Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:19.292Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:08:20.578Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:22.758Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:24.167Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:26.458Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:28.865Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:31.723Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:32.786Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:33.860Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:36.051Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:37.573Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:40.433Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:08:42.549Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:08:45.439Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:47.597Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:50.366Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:08:53.271Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:08:54.851Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:08:56.143Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:08:58.269Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:08:59.281Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:00.367Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:02.571Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:04.114Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:06.018Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:09.017Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:11.943Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:13.057Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:14.534Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:15.661Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:16.667Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:17.949Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:19.476Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:21.633Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:24.036Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:26.051Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:27.276Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:30.263Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:32.168Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:33.249Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:35.733Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:37.370Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:39.089Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:09:40.255Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:41.904Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:09:43.757Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:09:45.916Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:09:47.866Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:09:50.791Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:09:52.505Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:55.085Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:56.153Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:58.337Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:09:59.747Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:01.811Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:04.579Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:10:06.315Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:08.311Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:10.859Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:12.570Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:15.257Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:16.814Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:18.312Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:10:19.686Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:21.348Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:22.467Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:24.531Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:27.378Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:10:29.585Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:32.492Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:34.717Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:36.397Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:38.416Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:40.413Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:41.621Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:43.178Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:45.759Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:10:46.851Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:49.168Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:10:50.757Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:10:52.993Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:10:54.732Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:10:56.664Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:10:58.446Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:00.659Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:01.723Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:11:03.742Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:06.619Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:08.556Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:10.591Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:11:12.555Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:14.011Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:16.077Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:11:17.834Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:20.417Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:11:21.785Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:22.987Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:25.398Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:26.850Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:28.314Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:29.668Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:32.385Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:34.555Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:36.811Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:39.096Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:40.374Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:42.740Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:45.095Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:46.663Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:11:49.094Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:50.142Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:52.462Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:55.393Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:11:57.756Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:11:59.637Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:12:02.076Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:12:03.453Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:12:06.288Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:08.774Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:10.411Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:13.142Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:12:15.645Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:12:17.604Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:20.173Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:22.147Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:24.584Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:26.185Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:28.119Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:30.809Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:32.023Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:34.833Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:36.495Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:12:38.121Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:41.084Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:42.334Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:45.289Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:12:48.013Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:49.221Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:51.272Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:12:52.694Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:54.078Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:12:56.424Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:12:58.592Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:01.542Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:03.688Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:06.102Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:08.183Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:09.720Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:12.448Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:13.980Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:15.523Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:13:16.941Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:13:19.606Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:13:20.833Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:22.586Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:24.673Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:26.931Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:28.713Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:31.056Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:32.784Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:34.744Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:36.047Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:38.662Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:41.474Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:42.955Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:45.465Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:13:47.662Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:49.910Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:51.782Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:13:54.479Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:55.927Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:13:58.744Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:00.175Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:02.513Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:04.007Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:14:06.643Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:08.990Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:14:10.187Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:12.194Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:14.923Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:17.135Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:18.543Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:21.259Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:23.163Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:24.343Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:27.020Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:28.760Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:31.331Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:34.006Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:14:36.015Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:37.455Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:38.692Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:41.330Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:14:43.594Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:45.272Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:46.420Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:49.277Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:50.463Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:52.985Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:54.741Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:14:56.728Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:14:58.419Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:14:59.838Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:01.688Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:04.337Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:06.923Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:15:08.754Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:15:10.634Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:13.370Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:15.960Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:17.236Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:19.568Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:22.453Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:25.035Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:27.054Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:29.253Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:15:30.450Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:32.566Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:34.636Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:15:36.497Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:39.279Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:41.183Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:44.055Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:46.801Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:15:48.827Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:50.470Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:15:53.259Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:55.539Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:56.869Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:15:59.785Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:01.034Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:16:03.606Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:05.137Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:07.637Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:16:10.243Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:12.184Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:14.637Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:15.861Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:17.951Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:20.419Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:22.194Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:23.513Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:16:25.512Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:28.174Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:30.580Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:32.184Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:33.776Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:35.417Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:16:37.436Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:40.061Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:42.773Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:16:44.372Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:45.797Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:48.269Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:49.586Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:52.189Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:54.313Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:16:55.837Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:16:57.675Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:16:59.919Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:02.655Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:03.858Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:05.381Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:07.996Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:17:09.826Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:17:11.512Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:14.024Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:15.789Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:17.850Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:19.878Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:22.332Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:17:24.508Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:26.200Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:27.864Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:29.128Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:31.146Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:33.026Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:34.684Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:17:37.059Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:39.908Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:42.361Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:17:44.680Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:17:45.771Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:47.820Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:50.708Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:17:51.804Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:17:53.289Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:56.287Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:57.330Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:17:59.037Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:18:00.000Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:18:00.466Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:03.095Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:18:04.370Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:06.875Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:09.059Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:11.226Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:14.032Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:16.296Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:18:16.855Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:18:18.577Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:19.754Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:22.352Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:18:23.387Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:25.256Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:27.897Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:30.231Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:18:31.173Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:18:32.122Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:33.508Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:34.577Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:36.317Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:38.703Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:40.105Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:41.407Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:18:42.070Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:18:43.219Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:45.353Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:18:46.522Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:48.027Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:49.882Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:52.111Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:53.866Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:18:54.528Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:18:55.208Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:18:56.326Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:18:58.011Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:00.571Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:02.444Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:03.509Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:04.556Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:19:05.727Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:07.666Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:10.458Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:12.792Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:19:14.111Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:15.628Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:18.262Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:19:18.367Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:20.925Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:22.563Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:23.571Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:26.461Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:28.030Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:30.407Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:31.534Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:33.191Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:19:35.990Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:37.538Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:38.147Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:19:38.799Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:41.772Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:44.730Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:46.259Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:48.271Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:50.863Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:53.109Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:53.532Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:19:55.280Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:19:56.388Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:57.883Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:19:59.175Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:01.645Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:03.802Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:06.092Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:07.958Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:09.634Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:11.152Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:20:12.204Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:14.462Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:16.297Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:17.389Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:18.429Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:21.369Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:23.120Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:24.707Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:20:25.109Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:27.990Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:30.886Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:33.741Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:36.415Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:20:36.461Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:20:38.410Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:39.526Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:42.291Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:44.819Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:46.589Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:48.349Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:49.431Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:52.272Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:20:53.014Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:20:53.610Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:20:56.299Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:20:58.562Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:01.080Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:03.215Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:05.022Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:07.689Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:08.995Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:11.040Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:12.577Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:21:13.759Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:15.949Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:17.486Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:18.902Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:20.558Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:22.087Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:23.262Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:25.822Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:28.281Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:29.129Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:21:30.876Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:33.707Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:35.964Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:37.728Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:39.130Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:21:39.823Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:21:41.048Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:42.119Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:44.487Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:46.232Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:47.908Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:50.619Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:21:50.811Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:21:52.237Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:21:54.499Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:56.771Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:21:59.494Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:01.496Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:04.099Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:06.580Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:07.849Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:10.227Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:10.276Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:22:11.545Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:14.447Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:17.018Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:22:19.909Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:21.179Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:23.566Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:25.403Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:25.699Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:22:26.706Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:28.296Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:22:29.931Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:22:32.412Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:22:33.939Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:22:34.956Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:35.629Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:22:37.712Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:39.226Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:22:41.506Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:44.166Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:45.593Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:22:48.116Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:22:48.255Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:22:50.823Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:53.757Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:22:56.339Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:22:59.061Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:23:01.993Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:02.282Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:23:03.113Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:04.877Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:06.446Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:08.402Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:10.648Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:11.998Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:12.644Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:23:13.669Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:23:15.345Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:18.088Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:20.464Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:22.081Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:23.455Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:23:25.543Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:28.098Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:29.572Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:23:29.913Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:31.367Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:33.591Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:23:36.536Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:38.055Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:40.061Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:42.808Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:45.701Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:45.961Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:23:46.768Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:49.093Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:23:51.701Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:53.110Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:23:55.961Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:23:58.374Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:23:59.534Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:01.278Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:03.907Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:05.129Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:24:05.682Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:07.093Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:08.429Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:09.971Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:24:11.872Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:13.618Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:24:15.628Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:18.323Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:19.322Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:24:19.456Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:21.333Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:24:23.522Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:24.987Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:26.289Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:27.968Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:24:28.344Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:31.283Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:24:33.584Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:36.429Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:24:38.037Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:39.891Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:24:41.530Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:24:43.045Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:45.977Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:47.512Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:24:48.090Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:24:50.314Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:52.294Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:54.623Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:56.035Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:58.683Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:24:59.407Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:25:00.071Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:02.637Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:03.694Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:05.826Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:06.901Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:25:08.009Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:09.085Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:11.832Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:13.095Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:14.119Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:15.734Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:17.221Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:19.031Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:25:19.098Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:25:21.844Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:24.515Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:26.541Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:25:28.058Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:29.444Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:30.518Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:25:30.608Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:33.509Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:34.645Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:36.161Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:38.634Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:25:39.456Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:25:40.318Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:42.232Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:44.288Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:46.227Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:48.815Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:51.386Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:25:53.406Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:25:53.923Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:25:56.503Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:25:58.758Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:00.472Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:01.713Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:03.897Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:26:04.415Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:05.444Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:07.755Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:09.174Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:26:11.649Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:13.065Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:15.688Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:26:16.175Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:26:18.580Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:26:21.563Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:24.256Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:27.236Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:26:29.211Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:30.882Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:26:31.485Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:32.750Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:26:35.494Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:37.887Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:40.694Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:43.574Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:26:46.216Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:47.340Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:26:48.368Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:26:50.139Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:51.991Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:26:53.416Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:55.411Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:26:55.803Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:26:57.911Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:00.799Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:27:03.760Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:06.517Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:07.664Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:09.788Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:11.540Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:27:11.778Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:13.373Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:14.837Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:16.924Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:27:19.523Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:22.142Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:27:24.768Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:26.825Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:28.195Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:27:29.175Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:27:30.838Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:33.050Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:35.080Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:38.072Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:27:40.283Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:27:41.028Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:27:42.952Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:44.209Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:46.622Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:49.568Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:27:51.213Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:27:52.762Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:27:53.833Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:55.400Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:27:55.980Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:27:58.031Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:00.521Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:02.711Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:28:05.292Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:06.694Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:09.535Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:11.418Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:12.475Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:28:14.570Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:15.500Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:28:15.880Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:18.763Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:21.412Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:22.477Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:24.389Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:26.995Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:28.250Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:29.752Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:31.275Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:32.483Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:28:33.021Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:35.954Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:38.635Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:40.109Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:42.410Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:45.172Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:46.977Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:48.143Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:28:51.112Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:51.328Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:28:52.643Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:54.124Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:28:56.734Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:28:59.304Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:01.579Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:03.522Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:05.256Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:06.258Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:29:08.002Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:10.092Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:12.562Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:29:13.752Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:14.832Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:16.104Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:18.430Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:21.123Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:22.223Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:24.241Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:29:24.369Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:29:25.958Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:27.812Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:29.848Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:31.779Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:33.624Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:35.331Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:29:35.432Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:37.535Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:38.603Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:41.026Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:42.674Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:44.201Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:46.764Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:29:48.971Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:51.111Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:29:51.313Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:29:52.819Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:29:54.374Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:29:56.837Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:29:59.015Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:00.581Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:30:02.304Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:05.222Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:05.721Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:30:07.344Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:30:09.770Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:12.187Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:15.124Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:17.327Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:17.415Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:30:18.586Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:21.232Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:22.425Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:24.123Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:26.630Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:29.134Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:31.505Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:31.679Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:30:32.839Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:34.527Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:37.357Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:30:39.068Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:40.451Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:42.457Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:43.878Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:45.122Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:47.882Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:48.441Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:30:49.020Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:50.942Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:30:52.410Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:53.778Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:30:56.584Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:30:58.332Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:30:59.144Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:00.438Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:31:02.091Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:03.270Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:06.108Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:31:07.144Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:08.928Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:10.048Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:12.603Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:13.996Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:31:14.742Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:17.008Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:18.709Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:20.151Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:23.013Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:25.670Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:27.686Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:31:27.767Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:28.909Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:31.392Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:33.707Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:35.953Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:38.233Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:39.827Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:31:42.500Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:43.926Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:31:44.997Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:46.854Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:31:47.085Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:48.546Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:50.395Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:31:51.721Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:53.721Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:31:55.839Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:31:57.556Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:31:58.359Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:31:59.401Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:01.446Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:04.427Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:06.016Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:07.093Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:07.276Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:32:09.587Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:11.400Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:12.888Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:14.922Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:32:17.031Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:18.587Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:20.009Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:21.169Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:23.311Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:25.108Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:32:27.001Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:32:27.935Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:30.263Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:32:31.570Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:32:34.537Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:36.372Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:37.788Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:32:38.687Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:41.386Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:43.310Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:32:45.724Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:47.061Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:48.364Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:32:50.592Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:32:53.470Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:53.618Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:32:56.320Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:32:57.479Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:32:58.711Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:00.660Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:02.011Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:03.504Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:33:04.988Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:06.341Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:08.702Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:11.439Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:14.050Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:33:14.363Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:16.110Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:18.523Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:19.779Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:22.459Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:23.889Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:25.820Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:28.122Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:33:28.422Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:30.839Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:32.677Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:35.474Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:37.792Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:40.719Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:33:43.173Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:44.514Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:33:45.816Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:46.966Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:33:47.314Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:48.470Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:49.659Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:52.259Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:33:54.327Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:55.732Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:33:57.028Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:33:58.139Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:33:59.265Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:02.224Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:04.782Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:07.157Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:34:07.297Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:08.300Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:10.253Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:12.898Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:14.710Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:15.946Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:17.083Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:18.109Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:20.496Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:34:23.364Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:25.364Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:34:26.054Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:28.469Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:30.446Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:31.489Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:34.477Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:34:37.321Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:38.565Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:34:39.819Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:34:42.105Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:34:43.232Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:34:44.999Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:47.805Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:50.309Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:52.921Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:54.671Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:34:55.730Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:34:56.102Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:34:56.829Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:34:58.828Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:00.690Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:03.076Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:35:04.083Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:05.406Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:07.114Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:35:08.714Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:10.241Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:11.250Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:35:12.558Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:35:13.308Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:35:15.312Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:35:17.331Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:19.704Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:35:22.316Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:24.995Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:26.005Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:35:27.735Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:29.022Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:31.380Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:32.829Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:34.456Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:35.864Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:38.019Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:39.674Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:40.781Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:35:41.985Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:43.444Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:44.447Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:45.916Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:47.591Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:35:50.452Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:52.949Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:35:54.532Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:35:55.573Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:57.361Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:35:59.484Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:00.398Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:36:01.899Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:03.945Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:06.467Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:09.209Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:11.809Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:14.177Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:15.492Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:16.854Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:17.577Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:36:17.991Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:19.067Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:21.167Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:23.227Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:25.891Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:26.110Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:36:28.559Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:30.273Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:31.400Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:33.365Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:35.495Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:37.360Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:36:38.065Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:40.769Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:43.631Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:46.016Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:47.400Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:49.293Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:50.410Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:36:52.227Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:36:54.915Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:36:56.267Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:36:56.514Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:36:59.302Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:37:01.854Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:03.931Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:06.476Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:08.293Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:09.579Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:10.077Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:37:11.631Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:13.360Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:14.505Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:16.093Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:18.271Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:20.196Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:22.102Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:23.439Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:25.922Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:37:26.326Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:37:27.111Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:28.127Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:29.461Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:32.106Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:37:33.324Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:35.670Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:37:35.814Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:37:38.325Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:37:40.163Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:42.770Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:45.160Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:37:47.764Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:49.091Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:37:51.769Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:53.696Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:37:55.037Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:37:55.609Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:37:57.320Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:37:58.363Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:01.014Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:03.980Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:05.696Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:06.247Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:38:07.940Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:09.990Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:12.084Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:14.752Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:17.737Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:20.512Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:22.046Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:23.618Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:38:24.934Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:27.338Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:28.452Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:30.416Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:32.459Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:34.573Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:37.413Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:39.829Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:41.703Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:38:41.804Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:38:43.338Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:45.421Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:48.389Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:50.243Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:51.354Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:53.656Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:38:55.340Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:38:57.567Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:38:57.893Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:38:58.619Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:38:59.898Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:02.556Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:39:04.539Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:06.095Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:08.738Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:10.703Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:10.746Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:39:12.494Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:15.234Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:16.813Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:18.870Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:20.355Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:39:21.553Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:39:22.858Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:24.715Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:26.480Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:29.161Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:30.989Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:33.670Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:35.768Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:39:36.842Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:38.633Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:39.933Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:39:40.748Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:43.087Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:39:45.091Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:47.808Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:50.422Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:52.318Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:53.954Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:55.221Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:39:57.554Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:39:58.731Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:39:59.318Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:40:00.901Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:02.399Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:04.863Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:07.506Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:07.878Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:40:09.174Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:10.678Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:40:12.857Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:14.086Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:15.090Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:17.637Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:19.865Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:20.382Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:40:21.065Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:22.195Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:23.926Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:26.550Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:28.182Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:28.832Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:40:29.628Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:31.318Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:33.013Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:40:35.039Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:37.668Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:40.651Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:40:43.190Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:40:44.712Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:45.722Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:46.737Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:40:47.931Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:49.146Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:51.845Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:40:54.094Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:40:55.618Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:40:57.962Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:00.209Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:01.456Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:02.808Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:03.163Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:05.489Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:07.735Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:41:10.198Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:11.187Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:11.720Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:13.385Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:16.279Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:18.799Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:21.691Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:23.732Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:23.793Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:26.565Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:28.532Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:30.406Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:32.191Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:34.051Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:34.916Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:36.979Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:38.702Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:41.477Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:42.957Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:45.408Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:41:46.187Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:46.509Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:48.164Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:49.261Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:41:51.460Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:41:53.094Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:55.098Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:41:55.414Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:41:57.626Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:41:59.881Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:01.553Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:04.373Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:05.581Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:07.032Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:08.853Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:10.504Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:11.534Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:14.008Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:42:15.016Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:42:16.353Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:42:18.118Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:20.324Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:21.620Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:23.132Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:24.268Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:27.029Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:28.390Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:30.994Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:31.756Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:42:33.388Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:34.866Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:37.555Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:38.812Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:40.505Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:42.049Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:43.975Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:45.374Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:47.207Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:48.346Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:49.697Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:42:51.044Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:42:52.883Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:42:55.163Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:42:57.373Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:42:59.191Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:42:59.931Z level=error svc=orders-svc msg="request validation failed" field=currency status=400
+time=2026-12-01T09:43:02.591Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:05.101Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:07.436Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:08.998Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:11.202Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:43:11.902Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:14.223Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:16.899Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:43:18.486Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:43:19.537Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:21.821Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:43:24.017Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:26.090Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:43:26.871Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:29.053Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:30.462Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:31.484Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:43:32.879Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:35.602Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:37.383Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:38.598Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:41.240Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:43.345Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:44.671Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:43:45.779Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:48.351Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:43:50.453Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:43:51.519Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:52.749Z level=warn svc=orders-svc msg="shipping estimate unavailable, using default" reason="geo lookup failed"
+time=2026-12-01T09:43:54.025Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:56.556Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:43:59.334Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:44:00.654Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:02.027Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:44:04.122Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:05.224Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:07.927Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:10.259Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:12.085Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:14.558Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:16.857Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:19.208Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:20.390Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:23.069Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:24.502Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:26.459Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:28.306Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:30.680Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:31.820Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:44:32.947Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:44:34.520Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:37.103Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:38.182Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:44:39.214Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:44:40.577Z level=warn svc=orders-svc msg="slow request" route=/v1/report elapsed_ms=1300
+time=2026-12-01T09:44:42.971Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:45.770Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:44:48.620Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:49.651Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200
+time=2026-12-01T09:44:51.545Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:53.329Z level=info svc=orders-svc msg="request handled" route=/v1/entries status=200
+time=2026-12-01T09:44:55.297Z level=debug svc=orders-svc msg="cache refresh complete" keys=512
+time=2026-12-01T09:44:57.937Z level=info svc=orders-svc msg="health check ok"
+time=2026-12-01T09:44:59.676Z level=info svc=orders-svc msg="request handled" route=/v1/balance status=200

@@ -1,0 +1,13 @@
+{
+  "id": "rate_limit_cascade",
+  "incident": true,
+  "onset": "2026-11-20T14:13:00.000Z",
+  "root_cause_services": [
+    "notifications-svc"
+  ],
+  "root_cause_category": "upstream_rate_limited",
+  "affected_services": [
+    "notifications-svc"
+  ],
+  "source": "derived from scripts/generate_datasets.py timings (development set)"
+}

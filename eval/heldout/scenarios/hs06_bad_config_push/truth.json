@@ -1,0 +1,17 @@
+{
+  "id": "hs06_bad_config_push",
+  "description": "Ambiguous: config-service pushes a bad value; pricing & cart fail to reload; edge 5xx; unrelated\nnetwork blip at the same time on auth-svc. Root: config-service.",
+  "incident": true,
+  "onset": "2026-12-01T09:22:00.000Z",
+  "root_cause_services": [
+    "config-service"
+  ],
+  "root_cause_category": "novel",
+  "affected_services": [
+    "config-service",
+    "pricing-svc",
+    "cart-svc",
+    "edge-proxy"
+  ],
+  "kind": "ambiguous multi-service (bad config push, red herring)"
+}

@@ -1,0 +1,96 @@
+1:M 01 Dec 2026 09:00:00.000 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:00:01.000 * Background saving terminated with success
+1:M 01 Dec 2026 09:01:27.224 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:01:28.224 * Background saving terminated with success
+1:M 01 Dec 2026 09:02:11.943 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:02:12.943 * Background saving terminated with success
+1:M 01 Dec 2026 09:03:39.494 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:03:40.494 * Background saving terminated with success
+1:M 01 Dec 2026 09:04:35.768 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:04:36.768 * Background saving terminated with success
+1:M 01 Dec 2026 09:05:31.438 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:05:32.438 * Background saving terminated with success
+1:M 01 Dec 2026 09:06:59.107 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:07:00.107 * Background saving terminated with success
+1:M 01 Dec 2026 09:07:44.608 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:07:45.608 * Background saving terminated with success
+1:M 01 Dec 2026 09:08:43.779 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:08:44.779 * Background saving terminated with success
+1:M 01 Dec 2026 09:09:56.028 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:09:57.028 * Background saving terminated with success
+1:M 01 Dec 2026 09:11:21.552 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:11:22.552 * Background saving terminated with success
+1:M 01 Dec 2026 09:12:02.323 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:12:03.323 * Background saving terminated with success
+1:M 01 Dec 2026 09:12:55.255 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:12:56.255 * Background saving terminated with success
+1:M 01 Dec 2026 09:14:12.397 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:14:13.397 * Background saving terminated with success
+1:M 01 Dec 2026 09:15:27.649 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:15:28.649 * Background saving terminated with success
+1:M 01 Dec 2026 09:16:11.773 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:16:12.773 * Background saving terminated with success
+1:M 01 Dec 2026 09:17:09.841 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:17:10.841 * Background saving terminated with success
+1:M 01 Dec 2026 09:18:21.070 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:18:22.070 * Background saving terminated with success
+1:M 01 Dec 2026 09:19:17.761 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:19:18.761 * Background saving terminated with success
+1:M 01 Dec 2026 09:20:23.074 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:20:24.074 * Background saving terminated with success
+1:M 01 Dec 2026 09:21:22.190 * 100 changes in 300 seconds. Saving...
+1:M 01 Dec 2026 09:21:23.190 * Background saving terminated with success
+1:M 01 Dec 2026 09:22:00.000 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:22:01.000 # Background saving error
+1:M 01 Dec 2026 09:22:53.901 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:22:54.901 # Background saving error
+1:M 01 Dec 2026 09:23:36.925 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:23:37.925 # Background saving error
+1:M 01 Dec 2026 09:24:40.966 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:24:41.966 # Background saving error
+1:M 01 Dec 2026 09:25:11.853 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:25:12.853 # Background saving error
+1:M 01 Dec 2026 09:26:09.578 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:26:10.578 # Background saving error
+1:M 01 Dec 2026 09:26:50.593 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:26:51.593 # Background saving error
+1:M 01 Dec 2026 09:27:30.132 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:27:31.132 # Background saving error
+1:M 01 Dec 2026 09:28:15.449 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:28:16.449 # Background saving error
+1:M 01 Dec 2026 09:29:12.583 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:29:13.583 # Background saving error
+1:M 01 Dec 2026 09:29:43.291 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:29:44.291 # Background saving error
+1:M 01 Dec 2026 09:30:35.573 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:30:36.573 # Background saving error
+1:M 01 Dec 2026 09:31:10.167 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:31:11.167 # Background saving error
+1:M 01 Dec 2026 09:32:01.881 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:32:02.881 # Background saving error
+1:M 01 Dec 2026 09:32:49.424 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:32:50.424 # Background saving error
+1:M 01 Dec 2026 09:33:30.324 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:33:31.324 # Background saving error
+1:M 01 Dec 2026 09:34:30.975 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:34:31.975 # Background saving error
+1:M 01 Dec 2026 09:35:39.763 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:35:40.763 # Background saving error
+1:M 01 Dec 2026 09:36:31.659 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:36:32.659 # Background saving error
+1:M 01 Dec 2026 09:37:08.342 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:37:09.342 # Background saving error
+1:M 01 Dec 2026 09:37:59.629 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:38:00.629 # Background saving error
+1:M 01 Dec 2026 09:39:01.018 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:39:02.018 # Background saving error
+1:M 01 Dec 2026 09:40:08.287 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:40:09.287 # Background saving error
+1:M 01 Dec 2026 09:41:08.455 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:41:09.455 # Background saving error
+1:M 01 Dec 2026 09:42:03.802 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:42:04.802 # Background saving error
+1:M 01 Dec 2026 09:43:02.349 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:43:03.349 # Background saving error
+1:M 01 Dec 2026 09:43:56.912 # Write error saving DB on disk: No space left on device
+1:M 01 Dec 2026 09:43:57.912 # Background saving error

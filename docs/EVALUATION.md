@@ -14,6 +14,76 @@ This document covers what is measured, how it is measured, the actual results, a
 
 ---
 
+## 0. Incident benchmark: development set vs frozen held-out set
+
+`sentinel benchmark` runs an engine configuration on two sets and scores each **incident**, not each check.
+
+| Set | Path | Scenarios | Notes |
+|---|---|---|---|
+| Development | `eval/scenarios/` (+ `truth.json`) | 12: 11 incidents, 1 healthy | Generated with the rules; used freely for development and ablations |
+| **Held-out** | `eval/heldout/scenarios/` | 12: 9 incidents, 3 healthy | **Frozen.** Never used to tune detection. A test fails if any file changes (`MANIFEST.sha256`). |
+
+### The held-out set
+
+`eval/heldout/build_heldout.py` generates the held-out set, deliberately in a different style from the development set:
+
+- **Formats:** logfmt, epoch-timestamp Go/zap JSON, ECS JSON, RFC 5424 syslog, envoy access logs, klog, MySQL error log, Redis log, Python `logging`, Kafka server log.
+- **Names and dates:** different service names and a different date.
+- **Baseline:** every scenario has a healthy period of at least 17 minutes before onset.
+
+| Kind | Scenarios |
+|---|---|
+| Known failure type, new wording | hs01 MySQL lock waits → pool exhaustion · hs02 Go runtime OOM + CrashLoopBackOff (klog) · hs03 Python cert-verify failure · hs09 node-local-dns "no healthy upstreams" + .NET "No such host" · hs10 geocoder 429 in a JSON body |
+| Ambiguous / multi-service | hs06 bad config push with an unrelated auth network blip · hs07 Kafka broker disk full (disk vs consumer lag) · hs11 Redis RDB write failure (redis vs disk) |
+| Novel, no runbook | hs08 node clock skew → JWT "issued in the future" |
+| Healthy | hs04 noisy batch with retries and a clean deploy · hs05 3× traffic spike · hs12 planned rolling restart |
+
+**Honesty notes on the held-out set**
+
+- It was written by the same developer (an AI coding agent) who builds the detectors, and that developer had read the v0.1 rule file earlier. The wording was taken from realistic error messages, not from the rules, and the scenarios were **frozen before any Phase 2 detector code was written**. Contamination of authorship cannot be ruled out; contamination of tuning is prevented by the freeze.
+- Ground-truth root-cause services are "the service whose logs show the originating fault". Some scenarios accept two names (for example `chronyd` / `node-3`).
+- Development-set onsets come from the generator's timings.
+
+### Metrics
+
+| Metric | Definition |
+|---|---|
+| detection precision / recall | A scenario is *detected* when severity is SEV1–SEV3, i.e. not "no incident" |
+| false-positive rate | Healthy scenarios that were detected |
+| root_cause_top1 / top3 | The true root-cause service is first, or in the first three, of the ranked suspects (over all incidents; a missed incident counts as wrong) |
+| category_top1 | The primary finding's category is correct (incidents with a known category) |
+| novel_calibrated | Novel failures do not get a `confirmed` / `probable` known category |
+| confirmed_wrong | Reports where a `confirmed` category is wrong |
+| ttd | Time to detection: the first flagged abnormal event (`incident.time_window.start`) minus the true onset. Negative means flagged before onset. |
+
+### Baseline: v0.1 rules engine (offline)
+
+Recorded before any Phase 2 change ([`eval/benchmark/baseline-rules.md`](../eval/benchmark/baseline-rules.md)).
+
+| Metric | Development | **Held-out** |
+|---|---|---|
+| detection precision | 100% | 100% |
+| detection recall | 100% | **77.8%** (7/9) |
+| false-positive rate | 0% (0/1) | 0% (0/3) |
+| root-cause top-1 | 72.7% | **22.2%** (2/9) |
+| root-cause top-3 | 72.7% | 33.3% (3/9) |
+| category top-1 | 100% | 42.9% (3/7) |
+| novel calibrated | 100% | 100% |
+| confirmed wrong | 0 | 0 |
+| median time to detection | 0 s | 60 s (5 incidents with a timestamp) |
+
+**Baseline failures on the held-out set**
+
+- **Not detected:**
+  - hs08 (clock skew): the errors are ECS JSON `ERROR` lines the burst detector did not pick up;
+  - hs10 (geocoder 429): the 429 sits inside a JSON body.
+- **Wrong service:**
+  - hs01 and hs06 blame `edge-proxy`, the loudest symptom, instead of `mysql-primary` and `config-service`;
+  - hs02 blames `kubelet` instead of `search-indexer`;
+  - hs03 names the Python logger `payouts.bank_client` as the service.
+- **No time to detection** for hs07 and hs11: their Kafka and Redis timestamp formats are not parsed.
+- **On the development set**, top-1 is 72.7% because the rules attribute pool exhaustion and the DNS outage to the service that *reports* the error (`orders-api`), not the one where it *originates* (`postgres`, `coredns`).
+
 ## 1. Datasets
 
 | Dataset | Path | Size | Origin |

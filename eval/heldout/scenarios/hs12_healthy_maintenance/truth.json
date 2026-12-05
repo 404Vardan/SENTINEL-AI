@@ -1,0 +1,10 @@
+{
+  "id": "hs12_healthy_maintenance",
+  "description": "Healthy: planned rolling restart; graceful shutdowns and readiness flaps. No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (planned restarts)"
+}

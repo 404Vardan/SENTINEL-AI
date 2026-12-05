@@ -1,0 +1,116 @@
+<30>1 2026-12-01T09:00:00.000Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:00:01.790Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:01:09.649Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:01:11.210Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:01:47.489Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:01:48.593Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:02:52.340Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:02:54.076Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:03:39.870Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:03:46.974Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:04:30.101Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:04:34.472Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:05:11.784Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:05:17.071Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:06:00.042Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:06:07.676Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:06:32.767Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:06:34.052Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:07:09.826Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:07:11.792Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:08:04.011Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:08:07.960Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:09:20.406Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:09:27.539Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:10:07.401Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:10:12.617Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:10:48.041Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:10:56.398Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:11:29.607Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:11:36.870Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:12:38.565Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:12:41.428Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:13:25.443Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:13:30.525Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:14:39.861Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:14:41.148Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:15:32.970Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:15:33.986Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:16:19.955Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:16:28.168Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:17:08.416Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:17:15.661Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:18:04.773Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:18:12.652Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:19:18.857Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:19:25.972Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:20:09.911Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:20:14.017Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:21:17.653Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:21:18.920Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:22:21.468Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:22:24.435Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:23:00.000Z node-3 chronyd 612 - - Can't synchronise: no selectable sources
+<28>1 2026-12-01T09:23:30.000Z node-3 chronyd 612 - - System clock wrong by 309.672157 seconds, adjustment started
+<30>1 2026-12-01T09:23:40.933Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:23:46.063Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:24:41.326Z node-3 chronyd 612 - - System clock wrong by 288.985151 seconds, adjustment started
+<30>1 2026-12-01T09:24:48.149Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:24:52.682Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:25:54.512Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:25:58.292Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:26:08.611Z node-3 chronyd 612 - - System clock wrong by 280.777037 seconds, adjustment started
+<30>1 2026-12-01T09:26:29.757Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:26:38.399Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:27:17.980Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:27:25.938Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:27:30.615Z node-3 chronyd 612 - - System clock wrong by 290.520720 seconds, adjustment started
+<30>1 2026-12-01T09:28:02.809Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:28:08.581Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:28:51.151Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:28:54.097Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:29:09.039Z node-3 chronyd 612 - - System clock wrong by 325.550283 seconds, adjustment started
+<30>1 2026-12-01T09:30:07.769Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:30:09.155Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:30:39.830Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:30:45.346Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:30:48.040Z node-3 chronyd 612 - - System clock wrong by 282.950929 seconds, adjustment started
+<30>1 2026-12-01T09:31:23.457Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:31:28.089Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:31:53.736Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:31:54.847Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:32:25.484Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:32:27.197Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:32:30.141Z node-3 chronyd 612 - - System clock wrong by 283.888576 seconds, adjustment started
+<30>1 2026-12-01T09:33:18.163Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:33:20.778Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:34:23.184Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<28>1 2026-12-01T09:34:28.318Z node-3 chronyd 612 - - System clock wrong by 282.952912 seconds, adjustment started
+<30>1 2026-12-01T09:34:28.339Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:35:05.967Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:35:14.701Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:36:11.664Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<28>1 2026-12-01T09:36:15.714Z node-3 chronyd 612 - - System clock wrong by 329.080341 seconds, adjustment started
+<30>1 2026-12-01T09:36:18.186Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:37:30.795Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:37:36.449Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:37:51.409Z node-3 chronyd 612 - - System clock wrong by 295.256131 seconds, adjustment started
+<30>1 2026-12-01T09:38:06.357Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:38:12.379Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:38:56.676Z node-3 chronyd 612 - - System clock wrong by 302.675733 seconds, adjustment started
+<30>1 2026-12-01T09:39:05.524Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:39:14.053Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:39:38.250Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:39:44.917Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:40:18.926Z node-3 chronyd 612 - - System clock wrong by 281.507152 seconds, adjustment started
+<30>1 2026-12-01T09:40:21.194Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:40:24.198Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:41:34.873Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:41:36.556Z node-3 systemd 1 - - Started Daily apt download activities.
+<28>1 2026-12-01T09:42:15.422Z node-3 chronyd 612 - - System clock wrong by 320.080695 seconds, adjustment started
+<30>1 2026-12-01T09:42:20.772Z node-3 chronyd 612 - - Selected source 10.0.0.2 (ntp.internal)
+<30>1 2026-12-01T09:42:27.882Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:43:36.386Z node-3 chronyd 612 - - Selected source 10.0.0.4 (ntp.internal)
+<30>1 2026-12-01T09:43:44.718Z node-3 systemd 1 - - Started Daily apt download activities.
+<30>1 2026-12-01T09:44:07.812Z node-3 chronyd 612 - - Selected source 10.0.0.3 (ntp.internal)
+<30>1 2026-12-01T09:44:16.418Z node-3 systemd 1 - - Started Daily apt download activities.
