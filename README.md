@@ -238,7 +238,7 @@ Offline results ([`eval/report.md`](eval/report.md)) are **100% on every metric 
 
 ## Tests
 
-To run the engine suite, use `make test`, or `cd engine && ruff check . && pytest -q`. It has 42 tests:
+To run the engine suite, use `make test`, or `cd engine && ruff check . && pytest -q`. It has 44 tests:
 
 - schema contract;
 - dataset integrity;

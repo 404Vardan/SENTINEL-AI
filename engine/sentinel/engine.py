@@ -34,7 +34,9 @@ PHASE_KEYWORDS = [
 ]
 HIGH_RISK = re.compile(
     r"(?i)\brm\s+-|\bdelete\b|\bdrop\b|\btruncate\b|\bpg_terminate_backend\b|\bmkfs\b|\bdd\s+if=|"
-    r"\bkill\b|--force\b|\bflushall\b|\bcurl\b[^|]*\|\s*(ba)?sh\b|\bdel\b")
+    r"\bkill\b|--force\b|\bflushall\b|\bdel\b|"
+    # download-and-execute: piped into a shell, or saved and then run
+    r"\b(curl|wget)\b[^|\n]*\|\s*(sudo\s+)?(ba|z)?sh\b|\b(curl|wget)\b.*(&&|;)\s*(sudo\s+)?((ba|z)?sh|chmod)\b")
 MEDIUM_RISK = re.compile(
     r"(?i)\brollout\s+(restart|undo|pause)\b|\bscale\b|\bset\s+resources\b|\bCONFIG\s+SET\b|\brestart\b|"
     r"\bcmctl\s+renew\b|\bcrictl\s+rmi\b|\bresize|\bapply\b|\bpatch\b|\bedit\b")
