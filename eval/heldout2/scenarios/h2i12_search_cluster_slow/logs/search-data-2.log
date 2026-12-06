@@ -1,0 +1,204 @@
+[2027-01-14T16:00:00,000][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:00:24,673][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:00:50,107][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:01:13,094][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:01:34,773][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:01:55,178][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:02:18,448][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:02:46,286][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:03:11,685][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:03:30,309][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:03:47,583][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:04:12,135][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:04:29,049][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:04:44,994][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:05:00,278][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:05:15,678][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:05:31,791][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:05:52,082][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:06:15,218][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:06:43,601][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:07:00,042][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:07:29,996][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:07:51,813][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:08:19,955][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:08:47,795][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:09:04,256][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:09:30,980][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:09:51,093][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:10:08,892][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:10:30,513][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:10:59,590][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:11:27,768][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:11:56,632][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:12:23,317][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:12:41,872][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:13:09,363][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:13:25,344][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:13:46,732][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:14:07,722][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:14:31,652][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:14:47,873][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:15:14,812][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:15:35,955][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:16:01,640][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:16:28,196][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:16:44,708][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:17:06,033][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:17:22,634][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:17:48,073][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:18:09,995][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:18:29,411][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:18:55,337][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:19:15,012][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:19:39,311][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:20:00,574][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:20:19,752][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:20:45,168][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:21:11,846][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:21:40,950][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:22:03,125][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:22:27,497][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:22:47,486][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:23:08,482][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:23:37,331][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:23:53,424][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:24:00,000][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7329] overhead, spent [18s] collecting in the last [26s]
+[2027-01-14T16:24:08,554][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5755] overhead, spent [11s] collecting in the last [30s]
+[2027-01-14T16:24:20,686][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2197] overhead, spent [18s] collecting in the last [22s]
+[2027-01-14T16:24:20,802][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:24:29,732][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1643] overhead, spent [19s] collecting in the last [21s]
+[2027-01-14T16:24:44,124][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4257] overhead, spent [12s] collecting in the last [21s]
+[2027-01-14T16:24:44,414][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:24:57,885][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3362] overhead, spent [8s] collecting in the last [29s]
+[2027-01-14T16:25:04,594][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:25:06,068][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8586] overhead, spent [15s] collecting in the last [29s]
+[2027-01-14T16:25:20,788][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6744] overhead, spent [11s] collecting in the last [20s]
+[2027-01-14T16:25:24,453][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:25:34,244][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7414] overhead, spent [14s] collecting in the last [28s]
+[2027-01-14T16:25:40,810][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4070] overhead, spent [10s] collecting in the last [23s]
+[2027-01-14T16:25:53,052][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:25:55,410][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8376] overhead, spent [20s] collecting in the last [21s]
+[2027-01-14T16:26:08,051][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2450] overhead, spent [8s] collecting in the last [28s]
+[2027-01-14T16:26:09,653][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:26:18,566][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5303] overhead, spent [12s] collecting in the last [25s]
+[2027-01-14T16:26:26,222][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:26:26,842][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1565] overhead, spent [16s] collecting in the last [24s]
+[2027-01-14T16:26:39,086][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7908] overhead, spent [18s] collecting in the last [21s]
+[2027-01-14T16:26:46,937][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3617] overhead, spent [9s] collecting in the last [30s]
+[2027-01-14T16:26:48,441][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:26:54,116][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5382] overhead, spent [12s] collecting in the last [26s]
+[2027-01-14T16:27:05,453][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7167] overhead, spent [14s] collecting in the last [21s]
+[2027-01-14T16:27:08,170][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:27:16,062][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1999] overhead, spent [13s] collecting in the last [27s]
+[2027-01-14T16:27:24,590][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:27:26,077][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2703] overhead, spent [13s] collecting in the last [20s]
+[2027-01-14T16:27:40,833][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7964] overhead, spent [12s] collecting in the last [23s]
+[2027-01-14T16:27:47,629][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:27:50,281][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2017] overhead, spent [14s] collecting in the last [20s]
+[2027-01-14T16:27:58,747][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5535] overhead, spent [8s] collecting in the last [26s]
+[2027-01-14T16:28:05,483][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:28:13,558][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6615] overhead, spent [20s] collecting in the last [21s]
+[2027-01-14T16:28:22,184][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8073] overhead, spent [13s] collecting in the last [26s]
+[2027-01-14T16:28:28,728][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:28:29,202][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4255] overhead, spent [9s] collecting in the last [20s]
+[2027-01-14T16:28:41,077][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1496] overhead, spent [12s] collecting in the last [23s]
+[2027-01-14T16:28:50,958][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:28:51,113][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3364] overhead, spent [13s] collecting in the last [27s]
+[2027-01-14T16:28:58,912][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8402] overhead, spent [19s] collecting in the last [24s]
+[2027-01-14T16:29:09,584][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2881] overhead, spent [15s] collecting in the last [30s]
+[2027-01-14T16:29:19,778][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4623] overhead, spent [17s] collecting in the last [25s]
+[2027-01-14T16:29:20,845][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:29:32,904][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3070] overhead, spent [15s] collecting in the last [29s]
+[2027-01-14T16:29:41,010][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:29:43,482][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6824] overhead, spent [14s] collecting in the last [21s]
+[2027-01-14T16:29:56,262][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6311] overhead, spent [17s] collecting in the last [27s]
+[2027-01-14T16:30:05,832][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4544] overhead, spent [10s] collecting in the last [22s]
+[2027-01-14T16:30:07,844][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:30:18,607][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4996] overhead, spent [10s] collecting in the last [23s]
+[2027-01-14T16:30:24,830][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7400] overhead, spent [11s] collecting in the last [21s]
+[2027-01-14T16:30:30,252][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:30:32,256][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3146] overhead, spent [8s] collecting in the last [24s]
+[2027-01-14T16:30:44,353][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2592] overhead, spent [20s] collecting in the last [20s]
+[2027-01-14T16:30:54,315][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:30:58,278][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7437] overhead, spent [12s] collecting in the last [24s]
+[2027-01-14T16:31:12,203][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6074] overhead, spent [15s] collecting in the last [29s]
+[2027-01-14T16:31:17,891][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:31:27,123][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6483] overhead, spent [20s] collecting in the last [20s]
+[2027-01-14T16:31:34,354][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8726] overhead, spent [16s] collecting in the last [22s]
+[2027-01-14T16:31:40,144][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:31:47,199][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2042] overhead, spent [12s] collecting in the last [26s]
+[2027-01-14T16:31:55,967][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:31:59,738][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1514] overhead, spent [15s] collecting in the last [22s]
+[2027-01-14T16:32:07,543][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1207] overhead, spent [20s] collecting in the last [26s]
+[2027-01-14T16:32:13,351][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:32:15,545][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4435] overhead, spent [9s] collecting in the last [25s]
+[2027-01-14T16:32:26,511][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5496] overhead, spent [12s] collecting in the last [21s]
+[2027-01-14T16:32:37,811][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:32:40,072][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5233] overhead, spent [19s] collecting in the last [22s]
+[2027-01-14T16:32:50,856][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3138] overhead, spent [18s] collecting in the last [30s]
+[2027-01-14T16:32:59,484][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:33:02,615][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4016] overhead, spent [11s] collecting in the last [23s]
+[2027-01-14T16:33:10,606][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5539] overhead, spent [15s] collecting in the last [25s]
+[2027-01-14T16:33:16,869][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:33:19,197][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3438] overhead, spent [11s] collecting in the last [22s]
+[2027-01-14T16:33:27,870][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6121] overhead, spent [17s] collecting in the last [25s]
+[2027-01-14T16:33:33,265][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:33:36,495][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2105] overhead, spent [14s] collecting in the last [20s]
+[2027-01-14T16:33:45,163][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5810] overhead, spent [12s] collecting in the last [30s]
+[2027-01-14T16:33:50,489][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:33:57,077][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4916] overhead, spent [19s] collecting in the last [22s]
+[2027-01-14T16:34:03,971][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3148] overhead, spent [12s] collecting in the last [22s]
+[2027-01-14T16:34:15,082][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:34:16,212][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7405] overhead, spent [12s] collecting in the last [20s]
+[2027-01-14T16:34:30,587][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3384] overhead, spent [20s] collecting in the last [20s]
+[2027-01-14T16:34:31,467][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:34:42,813][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4859] overhead, spent [8s] collecting in the last [20s]
+[2027-01-14T16:34:52,356][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3223] overhead, spent [10s] collecting in the last [22s]
+[2027-01-14T16:34:58,255][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:35:02,670][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2325] overhead, spent [14s] collecting in the last [27s]
+[2027-01-14T16:35:09,939][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5007] overhead, spent [10s] collecting in the last [23s]
+[2027-01-14T16:35:16,942][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6749] overhead, spent [16s] collecting in the last [22s]
+[2027-01-14T16:35:23,023][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3636] overhead, spent [9s] collecting in the last [22s]
+[2027-01-14T16:35:27,000][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:35:31,821][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1929] overhead, spent [20s] collecting in the last [30s]
+[2027-01-14T16:35:41,066][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7232] overhead, spent [13s] collecting in the last [22s]
+[2027-01-14T16:35:50,486][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5513] overhead, spent [17s] collecting in the last [24s]
+[2027-01-14T16:35:55,056][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:35:58,457][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8560] overhead, spent [14s] collecting in the last [21s]
+[2027-01-14T16:36:04,752][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8480] overhead, spent [13s] collecting in the last [21s]
+[2027-01-14T16:36:11,561][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8534] overhead, spent [13s] collecting in the last [23s]
+[2027-01-14T16:36:15,690][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:36:23,468][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7682] overhead, spent [12s] collecting in the last [30s]
+[2027-01-14T16:36:32,257][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8521] overhead, spent [8s] collecting in the last [26s]
+[2027-01-14T16:36:33,250][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:36:46,123][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6000] overhead, spent [13s] collecting in the last [26s]
+[2027-01-14T16:36:54,214][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2680] overhead, spent [16s] collecting in the last [21s]
+[2027-01-14T16:36:58,060][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:37:02,610][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6937] overhead, spent [17s] collecting in the last [28s]
+[2027-01-14T16:37:13,161][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6021] overhead, spent [17s] collecting in the last [24s]
+[2027-01-14T16:37:21,244][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6374] overhead, spent [10s] collecting in the last [29s]
+[2027-01-14T16:37:27,739][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:37:33,368][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3255] overhead, spent [15s] collecting in the last [21s]
+[2027-01-14T16:37:45,182][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8025] overhead, spent [16s] collecting in the last [21s]
+[2027-01-14T16:37:47,483][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:37:58,792][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2124] overhead, spent [13s] collecting in the last [26s]
+[2027-01-14T16:38:05,405][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:38:08,173][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][3918] overhead, spent [10s] collecting in the last [21s]
+[2027-01-14T16:38:20,945][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1743] overhead, spent [8s] collecting in the last [28s]
+[2027-01-14T16:38:33,725][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1795] overhead, spent [18s] collecting in the last [21s]
+[2027-01-14T16:38:34,734][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:38:39,846][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][1218] overhead, spent [17s] collecting in the last [30s]
+[2027-01-14T16:38:46,352][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][8205] overhead, spent [9s] collecting in the last [28s]
+[2027-01-14T16:38:52,499][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][4168] overhead, spent [19s] collecting in the last [29s]
+[2027-01-14T16:38:53,907][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:38:59,003][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5596] overhead, spent [8s] collecting in the last [28s]
+[2027-01-14T16:39:12,874][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][5915] overhead, spent [16s] collecting in the last [23s]
+[2027-01-14T16:39:16,749][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:39:19,841][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2785] overhead, spent [14s] collecting in the last [26s]
+[2027-01-14T16:39:29,285][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][2895] overhead, spent [13s] collecting in the last [25s]
+[2027-01-14T16:39:34,804][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:39:39,959][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6388] overhead, spent [13s] collecting in the last [24s]
+[2027-01-14T16:39:46,234][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][6437] overhead, spent [13s] collecting in the last [26s]
+[2027-01-14T16:39:53,732][INFO ][o.e.c.r.a.DiskThresholdMonitor] [search-data-2] low disk watermark not exceeded
+[2027-01-14T16:39:55,332][WARN ][o.e.m.j.JvmGcMonitorService] [search-data-2] [gc][7781] overhead, spent [13s] collecting in the last [27s]

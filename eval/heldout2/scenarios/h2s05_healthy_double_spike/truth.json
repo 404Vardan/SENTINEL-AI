@@ -1,0 +1,10 @@
+{
+  "id": "h2s05_healthy_double_spike",
+  "description": "Healthy: two short marketing pushes (3x for 4 minutes each). Proportional 4xx noise and slow-request warnings. No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (repeated volume spikes)"
+}

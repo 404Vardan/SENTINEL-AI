@@ -1,0 +1,15 @@
+{
+  "id": "h2i07_recommender_memory_leak",
+  "description": "Memory leak: recommender heap grows from minute 16, GC pressure warnings, then the Go runtime runs out of memory and the pod restarts repeatedly; the gateway sees 502s. Root: recommender.",
+  "incident": true,
+  "onset": "2027-01-14T16:16:00.000Z",
+  "root_cause_services": [
+    "recommender"
+  ],
+  "root_cause_category": "oom_kill",
+  "affected_services": [
+    "recommender",
+    "api-gateway"
+  ],
+  "kind": "known-type, gradual onset"
+}

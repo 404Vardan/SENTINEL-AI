@@ -1,0 +1,15 @@
+{
+  "id": "h2i09_internal_cert_expired",
+  "description": "TLS: the internal certificate of the 'stockkeeper' service expires at minute 20; its callers fail the TLS handshake. Root: stockkeeper (its certificate).",
+  "incident": true,
+  "onset": "2027-01-14T16:20:00.000Z",
+  "root_cause_services": [
+    "stockkeeper"
+  ],
+  "root_cause_category": "tls_certificate_expired",
+  "affected_services": [
+    "basket",
+    "stockkeeper"
+  ],
+  "kind": "ambiguous (fault visible only in callers)"
+}

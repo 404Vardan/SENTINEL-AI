@@ -104,7 +104,7 @@ def benchmark(
     out: Annotated[Path | None, typer.Option(help="Write a Markdown report here")] = None,
     json_out: Annotated[Path | None, typer.Option(help="Write metrics JSON here")] = None,
     analyzers: Annotated[str, typer.Option(help="Comma-separated analyzers to compare")] = "rules,behavioral",
-    sets: Annotated[str, typer.Option(help="development, held-out or both (comma-separated)")] = "development,held-out",
+    sets: Annotated[str, typer.Option(help="development, held-out, held-out-2 (comma-separated)")] = "development,held-out,held-out-2",
 ):
     """Incident-level benchmark on the development set and the frozen held-out set (offline): detection
     precision/recall, false positives on healthy logs, root-cause top-1/top-3, time to detection, calibration."""
@@ -114,7 +114,8 @@ def benchmark(
 
     s = get_settings()
     rb = runbooks or s.runbook_dir
-    all_sets = {"development": s.scenarios_dir, "held-out": s.scenarios_dir.parent / "heldout" / "scenarios"}
+    all_sets = {"development": s.scenarios_dir, "held-out": s.scenarios_dir.parent / "heldout" / "scenarios",
+                "held-out-2": s.scenarios_dir.parent / "heldout2" / "scenarios"}
     chosen = {x.strip() for x in sets.split(",")}
     sets = {k: v for k, v in all_sets.items() if k in chosen}
     results = {}

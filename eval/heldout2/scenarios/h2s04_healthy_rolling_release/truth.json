@@ -1,0 +1,10 @@
+{
+  "id": "h2s04_healthy_rolling_release",
+  "description": "Healthy: a rolling release at minute 22. New INFO start-up lines appear once per pod; no errors follow.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (release, informational only)"
+}

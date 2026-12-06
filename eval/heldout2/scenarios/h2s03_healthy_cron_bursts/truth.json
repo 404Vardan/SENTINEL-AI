@@ -1,0 +1,10 @@
+{
+  "id": "h2s03_healthy_cron_bursts",
+  "description": "Healthy: a reconciliation cron runs every 5 minutes from the start and logs a burst of work, including a few retry warnings, each time. Same pattern throughout. No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (periodic bursts)"
+}

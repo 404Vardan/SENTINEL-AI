@@ -1,0 +1,10 @@
+{
+  "id": "h2s02_healthy_daily_ramp",
+  "description": "Healthy: morning ramp, traffic grows steadily to about 3x over the window with a constant error ratio.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (gradual volume ramp)"
+}

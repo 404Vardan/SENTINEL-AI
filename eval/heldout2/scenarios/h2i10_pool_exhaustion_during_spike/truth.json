@@ -1,0 +1,15 @@
+{
+  "id": "h2i10_pool_exhaustion_during_spike",
+  "description": "Incident during a spike: traffic triples at minute 14 (healthy so far); at minute 22 the primary database starts refusing new connections and the API's pool is exhausted. Root: pg-main. A fix that ignores volume changes wholesale would miss this.",
+  "incident": true,
+  "onset": "2027-01-14T16:22:00.000Z",
+  "root_cause_services": [
+    "pg-main"
+  ],
+  "root_cause_category": "db_connection_pool_exhaustion",
+  "affected_services": [
+    "pg-main",
+    "orderbook-api"
+  ],
+  "kind": "ambiguous (incident during a volume spike)"
+}

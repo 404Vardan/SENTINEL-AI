@@ -1,0 +1,15 @@
+{
+  "id": "h2i06_bad_release_orderbook",
+  "description": "Bad release: orderbook 7.3.0 rolls out at minute 21 and every order write throws; the gateway returns 500s. Root: orderbook.",
+  "incident": true,
+  "onset": "2027-01-14T16:21:00.000Z",
+  "root_cause_services": [
+    "orderbook"
+  ],
+  "root_cause_category": "bad_deployment",
+  "affected_services": [
+    "orderbook",
+    "api-gateway"
+  ],
+  "kind": "known-type, new wording"
+}

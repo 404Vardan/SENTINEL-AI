@@ -1,0 +1,15 @@
+{
+  "id": "h2i08_replica_disk_full",
+  "description": "Disk full: the reporting database replica's volume fills at minute 23; replication stops and the reporting service's queries fail. Root: pg-replica.",
+  "incident": true,
+  "onset": "2027-01-14T16:23:00.000Z",
+  "root_cause_services": [
+    "pg-replica"
+  ],
+  "root_cause_category": "disk_full",
+  "affected_services": [
+    "pg-replica",
+    "reporting"
+  ],
+  "kind": "known-type, new wording"
+}

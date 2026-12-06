@@ -1,0 +1,10 @@
+{
+  "id": "h2s01_healthy_flash_sale",
+  "description": "Healthy: a flash sale multiplies traffic by 4 for 12 minutes. Error and warning counts rise in proportion to traffic (same ratio as before). No incident.",
+  "incident": false,
+  "onset": null,
+  "root_cause_services": [],
+  "root_cause_category": null,
+  "affected_services": [],
+  "kind": "healthy (volume spike, proportional errors)"
+}

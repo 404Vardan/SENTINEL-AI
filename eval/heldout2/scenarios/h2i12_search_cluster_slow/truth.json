@@ -1,0 +1,16 @@
+{
+  "id": "h2i12_search_cluster_slow",
+  "description": "Dependency slowdown: the search cluster's node 'search-data-2' starts long GC pauses at minute 24; the catalog service times out calling it and the gateway returns 504s. Root: search-data-2.",
+  "incident": true,
+  "onset": "2027-01-14T16:24:00.000Z",
+  "root_cause_services": [
+    "search-data-2"
+  ],
+  "root_cause_category": "novel",
+  "affected_services": [
+    "search-data-2",
+    "catalog",
+    "api-gateway"
+  ],
+  "kind": "ambiguous (slow dependency, no runbook)"
+}

@@ -1,0 +1,1018 @@
+{"level":"info","ts":1799942400.0,"caller":"recommender/svc.go:270","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942402.221,"caller":"recommender/svc.go:47","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942404.138,"caller":"recommender/svc.go:225","msg":"feature store slow","took_ms":700}
+{"level":"debug","ts":1799942406.295,"caller":"recommender/svc.go:128","msg":"model weights cached"}
+{"level":"info","ts":1799942407.203,"caller":"recommender/svc.go:282","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942408.855,"caller":"recommender/svc.go:28","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942411.055,"caller":"recommender/svc.go:202","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942412.296,"caller":"recommender/svc.go:346","msg":"model weights cached"}
+{"level":"debug","ts":1799942413.445,"caller":"recommender/svc.go:364","msg":"model weights cached"}
+{"level":"info","ts":1799942414.262,"caller":"recommender/svc.go:116","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942416.166,"caller":"recommender/svc.go:71","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942417.776,"caller":"recommender/svc.go:225","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942419.585,"caller":"recommender/svc.go:388","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942421.108,"caller":"recommender/svc.go:100","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942422.163,"caller":"recommender/svc.go:56","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942424.336,"caller":"recommender/svc.go:65","msg":"model weights cached"}
+{"level":"info","ts":1799942426.273,"caller":"recommender/svc.go:172","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942427.139,"caller":"recommender/svc.go:230","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942428.353,"caller":"recommender/svc.go:279","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942430.445,"caller":"recommender/svc.go:98","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942431.815,"caller":"recommender/svc.go:46","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942433.453,"caller":"recommender/svc.go:83","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942435.152,"caller":"recommender/svc.go:250","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942436.577,"caller":"recommender/svc.go:92","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942438.903,"caller":"recommender/svc.go:340","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942440.823,"caller":"recommender/svc.go:383","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942442.576,"caller":"recommender/svc.go:60","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942444.991,"caller":"recommender/svc.go:309","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942446.768,"caller":"recommender/svc.go:59","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942449.215,"caller":"recommender/svc.go:169","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942450.884,"caller":"recommender/svc.go:274","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942453.294,"caller":"recommender/svc.go:150","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942454.639,"caller":"recommender/svc.go:370","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942456.033,"caller":"recommender/svc.go:128","msg":"model weights cached"}
+{"level":"info","ts":1799942457.84,"caller":"recommender/svc.go:22","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942458.778,"caller":"recommender/svc.go:26","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942460.072,"caller":"recommender/svc.go:25","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942461.445,"caller":"recommender/svc.go:137","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942463.45,"caller":"recommender/svc.go:111","msg":"model weights cached"}
+{"level":"info","ts":1799942465.719,"caller":"recommender/svc.go:169","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942466.807,"caller":"recommender/svc.go:42","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942467.65,"caller":"recommender/svc.go:53","msg":"model weights cached"}
+{"level":"info","ts":1799942468.714,"caller":"recommender/svc.go:22","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942470.061,"caller":"recommender/svc.go:146","msg":"model weights cached"}
+{"level":"info","ts":1799942471.576,"caller":"recommender/svc.go:42","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942473.442,"caller":"recommender/svc.go:324","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942474.817,"caller":"recommender/svc.go:255","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942477.016,"caller":"recommender/svc.go:180","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942478.03,"caller":"recommender/svc.go:55","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942480.299,"caller":"recommender/svc.go:360","msg":"model weights cached"}
+{"level":"info","ts":1799942482.506,"caller":"recommender/svc.go:379","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942484.899,"caller":"recommender/svc.go:324","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942487.099,"caller":"recommender/svc.go:85","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942488.455,"caller":"recommender/svc.go:236","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942490.62,"caller":"recommender/svc.go:393","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942491.631,"caller":"recommender/svc.go:351","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942492.795,"caller":"recommender/svc.go:289","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942494.459,"caller":"recommender/svc.go:193","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942496.937,"caller":"recommender/svc.go:336","msg":"model weights cached"}
+{"level":"info","ts":1799942499.12,"caller":"recommender/svc.go:205","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942499.964,"caller":"recommender/svc.go:184","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942501.277,"caller":"recommender/svc.go:327","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942503.774,"caller":"recommender/svc.go:218","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942505.48,"caller":"recommender/svc.go:259","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942507.668,"caller":"recommender/svc.go:220","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942509.408,"caller":"recommender/svc.go:247","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942511.896,"caller":"recommender/svc.go:113","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942513.789,"caller":"recommender/svc.go:21","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942515.625,"caller":"recommender/svc.go:66","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942517.014,"caller":"recommender/svc.go:193","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942518.923,"caller":"recommender/svc.go:78","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942519.845,"caller":"recommender/svc.go:337","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942521.558,"caller":"recommender/svc.go:173","msg":"model weights cached"}
+{"level":"info","ts":1799942522.93,"caller":"recommender/svc.go:196","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942525.077,"caller":"recommender/svc.go:130","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942526.393,"caller":"recommender/svc.go:168","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942528.739,"caller":"recommender/svc.go:159","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942530.61,"caller":"recommender/svc.go:376","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942532.515,"caller":"recommender/svc.go:37","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942534.993,"caller":"recommender/svc.go:28","msg":"served recommendation","took_ms":21}
+{"level":"error","ts":1799942536.168,"caller":"recommender/svc.go:207","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799942538.27,"caller":"recommender/svc.go:265","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942539.7,"caller":"recommender/svc.go:275","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942541.384,"caller":"recommender/svc.go:362","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942542.87,"caller":"recommender/svc.go:46","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942545.231,"caller":"recommender/svc.go:292","msg":"model weights cached"}
+{"level":"info","ts":1799942547.375,"caller":"recommender/svc.go:281","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942549.491,"caller":"recommender/svc.go:216","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942551.081,"caller":"recommender/svc.go:306","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942552.556,"caller":"recommender/svc.go:207","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942553.825,"caller":"recommender/svc.go:287","msg":"model weights cached"}
+{"level":"info","ts":1799942555.19,"caller":"recommender/svc.go:94","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942556.026,"caller":"recommender/svc.go:338","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799942557.764,"caller":"recommender/svc.go:75","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942559.092,"caller":"recommender/svc.go:121","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942560.631,"caller":"recommender/svc.go:348","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942562.626,"caller":"recommender/svc.go:77","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799942563.513,"caller":"recommender/svc.go:115","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942565.58,"caller":"recommender/svc.go:173","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942567.573,"caller":"recommender/svc.go:80","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942568.537,"caller":"recommender/svc.go:74","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942570.691,"caller":"recommender/svc.go:132","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942572.682,"caller":"recommender/svc.go:155","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942573.748,"caller":"recommender/svc.go:280","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942574.709,"caller":"recommender/svc.go:363","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942576.817,"caller":"recommender/svc.go:195","msg":"model weights cached"}
+{"level":"info","ts":1799942579.018,"caller":"recommender/svc.go:281","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942580.009,"caller":"recommender/svc.go:61","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942581.562,"caller":"recommender/svc.go:223","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942582.498,"caller":"recommender/svc.go:162","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942583.698,"caller":"recommender/svc.go:208","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942584.74,"caller":"recommender/svc.go:131","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942586.976,"caller":"recommender/svc.go:165","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942588.054,"caller":"recommender/svc.go:100","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942589.278,"caller":"recommender/svc.go:73","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942591.665,"caller":"recommender/svc.go:37","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942593.538,"caller":"recommender/svc.go:304","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942595.588,"caller":"recommender/svc.go:101","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942597.697,"caller":"recommender/svc.go:128","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942599.053,"caller":"recommender/svc.go:89","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942601.275,"caller":"recommender/svc.go:120","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942603.013,"caller":"recommender/svc.go:339","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942603.959,"caller":"recommender/svc.go:282","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942606.071,"caller":"recommender/svc.go:154","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942608.313,"caller":"recommender/svc.go:292","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942609.349,"caller":"recommender/svc.go:41","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942611.362,"caller":"recommender/svc.go:247","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942613.234,"caller":"recommender/svc.go:363","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942615.327,"caller":"recommender/svc.go:226","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942617.417,"caller":"recommender/svc.go:321","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942619.01,"caller":"recommender/svc.go:106","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942621.407,"caller":"recommender/svc.go:184","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942622.829,"caller":"recommender/svc.go:170","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942623.821,"caller":"recommender/svc.go:107","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942624.693,"caller":"recommender/svc.go:357","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942627.07,"caller":"recommender/svc.go:198","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942629.066,"caller":"recommender/svc.go:167","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942631.246,"caller":"recommender/svc.go:312","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942633.305,"caller":"recommender/svc.go:393","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942635.104,"caller":"recommender/svc.go:364","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942637.506,"caller":"recommender/svc.go:194","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942638.94,"caller":"recommender/svc.go:268","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942640.317,"caller":"recommender/svc.go:52","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942641.726,"caller":"recommender/svc.go:241","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942643.636,"caller":"recommender/svc.go:395","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942645.564,"caller":"recommender/svc.go:106","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942647.645,"caller":"recommender/svc.go:62","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942649.15,"caller":"recommender/svc.go:341","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942651.045,"caller":"recommender/svc.go:191","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942653.366,"caller":"recommender/svc.go:307","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942654.204,"caller":"recommender/svc.go:118","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942655.633,"caller":"recommender/svc.go:101","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942656.88,"caller":"recommender/svc.go:48","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942658.948,"caller":"recommender/svc.go:216","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942660.822,"caller":"recommender/svc.go:208","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942662.047,"caller":"recommender/svc.go:70","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942663.936,"caller":"recommender/svc.go:249","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942664.974,"caller":"recommender/svc.go:370","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942667.094,"caller":"recommender/svc.go:399","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942669.15,"caller":"recommender/svc.go:345","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942670.988,"caller":"recommender/svc.go:310","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942672.351,"caller":"recommender/svc.go:240","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942674.247,"caller":"recommender/svc.go:64","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942676.07,"caller":"recommender/svc.go:125","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942678.264,"caller":"recommender/svc.go:216","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942679.457,"caller":"recommender/svc.go:248","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942681.72,"caller":"recommender/svc.go:81","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942682.903,"caller":"recommender/svc.go:154","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942683.852,"caller":"recommender/svc.go:165","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942684.758,"caller":"recommender/svc.go:130","msg":"model weights cached"}
+{"level":"info","ts":1799942686.066,"caller":"recommender/svc.go:295","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942688.43,"caller":"recommender/svc.go:373","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942690.252,"caller":"recommender/svc.go:305","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942691.567,"caller":"recommender/svc.go:133","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942693.635,"caller":"recommender/svc.go:357","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942694.923,"caller":"recommender/svc.go:84","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942696.488,"caller":"recommender/svc.go:204","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942697.827,"caller":"recommender/svc.go:203","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942698.99,"caller":"recommender/svc.go:325","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942700.11,"caller":"recommender/svc.go:183","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942701.088,"caller":"recommender/svc.go:108","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942702.444,"caller":"recommender/svc.go:100","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942704.156,"caller":"recommender/svc.go:21","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942705.597,"caller":"recommender/svc.go:179","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942707.881,"caller":"recommender/svc.go:340","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942709.019,"caller":"recommender/svc.go:112","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942710.43,"caller":"recommender/svc.go:151","msg":"model weights cached"}
+{"level":"info","ts":1799942711.64,"caller":"recommender/svc.go:317","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942713.547,"caller":"recommender/svc.go:295","msg":"model weights cached"}
+{"level":"info","ts":1799942714.595,"caller":"recommender/svc.go:261","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942715.534,"caller":"recommender/svc.go:95","msg":"model weights cached"}
+{"level":"info","ts":1799942718.004,"caller":"recommender/svc.go:34","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942720.326,"caller":"recommender/svc.go:182","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942722.521,"caller":"recommender/svc.go:319","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942723.452,"caller":"recommender/svc.go:89","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942724.881,"caller":"recommender/svc.go:90","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942726.614,"caller":"recommender/svc.go:274","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942727.564,"caller":"recommender/svc.go:286","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942728.795,"caller":"recommender/svc.go:393","msg":"model weights cached"}
+{"level":"warn","ts":1799942730.299,"caller":"recommender/svc.go:326","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942732.739,"caller":"recommender/svc.go:216","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942734.539,"caller":"recommender/svc.go:125","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942736.498,"caller":"recommender/svc.go:334","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942738.695,"caller":"recommender/svc.go:152","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942739.567,"caller":"recommender/svc.go:377","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942740.896,"caller":"recommender/svc.go:156","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942743.349,"caller":"recommender/svc.go:175","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942745.494,"caller":"recommender/svc.go:278","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942747.712,"caller":"recommender/svc.go:188","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942750.0,"caller":"recommender/svc.go:23","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942751.598,"caller":"recommender/svc.go:228","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942753.453,"caller":"recommender/svc.go:376","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942755.271,"caller":"recommender/svc.go:85","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942756.926,"caller":"recommender/svc.go:344","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942759.076,"caller":"recommender/svc.go:381","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942760.23,"caller":"recommender/svc.go:263","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942761.333,"caller":"recommender/svc.go:373","msg":"model weights cached"}
+{"level":"info","ts":1799942762.623,"caller":"recommender/svc.go:76","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942764.274,"caller":"recommender/svc.go:270","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942766.296,"caller":"recommender/svc.go:310","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942768.308,"caller":"recommender/svc.go:188","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942770.785,"caller":"recommender/svc.go:157","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942772.387,"caller":"recommender/svc.go:249","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942773.203,"caller":"recommender/svc.go:287","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942775.492,"caller":"recommender/svc.go:160","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942777.854,"caller":"recommender/svc.go:130","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942779.482,"caller":"recommender/svc.go:311","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942780.739,"caller":"recommender/svc.go:290","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942782.137,"caller":"recommender/svc.go:367","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799942783.655,"caller":"recommender/svc.go:364","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942785.927,"caller":"recommender/svc.go:139","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942787.233,"caller":"recommender/svc.go:241","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942789.34,"caller":"recommender/svc.go:56","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942791.346,"caller":"recommender/svc.go:266","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942792.705,"caller":"recommender/svc.go:156","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942793.688,"caller":"recommender/svc.go:150","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942796.063,"caller":"recommender/svc.go:272","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942797.844,"caller":"recommender/svc.go:313","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942799.203,"caller":"recommender/svc.go:192","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942800.043,"caller":"recommender/svc.go:175","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942801.959,"caller":"recommender/svc.go:174","msg":"model weights cached"}
+{"level":"info","ts":1799942802.931,"caller":"recommender/svc.go:153","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942804.049,"caller":"recommender/svc.go:143","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942806.214,"caller":"recommender/svc.go:195","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942807.163,"caller":"recommender/svc.go:235","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942809.08,"caller":"recommender/svc.go:32","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942810.497,"caller":"recommender/svc.go:284","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942812.24,"caller":"recommender/svc.go:195","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942813.49,"caller":"recommender/svc.go:133","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942815.739,"caller":"recommender/svc.go:167","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942817.084,"caller":"recommender/svc.go:227","msg":"model weights cached"}
+{"level":"info","ts":1799942819.088,"caller":"recommender/svc.go:295","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942821.406,"caller":"recommender/svc.go:242","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942822.417,"caller":"recommender/svc.go:321","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942823.809,"caller":"recommender/svc.go:327","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942824.664,"caller":"recommender/svc.go:320","msg":"model weights cached"}
+{"level":"info","ts":1799942826.118,"caller":"recommender/svc.go:52","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942827.522,"caller":"recommender/svc.go:209","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942829.021,"caller":"recommender/svc.go:84","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942830.183,"caller":"recommender/svc.go:171","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942831.222,"caller":"recommender/svc.go:379","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942833.523,"caller":"recommender/svc.go:91","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942835.172,"caller":"recommender/svc.go:134","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942837.046,"caller":"recommender/svc.go:303","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942838.411,"caller":"recommender/svc.go:176","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942840.725,"caller":"recommender/svc.go:269","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942841.591,"caller":"recommender/svc.go:64","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942843.599,"caller":"recommender/svc.go:255","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942844.511,"caller":"recommender/svc.go:311","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942845.746,"caller":"recommender/svc.go:221","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942847.135,"caller":"recommender/svc.go:37","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942849.044,"caller":"recommender/svc.go:28","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942851.307,"caller":"recommender/svc.go:237","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942852.432,"caller":"recommender/svc.go:188","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942853.957,"caller":"recommender/svc.go:231","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942856.313,"caller":"recommender/svc.go:151","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942858.443,"caller":"recommender/svc.go:106","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942860.257,"caller":"recommender/svc.go:34","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942862.532,"caller":"recommender/svc.go:101","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942864.353,"caller":"recommender/svc.go:327","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942866.547,"caller":"recommender/svc.go:36","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942867.995,"caller":"recommender/svc.go:207","msg":"model weights cached"}
+{"level":"info","ts":1799942869.984,"caller":"recommender/svc.go:37","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942871.517,"caller":"recommender/svc.go:26","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942872.425,"caller":"recommender/svc.go:293","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942873.723,"caller":"recommender/svc.go:199","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942874.867,"caller":"recommender/svc.go:123","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942877.131,"caller":"recommender/svc.go:220","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942879.454,"caller":"recommender/svc.go:164","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942881.863,"caller":"recommender/svc.go:379","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942882.766,"caller":"recommender/svc.go:144","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942884.742,"caller":"recommender/svc.go:29","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942886.063,"caller":"recommender/svc.go:360","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942888.474,"caller":"recommender/svc.go:398","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942889.914,"caller":"recommender/svc.go:30","msg":"model weights cached"}
+{"level":"info","ts":1799942891.528,"caller":"recommender/svc.go:164","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942893.061,"caller":"recommender/svc.go:389","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942895.077,"caller":"recommender/svc.go:37","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799942896.736,"caller":"recommender/svc.go:360","msg":"model weights cached"}
+{"level":"debug","ts":1799942899.218,"caller":"recommender/svc.go:298","msg":"model weights cached"}
+{"level":"info","ts":1799942901.458,"caller":"recommender/svc.go:157","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942902.843,"caller":"recommender/svc.go:196","msg":"model weights cached"}
+{"level":"warn","ts":1799942904.277,"caller":"recommender/svc.go:65","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942906.666,"caller":"recommender/svc.go:59","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942908.267,"caller":"recommender/svc.go:326","msg":"model weights cached"}
+{"level":"debug","ts":1799942910.713,"caller":"recommender/svc.go:248","msg":"model weights cached"}
+{"level":"info","ts":1799942911.531,"caller":"recommender/svc.go:68","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942912.875,"caller":"recommender/svc.go:344","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942914.564,"caller":"recommender/svc.go:242","msg":"model weights cached"}
+{"level":"info","ts":1799942916.453,"caller":"recommender/svc.go:240","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942917.499,"caller":"recommender/svc.go:393","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942919.882,"caller":"recommender/svc.go:347","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942922.238,"caller":"recommender/svc.go:296","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942923.345,"caller":"recommender/svc.go:158","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942924.194,"caller":"recommender/svc.go:277","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942926.57,"caller":"recommender/svc.go:102","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942928.586,"caller":"recommender/svc.go:244","msg":"served recommendation","took_ms":21}
+{"level":"error","ts":1799942930.488,"caller":"recommender/svc.go:149","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799942931.45,"caller":"recommender/svc.go:243","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942933.795,"caller":"recommender/svc.go:78","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942935.159,"caller":"recommender/svc.go:328","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799942937.156,"caller":"recommender/svc.go:256","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799942938.979,"caller":"recommender/svc.go:99","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942940.33,"caller":"recommender/svc.go:193","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942941.72,"caller":"recommender/svc.go:173","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942943.83,"caller":"recommender/svc.go:74","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942945.537,"caller":"recommender/svc.go:254","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942946.431,"caller":"recommender/svc.go:301","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942948.567,"caller":"recommender/svc.go:276","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942949.627,"caller":"recommender/svc.go:217","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942952.064,"caller":"recommender/svc.go:150","msg":"model weights cached"}
+{"level":"info","ts":1799942953.021,"caller":"recommender/svc.go:271","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942954.898,"caller":"recommender/svc.go:127","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942957.368,"caller":"recommender/svc.go:152","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942959.322,"caller":"recommender/svc.go:95","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942961.352,"caller":"recommender/svc.go:313","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942963.837,"caller":"recommender/svc.go:254","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799942965.801,"caller":"recommender/svc.go:33","msg":"model weights cached"}
+{"level":"info","ts":1799942967.821,"caller":"recommender/svc.go:274","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942970.055,"caller":"recommender/svc.go:233","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942971.76,"caller":"recommender/svc.go:293","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942972.637,"caller":"recommender/svc.go:342","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942974.261,"caller":"recommender/svc.go:152","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942976.469,"caller":"recommender/svc.go:272","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942978.659,"caller":"recommender/svc.go:378","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942980.722,"caller":"recommender/svc.go:200","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942982.787,"caller":"recommender/svc.go:241","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942984.623,"caller":"recommender/svc.go:329","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942985.977,"caller":"recommender/svc.go:384","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942987.015,"caller":"recommender/svc.go:39","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942987.987,"caller":"recommender/svc.go:104","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942989.564,"caller":"recommender/svc.go:396","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942990.982,"caller":"recommender/svc.go:30","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942991.966,"caller":"recommender/svc.go:245","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942994.311,"caller":"recommender/svc.go:191","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942996.586,"caller":"recommender/svc.go:358","msg":"scored candidates","n":50}
+{"level":"info","ts":1799942997.521,"caller":"recommender/svc.go:80","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799942999.891,"caller":"recommender/svc.go:320","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943001.211,"caller":"recommender/svc.go:31","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943003.192,"caller":"recommender/svc.go:262","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943005.092,"caller":"recommender/svc.go:216","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943007.121,"caller":"recommender/svc.go:352","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943008.642,"caller":"recommender/svc.go:269","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943009.988,"caller":"recommender/svc.go:106","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943011.052,"caller":"recommender/svc.go:329","msg":"model weights cached"}
+{"level":"info","ts":1799943013.143,"caller":"recommender/svc.go:343","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943014.844,"caller":"recommender/svc.go:339","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943016.318,"caller":"recommender/svc.go:116","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943018.506,"caller":"recommender/svc.go:230","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943020.396,"caller":"recommender/svc.go:324","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943022.052,"caller":"recommender/svc.go:342","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943024.493,"caller":"recommender/svc.go:107","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943025.415,"caller":"recommender/svc.go:164","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943027.374,"caller":"recommender/svc.go:352","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943029.868,"caller":"recommender/svc.go:256","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943031.428,"caller":"recommender/svc.go:239","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943032.649,"caller":"recommender/svc.go:80","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943034.431,"caller":"recommender/svc.go:339","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943036.083,"caller":"recommender/svc.go:396","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943038.173,"caller":"recommender/svc.go:246","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943040.47,"caller":"recommender/svc.go:301","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943042.643,"caller":"recommender/svc.go:185","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943044.624,"caller":"recommender/svc.go:360","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943046.608,"caller":"recommender/svc.go:309","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943048.5,"caller":"recommender/svc.go:289","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943049.953,"caller":"recommender/svc.go:301","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943052.262,"caller":"recommender/svc.go:161","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943053.547,"caller":"recommender/svc.go:181","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943055.031,"caller":"recommender/svc.go:93","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943056.409,"caller":"recommender/svc.go:262","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943057.931,"caller":"recommender/svc.go:226","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943060.246,"caller":"recommender/svc.go:95","msg":"model weights cached"}
+{"level":"info","ts":1799943062.097,"caller":"recommender/svc.go:42","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943063.214,"caller":"recommender/svc.go:194","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943064.022,"caller":"recommender/svc.go:60","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943066.102,"caller":"recommender/svc.go:87","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943067.068,"caller":"recommender/svc.go:53","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943067.955,"caller":"recommender/svc.go:264","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943069.489,"caller":"recommender/svc.go:101","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943070.992,"caller":"recommender/svc.go:332","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943072.095,"caller":"recommender/svc.go:72","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943073.5,"caller":"recommender/svc.go:114","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943075.068,"caller":"recommender/svc.go:144","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943077.494,"caller":"recommender/svc.go:383","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943079.03,"caller":"recommender/svc.go:189","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943081.386,"caller":"recommender/svc.go:105","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943082.904,"caller":"recommender/svc.go:197","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943084.196,"caller":"recommender/svc.go:21","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943086.462,"caller":"recommender/svc.go:257","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943088.793,"caller":"recommender/svc.go:212","msg":"model weights cached"}
+{"level":"info","ts":1799943089.618,"caller":"recommender/svc.go:302","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943090.588,"caller":"recommender/svc.go:255","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943092.577,"caller":"recommender/svc.go:331","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943094.143,"caller":"recommender/svc.go:274","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943095.322,"caller":"recommender/svc.go:113","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943096.206,"caller":"recommender/svc.go:368","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943097.691,"caller":"recommender/svc.go:115","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943099.877,"caller":"recommender/svc.go:325","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943101.297,"caller":"recommender/svc.go:389","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943102.827,"caller":"recommender/svc.go:222","msg":"model weights cached"}
+{"level":"info","ts":1799943104.674,"caller":"recommender/svc.go:141","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943105.772,"caller":"recommender/svc.go:352","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943107.284,"caller":"recommender/svc.go:315","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943109.599,"caller":"recommender/svc.go:264","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943110.656,"caller":"recommender/svc.go:363","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943112.504,"caller":"recommender/svc.go:22","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943113.309,"caller":"recommender/svc.go:246","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943115.731,"caller":"recommender/svc.go:55","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943117.607,"caller":"recommender/svc.go:262","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943119.735,"caller":"recommender/svc.go:305","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943122.012,"caller":"recommender/svc.go:27","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943123.815,"caller":"recommender/svc.go:327","msg":"model weights cached"}
+{"level":"debug","ts":1799943124.942,"caller":"recommender/svc.go:363","msg":"model weights cached"}
+{"level":"info","ts":1799943127.368,"caller":"recommender/svc.go:44","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943129.387,"caller":"recommender/svc.go:247","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943130.755,"caller":"recommender/svc.go:280","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943132.363,"caller":"recommender/svc.go:397","msg":"served recommendation","took_ms":21}
+{"level":"error","ts":1799943133.816,"caller":"recommender/svc.go:73","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799943135.896,"caller":"recommender/svc.go:196","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943136.857,"caller":"recommender/svc.go:348","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943137.72,"caller":"recommender/svc.go:209","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943138.779,"caller":"recommender/svc.go:214","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943139.588,"caller":"recommender/svc.go:87","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943141.092,"caller":"recommender/svc.go:59","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943142.78,"caller":"recommender/svc.go:139","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943144.221,"caller":"recommender/svc.go:98","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943145.025,"caller":"recommender/svc.go:63","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943146.67,"caller":"recommender/svc.go:278","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943147.624,"caller":"recommender/svc.go:324","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943149.574,"caller":"recommender/svc.go:221","msg":"model weights cached"}
+{"level":"info","ts":1799943151.244,"caller":"recommender/svc.go:363","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943153.188,"caller":"recommender/svc.go:345","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943154.006,"caller":"recommender/svc.go:282","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943156.447,"caller":"recommender/svc.go:293","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943158.325,"caller":"recommender/svc.go:105","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943160.692,"caller":"recommender/svc.go:34","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943162.279,"caller":"recommender/svc.go:209","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943163.211,"caller":"recommender/svc.go:66","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943165.395,"caller":"recommender/svc.go:345","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943167.493,"caller":"recommender/svc.go:164","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943169.659,"caller":"recommender/svc.go:286","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943171.014,"caller":"recommender/svc.go:31","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943173.473,"caller":"recommender/svc.go:318","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943175.589,"caller":"recommender/svc.go:144","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943176.746,"caller":"recommender/svc.go:109","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943178.774,"caller":"recommender/svc.go:389","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943180.586,"caller":"recommender/svc.go:248","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943181.937,"caller":"recommender/svc.go:223","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943184.174,"caller":"recommender/svc.go:122","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943186.655,"caller":"recommender/svc.go:185","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943187.541,"caller":"recommender/svc.go:212","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943189.159,"caller":"recommender/svc.go:64","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943190.119,"caller":"recommender/svc.go:193","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943192.328,"caller":"recommender/svc.go:329","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943193.881,"caller":"recommender/svc.go:67","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943194.881,"caller":"recommender/svc.go:280","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943196.138,"caller":"recommender/svc.go:35","msg":"model weights cached"}
+{"level":"info","ts":1799943197.469,"caller":"recommender/svc.go:345","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943199.139,"caller":"recommender/svc.go:209","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943201.193,"caller":"recommender/svc.go:153","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943202.174,"caller":"recommender/svc.go:169","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943203.636,"caller":"recommender/svc.go:289","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943206.017,"caller":"recommender/svc.go:319","msg":"served recommendation","took_ms":21}
+{"level":"error","ts":1799943207.316,"caller":"recommender/svc.go:382","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799943209.656,"caller":"recommender/svc.go:389","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943211.793,"caller":"recommender/svc.go:109","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943214.271,"caller":"recommender/svc.go:85","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943215.317,"caller":"recommender/svc.go:136","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943217.261,"caller":"recommender/svc.go:346","msg":"model weights cached"}
+{"level":"info","ts":1799943219.549,"caller":"recommender/svc.go:353","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943221.376,"caller":"recommender/svc.go:113","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943222.283,"caller":"recommender/svc.go:391","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943223.6,"caller":"recommender/svc.go:138","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943225.881,"caller":"recommender/svc.go:204","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943227.065,"caller":"recommender/svc.go:259","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943228.855,"caller":"recommender/svc.go:244","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943229.895,"caller":"recommender/svc.go:173","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943232.31,"caller":"recommender/svc.go:186","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943234.669,"caller":"recommender/svc.go:161","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943235.729,"caller":"recommender/svc.go:271","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943236.86,"caller":"recommender/svc.go:208","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943239.157,"caller":"recommender/svc.go:386","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943241.166,"caller":"recommender/svc.go:233","msg":"model weights cached"}
+{"level":"info","ts":1799943243.327,"caller":"recommender/svc.go:302","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943244.934,"caller":"recommender/svc.go:128","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943245.768,"caller":"recommender/svc.go:295","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943246.714,"caller":"recommender/svc.go:172","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943248.627,"caller":"recommender/svc.go:91","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943250.021,"caller":"recommender/svc.go:265","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943252.188,"caller":"recommender/svc.go:306","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943253.419,"caller":"recommender/svc.go:188","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943255.603,"caller":"recommender/svc.go:309","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943257.344,"caller":"recommender/svc.go:66","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943258.254,"caller":"recommender/svc.go:237","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943259.302,"caller":"recommender/svc.go:302","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943260.333,"caller":"recommender/svc.go:265","msg":"feature store slow","took_ms":700}
+{"level":"debug","ts":1799943261.618,"caller":"recommender/svc.go:57","msg":"model weights cached"}
+{"level":"info","ts":1799943263.29,"caller":"recommender/svc.go:255","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943265.691,"caller":"recommender/svc.go:45","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943267.168,"caller":"recommender/svc.go:201","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943269.41,"caller":"recommender/svc.go:391","msg":"model weights cached"}
+{"level":"info","ts":1799943271.299,"caller":"recommender/svc.go:92","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943273.255,"caller":"recommender/svc.go:74","msg":"model weights cached"}
+{"level":"info","ts":1799943275.651,"caller":"recommender/svc.go:29","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943277.672,"caller":"recommender/svc.go:377","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943280.139,"caller":"recommender/svc.go:270","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943282.167,"caller":"recommender/svc.go:384","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943283.598,"caller":"recommender/svc.go:101","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943284.556,"caller":"recommender/svc.go:376","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943286.841,"caller":"recommender/svc.go:213","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943288.069,"caller":"recommender/svc.go:118","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943289.674,"caller":"recommender/svc.go:99","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943291.965,"caller":"recommender/svc.go:253","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943294.362,"caller":"recommender/svc.go:52","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943295.272,"caller":"recommender/svc.go:32","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943297.114,"caller":"recommender/svc.go:284","msg":"model weights cached"}
+{"level":"info","ts":1799943298.165,"caller":"recommender/svc.go:80","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943300.515,"caller":"recommender/svc.go:123","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943301.566,"caller":"recommender/svc.go:230","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943302.735,"caller":"recommender/svc.go:64","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943304.287,"caller":"recommender/svc.go:326","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943306.492,"caller":"recommender/svc.go:152","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943308.391,"caller":"recommender/svc.go:199","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943310.542,"caller":"recommender/svc.go:58","msg":"model weights cached"}
+{"level":"info","ts":1799943312.741,"caller":"recommender/svc.go:297","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943314.041,"caller":"recommender/svc.go:223","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943315.809,"caller":"recommender/svc.go:22","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943317.795,"caller":"recommender/svc.go:225","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943319.477,"caller":"recommender/svc.go:268","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943321.977,"caller":"recommender/svc.go:129","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943323.211,"caller":"recommender/svc.go:56","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943324.145,"caller":"recommender/svc.go:304","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943325.796,"caller":"recommender/svc.go:281","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943327.697,"caller":"recommender/svc.go:68","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943328.786,"caller":"recommender/svc.go:266","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943329.989,"caller":"recommender/svc.go:362","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943331.836,"caller":"recommender/svc.go:285","msg":"model weights cached"}
+{"level":"info","ts":1799943333.925,"caller":"recommender/svc.go:222","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943335.068,"caller":"recommender/svc.go:79","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943337.031,"caller":"recommender/svc.go:106","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943338.08,"caller":"recommender/svc.go:235","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943340.434,"caller":"recommender/svc.go:243","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943342.697,"caller":"recommender/svc.go:354","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943344.75,"caller":"recommender/svc.go:215","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943346.826,"caller":"recommender/svc.go:52","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943348.05,"caller":"recommender/svc.go:289","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943350.211,"caller":"recommender/svc.go:269","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943351.486,"caller":"recommender/svc.go:157","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943352.685,"caller":"recommender/svc.go:86","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943353.726,"caller":"recommender/svc.go:181","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943355.916,"caller":"recommender/svc.go:110","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943358.05,"caller":"recommender/svc.go:232","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943360.0,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":900,"limit_mb":2048}
+{"level":"info","ts":1799943360.093,"caller":"recommender/svc.go:122","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943361.808,"caller":"recommender/svc.go:219","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943362.679,"caller":"recommender/svc.go:259","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943364.579,"caller":"recommender/svc.go:348","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943366.92,"caller":"recommender/svc.go:223","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943368.584,"caller":"recommender/svc.go:226","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943370.567,"caller":"recommender/svc.go:128","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943371.773,"caller":"recommender/svc.go:65","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943372.65,"caller":"recommender/svc.go:210","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943373.566,"caller":"recommender/svc.go:336","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943374.544,"caller":"recommender/svc.go:91","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943375.356,"caller":"recommender/svc.go:138","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943376.885,"caller":"recommender/svc.go:39","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943379.298,"caller":"recommender/svc.go:170","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943381.342,"caller":"recommender/svc.go:321","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943382.142,"caller":"recommender/svc.go:43","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943384.305,"caller":"recommender/svc.go:374","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943386.076,"caller":"recommender/svc.go:206","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943387.783,"caller":"recommender/svc.go:262","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943389.23,"caller":"recommender/svc.go:255","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943391.552,"caller":"recommender/svc.go:72","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943392.756,"caller":"recommender/svc.go:387","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943393.877,"caller":"recommender/svc.go:154","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943395.833,"caller":"recommender/svc.go:347","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943396.32,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1020,"limit_mb":2048}
+{"level":"debug","ts":1799943398.026,"caller":"recommender/svc.go:240","msg":"model weights cached"}
+{"level":"info","ts":1799943399.07,"caller":"recommender/svc.go:195","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943400.723,"caller":"recommender/svc.go:27","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943402.899,"caller":"recommender/svc.go:269","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943403.785,"caller":"recommender/svc.go:180","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943405.946,"caller":"recommender/svc.go:20","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943407.273,"caller":"recommender/svc.go:362","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943409.669,"caller":"recommender/svc.go:298","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943410.486,"caller":"recommender/svc.go:156","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943412.111,"caller":"recommender/svc.go:326","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943413.318,"caller":"recommender/svc.go:152","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943414.799,"caller":"recommender/svc.go:336","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943416.671,"caller":"recommender/svc.go:321","msg":"model weights cached"}
+{"level":"error","ts":1799943418.843,"caller":"recommender/svc.go:340","msg":"request aborted by client","err":"context canceled"}
+{"level":"debug","ts":1799943420.524,"caller":"recommender/svc.go:384","msg":"model weights cached"}
+{"level":"info","ts":1799943421.683,"caller":"recommender/svc.go:153","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943422.682,"caller":"recommender/svc.go:143","msg":"model weights cached"}
+{"level":"info","ts":1799943424.937,"caller":"recommender/svc.go:132","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943426.602,"caller":"recommender/svc.go:291","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943429.05,"caller":"recommender/svc.go:308","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943430.813,"caller":"recommender/svc.go:318","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943431.688,"caller":"recommender/svc.go:224","msg":"model weights cached"}
+{"level":"info","ts":1799943433.657,"caller":"recommender/svc.go:180","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943435.782,"caller":"recommender/svc.go:201","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943436.73,"caller":"recommender/svc.go:233","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943438.828,"caller":"recommender/svc.go:34","msg":"model weights cached"}
+{"level":"warn","ts":1799943439.679,"caller":"recommender/svc.go:250","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799943440.518,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1140,"limit_mb":2048}
+{"level":"info","ts":1799943441.644,"caller":"recommender/svc.go:179","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943443.864,"caller":"recommender/svc.go:131","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943446.23,"caller":"recommender/svc.go:398","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943447.755,"caller":"recommender/svc.go:312","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943450.015,"caller":"recommender/svc.go:238","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943450.873,"caller":"recommender/svc.go:215","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943452.384,"caller":"recommender/svc.go:399","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943453.366,"caller":"recommender/svc.go:242","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943455.44,"caller":"recommender/svc.go:324","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943456.316,"caller":"recommender/svc.go:367","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943458.219,"caller":"recommender/svc.go:362","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943459.802,"caller":"recommender/svc.go:157","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943460.64,"caller":"recommender/svc.go:21","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943462.316,"caller":"recommender/svc.go:55","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943463.988,"caller":"recommender/svc.go:95","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943465.634,"caller":"recommender/svc.go:194","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943467.551,"caller":"recommender/svc.go:208","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943469.738,"caller":"recommender/svc.go:188","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943471.547,"caller":"recommender/svc.go:220","msg":"scored candidates","n":50}
+{"level":"error","ts":1799943472.432,"caller":"recommender/svc.go:70","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799943473.677,"caller":"recommender/svc.go:73","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943475.225,"caller":"recommender/svc.go:290","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943477.435,"caller":"recommender/svc.go:62","msg":"model weights cached"}
+{"level":"info","ts":1799943478.49,"caller":"recommender/svc.go:311","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943480.614,"caller":"recommender/svc.go:177","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943481.994,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1260,"limit_mb":2048}
+{"level":"info","ts":1799943482.365,"caller":"recommender/svc.go:281","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943484.711,"caller":"recommender/svc.go:46","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943485.838,"caller":"recommender/svc.go:106","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943487.754,"caller":"recommender/svc.go:155","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943489.936,"caller":"recommender/svc.go:289","msg":"model weights cached"}
+{"level":"debug","ts":1799943491.772,"caller":"recommender/svc.go:375","msg":"model weights cached"}
+{"level":"info","ts":1799943492.586,"caller":"recommender/svc.go:159","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943494.869,"caller":"recommender/svc.go:312","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943496.943,"caller":"recommender/svc.go:226","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943497.774,"caller":"recommender/svc.go:346","msg":"model weights cached"}
+{"level":"info","ts":1799943500.26,"caller":"recommender/svc.go:180","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943502.597,"caller":"recommender/svc.go:251","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943504.752,"caller":"recommender/svc.go:156","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943507.065,"caller":"recommender/svc.go:389","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943509.163,"caller":"recommender/svc.go:59","msg":"served recommendation","took_ms":21}
+{"level":"error","ts":1799943510.619,"caller":"recommender/svc.go:96","msg":"request aborted by client","err":"context canceled"}
+{"level":"info","ts":1799943512.037,"caller":"recommender/svc.go:192","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943514.385,"caller":"recommender/svc.go:258","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943516.822,"caller":"recommender/svc.go:308","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943517.748,"caller":"recommender/svc.go:244","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943520.141,"caller":"recommender/svc.go:377","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943522.155,"caller":"recommender/svc.go:154","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943523.993,"caller":"recommender/svc.go:172","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799943525.263,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1380,"limit_mb":2048}
+{"level":"info","ts":1799943526.401,"caller":"recommender/svc.go:271","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943528.501,"caller":"recommender/svc.go:131","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943530.168,"caller":"recommender/svc.go:393","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943532.38,"caller":"recommender/svc.go:50","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943534.087,"caller":"recommender/svc.go:145","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943536.051,"caller":"recommender/svc.go:85","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943537.979,"caller":"recommender/svc.go:202","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943540.341,"caller":"recommender/svc.go:105","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943542.538,"caller":"recommender/svc.go:317","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943544.39,"caller":"recommender/svc.go:77","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943546.584,"caller":"recommender/svc.go:42","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943548.642,"caller":"recommender/svc.go:262","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943550.394,"caller":"recommender/svc.go:97","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943551.992,"caller":"recommender/svc.go:156","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943553.199,"caller":"recommender/svc.go:338","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943553.948,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1500,"limit_mb":2048}
+{"level":"info","ts":1799943555.118,"caller":"recommender/svc.go:85","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943556.629,"caller":"recommender/svc.go:324","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943557.514,"caller":"recommender/svc.go:79","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943558.475,"caller":"recommender/svc.go:209","msg":"model weights cached"}
+{"level":"info","ts":1799943559.289,"caller":"recommender/svc.go:342","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943561.5,"caller":"recommender/svc.go:175","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943563.114,"caller":"recommender/svc.go:356","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943564.419,"caller":"recommender/svc.go:58","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943565.792,"caller":"recommender/svc.go:398","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943568.119,"caller":"recommender/svc.go:179","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943569.488,"caller":"recommender/svc.go:31","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943571.031,"caller":"recommender/svc.go:254","msg":"model weights cached"}
+{"level":"info","ts":1799943572.144,"caller":"recommender/svc.go:366","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943573.858,"caller":"recommender/svc.go:255","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943576.227,"caller":"recommender/svc.go:245","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943577.42,"caller":"recommender/svc.go:233","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943578.658,"caller":"recommender/svc.go:77","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943579.486,"caller":"recommender/svc.go:85","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943581.404,"caller":"recommender/svc.go:323","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943583.213,"caller":"recommender/svc.go:161","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943584.898,"caller":"recommender/svc.go:236","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943585.699,"caller":"recommender/svc.go:302","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943587.041,"caller":"recommender/svc.go:175","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943588.776,"caller":"recommender/svc.go:237","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943590.896,"caller":"recommender/svc.go:342","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943593.041,"caller":"recommender/svc.go:151","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943594.915,"caller":"recommender/svc.go:162","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943595.765,"caller":"recommender/svc.go:72","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943595.915,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1620,"limit_mb":2048}
+{"level":"info","ts":1799943597.848,"caller":"recommender/svc.go:64","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943599.483,"caller":"recommender/svc.go:390","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943600.819,"caller":"recommender/svc.go:394","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943602.313,"caller":"recommender/svc.go:348","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943604.062,"caller":"recommender/svc.go:208","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943606.543,"caller":"recommender/svc.go:305","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943608.545,"caller":"recommender/svc.go:234","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943609.421,"caller":"recommender/svc.go:397","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943611.867,"caller":"recommender/svc.go:106","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943614.053,"caller":"recommender/svc.go:251","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943614.975,"caller":"recommender/svc.go:268","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943617.028,"caller":"recommender/svc.go:111","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943617.845,"caller":"recommender/svc.go:325","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943620.011,"caller":"recommender/svc.go:166","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943621.047,"caller":"recommender/svc.go:249","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943621.959,"caller":"recommender/svc.go:340","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943623.414,"caller":"recommender/svc.go:257","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943625.102,"caller":"recommender/svc.go:388","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943627.569,"caller":"recommender/svc.go:210","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943629.887,"caller":"recommender/svc.go:70","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943631.419,"caller":"recommender/svc.go:165","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943632.274,"caller":"recommender/svc.go:270","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943633.096,"caller":"recommender/svc.go:271","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943634.28,"caller":"recommender/svc.go:123","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943634.798,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1740,"limit_mb":2048}
+{"level":"info","ts":1799943635.342,"caller":"recommender/svc.go:109","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943637.393,"caller":"recommender/svc.go:75","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943638.249,"caller":"recommender/svc.go:60","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943639.816,"caller":"recommender/svc.go:305","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943641.971,"caller":"recommender/svc.go:115","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943643.155,"caller":"recommender/svc.go:354","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943644.082,"caller":"recommender/svc.go:331","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943645.088,"caller":"recommender/svc.go:196","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943646.334,"caller":"recommender/svc.go:326","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943648.422,"caller":"recommender/svc.go:280","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943649.93,"caller":"recommender/svc.go:56","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943651.084,"caller":"recommender/svc.go:138","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943652.618,"caller":"recommender/svc.go:125","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943654.906,"caller":"recommender/svc.go:155","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943656.753,"caller":"recommender/svc.go:249","msg":"model weights cached"}
+{"level":"info","ts":1799943658.164,"caller":"recommender/svc.go:358","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943660.357,"caller":"recommender/svc.go:242","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943662.009,"caller":"recommender/svc.go:273","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943664.008,"caller":"recommender/svc.go:297","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943665.802,"caller":"recommender/svc.go:75","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943667.449,"caller":"recommender/svc.go:65","msg":"model weights cached"}
+{"level":"info","ts":1799943669.216,"caller":"recommender/svc.go:68","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943670.037,"caller":"recommender/svc.go:150","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943670.412,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1860,"limit_mb":2048}
+{"level":"info","ts":1799943672.328,"caller":"recommender/svc.go:276","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943673.803,"caller":"recommender/svc.go:224","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943676.228,"caller":"recommender/svc.go:114","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943677.77,"caller":"recommender/svc.go:299","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943680.086,"caller":"recommender/svc.go:203","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943681.142,"caller":"recommender/svc.go:165","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943683.506,"caller":"recommender/svc.go:378","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943684.314,"caller":"recommender/svc.go:101","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943685.206,"caller":"recommender/svc.go:108","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943686.875,"caller":"recommender/svc.go:56","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943688.204,"caller":"recommender/svc.go:375","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943690.172,"caller":"recommender/svc.go:104","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943692.349,"caller":"recommender/svc.go:224","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943694.392,"caller":"recommender/svc.go:106","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943696.072,"caller":"recommender/svc.go:366","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943697.3,"caller":"recommender/svc.go:71","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943699.349,"caller":"recommender/svc.go:219","msg":"model weights cached"}
+{"level":"info","ts":1799943700.332,"caller":"recommender/svc.go:346","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943702.095,"caller":"recommender/svc.go:399","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943703.028,"caller":"recommender/svc.go:228","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943705.292,"caller":"recommender/svc.go:58","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943706.89,"caller":"recommender/svc.go:74","msg":"model weights cached"}
+{"level":"info","ts":1799943708.654,"caller":"recommender/svc.go:388","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943710.781,"caller":"recommender/svc.go:337","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943711.954,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":1980,"limit_mb":2048}
+{"level":"debug","ts":1799943712.268,"caller":"recommender/svc.go:25","msg":"model weights cached"}
+{"level":"info","ts":1799943713.365,"caller":"recommender/svc.go:78","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943714.266,"caller":"recommender/svc.go:110","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943715.722,"caller":"recommender/svc.go:323","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943717.736,"caller":"recommender/svc.go:202","msg":"feature store slow","took_ms":700}
+{"level":"debug","ts":1799943719.829,"caller":"recommender/svc.go:338","msg":"model weights cached"}
+{"level":"info","ts":1799943721.087,"caller":"recommender/svc.go:255","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943722.237,"caller":"recommender/svc.go:184","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943723.097,"caller":"recommender/svc.go:27","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943725.04,"caller":"recommender/svc.go:50","msg":"model weights cached"}
+{"level":"warn","ts":1799943727.077,"caller":"recommender/svc.go:361","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799943728.234,"caller":"recommender/svc.go:328","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943729.791,"caller":"recommender/svc.go:219","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943730.661,"caller":"recommender/svc.go:248","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943732.611,"caller":"recommender/svc.go:201","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943734.877,"caller":"recommender/svc.go:222","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943736.405,"caller":"recommender/svc.go:227","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943737.553,"caller":"recommender/svc.go:305","msg":"feature store slow","took_ms":700}
+{"level":"warn","ts":1799943739.655,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2100,"limit_mb":2048}
+{"level":"info","ts":1799943739.68,"caller":"recommender/svc.go:28","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943742.144,"caller":"recommender/svc.go:359","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943743.302,"caller":"recommender/svc.go:134","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943745.333,"caller":"recommender/svc.go:338","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943747.8,"caller":"recommender/svc.go:254","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943749.701,"caller":"recommender/svc.go:200","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943751.567,"caller":"recommender/svc.go:291","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943753.215,"caller":"recommender/svc.go:27","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943754.933,"caller":"recommender/svc.go:98","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943756.97,"caller":"recommender/svc.go:148","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943759.186,"caller":"recommender/svc.go:271","msg":"model weights cached"}
+{"level":"info","ts":1799943760.099,"caller":"recommender/svc.go:236","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943762.288,"caller":"recommender/svc.go:310","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943764.445,"caller":"recommender/svc.go:102","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943765.274,"caller":"recommender/svc.go:377","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943766.677,"caller":"recommender/svc.go:55","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943767.542,"caller":"recommender/svc.go:206","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943769.533,"caller":"recommender/svc.go:233","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943771.58,"caller":"recommender/svc.go:398","msg":"model weights cached"}
+{"level":"info","ts":1799943773.452,"caller":"recommender/svc.go:157","msg":"scored candidates","n":50}
+{"level":"error","ts":1799943774.83,"caller":"recommender/svc.go:325","msg":"request aborted by client","err":"context canceled"}
+{"level":"debug","ts":1799943776.314,"caller":"recommender/svc.go:37","msg":"model weights cached"}
+{"level":"info","ts":1799943778.102,"caller":"recommender/svc.go:252","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943779.435,"caller":"recommender/svc.go:171","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943779.487,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2220,"limit_mb":2048}
+{"level":"info","ts":1799943781.333,"caller":"recommender/svc.go:250","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943783.814,"caller":"recommender/svc.go:360","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943785.198,"caller":"recommender/svc.go:246","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943786.437,"caller":"recommender/svc.go:82","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943788.296,"caller":"recommender/svc.go:151","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943790.111,"caller":"recommender/svc.go:24","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943791.776,"caller":"recommender/svc.go:45","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943793.426,"caller":"recommender/svc.go:189","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943794.512,"caller":"recommender/svc.go:220","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943796.314,"caller":"recommender/svc.go:207","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943797.848,"caller":"recommender/svc.go:339","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943799.333,"caller":"recommender/svc.go:42","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943800.978,"caller":"recommender/svc.go:73","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943802.488,"caller":"recommender/svc.go:344","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943803.551,"caller":"recommender/svc.go:234","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943804.696,"caller":"recommender/svc.go:304","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943806.243,"caller":"recommender/svc.go:66","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943807.059,"caller":"recommender/svc.go:107","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943807.446,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2340,"limit_mb":2048}
+{"level":"warn","ts":1799943808.408,"caller":"recommender/svc.go:103","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943810.103,"caller":"recommender/svc.go:126","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943810.927,"caller":"recommender/svc.go:268","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943811.808,"caller":"recommender/svc.go:107","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943813.528,"caller":"recommender/svc.go:214","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943815.643,"caller":"recommender/svc.go:380","msg":"model weights cached"}
+{"level":"debug","ts":1799943817.465,"caller":"recommender/svc.go:276","msg":"model weights cached"}
+{"level":"info","ts":1799943818.911,"caller":"recommender/svc.go:275","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943821.233,"caller":"recommender/svc.go:34","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943823.017,"caller":"recommender/svc.go:79","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943825.179,"caller":"recommender/svc.go:145","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943827.272,"caller":"recommender/svc.go:338","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943828.527,"caller":"recommender/svc.go:334","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943829.907,"caller":"recommender/svc.go:306","msg":"feature store slow","took_ms":700}
+{"level":"debug","ts":1799943831.923,"caller":"recommender/svc.go:221","msg":"model weights cached"}
+{"level":"info","ts":1799943832.962,"caller":"recommender/svc.go:91","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943833.765,"caller":"recommender/svc.go:353","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943835.704,"caller":"recommender/svc.go:26","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943836.803,"caller":"recommender/svc.go:311","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943839.279,"caller":"recommender/svc.go:140","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943841.482,"caller":"recommender/svc.go:96","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943843.737,"caller":"recommender/svc.go:223","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943845.75,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2460,"limit_mb":2048}
+{"level":"debug","ts":1799943845.974,"caller":"recommender/svc.go:335","msg":"model weights cached"}
+{"level":"info","ts":1799943847.2,"caller":"recommender/svc.go:376","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943848.539,"caller":"recommender/svc.go:102","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943849.368,"caller":"recommender/svc.go:297","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943850.904,"caller":"recommender/svc.go:142","msg":"model weights cached"}
+{"level":"info","ts":1799943851.791,"caller":"recommender/svc.go:146","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943853.049,"caller":"recommender/svc.go:180","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943854.16,"caller":"recommender/svc.go:318","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943855.88,"caller":"recommender/svc.go:385","msg":"model weights cached"}
+{"level":"info","ts":1799943857.97,"caller":"recommender/svc.go:56","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943860.075,"caller":"recommender/svc.go:175","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943861.535,"caller":"recommender/svc.go:232","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943862.415,"caller":"recommender/svc.go:33","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943863.273,"caller":"recommender/svc.go:89","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943864.161,"caller":"recommender/svc.go:55","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943865.787,"caller":"recommender/svc.go:236","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943867.162,"caller":"recommender/svc.go:296","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943869.042,"caller":"recommender/svc.go:229","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943869.856,"caller":"recommender/svc.go:212","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943872.222,"caller":"recommender/svc.go:120","msg":"feature store slow","took_ms":700}
+{"level":"error","ts":1799943873.447,"caller":"recommender/svc.go:132","msg":"request aborted by client","err":"context canceled"}
+{"level":"warn","ts":1799943875.545,"caller":"recommender/svc.go:74","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943877.709,"caller":"recommender/svc.go:127","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943878.659,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2580,"limit_mb":2048}
+{"level":"info","ts":1799943879.022,"caller":"recommender/svc.go:327","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943880.94,"caller":"recommender/svc.go:380","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943882.595,"caller":"recommender/svc.go:136","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943885.076,"caller":"recommender/svc.go:201","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943887.522,"caller":"recommender/svc.go:66","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943888.436,"caller":"recommender/svc.go:377","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943889.351,"caller":"recommender/svc.go:60","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943890.702,"caller":"recommender/svc.go:67","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943892.736,"caller":"recommender/svc.go:31","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943894.764,"caller":"recommender/svc.go:338","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943896.377,"caller":"recommender/svc.go:200","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943898.582,"caller":"recommender/svc.go:58","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943900.49,"caller":"recommender/svc.go:91","msg":"model weights cached"}
+{"level":"info","ts":1799943901.77,"caller":"recommender/svc.go:244","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943904.012,"caller":"recommender/svc.go:22","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943905.237,"caller":"recommender/svc.go:262","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943905.462,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2700,"limit_mb":2048}
+{"level":"info","ts":1799943907.304,"caller":"recommender/svc.go:225","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943909.232,"caller":"recommender/svc.go:391","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943910.478,"caller":"recommender/svc.go:354","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943912.896,"caller":"recommender/svc.go:274","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943913.827,"caller":"recommender/svc.go:333","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943915.548,"caller":"recommender/svc.go:262","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943917.953,"caller":"recommender/svc.go:271","msg":"model weights cached"}
+{"level":"info","ts":1799943920.136,"caller":"recommender/svc.go:211","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943921.049,"caller":"recommender/svc.go:261","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943923.222,"caller":"recommender/svc.go:139","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943925.073,"caller":"recommender/svc.go:334","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943926.894,"caller":"recommender/svc.go:306","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943928.424,"caller":"recommender/svc.go:194","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943929.723,"caller":"recommender/svc.go:80","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943931.921,"caller":"recommender/svc.go:53","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943933.021,"caller":"recommender/svc.go:358","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943934.718,"caller":"recommender/svc.go:298","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943935.815,"caller":"recommender/svc.go:251","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943937.011,"caller":"recommender/svc.go:181","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943938.051,"caller":"recommender/svc.go:209","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943940.376,"caller":"recommender/svc.go:102","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943941.876,"caller":"recommender/svc.go:319","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943944.279,"caller":"recommender/svc.go:241","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943945.279,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2820,"limit_mb":2048}
+{"level":"info","ts":1799943945.487,"caller":"recommender/svc.go:123","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943947.212,"caller":"recommender/svc.go:89","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943948.804,"caller":"recommender/svc.go:150","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943950.808,"caller":"recommender/svc.go:130","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943951.712,"caller":"recommender/svc.go:171","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943952.516,"caller":"recommender/svc.go:299","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943954.181,"caller":"recommender/svc.go:328","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943955.196,"caller":"recommender/svc.go:308","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943957.395,"caller":"recommender/svc.go:234","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943958.643,"caller":"recommender/svc.go:129","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943960.401,"caller":"recommender/svc.go:83","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943962.57,"caller":"recommender/svc.go:40","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943964.935,"caller":"recommender/svc.go:116","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943967.345,"caller":"recommender/svc.go:71","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943968.832,"caller":"recommender/svc.go:196","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799943970.416,"caller":"recommender/svc.go:382","msg":"model weights cached"}
+{"level":"warn","ts":1799943970.605,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":2940,"limit_mb":2048}
+{"level":"info","ts":1799943971.983,"caller":"recommender/svc.go:150","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943973.493,"caller":"recommender/svc.go:174","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943975.794,"caller":"recommender/svc.go:46","msg":"scored candidates","n":50}
+{"level":"warn","ts":1799943978.222,"caller":"recommender/svc.go:100","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943980.067,"caller":"recommender/svc.go:314","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799943980.982,"caller":"recommender/svc.go:136","msg":"model weights cached"}
+{"level":"debug","ts":1799943981.993,"caller":"recommender/svc.go:305","msg":"model weights cached"}
+{"level":"info","ts":1799943983.343,"caller":"recommender/svc.go:197","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943984.147,"caller":"recommender/svc.go:386","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943985.811,"caller":"recommender/svc.go:98","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799943988.057,"caller":"recommender/svc.go:275","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943990.233,"caller":"recommender/svc.go:169","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943991.173,"caller":"recommender/svc.go:257","msg":"feature store slow","took_ms":700}
+{"level":"info","ts":1799943993.187,"caller":"recommender/svc.go:173","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943994.099,"caller":"recommender/svc.go:369","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943995.627,"caller":"recommender/svc.go:345","msg":"served recommendation","took_ms":21}
+{"level":"warn","ts":1799943996.514,"caller":"runtime/mem.go:88","msg":"heap above soft limit","heap_mb":3060,"limit_mb":2048}
+{"level":"info","ts":1799943997.398,"caller":"recommender/svc.go:250","msg":"scored candidates","n":50}
+{"level":"info","ts":1799943999.003,"caller":"recommender/svc.go:133","msg":"served recommendation","took_ms":21}
+{"level":"debug","ts":1799944000.018,"caller":"recommender/svc.go:213","msg":"model weights cached"}
+{"level":"info","ts":1799944000.958,"caller":"recommender/svc.go:77","msg":"scored candidates","n":50}
+{"level":"debug","ts":1799944002.348,"caller":"recommender/svc.go:204","msg":"model weights cached"}
+{"level":"info","ts":1799944003.438,"caller":"recommender/svc.go:44","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944005.07,"caller":"recommender/svc.go:88","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944006.632,"caller":"recommender/svc.go:305","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799944007.493,"caller":"recommender/svc.go:325","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944009.333,"caller":"recommender/svc.go:259","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799944010.41,"caller":"recommender/svc.go:266","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944011.911,"caller":"recommender/svc.go:38","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799944013.958,"caller":"recommender/svc.go:325","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944014.95,"caller":"recommender/svc.go:347","msg":"scored candidates","n":50}
+{"level":"info","ts":1799944017.096,"caller":"recommender/svc.go:132","msg":"served recommendation","took_ms":21}
+{"level":"info","ts":1799944018.585,"caller":"recommender/svc.go:333","msg":"scored candidates","n":50}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944021.0,"caller":"main.go:40","msg":"service starting","restart":1}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944100.042,"caller":"main.go:40","msg":"service starting","restart":2}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944163.184,"caller":"main.go:40","msg":"service starting","restart":3}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944247.331,"caller":"main.go:40","msg":"service starting","restart":4}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944319.433,"caller":"main.go:40","msg":"service starting","restart":5}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944401.454,"caller":"main.go:40","msg":"service starting","restart":6}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944487.873,"caller":"main.go:40","msg":"service starting","restart":7}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944555.971,"caller":"main.go:40","msg":"service starting","restart":8}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944624.443,"caller":"main.go:40","msg":"service starting","restart":9}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944710.818,"caller":"main.go:40","msg":"service starting","restart":10}
+fatal error: runtime: out of memory
+{"level":"info","ts":1799944794.096,"caller":"main.go:40","msg":"service starting","restart":11}

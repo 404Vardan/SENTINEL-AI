@@ -1,0 +1,15 @@
+{
+  "id": "h2i11_flag_service_bad_payload",
+  "description": "Novel: the feature-flag service starts serving a truncated JSON document at minute 19; every consumer fails to parse flags and falls back to defaults, breaking checkout pricing. No runbook. Root: flagd.",
+  "incident": true,
+  "onset": "2027-01-14T16:19:00.000Z",
+  "root_cause_services": [
+    "flagd"
+  ],
+  "root_cause_category": "novel",
+  "affected_services": [
+    "flagd",
+    "basket"
+  ],
+  "kind": "novel"
+}

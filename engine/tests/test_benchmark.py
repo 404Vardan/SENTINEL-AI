@@ -3,15 +3,19 @@
 import hashlib
 from pathlib import Path
 
+import pytest
 from conftest import RUNBOOK_DIR
 
 from sentinel.benchmark import aggregate, run_benchmark, score_one
 
 ROOT = Path(__file__).resolve().parents[2]
 HELDOUT = ROOT / "eval" / "heldout" / "scenarios"
+HELDOUT2 = ROOT / "eval" / "heldout2" / "scenarios"
 
 
-def test_heldout_scenarios_are_frozen():
+@pytest.mark.parametrize("root", [HELDOUT, HELDOUT2], ids=["heldout", "heldout2"])
+def test_heldout_scenarios_are_frozen(root):
+    HELDOUT = root  # noqa: N806
     manifest = (HELDOUT / "MANIFEST.sha256").read_text().split("\n")
     entries = [line.split("  ", 1) for line in manifest if line.strip()]
     assert len(entries) >= 8 * 2  # logs + truth for at least 8 scenarios
@@ -20,6 +24,14 @@ def test_heldout_scenarios_are_frozen():
     listed = {rel for _, rel in entries}
     actual = {str(p.relative_to(HELDOUT)) for p in HELDOUT.rglob("*") if p.is_file() and p.name != "MANIFEST.sha256"}
     assert actual == listed, "held-out files added or removed without regenerating the manifest"
+
+
+def test_heldout2_set_shape():
+    import json
+    truths = [json.loads(p.read_text()) for p in HELDOUT2.glob("*/truth.json")]
+    assert len(truths) >= 12
+    assert sum(not t["incident"] for t in truths) >= 5  # healthy volume changes: the false-positive test
+    assert any("during a volume spike" in t["kind"] for t in truths)  # a real incident inside a spike
 
 
 def test_heldout_set_shape():
