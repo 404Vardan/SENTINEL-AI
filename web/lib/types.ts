@@ -192,3 +192,35 @@ export interface ReportSummary {
   root_cause_status: string;
   source: string;
 }
+
+export interface RunbookSummary {
+  id: string;
+  title: string;
+  doc: string;
+  tags: string[];
+  trust: "bundled" | "uploaded";
+  severity: string | null;
+  sections: string[];
+  commands: number;
+  flagged_sections: string[];
+}
+
+export interface RunbookChunk {
+  id: string;
+  section_path: string;
+  line_start: number;
+  line_end: number;
+  text: string;
+  /** injection patterns matched in this section; empty when clean */
+  flagged: string[];
+  commands: { id: string; text: string }[];
+}
+
+export interface RunbookDetail {
+  id: string;
+  title: string;
+  doc: string;
+  trust: "bundled" | "uploaded";
+  tags: string[];
+  chunks: RunbookChunk[];
+}

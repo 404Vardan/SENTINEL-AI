@@ -1,4 +1,14 @@
-import type { Health, IncidentReport, ReportSummary, Sample, SimilarResponse, Sources, Verdict } from "./types";
+import type {
+  Health,
+  IncidentReport,
+  ReportSummary,
+  RunbookDetail,
+  RunbookSummary,
+  Sample,
+  SimilarResponse,
+  Sources,
+  Verdict,
+} from "./types";
 
 const BASE = "/api/v1";
 
@@ -22,7 +32,16 @@ export type Mode = "auto" | "offline";
 export const api = {
   health: () => req<Health>("/health"),
   samples: () => req<Sample[]>("/samples"),
-  reports: () => req<ReportSummary[]>("/reports?limit=20"),
+  reports: (limit = 20) => req<ReportSummary[]>(`/reports?limit=${limit}`),
+  deleteReport: (id: string) => req<{ deleted: string }>(`/reports/${encodeURIComponent(id)}`, { method: "DELETE" }),
+  runbooks: () => req<RunbookSummary[]>("/runbooks"),
+  runbook: (id: string) => req<RunbookDetail>(`/runbooks/${encodeURIComponent(id)}`),
+  deleteRunbook: (id: string) => req<{ deleted: string }>(`/runbooks/${encodeURIComponent(id)}`, { method: "DELETE" }),
+  uploadRunbooks: (files: File[]) => {
+    const fd = new FormData();
+    files.forEach((f) => fd.append("files", f, f.name));
+    return req<{ id: string; title: string; sections: number; flagged_sections: string[] }[]>("/runbooks", { method: "POST", body: fd });
+  },
   report: (id: string) => req<IncidentReport>(`/reports/${encodeURIComponent(id)}`),
   sources: (id: string) => req<Sources>(`/reports/${encodeURIComponent(id)}/sources`),
   similar: (id: string) => req<SimilarResponse>(`/reports/${encodeURIComponent(id)}/similar`),

@@ -176,6 +176,7 @@ The full pipeline, data flow, component responsibilities and the deterministic-v
 
 - **Investigation workspace:** ranked suspects with evidence, the dependency graph with suspects highlighted, an anomaly-cluster timeline, a healthy-vs-failed comparison, and similar incidents with feedback buttons.
 - **Web console:** sample incidents, drag-and-drop upload, an error timeline, findings split by status, an evidence drawer showing the exact source lines, copyable commands, a security panel and shareable report pages.
+- **More pages:** `/incidents` (this session's history with severity filter and delete), `/runbooks` (browse bundled runbooks section by section, upload your own as untrusted, see injection flags), `/evaluation` (the committed benchmark numbers, checked by a test) and `/how-it-works` (the pipeline and its guarantees).
 - **REST API** with a JSON Schema contract, and a **CLI** for triage, evaluation and schema export.
 
 ## Security
@@ -298,8 +299,8 @@ On the development set (11 incidents, 1 healthy) v0.2 reaches 100% recall, 0% fa
 
 **Tests:**
 
-- 178 engine tests (`make test`);
-- 8 Playwright end-to-end tests (`make e2e`), which also fail on any CSP violation.
+- 183 engine tests (`make test`);
+- 13 Playwright end-to-end tests (`make e2e`), which also fail on any CSP violation.
 
 CI runs lint, tests, both eval suites, dependency audits, the web build, the Docker build and the end-to-end suite against a token-protected production-mode stack.
 
@@ -367,8 +368,8 @@ CI runs lint, tests, both eval suites, dependency audits, the web build, the Doc
 | `engine/sentinel/{api,cli,service,store,evaluate}.py` | FastAPI, Typer CLI, service layer, SQLite store, eval harness |
 | `engine/sentinel/rules/signatures.yaml` | 19 failure signatures |
 | `engine/sentinel/prompts/triage_v1.md` | Versioned system prompt |
-| `engine/tests/` | 178 tests |
-| `web/` | Next.js UI: landing film, console, report pages, server-side API proxy, Playwright tests |
+| `engine/tests/` | 183 tests |
+| `web/` | Next.js UI: landing film, console, report pages, incidents, runbooks, evaluation and how-it-works pages, server-side API proxy, Playwright tests |
 | `data/samples/` | 9 bundled runbooks and 5 sample incidents |
 | `eval/` | 12 dev scenarios, 12 frozen held-out scenarios, held-out probes, benchmark results |
 | `docs/` | Architecture, security, evaluation, demo guide, brand assets, screenshots |
