@@ -158,6 +158,34 @@ Two structural changes did help, both found on dev:
 - No held-out scenario, log line or failure was used to change code. The failures above were inspected only after the final run.
 
 
+### v0.3: traffic-normalised rate test, measured on a second frozen held-out set
+
+**Why a second held-out set.** The first held-out set exposed a false positive on a healthy traffic spike (hs05). Fixing it and re-measuring on the same set would be tuning on the test. So `eval/heldout2/` was built (`build_heldout2.py`) and frozen with a manifest test **before** the fix. It has 12 scenarios (5 healthy, 7 incidents), new dates, service names and wording. Its v0.2 baseline was recorded before any detector change. The fix was **pre-registered** in the commit that froze the set, then implemented exactly as written and measured once.
+
+**Honesty note.** Held-out #2 was written by the same developer, knowing which failure mode the fix targets. It deliberately includes several healthy volume changes (flash sale, daily ramp, cron bursts, double spike) and one real incident that starts *during* a spike (h2i10), so that "just ignore volume changes" would be penalised. It is a targeted test, not an unbiased sample.
+
+**The change** (`sentinel/behavior/detector.py`, `DetectorConfig.normalize_traffic`). For *rate* flags only, a known template's expected count is scaled by its service's traffic multiplier. The multiplier is the volume of the service's other templates in the trailing window divided by their own history, never below 1. Novel and stopped flags are unchanged. Unit tests check both directions on synthetic logs: errors rising in proportion to a 4× spike are not flagged, and errors growing 12× under 2× traffic still are.
+
+| Metric (behavioural) | Held-out #2, v0.2 baseline | **Held-out #2, v0.3** | Held-out #1, v0.3 ⚠ | Dev, v0.3 |
+|---|---|---|---|---|
+| false-positive rate | 20.0% (1/5) | **0% (0/5)** | 0% (0/3) | 0% |
+| detection recall | 100% | **100%** (7/7) | 100% | 100% |
+| detection precision | 87.5% | **100%** | 100% | 100% |
+| root-cause top-1 | 57.1% | 57.1% | 55.6% | 72.7% |
+| root-cause top-3 | 57.1% | 57.1% | 66.7% | 100% |
+| category top-1 | 60.0% | 60.0% | 42.9% | 100% |
+| TTD within 60 s | 85.7% | 85.7% | 77.8% | 100% |
+| confirmed wrong | 0 | 0 | 0 | 0 |
+
+⚠ Held-out #1's hs05 is the failure that motivated the change, so its 0% false-positive rate there is **not** independent evidence. The held-out #2 column is the evidence. The incident inside a spike (h2i10) is still detected, with `pg-main` ranked first.
+
+**Known generalisation failures on held-out #2** (recorded, not special-cased):
+- h2i07, a gradual memory leak: only `api-gateway` is ranked, and detection comes 666 s after the first heap warning.
+- h2i09, an expired certificate visible only in its callers: `basket` is ranked, not `stockkeeper`.
+- h2i11, a bad flag payload (novel): `basket` is ranked, not `flagd`.
+
+Results: [`eval/benchmark/heldout2-baseline-v0.2.md`](../eval/benchmark/heldout2-baseline-v0.2.md), [`eval/benchmark/v0.3-traffic-norm.md`](../eval/benchmark/v0.3-traffic-norm.md).
+
 ### Phase 3: incident memory
 
 `engine/sentinel/memory.py` uses the standard library only (SQLite table `incident_memory`) and adds no new dependency.

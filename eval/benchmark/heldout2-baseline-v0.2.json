@@ -1,0 +1,361 @@
+{
+  "held-out-2 \u00b7 rules": {
+    "metrics": {
+      "scenarios": 12,
+      "incidents": 7,
+      "healthy": 5,
+      "detection_precision": 0.7,
+      "detection_recall": 1.0,
+      "false_positive_rate": 0.6,
+      "root_cause_top1": 0.286,
+      "root_cause_top3": 0.429,
+      "category_top1": 0.6,
+      "novel_calibrated": 1.0,
+      "confirmed_wrong": 0,
+      "ttd_median_s": 0.0,
+      "ttd_median_abs_s": 666.0,
+      "ttd_within_60s": 0.429
+    },
+    "scenarios": [
+      {
+        "id": "h2i06_bad_release_orderbook",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "api-gateway",
+          "orderbook"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": true,
+        "category_top1": false,
+        "ttd_s": 24.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i07_recommender_memory_leak",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "api-gateway"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "category_top1": false,
+        "ttd_s": 666.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i08_replica_disk_full",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "pg-replica",
+          "reporting"
+        ],
+        "category": "disk_full",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i09_internal_cert_expired",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "basket"
+        ],
+        "category": "tls_certificate_expired",
+        "status": "confirmed",
+        "top1": false,
+        "top3": false,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i10_pool_exhaustion_during_spike",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "pg-main",
+          "orderbook-api"
+        ],
+        "category": "db_connection_pool_exhaustion",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": -1017.8,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i11_flag_service_bad_payload",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "basket"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "novel_calibrated": true,
+        "ttd_s": -1105.7,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i12_search_cluster_slow",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "api-gateway",
+          "catalog"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "top1": false,
+        "top3": false,
+        "novel_calibrated": true,
+        "ttd_s": -1416.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s01_healthy_flash_sale",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "basket",
+          "recommender"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s02_healthy_daily_ramp",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "orderbook"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s03_healthy_cron_bursts",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s04_healthy_rolling_release",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s05_healthy_double_spike",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "basket"
+        ],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      }
+    ]
+  },
+  "held-out-2 \u00b7 behavioral": {
+    "metrics": {
+      "scenarios": 12,
+      "incidents": 7,
+      "healthy": 5,
+      "detection_precision": 0.875,
+      "detection_recall": 1.0,
+      "false_positive_rate": 0.2,
+      "root_cause_top1": 0.571,
+      "root_cause_top3": 0.571,
+      "category_top1": 0.6,
+      "novel_calibrated": 1.0,
+      "confirmed_wrong": 0,
+      "ttd_median_s": 0.0,
+      "ttd_median_abs_s": 0.0,
+      "ttd_within_60s": 0.857
+    },
+    "scenarios": [
+      {
+        "id": "h2i06_bad_release_orderbook",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "orderbook",
+          "api-gateway"
+        ],
+        "category": null,
+        "status": "probable",
+        "top1": true,
+        "top3": true,
+        "category_top1": false,
+        "ttd_s": 24.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i07_recommender_memory_leak",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "api-gateway"
+        ],
+        "category": null,
+        "status": "hypothesis",
+        "top1": false,
+        "top3": false,
+        "category_top1": false,
+        "ttd_s": 666.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i08_replica_disk_full",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "pg-replica",
+          "reporting"
+        ],
+        "category": "disk_full",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i09_internal_cert_expired",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "basket"
+        ],
+        "category": "tls_certificate_expired",
+        "status": "confirmed",
+        "top1": false,
+        "top3": false,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i10_pool_exhaustion_during_spike",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "pg-main",
+          "orderbook-api"
+        ],
+        "category": "db_connection_pool_exhaustion",
+        "status": "confirmed",
+        "top1": true,
+        "top3": true,
+        "category_top1": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i11_flag_service_bad_payload",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "basket"
+        ],
+        "category": null,
+        "status": "hypothesis",
+        "top1": false,
+        "top3": false,
+        "novel_calibrated": true,
+        "ttd_s": 18.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2i12_search_cluster_slow",
+        "incident": true,
+        "detected": true,
+        "top": [
+          "search-data-2",
+          "catalog",
+          "api-gateway"
+        ],
+        "category": null,
+        "status": "probable",
+        "top1": true,
+        "top3": true,
+        "novel_calibrated": true,
+        "ttd_s": 0.0,
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s01_healthy_flash_sale",
+        "incident": false,
+        "detected": true,
+        "top": [
+          "recommender",
+          "basket"
+        ],
+        "category": null,
+        "status": "probable",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s02_healthy_daily_ramp",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s03_healthy_cron_bursts",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s04_healthy_rolling_release",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      },
+      {
+        "id": "h2s05_healthy_double_spike",
+        "incident": false,
+        "detected": false,
+        "top": [],
+        "category": null,
+        "status": "undetermined",
+        "confirmed_wrong": false
+      }
+    ]
+  }
+}

@@ -12,6 +12,11 @@ is compared with that series' own history (only minutes not already flagged, so 
          shown up yet during a short warm-up is not.
 * stopped: a template with a steady baseline rate that disappears for several minutes.
 
+Traffic normalisation (rate flags only): a known template's expected count is scaled by its service's traffic
+multiplier, i.e. how much the service's *other* templates grew in the same window compared with their own
+history (never below 1). Errors that rise in proportion to a healthy traffic spike are therefore not flagged,
+while a template that grows faster than the traffic around it still is. Novel and stopped flags are unchanged.
+
 Every flag carries a human-readable explanation of why it was raised.
 """
 
@@ -38,6 +43,7 @@ class DetectorConfig:
     min_count: int = 3           # never flag a window with fewer events than this
     stop_rate: float = 1.5       # baseline events/min needed before "stopped" can be raised
     stop_min: int = 5            # consecutive empty minutes for "stopped"
+    normalize_traffic: bool = True  # scale rate expectations by the service's traffic multiplier
 
 
 @dataclass
@@ -110,16 +116,30 @@ def build_series(events: list[LogEvent]) -> tuple[list[Series], dict[str, Drain]
     return list(by_key.values()), drains, t0, minutes, tpl_of
 
 
-def detect_series(s: Series, cfg: DetectorConfig) -> None:
+def traffic_multiplier(other: list[int], lo: int, t: int) -> float:
+    """Volume of the service's other templates in minutes [lo, t] relative to their own history before lo."""
+    if lo <= 0:
+        return 1.0
+    base = hist_rate(other[:lo])
+    if base <= 0:
+        return 1.0
+    return max(1.0, sum(other[lo:t + 1]) / (base * (t - lo + 1)))
+
+
+def detect_series(s: Series, cfg: DetectorConfig, service_counts: list[int] | None = None) -> None:
     hist: list[int] = []
     seen = False
+    other = [a - b for a, b in zip(service_counts, s.counts, strict=True)] if service_counts else None
     for t, c in enumerate(s.counts):
         if t >= cfg.warmup_min:
             lo = max(0, t - cfg.window_min + 1)
             window = [s.counts[i] for i in range(lo, t + 1) if i not in s.flags or i == t]
             k = sum(window)
             lam = hist_rate(hist)
-            if c > 0 and k >= cfg.min_count and poisson_sf(k, lam * len(window)) < cfg.alpha:
+            expect = lam
+            if seen and other is not None:  # rate test only: expected count follows the service's traffic
+                expect = lam * traffic_multiplier(other, lo, t)
+            if c > 0 and k >= cfg.min_count and poisson_sf(k, expect * len(window)) < cfg.alpha:
                 s.flags[t] = "rate" if seen else "novel"
             elif (lam >= cfg.stop_rate and t >= cfg.stop_min - 1 + cfg.warmup_min
                   and all(s.counts[i] == 0 for i in range(t - cfg.stop_min + 1, t + 1))
@@ -139,6 +159,11 @@ def detect_series(s: Series, cfg: DetectorConfig) -> None:
 def detect(events: list[LogEvent], cfg: DetectorConfig | None = None):
     cfg = cfg or DetectorConfig()
     series, drains, t0, minutes, tpl_of = build_series(events)
+    totals: dict[str, list[int]] = {}
     for s in series:
-        detect_series(s, cfg)
+        tot = totals.setdefault(s.service, [0] * minutes)
+        for i, c in enumerate(s.counts):
+            tot[i] += c
+    for s in series:
+        detect_series(s, cfg, totals[s.service] if cfg.normalize_traffic else None)
     return series, drains, t0, minutes, tpl_of

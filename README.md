@@ -9,7 +9,7 @@
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-111110?labelColor=5e584d&logo=python&logoColor=e8e3d6">
   <img alt="Node 20+" src="https://img.shields.io/badge/node-20%2B-111110?labelColor=5e584d&logo=nodedotjs&logoColor=e8e3d6">
   <img alt="Works offline" src="https://img.shields.io/badge/offline-deterministic-17613c?labelColor=5e584d">
-  <img alt="Held-out root cause top-1 55.6%" src="https://img.shields.io/badge/held--out%20top--1-55.6%25-b3200a?labelColor=5e584d">
+  <img alt="Held-out root cause top-1 57%" src="https://img.shields.io/badge/held--out%20top--1-57%25-b3200a?labelColor=5e584d">
 </p>
 
 **SENTINEL** is an AI incident triage engine. It turns noisy production logs and Markdown runbooks into a **schema-valid JSON incident report**: a cited root cause, a severity and a remediation checklist. Every command in the report is copied word for word from a runbook.
@@ -275,19 +275,20 @@ sentinel triage data/samples/logs/oom_crashloop/*.log --offline --out report.jso
 
 Every number here comes from a real **offline** run, with no API key. **LLM mode has not been evaluated against the real API.** Full method, ablations (including negative results) and every failure: **[docs/EVALUATION.md](docs/EVALUATION.md)**.
 
-**Incident benchmark: frozen held-out set** (`sentinel benchmark`). The 12 held-out scenarios (9 incidents, 3 healthy) use different log formats, service names and wording from the development set. They were frozen, with a checksum test, before any v0.2 detector code was written, and were never used for tuning.
+**Incident benchmark: two frozen held-out sets** (`sentinel benchmark`). Both use different log formats, service names and wording from the development set. They were frozen, with checksum tests, before the detector changes they evaluate, and were never used for tuning. Set #2 was built specifically to test the v0.3 traffic-spike fix *before* that fix was written.
 
-| Held-out metric | v0.1 rules (v0.1 parser) | v0.1 rules + new parser | **v0.2 behavioural (default)** |
-|---|---|---|---|
-| detection recall | 77.8% | 100% | **100%** (9/9) |
-| false-positive rate (healthy runs) | 0% | 66.7% | **33.3%** (1/3) |
-| detection precision | 100% | 81.8% | **90.0%** |
-| root-cause service top-1 | 22.2% | 44.4% | **55.6%** (5/9) |
-| root-cause service top-3 | 33.3% | 55.6% | **66.7%** (6/9) |
-| failure category top-1 | 42.9% | 42.9% | **42.9%** (3/7) |
-| time to detection within 60 s | — | 33.3% | **77.8%** |
-| novel failure stays a hypothesis | 100% | 100% | **100%** |
-| `confirmed` but wrong | 0 | 0 | **0** |
+| Held-out metric | v0.1 rules, set #1 | v0.2 behavioural, set #1 | v0.2, set #2 | **v0.3 (default), set #2** |
+|---|---|---|---|---|
+| detection recall | 77.8% | 100% | 100% | **100%** (7/7) |
+| false-positive rate (healthy runs) | 0% | 33.3% (1/3) | 20.0% (1/5) | **0%** (0/5) |
+| detection precision | 100% | 90.0% | 87.5% | **100%** |
+| root-cause service top-1 | 22.2% | 55.6% | 57.1% | **57.1%** (4/7) |
+| root-cause service top-3 | 33.3% | 66.7% | 57.1% | **57.1%** |
+| failure category top-1 | 42.9% | 42.9% | 60.0% | **60.0%** |
+| time to detection within 60 s | — | 77.8% | 85.7% | **85.7%** |
+| `confirmed` but wrong | 0 | 0 | 0 | **0** |
+
+v0.3 on set #1: 0% false positives, with ranking and category unchanged. That set exposed the spike false positive, so its improvement is not independent evidence.
 
 On the development set (11 incidents, 1 healthy) v0.2 reaches 100% recall, 0% false positives, top-1 72.7% and top-3 100%. Those dev numbers are optimistic: the set was written alongside the rules.
 
@@ -304,9 +305,9 @@ CI runs lint, tests, both eval suites, dependency audits, the web build, the Doc
 
 ## Limitations
 
-- **Small, self-authored held-out set.** 9 incidents and 3 healthy runs; one scenario moves top-1 by 11 points. It was written by the same developer (an AI agent) who built the detectors. Tuning was prevented by the freeze, but shared authorship cannot be ruled out. Held-out aggregate numbers were seen once during development (see EVALUATION.md).
-- **Root-cause ranking is correlation, not causation.** 4 of 9 held-out incidents rank the wrong service first; for example, a config push whose own logs look healthy (hs06), and clock skew whose source is not among the suspects (hs08).
-- **One healthy held-out run is a false positive** (a 3× traffic spike, hs05): the rate tests have no notion of an unchanged error *ratio*.
+- **Small, self-authored held-out sets.** Set #1 has 9 incidents and 3 healthy runs; set #2 has 7 incidents and 5 healthy runs. One scenario moves top-1 by 11–14 points. It was written by the same developer (an AI agent) who built the detectors. Tuning was prevented by the freeze, but shared authorship cannot be ruled out. Held-out aggregate numbers were seen once during development (see EVALUATION.md).
+- **Root-cause ranking is correlation, not causation.** 4 of 9 incidents on held-out set #1 and 3 of 7 on set #2 rank the wrong service first; for example, a config push whose own logs look healthy (hs06), and clock skew whose source is not among the suspects (hs08).
+- **Traffic spikes:** v0.2 flagged healthy spikes. v0.3 scales rate expectations by service traffic, which brought set #2 from 1/5 false positives to 0/5. That set is still small and was written knowing the targeted failure.
 - **Failure categories still come only from signatures** (42.9% held-out). Single-line wording recall is 38.1%; a miss is `undetermined`, with no commands.
 - **Incident memory finds recurrences, not paraphrases.** Across the dev and held-out sets, template similarity was 0; matches came only from the shared cause category.
 - **LLM mode is unmeasured.** Its safety properties are tested with an adversarial fake model only.

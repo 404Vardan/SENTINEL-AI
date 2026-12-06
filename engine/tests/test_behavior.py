@@ -89,3 +89,33 @@ def test_rate_spike_of_known_template_is_flagged_as_rate():
     series, *_ = detect(events, DetectorConfig())
     reasons = set(series[0].flags.values())
     assert "rate" in reasons and "novel" not in reasons
+
+
+def _volume_logs(spike_from: int, traffic_x: float, error_x: float, minutes: int = 30) -> dict[str, str]:
+    """INFO traffic plus a steady low error rate; from `spike_from` traffic and errors are multiplied."""
+    lines = []
+    for m in range(minutes):
+        tx = traffic_x if m >= spike_from else 1.0
+        ex = error_x if m >= spike_from else 1.0
+        for i in range(int(20 * tx)):
+            lines.append(_line(m * 60 + i * 60 / (20 * tx), "INFO", f"GET /items/{i} served in {i % 40} ms"))
+        for i in range(int(2 * ex)):
+            lines.append(_line(m * 60 + 7 + i * 50 / (2 * ex), "ERROR", f"upstream reset by peer request_id={m}-{i}"))
+    return {"shop-api.log": "\n".join(sorted(lines))}
+
+
+def _error_flags(logs, normalize=True):
+    series, *_ = detect(parse_logs(logs)[0], DetectorConfig(normalize_traffic=normalize))
+    return {m: r for s in series if s.level == "ERROR" for m, r in s.flags.items()}
+
+
+def test_errors_proportional_to_a_traffic_spike_are_not_flagged():
+    logs = _volume_logs(spike_from=15, traffic_x=4, error_x=4)
+    assert _error_flags(logs, normalize=False)  # the plain rate test fires on the spike ...
+    assert _error_flags(logs) == {}  # ... the traffic-normalised one does not
+    assert analyze(parse_logs(logs)[0])["incident_detected"] is False
+
+
+def test_errors_growing_faster_than_traffic_are_still_flagged():
+    flags = _error_flags(_volume_logs(spike_from=15, traffic_x=2, error_x=12))
+    assert "rate" in flags.values() and min(flags) >= 15
