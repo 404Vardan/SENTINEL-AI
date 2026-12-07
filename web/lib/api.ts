@@ -4,6 +4,7 @@ import type {
   ReportSummary,
   RunbookDetail,
   RunbookSummary,
+  ScanResponse,
   Sample,
   SimilarResponse,
   Sources,
@@ -51,6 +52,8 @@ export const api = {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
     }),
+  scan: (body: { text?: string; commands?: string[] }) =>
+    req<ScanResponse>("/scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
   triageSample: (id: string, mode: Mode) =>
     req<IncidentReport>(`/samples/${encodeURIComponent(id)}/triage?mode=${mode}`, { method: "POST" }),
   triageFiles: (logs: File[], runbooks: File[], mode: Mode) => {

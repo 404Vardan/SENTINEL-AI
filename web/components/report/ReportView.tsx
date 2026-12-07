@@ -1,11 +1,13 @@
 "use client";
 
 import { Download, FileJson } from "lucide-react";
+import Link from "next/link";
 import { useCallback, useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { reportToMarkdown } from "@/lib/markdown";
 import type { EvidenceRef, IncidentReport, Sources } from "@/lib/types";
 import { cn, fmtTime } from "@/lib/utils";
 
@@ -17,14 +19,20 @@ import { AnomalyTimeline, Caveat, Comparison, DependencyGraph, Suspects } from "
 import { SimilarIncidents } from "./SimilarIncidents";
 import { Timeline } from "./Timeline";
 
-function download(report: IncidentReport) {
-  const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
+function saveFile(name: string, text: string, type: string) {
+  const blob = new Blob([text], { type });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = `incident-${report.report_id}.json`;
+  a.download = name;
   a.click();
   URL.revokeObjectURL(a.href);
 }
+
+const download = (report: IncidentReport) =>
+  saveFile(`incident-${report.report_id}.json`, JSON.stringify(report, null, 2), "application/json");
+
+const downloadMarkdown = (report: IncidentReport) =>
+  saveFile(`incident-${report.report_id}.md`, reportToMarkdown(report), "text/markdown");
 
 function Stat({ value, label, tone }: { value: string | number; label: string; tone?: "red" | "ok" }) {
   return (
@@ -75,8 +83,14 @@ export function ReportView({ report, sources }: { report: IncidentReport; source
                 <FileJson className="h-3.5 w-3.5" aria-hidden /> {showJson ? "Hide" : "View"} JSON
               </Button>
               <Button variant="outline" size="sm" onClick={() => download(report)}>
-                <Download className="h-3.5 w-3.5" aria-hidden /> Download
+                <Download className="h-3.5 w-3.5" aria-hidden /> JSON
               </Button>
+              <Button variant="outline" size="sm" onClick={() => downloadMarkdown(report)} data-testid="export-markdown">
+                <Download className="h-3.5 w-3.5" aria-hidden /> Markdown
+              </Button>
+              <Link href={`/compare?a=${report.report_id}`} className="inline-flex h-8 items-center border border-ink px-3 text-[11px] uppercase tracking-[0.08em] text-ink hover:bg-ink hover:text-paper">
+                Compare
+              </Link>
             </div>
           </div>
           <h1 className="mt-5 font-display text-4xl uppercase leading-[0.95] text-ink sm:text-5xl" data-testid="incident-title">

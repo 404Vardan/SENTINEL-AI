@@ -29,6 +29,7 @@ const ALLOWED: [string, RegExp][] = [
   ["GET", /^runbooks\/[A-Za-z0-9._-]{1,120}$/],
   ["POST", /^runbooks$/],
   ["DELETE", /^runbooks\/[A-Za-z0-9._-]{1,120}$/],
+  ["POST", /^scan$/],
 ];
 
 const json = (status: number, detail: string) => NextResponse.json({ detail }, { status });

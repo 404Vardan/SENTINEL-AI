@@ -224,3 +224,12 @@ export interface RunbookDetail {
   tags: string[];
   chunks: RunbookChunk[];
 }
+
+export interface ScanResponse {
+  redacted_text: string;
+  redactions: number;
+  redaction_kinds: string[];
+  injection_lines: { line: number; patterns: string[]; excerpt: string }[];
+  commands: { command: string; risk: "low" | "medium" | "high"; read_only: boolean }[];
+  method: string;
+}

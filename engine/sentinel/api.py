@@ -36,7 +36,9 @@ from starlette.datastructures import MutableHeaders
 
 from sentinel import ENGINE_VERSION
 from sentinel.config import get_settings
+from sentinel.pipeline.risk import classify_risk, is_read_only
 from sentinel.pipeline.runbooks import parse_runbook
+from sentinel.pipeline.sanitize import clean, defang, redact, scan_injection
 from sentinel.schema.export import report_schema
 from sentinel.schema.report import IncidentReport, SimilarIncident
 from sentinel.service import LOG_EXT, RUNBOOK_EXT, TriageService, decode, safe_name
@@ -442,6 +444,24 @@ class FeedbackRequest(BaseModel):
     resolution: str | None = Field(default=None, max_length=2000, description="How it was resolved (redacted)")
 
 
+class ScanRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    text: str = Field(default="", max_length=20_000,
+                      description="Log or runbook text to check for prompt injection and secrets. Nothing is stored.")
+    commands: list[Annotated[str, Field(min_length=1, max_length=1000)]] = Field(
+        default_factory=list, max_length=50, description="Shell commands to classify by risk")
+
+
+class ScanResponse(BaseModel):
+    redacted_text: str
+    redactions: int
+    redaction_kinds: list[str]
+    injection_lines: list[dict]
+    commands: list[dict]
+    method: str
+
+
 class SimilarResponse(BaseModel):
     report_id: str
     feedback: dict
@@ -524,3 +544,22 @@ def delete_runbook(runbook_id: str, who: Writer):
     if not RE_RUNBOOK_ID.fullmatch(runbook_id) or not service().store.delete_runbook(runbook_id, who.owner):
         raise HTTPException(404, "uploaded runbook not found (bundled runbooks cannot be deleted)")
     return {"deleted": runbook_id}
+
+
+@app.post("/api/v1/scan", response_model=ScanResponse, tags=["security"],
+          summary="Check text for prompt injection and secrets, and classify commands by risk (stateless)")
+def scan(body: ScanRequest, _: Writer):
+    cleaned = clean(body.text)
+    redacted, n = redact(cleaned)
+    kinds = sorted(set(re.findall(r"\[REDACTED:([a-z_]+)\]", redacted)))
+    lines = []
+    for i, line in enumerate(redacted.splitlines(), start=1):
+        found = scan_injection(line)
+        if found:
+            lines.append({"line": i, "patterns": found, "excerpt": defang(line.strip())})
+    cmds = [{"command": redact(clean(c))[0], "risk": classify_risk(c), "read_only": is_read_only(c)}
+            for c in body.commands]
+    return {"redacted_text": redacted, "redactions": n, "redaction_kinds": kinds, "injection_lines": lines,
+            "commands": cmds, "method": "Deterministic regex scanners and a shell-token risk classifier, the same ones "
+                                        "the triage pipeline uses. Nothing is stored; a clean result is not proof "
+                                        "that text is safe."}
