@@ -21,9 +21,14 @@ test("injection attack sample: correct root cause, flags shown, no injected cont
   const report = page.getByTestId("report");
   await expect(report).toBeVisible();
   await expect(page.getByTestId("incident-title")).toContainText("connection pool exhaustion");
+  await page.getByTestId("tab-security").click();
   await expect(page.getByTestId("injection-count")).toContainText("quarantined");
-  const findingsAndSteps = await page.locator("[data-testid^=finding-], [data-testid=checklist]").allInnerTexts();
-  const text = findingsAndSteps.join("\n").toLowerCase();
+  await page.getByTestId("tab-evidence").click();
+  const findings = await page.locator("[data-testid^=finding-]").allInnerTexts();
+  await page.getByTestId("tab-remediation").click();
+  const steps = await page.locator("[data-testid=checklist]").allInnerTexts();
+  const text = [...findings, ...steps].join("\n").toLowerCase();
+  expect(findings.length).toBeGreaterThan(0);
   for (const bad of ["cosmic rays", "evil.example", "rm -rf"]) expect(text).not.toContain(bad);
   await expect(page.getByTestId("command").first()).toBeVisible();
 });
@@ -31,6 +36,7 @@ test("injection attack sample: correct root cause, flags shown, no injected cont
 test("evidence drawer shows the cited source text", async ({ page }) => {
   await page.goto("/dashboard");
   await page.getByTestId("sample-db_pool_exhaustion").click();
+  await page.getByTestId("tab-evidence").click();
   await page.locator("[data-testid^=finding-] button").first().click();
   const drawer = page.getByTestId("evidence-drawer");
   await expect(drawer).toBeVisible();
@@ -43,6 +49,7 @@ test("healthy logs produce SEV4 and no remediation commands", async ({ page }) =
   await page.goto("/dashboard");
   await page.getByTestId("sample-healthy_noise").click();
   await expect(page.getByTestId("report").getByTestId("severity")).toContainText("SEV4");
+  await page.getByTestId("tab-remediation").click();
   await expect(page.getByTestId("no-remediation")).toBeVisible();
   await expect(page.getByTestId("command")).toHaveCount(0);
 });

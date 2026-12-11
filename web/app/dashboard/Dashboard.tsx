@@ -1,6 +1,6 @@
 "use client";
 
-import { FileUp, Loader2, Play, Upload, X } from "lucide-react";
+import { ArrowLeft, FileUp, Loader2, Play, Upload, X } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -8,26 +8,30 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { SeverityBadge } from "@/components/report/badges";
 import { ReportView } from "@/components/report/ReportView";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { api, type Mode } from "@/lib/api";
 import type { Health, IncidentReport, ReportSummary, Sample, Sources } from "@/lib/types";
-import { cn } from "@/lib/utils";
+import { cn, fmtTime } from "@/lib/utils";
 
 const LOG_ACCEPT = ".log,.txt,.jsonl,.json,.out";
 
-function FileList({ files, onRemove }: { files: File[]; onRemove: (i: number) => void }) {
-  if (!files.length) return null;
+function fmtSize(n: number) {
+  return n < 1024 ? `${n} B` : n < 1024 * 1024 ? `${(n / 1024).toFixed(1)} KB` : `${(n / 1024 / 1024).toFixed(1)} MB`;
+}
+
+function Chip({ name, untrusted, onRemove }: { name: string; untrusted?: boolean; onRemove: () => void }) {
   return (
-    <ul className="mt-2 space-y-1">
-      {files.map((f, i) => (
-        <li key={f.name + i} className="flex items-center justify-between border border-rule bg-paper px-2 py-1 text-xs text-ink">
-          <span className="truncate">{f.name}</span>
-          <button onClick={() => onRemove(i)} aria-label={`Remove ${f.name}`} className="text-dim hover:text-red-ink">
-            <X className="h-3 w-3" />
-          </button>
-        </li>
-      ))}
-    </ul>
+    <span
+      className={cn(
+        "inline-flex max-w-[260px] items-center gap-1.5 border px-2 py-1 text-xs",
+        untrusted ? "border-amber-ink text-amber-ink" : "border-ink/60 bg-paper text-ink",
+      )}
+      title={untrusted ? `${name} (untrusted runbook)` : name}
+    >
+      <span className="truncate">{name}</span>
+      <button onClick={onRemove} aria-label={`Remove ${name}`} className="shrink-0 text-dim hover:text-red-ink">
+        <X className="h-3 w-3" />
+      </button>
+    </span>
   );
 }
 
@@ -102,172 +106,206 @@ export function Dashboard() {
     setRunbooks((r) => [...r, ...files.filter((f) => /\.(md|markdown)$/i.test(f.name))]);
   };
 
+  const reset = () => {
+    setReport(null);
+    setSources(null);
+    setError(null);
+    setLogs([]);
+    setRunbooks([]);
+    window.scrollTo({ top: 0 });
+  };
+
+  if (report)
+    return (
+      <main className="mx-auto max-w-[1400px] px-4 pb-10 sm:px-6" aria-live="polite">
+        <div className="flex flex-wrap items-center gap-3 border-b border-rule py-3 text-xs text-dim">
+          <Button variant="outline" size="sm" onClick={reset} data-testid="new-investigation">
+            <ArrowLeft className="h-3.5 w-3.5" /> New investigation
+          </Button>
+          <span className="truncate">
+            {report.input.log_files.length} file(s): {report.input.log_files.join(", ")}
+          </span>
+          <Link href="/incidents" className="ml-auto hover:text-ink">
+            All incidents →
+          </Link>
+        </div>
+        <ReportView report={report} sources={sources} />
+      </main>
+    );
+
+  const totalSize = [...logs, ...runbooks].reduce((n, f) => n + f.size, 0);
+
   return (
-    <main className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)] gap-5 px-4 py-6 sm:px-5 lg:grid-cols-[320px_minmax(0,1fr)]">
-      <aside className="min-w-0 space-y-5">
-        <Card>
-          <CardHeader>
-            <CardTitle code="A">Engine</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-3 text-sm">
-            {healthErr && <p className="border border-red-ink p-2 text-xs text-red-ink">API unreachable: {healthErr}</p>}
-            {health && (
-              <p className="text-xs text-ink" data-testid="engine-status">
-                v{health.version} · {health.bundled_runbooks} runbooks ·{" "}
-                {health.llm_available ? (
-                  <span className="font-medium">Claude ready ({health.model})</span>
-                ) : (
-                  <span className="font-medium">offline (no API key)</span>
-                )}
-              </p>
+    <main className="mx-auto max-w-[1100px] px-4 py-10 sm:px-6" aria-live="polite">
+      <header className="mb-8">
+        <div className="label text-red-ink">New investigation</div>
+        <h1 className="mt-2 font-display text-5xl uppercase leading-[0.9] text-ink sm:text-6xl">
+          Drop the logs. <span className="text-red-ink">Get the cause.</span>
+        </h1>
+        <p className="mt-3 max-w-xl text-sm text-dim">
+          Upload production logs or pick a sample. You get a cited root cause, a verified remediation checklist and a strict JSON report.
+        </p>
+      </header>
+
+      {error && (
+        <p className="mb-6 border-2 border-red-ink p-3 text-sm text-red-ink" role="alert">
+          {error}
+        </p>
+      )}
+
+      {busy ? (
+        <div className="flex min-h-[320px] flex-col items-center justify-center gap-4 border border-ink/70 bg-sheet p-10 text-center" data-testid="busy">
+          <Loader2 className="h-6 w-6 animate-spin text-ink" />
+          <div className="label text-ink">Investigating{busy !== "upload" ? ` ${busy.replace(/_/g, " ")}` : ""}</div>
+          <p className="max-w-md text-xs text-dim">Parsing logs, learning baselines, detecting anomalies, retrieving runbooks and verifying every citation…</p>
+        </div>
+      ) : (
+        <section className="border border-ink/70 bg-sheet">
+          <label
+            onDragOver={(e) => {
+              e.preventDefault();
+              setDrag(true);
+            }}
+            onDragLeave={() => setDrag(false)}
+            onDrop={onDrop}
+            className={cn(
+              "m-4 flex cursor-pointer flex-col items-center justify-center border border-dashed px-6 py-12 text-center transition-colors",
+              drag ? "border-red bg-paper" : "border-ink/60 hover:bg-paper",
             )}
-            <div className="grid grid-cols-2 border border-ink" role="radiogroup" aria-label="Analysis mode">
+          >
+            <Upload className="mb-3 h-6 w-6 text-ink" aria-hidden />
+            <span className="label font-medium text-ink">Drop log files here or click to browse</span>
+            <span className="mt-1.5 text-xs text-dim">.log .txt .jsonl .json · Markdown files are added as untrusted runbooks</span>
+            <input
+              type="file"
+              multiple
+              accept={LOG_ACCEPT}
+              className="sr-only"
+              data-testid="log-input"
+              onChange={(e) => {
+                const files = Array.from(e.target.files ?? []);
+                setLogs((l) => [...l, ...files.filter((f) => !/\.(md|markdown)$/i.test(f.name))]);
+                setRunbooks((r) => [...r, ...files.filter((f) => /\.(md|markdown)$/i.test(f.name))]);
+                e.target.value = "";
+              }}
+            />
+          </label>
+
+          {(logs.length > 0 || runbooks.length > 0) && (
+            <div className="mx-4 mb-4" data-testid="file-chips">
+              <div className="mb-2 flex items-center justify-between text-[11px] text-dim">
+                <span>
+                  {logs.length} log file(s){runbooks.length ? ` · ${runbooks.length} runbook(s)` : ""} · {fmtSize(totalSize)}
+                </span>
+                <button
+                  onClick={() => {
+                    setLogs([]);
+                    setRunbooks([]);
+                  }}
+                  className="hover:text-red-ink"
+                >
+                  Clear all
+                </button>
+              </div>
+              <div className="flex max-h-32 flex-wrap gap-1.5 overflow-y-auto">
+                {logs.map((f, i) => (
+                  <Chip key={"l" + f.name + i} name={f.name} onRemove={() => setLogs(logs.filter((_, j) => j !== i))} />
+                ))}
+                {runbooks.map((f, i) => (
+                  <Chip key={"r" + f.name + i} name={f.name} untrusted onRemove={() => setRunbooks(runbooks.filter((_, j) => j !== i))} />
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex flex-wrap items-center gap-3 border-t border-rule px-4 py-3">
+            <div className="flex border border-ink" role="radiogroup" aria-label="Analysis mode">
               {(["auto", "offline"] as Mode[]).map((m) => (
                 <button
                   key={m}
                   role="radio"
                   aria-checked={mode === m}
                   onClick={() => setMode(m)}
-                  className={cn(
-                    "label py-2",
-                    mode === m ? "bg-ink text-paper" : "text-dim hover:text-ink",
-                  )}
+                  className={cn("label px-3 py-1.5", mode === m ? "bg-ink text-paper" : "text-dim hover:text-ink")}
                 >
                   {m === "auto" ? "AI-assisted" : "Deterministic"}
                 </button>
               ))}
             </div>
-            <p className="text-xs text-dim">AI-assisted falls back to deterministic automatically if Claude is unavailable.</p>
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle code="B">Investigate logs</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <label
-              onDragOver={(e) => {
-                e.preventDefault();
-                setDrag(true);
-              }}
-              onDragLeave={() => setDrag(false)}
-              onDrop={onDrop}
-              className={cn(
-                "flex cursor-pointer flex-col items-center justify-center border border-dashed p-6 text-center text-sm transition-colors",
-                drag ? "border-red bg-paper" : "border-ink hover:bg-paper",
-              )}
-            >
-              <Upload className="mb-2 h-5 w-5 text-ink" aria-hidden />
-              <span className="label font-medium text-ink">Drop log files here</span>
-              <span className="mt-1 text-xs text-dim">.log .txt .jsonl .json — .md files are added as runbooks</span>
-              <input
-                type="file"
-                multiple
-                accept={LOG_ACCEPT}
-                className="sr-only"
-                data-testid="log-input"
-                onChange={(e) => setLogs((l) => [...l, ...Array.from(e.target.files ?? [])])}
-              />
-            </label>
-            <FileList files={logs} onRemove={(i) => setLogs(logs.filter((_, j) => j !== i))} />
-            <label className="mt-3 flex cursor-pointer items-center gap-2 text-xs text-dim hover:text-ink">
-              <FileUp className="h-3.5 w-3.5" aria-hidden /> Add extra runbooks (untrusted)
+            <label className="flex cursor-pointer items-center gap-1.5 text-xs text-dim hover:text-ink">
+              <FileUp className="h-3.5 w-3.5" aria-hidden /> Add runbooks
               <input
                 type="file"
                 multiple
                 accept=".md,.markdown"
                 className="sr-only"
-                onChange={(e) => setRunbooks((r) => [...r, ...Array.from(e.target.files ?? [])])}
+                onChange={(e) => {
+                  setRunbooks((r) => [...r, ...Array.from(e.target.files ?? [])]);
+                  e.target.value = "";
+                }}
               />
             </label>
-            <FileList files={runbooks} onRemove={(i) => setRunbooks(runbooks.filter((_, j) => j !== i))} />
-            <Button className="mt-4 w-full" disabled={!logs.length || !!busy} onClick={() => run("upload", () => api.triageFiles(logs, runbooks, mode))}>
-              {busy === "upload" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Play className="h-4 w-4" />} Analyse
+            <span className="text-[11px] text-dim" data-testid="engine-status">
+              {healthErr
+                ? "API unreachable"
+                : health
+                  ? `engine v${health.version} · ${health.llm_available ? `Claude ready` : "offline: no API key, deterministic only"}`
+                  : "connecting…"}
+            </span>
+            <Button className="ml-auto" disabled={!logs.length} onClick={() => run("upload", () => api.triageFiles(logs, runbooks, mode))} data-testid="analyse">
+              <Play className="h-4 w-4" /> Analyse {logs.length ? `${logs.length} file(s)` : ""}
             </Button>
-          </CardContent>
-        </Card>
+          </div>
+        </section>
+      )}
 
-        <Card>
-          <CardHeader>
-            <CardTitle code="C">Sample incidents</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-2">
-            {samples.map((s) => (
-              <button
-                key={s.id}
-                disabled={!!busy}
-                onClick={() => run(s.id, () => api.triageSample(s.id, mode))}
-                className="w-full border border-rule bg-paper p-2.5 text-left hover:border-ink disabled:opacity-50"
-                data-testid={`sample-${s.id}`}
-              >
-                <div className="flex items-center justify-between text-xs font-medium text-ink">
-                  {s.id}
-                  {busy === s.id && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
-                </div>
-                <div className="mt-0.5 text-xs text-dim">{s.description}</div>
-              </button>
-            ))}
-          </CardContent>
-        </Card>
-
-        {history.length > 0 && (
-          <Card>
-            <CardHeader>
-              <CardTitle code="D">Recent reports</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-1.5">
-              {history.slice(0, 8).map((h) => (
-                <Link
-                  key={h.report_id}
-                  href={`/reports/${h.report_id}`}
-                  className="block border-b border-rule px-1 py-2 last:border-b-0 hover:bg-paper"
-                >
-                  <div className="truncate text-xs text-ink">{h.title}</div>
-                  <div className="mt-1 flex items-center gap-2 text-[11px] text-dim">
-                    <SeverityBadge severity={h.severity} /> {h.mode === "llm_assisted" ? "AI-assisted" : "deterministic"}
-                  </div>
-                </Link>
-              ))}
-            </CardContent>
-          </Card>
-        )}
-      </aside>
-
-      <section aria-live="polite" className="min-w-0">
-        {error && (
-          <Card className="mb-5 border-2 border-red-ink">
-            <CardContent className="text-sm text-red-ink" role="alert">{error}</CardContent>
-          </Card>
-        )}
-        {busy && !report && (
-          <Card>
-            <CardContent className="label flex items-center gap-3 text-ink">
-              <Loader2 className="h-4 w-4 animate-spin" /> Parsing logs, detecting anomalies, retrieving runbooks, verifying citations…
-            </CardContent>
-          </Card>
-        )}
-        {report ? (
-          <ReportView report={report} sources={sources} />
-        ) : (
-          !busy && (
-            <Card>
-              <CardContent className="flex min-h-[60vh] flex-col justify-end gap-4 p-8">
-                <div className="label text-red-ink">§00 — no incident loaded</div>
-                <h1 className="font-display text-6xl uppercase leading-[0.9] text-ink sm:text-8xl">
-                  Drop the logs.
-                  <br />
-                  <span className="text-red-ink">Get the cause.</span>
-                </h1>
-                <p className="max-w-md text-sm text-dim">
-                  Upload production logs or pick a sample incident. SENTINEL returns a cited root cause, a verified remediation
-                  checklist and a strict JSON report.
-                </p>
-              </CardContent>
-            </Card>
-          )
-        )}
+      <section className="mt-12">
+        <div className="mb-3 flex items-baseline justify-between border-b border-rule pb-2">
+          <h2 className="label font-medium text-ink">Or try a sample incident</h2>
+          <Link href="/samples" className="text-xs text-dim hover:text-ink">
+            Details →
+          </Link>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {samples.map((s) => (
+            <button
+              key={s.id}
+              disabled={!!busy}
+              onClick={() => run(s.id, () => api.triageSample(s.id, mode))}
+              className="group border border-rule bg-sheet p-4 text-left transition-colors hover:border-ink disabled:opacity-50"
+              data-testid={`sample-${s.id}`}
+            >
+              <div className="flex items-center justify-between text-sm font-medium text-ink">
+                {s.id.replace(/_/g, " ")}
+                <Play className="h-3.5 w-3.5 text-dim group-hover:text-red-ink" />
+              </div>
+              <div className="mt-1.5 text-xs leading-relaxed text-dim">{s.description}</div>
+            </button>
+          ))}
+        </div>
       </section>
+
+      {history.length > 0 && (
+        <section className="mt-12">
+          <div className="mb-3 flex items-baseline justify-between border-b border-rule pb-2">
+            <h2 className="label font-medium text-ink">Recent in this session</h2>
+            <Link href="/incidents" className="text-xs text-dim hover:text-ink">
+              All incidents →
+            </Link>
+          </div>
+          <ul>
+            {history.slice(0, 5).map((h) => (
+              <li key={h.report_id}>
+                <Link href={`/reports/${h.report_id}`} className="flex items-center gap-3 border-b border-rule py-2.5 text-sm hover:bg-sheet">
+                  <SeverityBadge severity={h.severity} />
+                  <span className="min-w-0 flex-1 truncate text-ink">{h.title}</span>
+                  <span className="shrink-0 text-[11px] text-dim">{fmtTime(h.created_at)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </main>
   );
 }

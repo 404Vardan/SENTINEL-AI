@@ -76,6 +76,7 @@ test("report exports Markdown with verbatim commands", async ({ page }) => {
   const md = readFileSync((await dl.path())!, "utf8");
   expect(md).toMatch(/^# .+/);
   expect(md).toContain("## Remediation checklist");
+  await page.getByTestId("tab-remediation").click();
   const firstCommand = (await page.getByTestId("command").first().textContent())?.trim() ?? "";
   expect(firstCommand.length).toBeGreaterThan(0);
   expect(md).toContain(firstCommand.split("\n")[0]);
@@ -87,5 +88,33 @@ test("API reference lists the endpoints", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("API reference");
   await expect(page.getByText("/api/v1/scan", { exact: true })).toBeVisible();
   await expect(page.getByTestId("api-endpoints").locator("li")).toHaveCount(17);
+  expect(errors).toEqual([]);
+});
+
+test("console: upload shows file chips, report opens on a clean overview with tabs", async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.goto("/dashboard");
+  const log = ["2030-01-01T10:00:00Z INFO api request ok", "2030-01-01T10:00:01Z INFO api request ok"].join("\n");
+  await page.getByTestId("log-input").setInputFiles([
+    { name: "a.log", mimeType: "text/plain", buffer: Buffer.from(log) },
+    { name: "notes.md", mimeType: "text/markdown", buffer: Buffer.from("# Notes\n\n## Fix\n\nrestart\n") },
+  ]);
+  const chips = page.getByTestId("file-chips");
+  await expect(chips).toContainText("a.log");
+  await expect(chips).toContainText("notes.md"); // Markdown is routed to runbooks
+  await expect(page.getByTestId("analyse")).toContainText("1 file");
+  await page.getByRole("button", { name: "Remove a.log" }).click();
+  await expect(page.getByTestId("analyse")).toBeDisabled();
+
+  await page.getByTestId("sample-db_pool_exhaustion").click();
+  await expect(page.getByTestId("panel-overview")).toBeVisible();
+  await expect(page.getByTestId("first-steps").locator("li")).toHaveCount(3);
+  // the long sections are behind tabs, not stacked on the page
+  await expect(page.getByTestId("investigation")).toHaveCount(0);
+  await page.getByTestId("tab-investigation").click();
+  await expect(page.getByTestId("investigation")).toBeVisible();
+  await expect(page.getByTestId("panel-overview")).toHaveCount(0);
+  await page.getByTestId("new-investigation").click();
+  await expect(page.getByTestId("sample-db_pool_exhaustion")).toBeVisible();
   expect(errors).toEqual([]);
 });

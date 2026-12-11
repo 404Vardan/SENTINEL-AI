@@ -175,7 +175,7 @@ The full pipeline, data flow, component responsibilities and the deterministic-v
 **Interfaces**
 
 - **Investigation workspace:** ranked suspects with evidence, the dependency graph with suspects highlighted, an anomaly-cluster timeline, a healthy-vs-failed comparison, and similar incidents with feedback buttons.
-- **Web console:** sample incidents, drag-and-drop upload, an error timeline, findings split by status, an evidence drawer showing the exact source lines, copyable commands, a security panel and shareable report pages.
+- **Web console:** a focused intake screen (drag-and-drop with file chips, mode, samples), then a full-width report in tabs (Overview with the likely cause and first steps, Investigation, Remediation, Evidence, Security, Memory, JSON); sample incidents, drag-and-drop upload, an error timeline, findings split by status, an evidence drawer showing the exact source lines, copyable commands, a security panel and shareable report pages.
 - **More pages:** `/incidents` (this session's history with severity filter and delete), `/runbooks` (browse bundled runbooks section by section, upload your own as untrusted, see injection flags), `/evaluation` (the committed benchmark numbers, checked by a test), `/how-it-works` (the pipeline and its guarantees), `/samples` (scenario gallery with each sample's benchmark result), `/compare` (two reports side by side, with incident-memory similarity), `/scanner` (paste text to see secret redaction, prompt-injection flags and command risk; nothing stored) and `/api-reference`.
 - **Markdown export:** any report downloads as a Markdown incident summary (checklist with verbatim commands, citations, limitations) for a ticket or postmortem draft.
 - **REST API** with a JSON Schema contract, and a **CLI** for triage, evaluation and schema export.
@@ -302,7 +302,7 @@ On the development set (11 incidents, 1 healthy) v0.2 reaches 100% recall, 0% fa
 **Tests:**
 
 - 194 engine tests (`make test`);
-- 19 Playwright end-to-end tests (`make e2e`), which also fail on any CSP violation.
+- 20 Playwright end-to-end tests (`make e2e`), which also fail on any CSP violation.
 
 CI runs lint, tests, both eval suites, dependency audits, the web build, the Docker build and the end-to-end suite against a token-protected production-mode stack.
 

@@ -14,6 +14,7 @@ test("investigation workspace: suspects, caveat, graph, timeline and comparison"
   const problems = watch(page);
   await page.goto("/dashboard");
   await page.getByTestId("sample-db_pool_exhaustion").click();
+  await page.getByTestId("tab-investigation").click();
   const inv = page.getByTestId("investigation");
   await expect(inv).toBeVisible();
   await expect(page.getByTestId("causal-caveat")).toContainText("not proven causation");
@@ -33,6 +34,7 @@ test("investigation workspace: suspects, caveat, graph, timeline and comparison"
 test("incident memory: feedback is recorded and shown on a similar incident", async ({ page }) => {
   await page.goto("/dashboard");
   await page.getByTestId("sample-db_pool_exhaustion").click();
+  await page.getByTestId("tab-memory").click();
   await expect(page.getByTestId("similar-incidents")).toBeVisible();
   await expect(page.getByTestId("feedback-state")).toContainText(/Unverified|engineer/);
   await page.getByTestId("verdict-confirmed").click();
@@ -41,8 +43,10 @@ test("incident memory: feedback is recorded and shown on a similar incident", as
   await expect(page.getByTestId("feedback-state")).toContainText("Confirmed by engineer");
 
   // the second pool-exhaustion incident finds the first one, with the human-confirmed resolution
+  await page.getByTestId("new-investigation").click();
   await page.getByTestId("sample-injection_attack").click();
   await expect(page.getByTestId("incident-title")).toContainText("connection pool exhaustion");
+  await page.getByTestId("tab-memory").click();
   const item = page.getByTestId("similar-item").first();
   await expect(item).toContainText("Confirmed by engineer");
   await expect(item.getByTestId("similar-resolution")).toContainText("Raised the Hikari pool size");
@@ -51,6 +55,7 @@ test("incident memory: feedback is recorded and shown on a similar incident", as
 test("feedback validation: 'different cause' needs a service", async ({ page }) => {
   await page.goto("/dashboard");
   await page.getByTestId("sample-oom_crashloop").click();
+  await page.getByTestId("tab-memory").click();
   await page.getByTestId("verdict-different_cause").click();
   await expect(page.getByTestId("feedback-submit")).toBeDisabled();
   await page.getByTestId("feedback-cause").fill("node-pool-2");
